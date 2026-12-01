@@ -7,12 +7,15 @@ title: "Azur Promilia Kibo Guide: Butterfly Capture, Saddle & Training"
 description: "Follow an attributed China launch route to capture 森彩灵蝶, craft its saddle and equip it for riding. Also covers capture-card spending, potential training and regional rewards."
 author: Promilia Guide
 publishedAt: "2026-11-28"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-01"
 gameVersion: Launch version
 gameRegion: China capture and riding route; China/Japan rewards; Korean and Traditional Chinese reports attributed separately
 verification: editorial
 status: published
 sourceRefs:
+  - jp-appmedia-downybrinny-2026-12-01
+  - jp-appmedia-phantom-2026-12-01
+  - jp-appmedia-celestia-2026-12-01
   - cn-community-butterfly-shicha-2026-11-27
   - cn-launch-benefits-images-2026-11-21
   - jp-kibo-adventure-rules-2026-11-21
@@ -38,11 +41,11 @@ claimRevisions:
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
   jp-preregister-benefits: 1
-sourceRevision: 8
-translatedFromRevision: 8
+sourceRevision: 9
+translatedFromRevision: 9
 translationStatus: published
-reviewer: Project owner (publication authorized in conversation)
-reviewedAt: "2026-11-28"
+reviewer: "Project owner (publication authorized by December 1 update execution instruction)"
+reviewedAt: "2026-12-01"
 aliases:
   - 森彩灵蝶
   - 森彩灵蝶鞍具
@@ -58,6 +61,8 @@ related:
 order: 13
 minutes: 12
 revisions:
+  - date: "2026-12-01"
+    note: "Linked Mofurine acquisition and added an attributed Japan phantom-beast unlock-to-capture route. Published under the December 1 execution instruction; no independent language review or gameplay test claimed."
   - date: "2026-11-28"
     note: "Added an attributed China butterfly capture, card-shop, saddle-crafting and wheel-equipment route."
   - date: "2026-11-28"
@@ -65,6 +70,8 @@ revisions:
   - date: "2026-11-28"
     note: Added attributed launch material, exchange and teleport routes from Traditional Chinese posts and screenshots, with regional limits. Published under standing development and deployment authorization; no independent gameplay or language review claimed.
 readerUpdates:
+  - date: "2026-12-01"
+    note: "Linked Mofurine acquisition and added an attributed Japan phantom-beast unlock-to-capture route."
   - date: "2026-11-28"
     note: "Added an attributed China butterfly capture, card-shop, saddle-crafting and wheel-equipment route."
   - date: "2026-11-28"
@@ -72,6 +79,16 @@ readerUpdates:
   - date: "2026-11-28"
     note: Added English guidance with original regional names, source attribution and practical next steps.
 ---
+
+## Finding Mofurine and Japan phantom beasts
+
+The [Japanese Mofurine detail](/ja/kibo/downybrinny/) now covers the 珍種のキボ map filter and a selection-egg-to-farm-hatching route. The location is a candidate spawn, not a verified fixed weekday schedule. The following phantom-beast route also uses Japan source names, not confirmed English client terms.
+
+### セレーシャ: story prerequisite, location and capture
+
+According to [AppMedia's individual guide](https://appmedia.jp/azurpromilia/80609122), finish 暗雲の嵐の中で, travel to ハーベストバレー南部 in フリス, enter the phantom beast challenge, reduce セレーシャ's HP and use a ステラカード to capture it. Check story completion first if it does not appear.
+
+The [phantom beast overview](https://appmedia.jp/azurpromilia/80608459) places アマルテイア northeast of メルトレイク and describes **one shared capture per week across the two beasts**. Check the remaining allowance before choosing one. Repeating a battle is different from having another capture available. Conflicting source wording about special variants and eggs is not used to promise variants, capture rates or an alternative egg route.
 
 ## Capture and ride 森彩灵蝶: a China launch route
 

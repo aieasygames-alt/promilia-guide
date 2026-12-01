@@ -7,12 +7,14 @@ title: 蓝色星原新手攻略：主线、福利、首次抽卡与每日任务
 description: 新手从哪里开始？按创角、主线、邮箱福利和首次抽卡安排开局，查每日周常入口、账号奖励绑定，以及时间少时的游玩顺序。
 author: Promilia Guide 编辑部
 publishedAt: "2026-11-14"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-01"
 gameVersion: 公测正式版
 gameRegion: 中国大陆、日本；韩语／繁中社区记录分区说明
 verification: editorial
 status: published
 sourceRefs:
+  - jp-appmedia-daily-2026-12-01
+  - jp-kibo-scout-event-2026-11-30
   - cn-launch-announcement-2026-10-23
   - cn-official-home-2026-11-14
   - jp-launch-announcement-2026-10-23
@@ -41,7 +43,7 @@ sourceRefs:
   - kr-community-auto-seeds-2026-11-27
   - tc-community-weekly-materials-2026-11-28
   - tc-community-map-travel-2026-11-28
-sourceRevision: 21
+sourceRevision: 22
 translationStatus: published
 aliases:
   - 蓝色星原
@@ -65,6 +67,8 @@ related:
 order: 6
 minutes: 14
 revisions:
+  - date: "2026-12-01"
+    note: "补日服活跃入口前置、奖励领取闭环和日本时间的日周重置说明。 本次按12月1日更新执行授权发布；不另称独立语言审校或游戏实测。"
   - date: "2026-11-28"
     note: "补常驻自选、开局预算与具名公测配队资料；按既有开发上线授权发布，不声称游戏实测或独立语言审校。"
   - date: "2026-11-14"
@@ -178,9 +182,11 @@ claimRevisions:
   cn-login-support-rules: 1
   cn-service-status: 1
   jp-service-status: 1
-reviewer: 项目负责人（会话发布确认）
-reviewedAt: "2026-11-28"
+reviewer: "项目负责人（12月1日会话更新执行授权）"
+reviewedAt: "2026-12-01"
 readerUpdates:
+  - date: "2026-12-01"
+    note: "补日服活跃入口前置、奖励领取闭环和日本时间的日周重置说明。"
   - date: "2026-11-28"
     note: 补充繁中公测原帖与截图支持的周本材料、潜能补给和地图传送路径，注明地区与适用边界。
   - date: "2026-11-28"
@@ -188,6 +194,14 @@ readerUpdates:
   - date: "2026-11-28"
     note: 按主线、邮箱、首次抽卡、每日与周常重新安排入门顺序。
 ---
+
+## 日服日常的解锁与领取
+
+[AppMedia 12月1日的日服指南](https://appmedia.jp/azurpromilia/80600914)将「活躍」入口的解锁定位在主线「狼の導き」末段：遇见ティティ、ノノ，击败キングラーガ后的对话结束，再检查菜单。下文繁中与韩国记录仍是各自地区参考。
+
+进入「活躍」→查看日常目标→完成任务并领取任务奖励→累计活跃度100→领取画面底部的阶段奖励。完成任务与领完阶段奖励是两步。该资料明确标注日本时间：每日05:00更新，周常周一05:00更新；这不是国服或其他地区的重置时间。
+
+日服玩家还可提前完成[12月3日「キボ偵察隊」的主线前置](/zh-hans/guides/resources/#日服预告12月3日キボ偵察隊)，活动详细目标以开幕后游戏内说明为准。
 
 ## 新手先做什么？
 

@@ -7,12 +7,14 @@ title: アズールプロミリア初心者攻略｜序盤・特典・デイリ�
 description: 始めたら何をする？アカウント選び、メインストーリー、メール特典、初回ガチャの順に案内。デイリーが見つからないときや短時間で遊ぶ日の進め方も。
 author: Promilia Guide 編集部
 publishedAt: "2026-11-14"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-01"
 gameVersion: 正式サービス版
 gameRegion: 日本・中国本土、韓国・繁体字版の投稿は別記
 verification: editorial
 status: published
 sourceRefs:
+  - jp-appmedia-daily-2026-12-01
+  - jp-kibo-scout-event-2026-11-30
   - cn-launch-announcement-2026-10-23
   - cn-official-home-2026-11-14
   - jp-launch-announcement-2026-10-23
@@ -41,7 +43,7 @@ sourceRefs:
   - kr-community-auto-seeds-2026-11-27
   - tc-community-weekly-materials-2026-11-28
   - tc-community-map-travel-2026-11-28
-sourceRevision: 21
+sourceRevision: 22
 translationStatus: published
 aliases:
   - 蓝色星原
@@ -65,6 +67,8 @@ related:
 order: 6
 minutes: 14
 revisions:
+  - date: "2026-12-01"
+    note: "日本版「活躍」の前提・段階報酬の受取・日本時間の更新を追加。 本次按12月1日更新执行授权发布；不另称独立语言审校或游戏实测。"
   - date: "2026-11-28"
     note: "恒常選択・チケット計算・出典付き編成例を該当ガイドへ追加。既存の開発・公開指示に基づく更新で、独立言語校閲や実戦検証は主張しません。"
   - date: "2026-11-14"
@@ -119,7 +123,7 @@ revisions:
     note: 読者向け表現・地域別の順序を修正。既存の公開指示に基づく編集更新であり、独立言語校閲やゲーム実機検証の記録ではありません。
   - date: "2026-11-28"
     note: 繁体字版の公測投稿と画像から素材・交換・転送の手順を追加。地域差を明記。 既存の開発・公開指示に基づく更新で、独立言語校閲や実機検証は主張しません。
-translatedFromRevision: 21
+translatedFromRevision: 22
 checklist:
   - id: region
     text: 遊ぶ地域・サーバー・アカウントを選ぶ
@@ -181,9 +185,11 @@ claimRevisions:
   cn-login-support-rules: 1
   cn-service-status: 1
   jp-service-status: 1
-reviewer: 项目负责人（会话发布确认）
-reviewedAt: "2026-11-28"
+reviewer: "项目负责人（12月1日会话更新执行授权）"
+reviewedAt: "2026-12-01"
 readerUpdates:
+  - date: "2026-12-01"
+    note: "日本版「活躍」の前提・段階報酬の受取・日本時間の更新を追加。"
   - date: "2026-11-28"
     note: 繁体字版の公測投稿と画像から素材・交換・転送の手順を追加。地域差を明記。
   - date: "2026-11-28"
@@ -191,6 +197,14 @@ readerUpdates:
   - date: "2026-11-28"
     note: メインストーリー、メール、初回ガチャ、デイリー・ウィークリーの順に案内を整理しました。
 ---
+
+## 日本版「活躍」の解放と報酬の受け取り
+
+[AppMediaの12月1日の指南](https://appmedia.jp/azurpromilia/80600914)は、「活躍」がメインストーリー「狼の導き」の終盤で解放されると説明しています。ティティとノノに出会い、キングラーガを倒した後の会話まで進め、メニューを確認しましょう。下にある繁体字・韓国版の記録とは地域を分けています。
+
+「活躍」を開く→デイリーの目標を確認する→任務を達成して報酬を受け取る→活躍度100まで進める→画面下の段階報酬も回収、の順です。任務達成と段階報酬の受取は別々に確認してください。同資料の更新時刻は**日本時間で毎日5:00、ウィークリーは月曜日5:00**。ほかの地域のサーバーには流用しません。
+
+[12月3日開始予定の「キボ偵察隊」](/ja/guides/resources/#日本予告12月3日開始のキボ偵察隊)には別の主線条件があります。開始前に前提を進め、具体的な対象は開催後の案内を確認しましょう。
 
 ## 始めたばかりなら何をする？
 

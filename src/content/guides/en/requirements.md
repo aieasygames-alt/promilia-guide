@@ -7,12 +7,13 @@ title: "Azur Promilia System Requirements & Size: PC, Android, iOS"
 description: "Azur Promilia system requirements and size: PC, Android and iOS specs, 120GB PC / 55GB mobile recommended free space, and what is known about download size."
 author: Promilia Guide
 publishedAt: "2026-11-25"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-01"
 gameVersion: Launch version
 gameRegion: Japan and mainland China, described separately
 verification: official
 status: published
 sourceRefs:
+  - kr-official-download-specs-2026-12-01
   - cn-ios-store-followup-2026-11-24
   - cn-cloud-launch-2026-11-26
   - cn-community-performance-2026-11-27
@@ -47,11 +48,11 @@ claimRevisions:
   cn-launch-troubleshooting: 1
   cn-login-support-rules: 1
   cn-cloud-gaming-launch: 1
-sourceRevision: 16
-translatedFromRevision: 16
+sourceRevision: 17
+translatedFromRevision: 17
 translationStatus: published
-reviewer: Project owner (publication authorized in conversation)
-reviewedAt: "2026-11-28"
+reviewer: "Project owner (publication authorized by December 1 update execution instruction)"
+reviewedAt: "2026-12-01"
 aliases:
   - Azur Promilia
   - azurpromilia
@@ -68,6 +69,8 @@ related:
   - getting-started
   - support
 revisions:
+  - date: "2026-12-01"
+    note: "Added official Korea PC storage and installed-size figures, separated from Japan/China free-space recommendations and download traffic. Published under the December 1 execution instruction; no independent language review or gameplay test claimed."
   - date: "2026-11-28"
     note: "Clarified maintenance and account checks when a completed download will not log in."
   - date: "2026-11-25"
@@ -104,6 +107,8 @@ revisions:
 order: 3
 minutes: 8
 readerUpdates:
+  - date: "2026-12-01"
+    note: "Added official Korea PC storage and installed-size figures, separated from Japan/China free-space recommendations and download traffic."
   - date: "2026-11-28"
     note: Added a direct specs summary and a comparison of download, installed and recommended free-space figures.
   - date: "2026-11-28"
@@ -115,7 +120,7 @@ readerUpdates:
 
 **Prepare at least 120GB of free space on PC or 55GB on Android/iOS for the Japan and mainland China editions, as recommended by their launch FAQs. These are free-space recommendations, not confirmed download or installed sizes.** The PC minimum includes Windows 10 64-bit, Core i5-9400F, GTX 1060 and 16GB RAM; the full PC, Android and iOS tables are below.
 
-Korea and Traditional Chinese downloads do not establish identical requirements. SEA device information is unannounced in its FAQ. Check the [regional edition and source](/en/guides/global-release/) first.
+Korea has its own official storage figures in the section below; Traditional Chinese downloads do not establish identical requirements. SEA device information is unannounced in its FAQ. Check the [regional edition and source](/en/guides/global-release/) first.
 
 ## How much storage does Azur Promilia need?
 
@@ -141,6 +146,12 @@ Sources: [Japan launch FAQ](https://azurpromilia.jp/contact) and [China launch F
 | Recommended free space | The regional launch FAQ | Prepare 55GB on mobile or 120GB on PC for Japan/China; temporary update space is not separately measured here |
 
 The [Japan FAQ](https://azurpromilia.jp/contact), rechecked November 28, says to read the additional-data size in game. This guide has no complete, versioned installation measurement. A small store download is therefore insufficient evidence that the whole game will fit in that amount of space.
+
+## Korea Nexon edition: 160GB recommended, about 85GB installed on PC
+
+The [official Nexon Korea download table](https://azurpromilia.nexon.com/support/download), read December 1, lists **at least 160GB recommended PC storage, with approximately 85GB actual installed size**. Its mobile recommendation is at least 55GB. The 85GB figure is an official Korea installation estimate, not our measurement or download traffic, and may change with updates.
+
+The Korea PC table lists Windows 10 64-bit, 16GB RAM, i5-9400F / GTX 1060 minimum, i7-10700K / RTX 2060 recommended and DirectX 11. Japan's FAQ separately lists DirectX 11.1. Follow the relevant regional page. Korea's 160GB allowance does not replace the Japan/China 120GB recommendation, and does not establish SEA requirements.
 
 ## Four checks before you download
 

@@ -7,12 +7,15 @@ title: "蓝色星原奇波攻略：森彩灵蝶捕获、鞍具与潜能培养"
 description: "森彩灵蝶在哪抓、抓到为什么不能飞？按公测作者原图整理雾叶密林捕获、珍贵的星结卡、工作台鞍具和轮盘装备步骤，附潜能补给与活动领取。"
 author: Promilia Guide 编辑部
 publishedAt: "2026-11-21"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-01"
 gameVersion: 公测正式版
 gameRegion: 中国大陆、日本；韩语／繁中社区记录分区说明
 verification: editorial
 status: published
 sourceRefs:
+  - jp-appmedia-downybrinny-2026-12-01
+  - jp-appmedia-phantom-2026-12-01
+  - jp-appmedia-celestia-2026-12-01
   - cn-community-butterfly-shicha-2026-11-27
   - cn-launch-benefits-images-2026-11-21
   - jp-kibo-adventure-rules-2026-11-21
@@ -25,7 +28,7 @@ sourceRefs:
   - kr-community-capture-budget-2026-11-27
   - kr-community-egg-card-2026-11-27
   - tc-community-weekly-materials-2026-11-28
-sourceRevision: 8
+sourceRevision: 9
 translationStatus: published
 aliases:
   - 森彩灵蝶
@@ -44,6 +47,8 @@ related:
 order: 13
 minutes: 12
 revisions:
+  - date: "2026-12-01"
+    note: "接通绒心布里尼获取详情，补日服幻域兽主线前置、位置和共用捕获枠。 本次按12月1日更新执行授权发布；不另称独立语言审校或游戏实测。"
   - date: "2026-11-28"
     note: "补森彩灵蝶野外捕获、卡片商店、鞍具制作与轮盘装备步骤，注明国服作者记录。"
   - date: "2026-11-21"
@@ -78,9 +83,11 @@ claimRevisions:
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
   jp-preregister-benefits: 1
-reviewer: 项目负责人（会话发布确认）
-reviewedAt: "2026-11-28"
+reviewer: "项目负责人（12月1日会话更新执行授权）"
+reviewedAt: "2026-12-01"
 readerUpdates:
+  - date: "2026-12-01"
+    note: "接通绒心布里尼获取详情，补日服幻域兽主线前置、位置和共用捕获枠。"
   - date: "2026-11-28"
     note: "补森彩灵蝶野外捕获、卡片商店、鞍具制作与轮盘装备步骤，注明国服作者记录。"
   - date: "2026-11-28"
@@ -88,6 +95,16 @@ readerUpdates:
   - date: "2026-11-28"
     note: 重整捕获卡消耗、孵化参考与活动奇波领取条件。
 ---
+
+## 绒心布里尼与日服幻域兽从哪里找？
+
+绒心布里尼（モフリーネ）的[实用详情](/zh-hans/kibo/downybrinny/)已补日服地图「珍種のキボ」筛选、选蛋与孵化流程。是随机候选点，不要把官网生态中的“数量稀有”当作固定刷新规则。以下幻域兽路径同样是日本向资料。
+
+### 日服「セレーシャ」的前置、位置与捕获
+
+依据[AppMedia个体攻略](https://appmedia.jp/azurpromilia/80609122)：完成主线「暗雲の嵐の中で」→前往フリス的「ハーベストバレー南部」→进入幻域兽挑战→削减目标HP后使用「ステラカード」捕获。目标是挑战中的セレーシャ；未满足主线时先回任务列表。这里不把它未经核对地等同于中文查询「柯瑞夏」。
+
+[幻域兽总览](https://appmedia.jp/azurpromilia/80608459)称アマルテイア位于メルトレイク右上，且二者**共用每周1体的捕获机会**。选择前先看当周剩余次数；重复讨伐与捕获次数不是一回事。第三方文章的异色和选蛋表述存在不一致，本页不提供异色保证、固定成功率或另一条选蛋路线。
 
 ## 森彩灵蝶在哪抓？抓到后怎么飞？
 

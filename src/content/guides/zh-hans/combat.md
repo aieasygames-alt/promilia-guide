@@ -4,15 +4,17 @@ locale: "zh-hans"
 slug: "combat"
 section: "systems"
 title: "蓝色星原战斗与开荒配队：小玉奇波、灵子与装备"
-description: "涂山小玉怎么配队、带什么奇波和灵子？整理公测作者的小玉养成图、长空协奏四件套与缺枫糖过渡，附其他开荒配队和材料来源。"
+description: "小玉怎么配队、选灵子与装备？分别整理国服和日服来源，补刻印触发、替代选择、装备地下城奖励表、农园制作与继承流程。"
 author: "Promilia Guide 编辑部"
 publishedAt: "2026-11-14"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-01"
 gameVersion: "公测正式版"
-gameRegion: "各地区与版本分别核验"
+gameRegion: "中国大陆与日本向第三方攻略分别标注，繁中材料另列"
 verification: "editorial"
 status: "published"
 sourceRefs:
+  - jp-appmedia-equipment-2026-12-01
+  - jp-appmedia-xiaoyu-2026-12-01
   - cn-community-xiaoyu-shicha-2026-11-26
   - cn-community-launch-teams-meng-2026-11-26
   - project-roadmap-2026-11-14
@@ -20,15 +22,17 @@ sourceRefs:
   - cn-standard-character-pool-2026-11-26
   - tc-community-weekly-materials-2026-11-28
   - tc-community-map-travel-2026-11-28
-sourceRevision: 6
+sourceRevision: 7
 translationStatus: "published"
-reviewer: "项目负责人（会话确认）"
-reviewedAt: "2026-11-28"
+reviewer: "项目负责人（12月1日会话更新执行授权）"
+reviewedAt: "2026-12-01"
 aliases: [ "蓝色星原", "藍色星原", "Azur Promilia", "azurpromilia", "azure promilia", "azur promillia", "アズールプロミリア" ]
 related: [ "reroll", "banner-rules", "getting-started" ]
 order: 7
 minutes: 15
 revisions:
+  - date: "2026-12-01"
+    note: "补日服小玉刻印供给、替代灵子、套装差异与装备获取／制作／继承路径。 本次按12月1日更新执行授权发布；不另称独立语言审校或游戏实测。"
   - date: "2026-11-28"
     note: "补小玉公测配队、奇波、灵子及长空协奏装备，按原图归因，不作伤害排名。"
   - date: "2026-11-28"
@@ -53,6 +57,8 @@ checklist:
   - id: performance
     text: 遇到卡顿或闪退时查看设备排查指南
 readerUpdates:
+  - date: "2026-12-01"
+    note: "补日服小玉刻印供给、替代灵子、套装差异与装备获取／制作／继承路径。"
   - date: "2026-11-28"
     note: "补小玉公测配队、奇波、灵子及长空协奏装备，按原图归因，不作伤害排名。"
   - date: "2026-11-28"
@@ -62,6 +68,25 @@ readerUpdates:
   - date: "2026-11-28"
     note: 改为技能不触发与命中问题排查，清单同步调整为操作检查。
 ---
+
+## 日服小玉：先看印记供给，再选已有装备
+
+[AppMedia 12月1日的小玉攻略](https://appmedia.jp/azurpromilia/80593519)给出的日服参考队伍是**塗山小玉＋主人公＋メイプル**：メイプル提供光刻印，主人公补风刻印。主人公只占一个位置。已有国服配队见下文；这里的名称与数值只对应日本向资料，不覆盖国服。
+
+没有专属灵子时，原文列出「儚き紙に心寄せ」「待ちきれなくて」「キッチンの秘密」等替代アニマ。选择时分别检查多种攻击动作、消耗刻印、使用星響技能的触发条件；这些条件不同，不能只按星级替换。小玉需要风／光刻印，缺光支援时可参考[绒心布里尼的日服获取与用途](/zh-hans/kibo/downybrinny/)。这不是要求额外抽取专属或追求重复角色的清单。
+
+日本向资料中的「大空の調べ」两件提高EX强度120；四件在**装备者消耗刻印时**提高EX伤害8%，持续15秒，最多3层。下文国服旧帖是110／7%，两组数字分开保留，实装以所在服装备说明为准。
+
+### 装备获取闭环：查部位奖励，取得后再制作／继承
+
+以下依据[日本向装备指南](https://appmedia.jp/azurpromilia/80588689)，菜单保留日文便于核对。
+
+1. 先在小玉装备栏确定缺少的套装和部位。金装没齐时，可先用同套紫装凑两件／四件效果。
+2. 打开「デイリー依頼」的装备地下城，逐个看奖励表中的套装与部位；同一套的不同部位可能来自不同入口。确认当前解锁与消耗后挑战，按奖励表领取，不能保证一次掉齐。
+3. 已经取得过的金装，可在星识等级20解锁的农园「武器工房」制作。到工房选同名目标，查看当前所需材料和数量，再制作缺件或同名强化材料；本文不补造固定材料表。
+4. 换到同名、较高品级的装备时，从旧装备强化页选「継承」，在右侧「＋」选择较高品级件，核对预览再确认。继承可保留强化状态；不同名字不能按这条路径处理。
+
+主线未推进到所需功能时，先回到[日常解锁说明](/zh-hans/guides/getting-started/#日服日常的解锁与领取)。以上为第三方流程整理，没有本站独立游戏实测。
 
 ## 涂山小玉怎么配队？枫糖加一位现有辅助起步
 

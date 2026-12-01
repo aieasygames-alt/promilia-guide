@@ -7,12 +7,15 @@ title: "キボ攻略：森彩灵蝶の捕獲・鞍と潜能訓練の入手先"
 description: "中国本土の投稿から森彩灵蝶の捕獲、作業台での鞍製作、ホイールへの装備を案内。日本の特典条件や潜能訓練用アイテムの交換先もまとめています。"
 author: Promilia Guide 編集部
 publishedAt: "2026-11-21"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-01"
 gameVersion: 正式サービス版
 gameRegion: 日本・中国本土、韓国・繁体字版の投稿は別記
 verification: editorial
 status: published
 sourceRefs:
+  - jp-appmedia-downybrinny-2026-12-01
+  - jp-appmedia-phantom-2026-12-01
+  - jp-appmedia-celestia-2026-12-01
   - cn-community-butterfly-shicha-2026-11-27
   - cn-launch-benefits-images-2026-11-21
   - jp-kibo-adventure-rules-2026-11-21
@@ -25,7 +28,7 @@ sourceRefs:
   - kr-community-capture-budget-2026-11-27
   - kr-community-egg-card-2026-11-27
   - tc-community-weekly-materials-2026-11-28
-sourceRevision: 8
+sourceRevision: 9
 translationStatus: published
 aliases:
   - 森彩灵蝶
@@ -44,6 +47,8 @@ related:
 order: 13
 minutes: 12
 revisions:
+  - date: "2026-12-01"
+    note: "モフリーネ詳細への導線と、セレーシャの前提・場所・捕獲枠を追加。 本次按12月1日更新执行授权发布；不另称独立语言审校或游戏实测。"
   - date: "2026-11-28"
     note: "中国本土の投稿から森彩灵蝶の捕獲・鞍製作・装備手順を追加。地域別の名称と操作に注意。"
   - date: "2026-11-21"
@@ -80,10 +85,12 @@ claimRevisions:
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
   jp-preregister-benefits: 1
-translatedFromRevision: 8
-reviewer: 项目负责人（会话发布确认）
-reviewedAt: "2026-11-28"
+translatedFromRevision: 9
+reviewer: "项目负责人（12月1日会话更新执行授权）"
+reviewedAt: "2026-12-01"
 readerUpdates:
+  - date: "2026-12-01"
+    note: "モフリーネ詳細への導線と、セレーシャの前提・場所・捕獲枠を追加。"
   - date: "2026-11-28"
     note: "中国本土の投稿から森彩灵蝶の捕獲・鞍製作・装備手順を追加。地域別の名称と操作に注意。"
   - date: "2026-11-28"
@@ -91,6 +98,16 @@ readerUpdates:
   - date: "2026-11-28"
     note: 捕獲カードの消費、卵の参考情報、特典キボの受取条件を整理しました。
 ---
+
+## モフリーネと幻域獣を探す
+
+[モフリーネの入手・用途](/ja/kibo/downybrinny/)には、冒険マップ「珍種のキボ」で探す方法と、選択タマゴを農園で孵化する手順をまとめています。候補地点から探すキボで、固定曜日の出現は確認できていません。
+
+### セレーシャ：主線の解放から捕獲まで
+
+[AppMediaの個体攻略](https://appmedia.jp/azurpromilia/80609122)による日本向けのルートです。メインストーリー「暗雲の嵐の中で」をクリア→フリスの「ハーベストバレー南部」へ→幻域獣チャレンジでセレーシャのHPを削る→ステラカードで捕獲、の順です。見つからない場合は、まず主線のクリア状態を確認しましょう。
+
+[幻域獣の総覧](https://appmedia.jp/azurpromilia/80608459)では、アマルテイアはメルトレイクの右上と案内されています。同資料は、アマルテイアとセレーシャを合わせて**週1体までスターリンクできる**と説明しています。どちらを捕獲するか、残り枠を確認してから選びましょう。討伐の再挑戦と捕獲枠は別です。特殊個体やタマゴの説明には資料内で不一致があるため、異色・成功率の保証や卵による別ルートは掲載していません。
 
 ## 森彩灵蝶の捕獲と騎乗：中国本土の投稿例
 

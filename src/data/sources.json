@@ -2248,5 +2248,237 @@
         "note": "Name-to-art mapping verified in the official site’s character resources. This does not establish current availability or banner eligibility."
       }
     }
+  },
+  {
+    "id": "jp-appmedia-downybrinny-2026-12-01",
+    "title": "モフリーネの入手方法とスキル",
+    "publisher": "AppMedia編集部",
+    "kind": "community",
+    "url": "https://appmedia.jp/azurpromilia/80610340",
+    "publishedAt": "2026-11-30",
+    "checkedAt": "2026-12-01",
+    "gameVersion": "日本向け正式サービス攻略／2026-12-01閲覧",
+    "gameRegion": "日本向け攻略。ほかの地域には未検証",
+    "status": "verified",
+    "note": "月曜・木曜は調査中のため固定周期として採用せず、交換上限の月次／バージョン表記も他記事と異なるため採用しない。地点は候補で固定出現ではない。",
+    "excerpt": "地図の「珍種のキボ」表示から探す方法と、星識Lv.30、資源交換→天道の余塵→恒光のタマゴ・選択→バッグでモフリーネのタマゴ選択→農園の孵化ポストの手順。出現曜日は調査中。",
+    "evidenceFile": "research/2026-12-01-version-update/README.md",
+    "localized": {
+      "zh-hans": {
+        "title": "モフリーネの入手方法とスキル（日服第三方攻略）",
+        "note": "日本向第三方资料，按原文归因；未作本站游戏实测。月曜・木曜は調査中のため固定周期として採用せず、交換上限の月次／バージョン表記も他記事と異なるため採用しない。地点は候補で固定出現ではない。"
+      },
+      "ja": {
+        "title": "モフリーネの地図検索・交換と孵化（AppMedia）",
+        "note": "月曜・木曜は調査中のため固定周期として採用せず、交換上限の月次／バージョン表記も他記事と異なるため採用しない。地点は候補で固定出現ではない。"
+      },
+      "en": {
+        "title": "Mofurine map search, egg exchange and hatching (AppMedia, Japanese)",
+        "publisher": "AppMedia editorial team",
+        "note": "Third-party Japan guide, read on December 1. Not independently gameplay-tested or verified for other servers."
+      }
+    }
+  },
+  {
+    "id": "jp-appmedia-equipment-2026-12-01",
+    "title": "装備の集め方と強化・継承のやり方",
+    "publisher": "AppMedia編集部",
+    "kind": "community",
+    "url": "https://appmedia.jp/azurpromilia/80588689",
+    "publishedAt": "2026-12-01",
+    "checkedAt": "2026-12-01",
+    "gameVersion": "日本向け正式サービス攻略／2026-12-01閲覧",
+    "gameRegion": "日本向け攻略。ほかの地域には未検証",
+    "status": "verified",
+    "note": "日本向け第三者の操作説明。製作の具体的素材数や全セットの固定入手先は未確認。",
+    "excerpt": "欲しいセットと部位を報酬一覧で確認。入手済み金装備は星識Lv.20で解放する農園の武器工房で製作。同名で高品級の装備へ継承し強化状態を維持。",
+    "evidenceFile": "research/2026-12-01-version-update/README.md",
+    "localized": {
+      "zh-hans": {
+        "title": "装備の集め方と強化・継承のやり方（日服第三方攻略）",
+        "note": "日本向第三方资料，按原文归因；未作本站游戏实测。日本向け第三者の操作説明。製作の具体的素材数や全セットの固定入手先は未確認。"
+      },
+      "ja": {
+        "title": "装備の入手・製作・継承手順（AppMedia）",
+        "note": "日本向け第三者の操作説明。製作の具体的素材数や全セットの固定入手先は未確認。"
+      },
+      "en": {
+        "title": "Japan equipment acquisition, crafting and inheritance (AppMedia, Japanese)",
+        "publisher": "AppMedia editorial team",
+        "note": "Third-party Japan guide, read on December 1. Not independently gameplay-tested or verified for other servers."
+      }
+    }
+  },
+  {
+    "id": "jp-appmedia-daily-2026-12-01",
+    "title": "デイリーの更新時間と解放条件",
+    "publisher": "AppMedia編集部",
+    "kind": "community",
+    "url": "https://appmedia.jp/azurpromilia/80600914",
+    "publishedAt": "2026-12-01",
+    "checkedAt": "2026-12-01",
+    "gameVersion": "日本向け正式サービス攻略／2026-12-01閲覧",
+    "gameRegion": "日本向け攻略。ほかの地域には未検証",
+    "status": "verified",
+    "note": "日本向け第三者資料。中国本土・韓国などのサーバー更新時刻には適用しない。",
+    "excerpt": "日本時間：デイリー毎日5時、ウィークリー月曜5時。「狼の導き」終盤、キングラーガ討伐後の会話で「活躍」を確認。活躍度100と画面下の段階報酬を回収。",
+    "evidenceFile": "research/2026-12-01-version-update/README.md",
+    "localized": {
+      "zh-hans": {
+        "title": "デイリーの更新時間と解放条件（日服第三方攻略）",
+        "note": "日本向第三方资料，按原文归因；未作本站游戏实测。日本向け第三者資料。中国本土・韓国などのサーバー更新時刻には適用しない。"
+      },
+      "ja": {
+        "title": "日本版デイリーの解放と受取（AppMedia）",
+        "note": "日本向け第三者資料。中国本土・韓国などのサーバー更新時刻には適用しない。"
+      },
+      "en": {
+        "title": "Japan daily unlock, reset and reward collection (AppMedia, Japanese)",
+        "publisher": "AppMedia editorial team",
+        "note": "Third-party Japan guide, read on December 1. Not independently gameplay-tested or verified for other servers."
+      }
+    }
+  },
+  {
+    "id": "jp-appmedia-xiaoyu-2026-12-01",
+    "title": "塗山小玉のおすすめ編成と装備・キボ",
+    "publisher": "AppMedia編集部",
+    "kind": "community",
+    "url": "https://appmedia.jp/azurpromilia/80593519",
+    "publishedAt": "2026-12-01",
+    "checkedAt": "2026-12-01",
+    "gameVersion": "日本向け正式サービス攻略／2026-12-01閲覧",
+    "gameRegion": "日本向け攻略。ほかの地域には未検証",
+    "status": "verified",
+    "note": "日本向け第三者提案。中国本土投稿の110／7%と別に記載。ランキング・最適性・独立実戦検証は主張しない。",
+    "excerpt": "小玉・主人公・メイプル編成。大空の調べ2セットEX強度120、4セットは刻印消費時EXダメージ8%増加、15秒、最大3スタック。儚き紙に心寄せ等の代用アニマ、モフリーネの光刻印支援。",
+    "evidenceFile": "research/2026-12-01-version-update/README.md",
+    "localized": {
+      "zh-hans": {
+        "title": "塗山小玉のおすすめ編成と装備・キボ（日服第三方攻略）",
+        "note": "日本向第三方资料，按原文归因；未作本站游戏实测。日本向け第三者提案。中国本土投稿の110／7%と別に記載。ランキング・最適性・独立実戦検証は主張しない。"
+      },
+      "ja": {
+        "title": "日本向け小玉の編成・装備・代用案（AppMedia）",
+        "note": "日本向け第三者提案。中国本土投稿の110／7%と別に記載。ランキング・最適性・独立実戦検証は主張しない。"
+      },
+      "en": {
+        "title": "Japan Xiaoyu team, equipment and alternatives (AppMedia, Japanese)",
+        "publisher": "AppMedia editorial team",
+        "note": "Third-party Japan guide, read on December 1. Not independently gameplay-tested or verified for other servers."
+      }
+    }
+  },
+  {
+    "id": "jp-appmedia-phantom-2026-12-01",
+    "title": "幻域獣の場所一覧と捕獲の注意点",
+    "publisher": "AppMedia編集部",
+    "kind": "community",
+    "url": "https://appmedia.jp/azurpromilia/80608459",
+    "publishedAt": "2026-11-30",
+    "checkedAt": "2026-12-01",
+    "gameVersion": "日本向け正式サービス攻略／2026-12-01閲覧",
+    "gameRegion": "日本向け攻略。ほかの地域には未検証",
+    "status": "verified",
+    "note": "特殊個体について本文と読者コメントに異なる記載があるため、異色・カード成功保証の結論は掲載しない。週1体は日本向け第三者説明として引用。",
+    "excerpt": "アマルテイアはメルトレイク右上、セレーシャはハーベストバレー南部。2体を合わせて週1体までスターリンク。",
+    "evidenceFile": "research/2026-12-01-version-update/README.md",
+    "localized": {
+      "zh-hans": {
+        "title": "幻域獣の場所一覧と捕獲の注意点（日服第三方攻略）",
+        "note": "日本向第三方资料，按原文归因；未作本站游戏实测。特殊個体について本文と読者コメントに異なる記載があるため、異色・カード成功保証の結論は掲載しない。週1体は日本向け第三者説明として引用。"
+      },
+      "ja": {
+        "title": "幻域獣の位置と共通捕獲枠（AppMedia）",
+        "note": "特殊個体について本文と読者コメントに異なる記載があるため、異色・カード成功保証の結論は掲載しない。週1体は日本向け第三者説明として引用。"
+      },
+      "en": {
+        "title": "Japan phantom beast locations and shared capture allowance (AppMedia, Japanese)",
+        "publisher": "AppMedia editorial team",
+        "note": "Third-party Japan guide, read on December 1. Not independently gameplay-tested or verified for other servers."
+      }
+    }
+  },
+  {
+    "id": "jp-appmedia-celestia-2026-12-01",
+    "title": "セレーシャの入手方法とスキル",
+    "publisher": "AppMedia編集部",
+    "kind": "community",
+    "url": "https://appmedia.jp/azurpromilia/80609122",
+    "publishedAt": "2026-11-30",
+    "checkedAt": "2026-12-01",
+    "gameVersion": "日本向け正式サービス攻略／2026-12-01閲覧",
+    "gameRegion": "日本向け攻略。ほかの地域には未検証",
+    "status": "verified",
+    "note": "本文の卵名と交換周期に不整合があるため、卵ルートは不採用。中国語の「柯瑞夏」との対応は本資料では確定しない。",
+    "excerpt": "ストーリー「暗雲の嵐の中で」クリア後、フリス「ハーベストバレー南部」の幻域獣チャレンジ。HPを削ってステラカードで捕獲する。",
+    "evidenceFile": "research/2026-12-01-version-update/README.md",
+    "localized": {
+      "zh-hans": {
+        "title": "セレーシャの入手方法とスキル（日服第三方攻略）",
+        "note": "日本向第三方资料，按原文归因；未作本站游戏实测。本文の卵名と交換周期に不整合があるため、卵ルートは不採用。中国語の「柯瑞夏」との対応は本資料では確定しない。"
+      },
+      "ja": {
+        "title": "セレーシャの解放・位置・捕獲（AppMedia）",
+        "note": "本文の卵名と交換周期に不整合があるため、卵ルートは不採用。中国語の「柯瑞夏」との対応は本資料では確定しない。"
+      },
+      "en": {
+        "title": "Japan セレーシャ unlock and capture route (AppMedia, Japanese)",
+        "publisher": "AppMedia editorial team",
+        "note": "Third-party Japan guide, read on December 1. Not independently gameplay-tested or verified for other servers."
+      }
+    }
+  },
+  {
+    "id": "jp-kibo-scout-event-2026-11-30",
+    "title": "日本官方：キボ偵察隊活动预告",
+    "publisher": "アズールプロミリア公式 / Yostar",
+    "kind": "official",
+    "url": "https://x.com/AzurPromilia_JP/status/2127342167895237117",
+    "publishedAt": "2026-11-30",
+    "checkedAt": "2026-12-01",
+    "gameVersion": "日本正式版／12月3日活动预告",
+    "gameRegion": "日本",
+    "status": "verified",
+    "note": "12月1日读取官方原帖。尚未开幕；不推定七日的具体指定奇波、积分或所有奖励。原帖未另写时区。",
+    "excerpt": "開催期間：2026年12月3日（木）5:00～12月17日（木）4:59。7日間に分けて順次解放・更新。第一章「はじめての芽吹の谷」の「先へ進む」をクリア。指定のキボとスターリンクしてポイントを集め、目標到達で曙光のタマゴ等の報酬。",
+    "evidenceFile": "research/2026-12-01-version-update/README.md",
+    "localized": {
+      "ja": {
+        "title": "公式予告：キボ偵察隊（12月3日開始）",
+        "note": "開催前の告知。7日間で順次解放。具体的な対象・必要ポイントは開始後のゲーム内案内で確認。原文は別途の時区表記なし。"
+      },
+      "en": {
+        "title": "Official Japan Kibo scout event preview (starts December 3)",
+        "publisher": "Yostar / Azur Promilia Japan",
+        "note": "Pre-launch notice with prerequisites and staged opening. No separate time-zone label in the post; check the Japan event screen. Not a redeem code."
+      }
+    }
+  },
+  {
+    "id": "kr-official-download-specs-2026-12-01",
+    "title": "Nexon韩国官方下载：配置与安装容量",
+    "publisher": "NEXON Korea",
+    "kind": "official",
+    "url": "https://azurpromilia.nexon.com/support/download",
+    "publishedAt": null,
+    "checkedAt": "2026-12-01",
+    "gameVersion": "韩国正式服务／12月1日下载页",
+    "gameRegion": "韩国Nexon版",
+    "status": "verified",
+    "note": "浏览器实际读取配置表。PC建议160GB以上，实际安装约85GB；手机建议55GB以上。韩国专属表述，不替换中日FAQ的120GB或等同下载流量。未点击PC规格检测或安装启动器。",
+    "excerpt": "PC 권장 저장 공간: 160GB 이상 (실제 설치 용량 약 85GB). Windows 10 (64bit), DirectX 11, 16GB RAM. Mobile 권장 저장 공간: 55GB 이상. PC 버전 다운로드 & 설치, App Store, Google Play, Galaxy Store.",
+    "evidenceFile": "research/2026-12-01-version-update/README.md",
+    "localized": {
+      "ja": {
+        "title": "Nexon韓国版：公式ダウンロード・スペック・容量",
+        "note": "韓国版PCは160GB以上の空き容量、実際のインストール約85GBと表示。日本・中国本土の容量やダウンロード量には流用しません。"
+      },
+      "en": {
+        "title": "Nexon Korea official download: specs and installation size",
+        "publisher": "NEXON Korea",
+        "note": "Korea PC: at least 160GB recommended space, approximately 85GB actual installed size. Mobile: at least 55GB recommended. These regional figures are not download traffic or Japan/China requirements."
+      }
+    }
   }
 ]
