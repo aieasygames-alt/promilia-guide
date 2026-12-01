@@ -42,7 +42,7 @@
 
 ## 验收与发布
 
-实际结果见忽略目录 `artifacts/search-demand-release-2026-12-01/` 和本记录后续追加。完成本地完整发布检查、针对页面索引／搜索／手机阅读验证后，再推送并核对生产SHA与线上正文。IndexNow回执仅为通知接收，不代表收录。
+实际结果见忽略目录 `artifacts/search-demand-release-2026-12-01/` 及下方生产记录。已完成本地发布检查、索引／搜索／手机阅读点验、主域名同SHA与线上正文核对。IndexNow回执仅为通知接收，不代表收录。
 
 ### 补充地区核查与容量更新
 
@@ -61,4 +61,14 @@
 - 实际浏览器点验320px目录／孵化阅读、1365px英语战斗排版与日语搜索；モフリーネ搜索可达详情，视口临时覆盖已恢复。原站图片保留，未搬运第三方截图。
 - 首轮新增测试读隐藏title的断言方式不适用，改用页面标题断言后通过；英文审核字段也沿用项目要求的publication authorized表达，明确对应本次执行指令。没有降低发布门槛或删去失败测试。
 
-生产部署与回执在上线后核对；本地通过不等于生产已更新。
+本地HTTP检查使用`--local`明确区分本地Astro与托管环境，121/121通过；首次漏传该参数的检查被正常拒绝，已修正调用后重跑，不将其记作生产检查。
+
+### 生产发布与通知结果
+
+- [PR #27](https://github.com/aieasygames-alt/promilia-guide/pull/27)全部检查通过后合并，功能发布提交`423af599a68c37b1bcdbe36c53ada2ef09ff4fa0`。首次直接推送遇到HTTP/2与空响应错误，通过本机已有网络代理重试成功；未产生重复PR。
+- [main工作流](https://github.com/aieasygames-alt/promilia-guide/actions/runs/46666909326)质量检查和`Verify production deployment`均成功，Cloudflare Pages同提交部署成功。
+- 独立读取主域名build-info.json与上述SHA一致；HTTP／正文技术标记／canonical／hreflang／robots／sitemap／永久跳转等136/136通过。
+- 受影响的15篇语言文章与中日2份详情共17页，线上main正文及标题与本地正式构建一致。两份详情都含3个实用章节及来源、允许索引并进入sitemap；另外中日STARAY薄简介仍noindex且不在sitemap，共19页检查通过。
+- 真实浏览器从主域名详情进入日语搜索，输入「モフリーネ」得到4项，首项为详情并能打开；正文可见地图筛选、交换／孵化步骤及来源。
+- `npm run indexnow`从正式sitemap读取79个URL，api.indexnow.org与www.bing.com均返回HTTP 200。不据此宣称搜索引擎已收录、Google已重抓或流量已增长。
+- 公开[验收摘要](verification.json)不含GSC／Bing业务原始值。详细技术日志及内容比对哈希保留忽略目录。后续文档维护提交会另触发部署，最新生产提交以主域名build-info.json与对应Actions为准；上面的功能SHA用于追溯这批正文。

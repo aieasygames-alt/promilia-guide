@@ -1,0 +1,53 @@
+{
+  "releaseDate": "2026-12-01",
+  "pullRequest": "https://github.com/aieasygames-alt/promilia-guide/pull/27",
+  "functionalCommit": "423af599a68c37b1bcdbe36c53ada2ef09ff4fa0",
+  "workflow": "https://github.com/aieasygames-alt/promilia-guide/actions/runs/46666909326",
+  "scope": {
+    "revisedLanguageArticles": 15,
+    "practicalDetailLanguagePages": 2,
+    "totalPublishableArticles": 48
+  },
+  "local": {
+    "unitTests": 73,
+    "browserTests": 140,
+    "targetedBrowserTestsAfterTocMove": 8,
+    "typeErrors": 0,
+    "typeWarnings": 0,
+    "productionHtml": 99,
+    "localHttpChecks": 121
+  },
+  "production": {
+    "verifiedAt": "2026-12-01T14:26:41.571Z",
+    "passed": true,
+    "technicalChecks": 136,
+    "changedPagesMatchingLocalBuild": 17,
+    "unrelatedNoindexBoundaries": 2,
+    "browserSearch": {
+      "locale": "ja",
+      "query": "モフリーネ",
+      "results": 4,
+      "firstResult": "/ja/kibo/downybrinny/",
+      "opened": true
+    }
+  },
+  "indexNow": {
+    "submittedUrls": 79,
+    "results": [
+      {
+        "endpoint": "https://api.indexnow.org/indexnow",
+        "status": 200
+      },
+      {
+        "endpoint": "https://www.bing.com/indexnow",
+        "status": 200
+      }
+    ],
+    "confirmsIndexation": false
+  },
+  "limits": [
+    "No independent gameplay or native-language review is claimed.",
+    "Google recrawl and acceptance of the updated detail have not been verified.",
+    "The formal-launch Chinese 柯瑞夏 route and cross-language identity remain unconfirmed."
+  ]
+}
