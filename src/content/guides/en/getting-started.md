@@ -19,6 +19,8 @@ claimRefs:
   - cn-service-status
   - jp-service-status
 sourceRefs:
+  - jp-appmedia-daily-2026-12-01
+  - jp-kibo-scout-event-2026-11-30
   - jp-launch-faq-2026-11-24
   - jp-account-terms-2026-11-24
   - cn-public-launch-2026-11-26
@@ -44,7 +46,7 @@ related:
   - global-release
 author: Promilia Guide
 publishedAt: "2026-11-26"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-01"
 gameVersion: Launch version
 gameRegion: Japan and mainland China; Korean and Traditional Chinese reports labeled separately
 verification: editorial
@@ -62,13 +64,15 @@ claimRevisions:
   jp-account-deletion-terms: 1
   cn-service-status: 1
   jp-service-status: 1
-sourceRevision: 21
-translatedFromRevision: 21
+sourceRevision: 22
+translatedFromRevision: 22
 translationStatus: published
-reviewer: Project owner (publication authorized in conversation)
-reviewedAt: "2026-11-28"
+reviewer: "Project owner (publication authorized by December 1 update execution instruction)"
+reviewedAt: "2026-12-01"
 minutes: 10
 revisions:
+  - date: "2026-12-01"
+    note: "Added Japan daily prerequisites, milestone collection and explicitly Japan-time daily and weekly resets. Published under the December 1 execution instruction; no independent language review or gameplay test claimed."
   - date: "2026-11-28"
     note: "Added the relevant selector or ticket-budget explanation under the standing development and publication authorization; no independent language review or gameplay test is claimed."
   - date: "2026-11-26"
@@ -97,6 +101,8 @@ checklist:
   - id: rules
     text: Read current reward conditions and regional banner details
 readerUpdates:
+  - date: "2026-12-01"
+    note: "Added Japan daily prerequisites, milestone collection and explicitly Japan-time daily and weekly resets."
   - date: "2026-11-28"
     note: Added attributed launch material, exchange and teleport routes from Traditional Chinese posts and screenshots, with regional limits.
   - date: "2026-11-28"
@@ -104,6 +110,14 @@ readerUpdates:
   - date: "2026-11-28"
     note: Reordered first-session advice around story, mail, banners and daily tasks.
 ---
+
+## Japan daily unlock and reward collection
+
+[AppMedia's December 1 Japan guide](https://appmedia.jp/azurpromilia/80600914) places the 活躍 menu unlock near the end of 狼の導き: meet ティティ and ノノ, defeat キングラーガ and finish the following dialogue, then check the menu. Keep this separate from the Traditional Chinese and Korean reports below.
+
+Open 活躍, check the daily objectives, complete tasks and collect their rewards, reach 100 activity, then collect the milestone rewards along the bottom. Completing tasks and claiming milestones are separate checks. The source explicitly labels resets in **Japan time: daily at 05:00, weekly on Monday at 05:00**. This does not establish the reset schedule for other servers.
+
+Japan players can also prepare the separate story prerequisite for the [December 3 キボ偵察隊 event](/en/guides/resources/#japan-preview-kibo-scout-event-on-december-3). Specific targets will be available in the event after it opens.
 
 ## What should you do first in Azur Promilia?
 

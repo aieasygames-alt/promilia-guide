@@ -4,15 +4,17 @@ locale: en
 slug: combat
 section: systems
 title: "Azur Promilia Combat Guide: Xiaoyu Build, Teams & Kibo"
-description: "Explore an attributed China launch Xiaoyu build: teammates, Kibo, anima and a four-piece equipment set, plus substitutions, material sources and combat troubleshooting."
+description: "Xiaoyu team and anima alternatives, mark triggers and an equipment acquisition-to-inheritance route. Japan and China sources are separated with original client names."
 author: Promilia Guide
 publishedAt: "2026-11-28"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-01"
 gameVersion: Launch version
-gameRegion: China team suggestions; general troubleshooting for each current regional client
+gameRegion: "Japan and China build sources separated; Traditional Chinese material routes separately attributed"
 verification: editorial
 status: published
 sourceRefs:
+  - jp-appmedia-equipment-2026-12-01
+  - jp-appmedia-xiaoyu-2026-12-01
   - cn-community-xiaoyu-shicha-2026-11-26
   - cn-community-launch-teams-meng-2026-11-26
   - cn-community-selector-daixiahu-2026-11-27
@@ -21,11 +23,11 @@ sourceRefs:
   - tc-community-map-travel-2026-11-28
 claimRefs: []
 claimRevisions: {}
-sourceRevision: 6
-translatedFromRevision: 6
+sourceRevision: 7
+translatedFromRevision: 7
 translationStatus: published
-reviewer: Project owner (publication authorized in conversation)
-reviewedAt: "2026-11-28"
+reviewer: "Project owner (publication authorized by December 1 update execution instruction)"
+reviewedAt: "2026-12-01"
 aliases:
   - Xiaoyu build
   - 涂山小玉
@@ -39,6 +41,8 @@ related:
 order: 7
 minutes: 15
 revisions:
+  - date: "2026-12-01"
+    note: "Added Japan Xiaoyu mark support, anima alternatives, regional set differences and an equipment acquisition-to-inheritance route. Published under the December 1 execution instruction; no independent language review or gameplay test claimed."
   - date: "2026-11-28"
     note: "Added attributed China launch Xiaoyu team, Kibo, anima and equipment choices with original names and regional limits."
   - date: "2026-11-28"
@@ -46,6 +50,8 @@ revisions:
   - date: "2026-11-28"
     note: Added attributed launch material, exchange and teleport routes from Traditional Chinese posts and screenshots, with regional limits. Published under standing development and deployment authorization; no independent gameplay or language review claimed.
 readerUpdates:
+  - date: "2026-12-01"
+    note: "Added Japan Xiaoyu mark support, anima alternatives, regional set differences and an equipment acquisition-to-inheritance route."
   - date: "2026-11-28"
     note: "Added attributed China launch Xiaoyu team, Kibo, anima and equipment choices with original names and regional limits."
   - date: "2026-11-28"
@@ -64,6 +70,25 @@ checklist:
   - id: performance
     text: Use device troubleshooting for stutters or crashes
 ---
+
+## Japan Xiaoyu build: supply marks before replacing equipment
+
+[AppMedia's December 1 Japan guide](https://appmedia.jp/azurpromilia/80593519) suggests **Xiaoyu (塗山小玉), the protagonist (主人公), and メイプル**. メイプル supplies light marks; the protagonist helps supply wind marks. The protagonist occupies one slot. Keep this Japan recommendation separate from the China launch examples below.
+
+For an anima alternative to 花ノ舞, the source lists 儚き紙に心寄せ, 待ちきれなくて and キッチンの秘密. Read each trigger: using different attack actions, consuming marks and using a 星響 skill are different requirements. Choose an owned option whose effect you can activate. [Mofurine's Japan acquisition route](/ja/kibo/downybrinny/) also covers a light-mark support option; the linked detail is in Japanese. This is not a requirement to pull a signature anima or duplicates.
+
+The Japan guide describes 大空の調べ as +120 EX strength at two pieces, then +8% EX damage **when the wearer consumes a mark**, lasting 15 seconds and stacking up to three times at four pieces. The China post below gives 110 / 7%. Preserve that regional difference and check your own equipment tooltip.
+
+### Equipment route: check the reward slot, obtain it, then craft or inherit
+
+This route follows [AppMedia's Japan equipment guide](https://appmedia.jp/azurpromilia/80588689). Japanese menu labels are retained for players using that client; these are not confirmed English client terms.
+
+1. Identify the missing set and slot. Matching purple equipment can provide the two- or four-piece effect while you collect gold pieces.
+2. Open the equipment dungeons under デイリー依頼 and inspect the reward list for the exact set **and slot**. Different slots in one set may come from different entries. Check unlock conditions and costs before challenging and collecting rewards; one clear does not guarantee a complete set.
+3. Once obtained, a gold equipment piece can be crafted at the farm's 武器工房, unlocked at 星識 level 20. Select the same named target and inspect the required materials and quantities before crafting. No unverified fixed material list is supplied here.
+4. For a higher-grade item with the same name, open the trained item's enhancement screen, choose 継承, use the right-side ＋ and select the higher-grade copy. Check the resulting grade and retained enhancement in the preview before confirming.
+
+If the menu is locked, see the [Japan daily unlock guidance](/en/guides/getting-started/#japan-daily-unlock-and-reward-collection). These are attributed third-party instructions, not an independent gameplay test.
 
 ## Xiaoyu build: start with 枫糖 and one available support
 

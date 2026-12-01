@@ -7,12 +7,13 @@ title: アズールプロミリアの容量・推奨スペック｜スマホ・P
 description: 日本公式FAQはスマホ55GB以上・PC120GB以上の空き容量を推奨。最低・推奨スペック、iPhone・iPadの確認点、ストアサイズと追加データの違いを解説。
 author: Promilia Guide 編集部
 publishedAt: "2026-11-14"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-01"
 gameVersion: 正式サービス版
 gameRegion: 中国本土・日本（地域別に記載）
 verification: official
 status: published
 sourceRefs:
+  - kr-official-download-specs-2026-12-01
   - cn-app-store-2026-11-14
   - cn-official-home-2026-11-14
   - jp-publishing-2025-12-15
@@ -36,7 +37,7 @@ sourceRefs:
   - sea-official-faq-2026-11-28
   - kr-official-launch-2026-11-28
   - tc-official-launch-2026-11-28
-sourceRevision: 16
+sourceRevision: 17
 translationStatus: published
 aliases:
   - 蓝色星原
@@ -56,6 +57,8 @@ related:
 order: 5
 minutes: 8
 revisions:
+  - date: "2026-12-01"
+    note: "韓国公式のPC推奨160GB・インストール約85GBを追加し、日本の要件と分離。 本次按12月1日更新执行授权发布；不另称独立语言审校或游戏实测。"
   - date: "2026-11-28"
     note: "ストア容量の出典を簡潔にし、ログイン時の確認を現在の状況に合わせました。"
   - date: "2026-11-14"
@@ -99,7 +102,7 @@ revisions:
     note: 地域・言語、公式ギフト、コード告知、DL最適化の該当箇所を更新。会話内の開発・公開承認に基づき、独立した言語校閲や実機検証は示しません。
   - date: "2026-11-28"
     note: 読者向け表現・地域別の順序を修正。既存の公開指示に基づく編集更新であり、独立言語校閲やゲーム実機検証の記録ではありません。
-translatedFromRevision: 16
+translatedFromRevision: 17
 claimRefs:
   - cn-opening-time
   - jp-opening-time
@@ -134,22 +137,30 @@ claimRevisions:
   cn-launch-troubleshooting: 1
   cn-login-support-rules: 1
   cn-cloud-gaming-launch: 1
-reviewer: 项目负责人（会话发布确认）
-reviewedAt: "2026-11-28"
+reviewer: "项目负责人（12月1日会话更新执行授权）"
+reviewedAt: "2026-12-01"
 readerUpdates:
+  - date: "2026-12-01"
+    note: "韓国公式のPC推奨160GB・インストール約85GBを追加し、日本の要件と分離。"
   - date: "2026-11-28"
     note: "ストア容量の出典を簡潔にし、ログイン時の確認を現在の状況に合わせました。"
   - date: "2026-11-28"
     note: ストア容量の説明と古い事前DL情報を整理。空き容量・スペック・不具合対策を確認しやすくしました。
 ---
 
-本ページの機種表・スマホ55GB／PC120GBは日本と中国本土のFAQに基づきます。韓国・繁体字の配布開始は同じ要件を意味しません。SEA FAQの機種情報は未発表です。[地域別入口](/ja/guides/global-release/)を確認してください。
+本ページの機種表・スマホ55GB／PC120GBは日本と中国本土のFAQに基づきます。韓国の要件は下の別節を参照してください。繁体字版の配布開始は同じ要件を意味しません。SEA FAQの機種情報は未発表です。[地域別入口](/ja/guides/global-release/)を確認してください。
 
 ## スマホは55GB以上、PCは120GB以上の空き容量を推奨
 
 **11月24日の日本公式FAQは、Android・iOSで55GB以上、PCで120GB以上の空き容量を推奨しています。PCはSSDへのインストールを推奨。** これはインストール前に確保する空き容量の目安で、実際のダウンロード量やインストール後の占有量ではありません。
 
 出典は[日本公式の正式サービスFAQ](https://azurpromilia.jp/contact)です。[中国本土の正式サービスFAQ](https://azurpromilia.manjuu.com/home/news/detail/912070871064121344/)も別途読み、地域ごとに記録しています。日本版の数値は日本の原文が根拠です。
+
+## 韓国Nexon版：推奨160GB・PCインストール約85GB
+
+12月1日に読んだ[Nexon韓国公式のダウンロード表](https://azurpromilia.nexon.com/support/download)は、PCの推奨保存容量を**160GB以上、実際のインストール容量を約85GB**と記載しています。モバイルの推奨容量は55GB以上。約85GBは韓国公式の説明で、当サイトの計測でも通信量でもありません。今後の更新で変わる場合があります。
+
+韓国表のPCはWindows 10 64bit、メモリー16GB、最低i5-9400F／GTX 1060、推奨i7-10700K／RTX 2060、DirectX 11です。日本FAQはDirectX 11.1と記載しているため、地域別に確認しましょう。日本・中国本土の120GBという空き容量案内を160GBへ置き換えるものではなく、SEAの要件も確定しません。
 
 ## ダウンロード前の4項目
 

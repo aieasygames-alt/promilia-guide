@@ -7,12 +7,13 @@ title: アズプロの配信記念特典と初回イベント：5つの結末・
 description: 日本・中国本土・繁体字版の感謝特典10回分を地域別に確認。メールの条件と1月5日の期限、アニス・20個の無垢な痕跡、初回イベントの5つの結末と報酬を整理。
 author: Promilia Guide 編集部
 publishedAt: "2026-11-21"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-01"
 gameVersion: 正式サービス版
 gameRegion: 日本・中国本土・繁体字版（地域別に記載）
 verification: official
 status: published
 sourceRefs:
+  - jp-kibo-scout-event-2026-11-30
   - cn-launch-benefits-2026-11-20
   - cn-launch-benefits-images-2026-11-21
   - jp-kibo-adventure-rules-2026-11-21
@@ -29,9 +30,9 @@ sourceRefs:
   - tc-thanks-mail-2026-11-27
   - jp-thanks-mail-2026-11-27
   - jp-redeem-azpr1126-2026-11-26
-sourceRevision: 14
+sourceRevision: 15
 translationStatus: published
-translatedFromRevision: 14
+translatedFromRevision: 15
 aliases:
   - リソース計画
   - 序盤攻略
@@ -52,6 +53,8 @@ related:
 order: 8
 minutes: 18
 revisions:
+  - date: "2026-12-01"
+    note: "12月3日開始予定「キボ偵察隊」の前提・7日間の解放・予告報酬を追加。 本次按12月1日更新执行授权发布；不另称独立语言审校或游戏实测。"
   - date: "2026-11-28"
     note: "天井を最大回数として説明し、中国本土と日本のガチャ規則をそれぞれ案内しました。"
   - date: "2026-11-14"
@@ -110,14 +113,26 @@ claimRevisions:
   jp-preregister-benefits: 1
   cn-test-recharge-return: 1
   cn-preregister-mail-benefits: 1
-reviewer: 项目负责人（会话发布确认）
-reviewedAt: "2026-11-28"
+reviewer: "项目负责人（12月1日会话更新执行授权）"
+reviewedAt: "2026-12-01"
 readerUpdates:
+  - date: "2026-12-01"
+    note: "12月3日開始予定「キボ偵察隊」の前提・7日間の解放・予告報酬を追加。"
   - date: "2026-11-28"
     note: "天井を最大回数として説明し、中国本土と日本のガチャ規則をそれぞれ案内しました。"
   - date: "2026-11-28"
     note: 特典の受取説明を簡潔にし、現在のガチャに合わせてチケットの用途を整理しました。
 ---
+
+## 日本予告：12月3日開始の「キボ偵察隊」
+
+[11月30日の公式予告](https://x.com/AzurPromilia_JP/status/2127342167895237117)では「キボ偵察隊」が案内されています。12月1日時点では開催前です。原文の開催期間は**2026年12月3日5:00～12月17日4:59**で、別途のタイムゾーン表記はありません。日本版のイベント画面で確認してください。
+
+- 解放条件は第一章「はじめての芽吹の谷」の「先へ進む」クリアです。
+- 開始後、指定されたキボとスターリンクしてポイントを集め、目標に達したら報酬を受け取ります。内容は7日間に分けて順次解放・更新されます。
+- 予告では「曙光のタマゴ」「大粒の源脈の実」「完熟の星満の果実」などの報酬を挙げています。全対象、必要ポイント、数量は未掲載です。
+
+[引き換えコード](/ja/guides/redeem-codes/)、感謝メール、Webの巣穴探索とは別イベントです。具体的な対象と受取条件は開始後にゲーム内で確認しましょう。
 
 ## 11月27日の感謝ギフト：メール配布とコードを区別
 

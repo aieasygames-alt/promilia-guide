@@ -13,6 +13,7 @@ claimRefs:
   - cn-kibo-web-rewards
   - cn-preregister-mail-benefits
 sourceRefs:
+  - jp-kibo-scout-event-2026-11-30
   - jp-preregister-benefits-2026-11-24
   - jp-launch-faq-2026-11-24
   - cn-launch-returns-rewards-2026-11-24
@@ -35,7 +36,7 @@ related:
   - banner-rules
 author: Promilia Guide
 publishedAt: "2026-11-26"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-01"
 gameVersion: Launch version
 gameRegion: Japan, mainland China and Traditional Chinese editions, described separately
 verification: editorial
@@ -45,13 +46,15 @@ claimRevisions:
   jp-kibo-web-rewards: 1
   cn-kibo-web-rewards: 1
   cn-preregister-mail-benefits: 1
-sourceRevision: 14
-translatedFromRevision: 14
+sourceRevision: 15
+translatedFromRevision: 15
 translationStatus: published
-reviewer: Project owner (publication authorized in conversation)
-reviewedAt: "2026-11-28"
+reviewer: "Project owner (publication authorized by December 1 update execution instruction)"
+reviewedAt: "2026-12-01"
 minutes: 8
 revisions:
+  - date: "2026-12-01"
+    note: "Added the Japan December 3 event preview with its story prerequisite, seven-day opening and announced reward limits. Published under the December 1 execution instruction; no independent language review or gameplay test claimed."
   - date: "2026-11-28"
     note: "Kept regional maximum guarantees and event periods aligned with the source guide."
   - date: "2026-11-26"
@@ -73,12 +76,24 @@ revisions:
       authorized by the project owner’s current request and standing deployment
       instruction. No independent language review or gameplay test claimed.
 readerUpdates:
+  - date: "2026-12-01"
+    note: "Added the Japan December 3 event preview with its story prerequisite, seven-day opening and announced reward limits."
   - date: "2026-11-28"
     note: "Kept regional maximum guarantees and event periods aligned with the source guide."
   - date: "2026-11-28"
     note: Shortened reward-claim advice while preserving regional conditions and
       deadlines.
 ---
+
+## Japan preview: Kibo scout event on December 3
+
+The [official Japan November 30 notice](https://x.com/AzurPromilia_JP/status/2127342167895237117) previews キボ偵察隊. It has **not opened as of December 1**. The post gives **December 3, 2026 at 05:00 through December 17 at 04:59**, without a separate time-zone label. Check the Japan event screen; do not apply these hours to another server.
+
+- Prerequisite: complete 先へ進む in chapter one, はじめての芽吹の谷.
+- After opening, Starlink with the specified Kibo to collect points and claim rewards at the target thresholds. Content unlocks or updates over seven days, so the full set will not necessarily appear on day one.
+- Announced rewards include 曙光のタマゴ, 大粒の源脈の実 and 完熟の星満の果実. The preview does not give every target, point threshold or quantity.
+
+This Japan in-game event is separate from [redeem codes](/en/guides/redeem-codes/), thank-you mail and the web Kibo adventure. Follow the in-game details when the event opens.
 
 ## November 27 thank-you gifts: claim by region
 

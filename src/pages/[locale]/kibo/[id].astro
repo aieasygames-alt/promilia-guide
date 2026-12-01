@@ -31,13 +31,15 @@ const showDetail = detailPublished || (preview && Boolean(entity.detailContent?.
 const other = ja ? 'zh-hans' : 'ja';
 const source = sources.find((s) => s.id === entity.sourceRefs[locale]);
 
-const title = ja
+const title = (detailPublished && entity.detailTitle?.[locale]) || (ja
   ? `${entity.names.ja}（${entity.romanized}）- キボ図鑑・公式紹介と生態`
-  : `${entity.names['zh-hans']}（${entity.romanized}）- 奇波图鉴 · 官方介绍与生态`;
+  : `${entity.names['zh-hans']}（${entity.romanized}）- 奇波图鉴 · 官方介绍与生态`);
 
-const description = ja
+const description = (detailPublished && entity.detailDescription?.[locale]) || (ja
   ? `『アズールプロミリア』の星霊「${entity.names.ja}」（${entity.romanized}）。${entity.classification ? `分類：${entity.classification.ja}。` : ''}${entity.summary.ja}`
-  : `《蓝色星原：旅谣》官方星宠奇波「${entity.names['zh-hans']}」（${entity.romanized}）。${entity.classification ? `分类：${entity.classification['zh-hans']}。` : ''}${entity.summary['zh-hans']}`;
+  : `《蓝色星原：旅谣》官方星宠奇波「${entity.names['zh-hans']}」（${entity.romanized}）。${entity.classification ? `分类：${entity.classification['zh-hans']}。` : ''}${entity.summary['zh-hans']}`);
+const detailSections = showDetail ? entity.detailSections?.[locale] || [] : [];
+const detailReferences = showDetail ? (entity.detailSourceRefs || []).map(id => sources.find(source => source.id === id)!) : [];
 
 const alternates = locales
   .map((l) => ({ lang: languageTag[l], href: `${origin}/${l}/kibo/${entity.id}/` }))
@@ -94,6 +96,7 @@ const allKibo = visibleEntitiesFor('kibo', locale).filter((e) => e.id !== entity
       </div>
       <h1 data-pagefind-meta="title">{entity.names[locale]}</h1>
       <p class="entity-romanized" data-pagefind-meta="description">{entity.romanized}</p>
+      {detailSections.length > 0 && <nav class="prose" aria-label={ja ? '攻略の目次' : '攻略目录'}><ul>{detailSections.map(section => <li><a href={`#${section.id}`}>{section.title}</a></li>)}</ul></nav>}
     </header>
 
     {!detailPublished && <p class="notice" data-entity-review-note>{ja ? '公式の人物・生態紹介をまとめたページです。スキルや育成の詳細ガイドは含みません。' : '本页提供官方名称与介绍，暂不含完整技能、培养和实战攻略。'}</p>}
@@ -122,6 +125,8 @@ const allKibo = visibleEntitiesFor('kibo', locale).filter((e) => e.id !== entity
           <div class="prose" style="padding: 1.5rem 0;">
             <p>{entity.summary[locale]}</p>
             {showDetail && <section data-entity-detail data-detail-status={detailPublished ? 'published' : 'draft'}><h2>{ja ? '生態とゲーム内の用途' : '生态与游戏内用途'}</h2>{entity.detailContent![locale]!.split(/\n{2,}/).map((paragraph) => <p>{paragraph}</p>)}</section>}
+            {detailSections.map(section => <section id={section.id} data-entity-guide-section><h2>{section.title}</h2>{section.paragraphs.map(paragraph => <p>{paragraph}</p>)}{section.steps && <ol>{section.steps.map(step => <li>{step}</li>)}</ol>}</section>)}
+            {detailReferences.length > 0 && <section id="gameplay-sources"><h2>{ja ? '入手・用途の出典' : '获取与用途来源'}</h2><ul>{detailReferences.map(reference => <li><a href={reference.url!} target="_blank" rel="noopener noreferrer">{reference.localized?.[locale]?.title || reference.title}</a><p>{reference.localized?.[locale]?.note || reference.note}</p><small>{reference.publisher} · {ja ? '確認日' : '核对日期'}：{reference.checkedAt}</small></li>)}</ul></section>}
           </div>
 
           <dl class="entity-facts">
@@ -164,7 +169,7 @@ const allKibo = visibleEntitiesFor('kibo', locale).filter((e) => e.id !== entity
       <aside class="article-aside">
         <div class="notice">
           <strong>{ja ? 'キボの収集と生態について' : '奇波的生态与获取'}</strong>
-          <p>{ja ? '公式の生態紹介を掲載しています。捕獲場所や解放条件はゲーム内の図鑑・任務表示を、戦闘や農園での用途は個体の能力をご確認ください。' : '本页提供官方生态介绍。捕获地点与解锁条件可在游戏内图鉴和任务提示中查看；战斗和家园岗位请读个体能力说明。'}</p>
+          <p>{detailReferences.length > 0 ? (ja ? '生態は公式紹介、入手・用途は日本向け第三者攻略を出典として記載しています。条件と残り交換枠は現在のゲーム内表示で確認してください。' : '生态来自官方介绍；获取与用途注明日本向第三方攻略来源。操作条件与剩余限购以当前游戏内显示为准。') : (ja ? '公式の生態紹介を掲載しています。捕獲場所や解放条件はゲーム内の図鑑・任務表示を、戦闘や農園での用途は個体の能力をご確認ください。' : '本页提供官方生态介绍。捕获地点与解锁条件可在游戏内图鉴和任务提示中查看；战斗和家园岗位请读个体能力说明。')}</p>
         </div>
         <div style="margin-top: 1rem;">
           <a class="text-link" href={`/${locale}/kibo/`}>← {ja ? 'キボ一覧へ戻る' : '返回奇波图鉴总览'}</a>

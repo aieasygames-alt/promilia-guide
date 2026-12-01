@@ -7,12 +7,13 @@ title: 蓝色星原公测福利：三地感谢礼10连、邮箱条件与活动
 description: 国服、日服和繁中感谢礼10连分别怎么领？核对1月5日维护前期限、邮箱解锁与邮件有效期；另列登录福利、票券用途和日本首期五结局活动。
 author: Promilia Guide 编辑部
 publishedAt: "2026-11-21"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-01"
 gameVersion: 公测正式版
 gameRegion: 中国大陆、日本、繁中（分地区说明）
 verification: official
 status: published
 sourceRefs:
+  - jp-kibo-scout-event-2026-11-30
   - cn-launch-benefits-2026-11-20
   - cn-launch-benefits-images-2026-11-21
   - jp-kibo-adventure-rules-2026-11-21
@@ -29,7 +30,7 @@ sourceRefs:
   - tc-thanks-mail-2026-11-27
   - jp-thanks-mail-2026-11-27
   - jp-redeem-azpr1126-2026-11-26
-sourceRevision: 14
+sourceRevision: 15
 translationStatus: published
 aliases:
   - 开荒资源
@@ -51,6 +52,8 @@ related:
 order: 8
 minutes: 18
 revisions:
+  - date: "2026-12-01"
+    note: "新增日服12月3日奇波活动预告，列明主线前置、七日开放和奖励边界。 本次按12月1日更新执行授权发布；不另称独立语言审校或游戏实测。"
   - date: "2026-11-28"
     note: "更新首期国服卡池期间的表述，与日本的独立规则分开说明。"
   - date: "2026-11-14"
@@ -107,14 +110,26 @@ claimRevisions:
   jp-preregister-benefits: 1
   cn-test-recharge-return: 1
   cn-preregister-mail-benefits: 1
-reviewer: 项目负责人（会话发布确认）
-reviewedAt: "2026-11-28"
+reviewer: "项目负责人（12月1日会话更新执行授权）"
+reviewedAt: "2026-12-01"
 readerUpdates:
+  - date: "2026-12-01"
+    note: "新增日服12月3日奇波活动预告，列明主线前置、七日开放和奖励边界。"
   - date: "2026-11-28"
     note: "更新首期国服卡池期间的表述，与日本的独立规则分开说明。"
   - date: "2026-11-28"
     note: 简化福利领取说明，按当前卡池规则说明票券用途。
 ---
+
+## 日服预告：12月3日「キボ偵察隊」
+
+[日本官方11月30日原帖](https://x.com/AzurPromilia_JP/status/2127342167895237117)预告了「キボ偵察隊」。截至12月1日尚未开始。原文期间为**2026年12月3日05:00～12月17日04:59**，未另列时区；请以日服活动画面时间为准，不套用到其他服务器。
+
+- 前置：完成主线第一章「はじめての芽吹の谷」中的「先へ進む」。
+- 开幕后：查看当日开放的指定奇波，与其「スターリンク」收集积分，再在达到目标后领取奖励。内容分7天依次开放／更新，首日未出现全部内容不一定是异常。
+- 告知列举的奖励为「曙光のタマゴ」「大粒の源脈の実」「完熟の星満の果実」等；没有公布的具体积分、全部目标和数量不补造。
+
+这是日服游戏内活动预告，和[兑换码](/zh-hans/guides/redeem-codes/)、邮件感谢礼、Web巢穴探索分别处理。开幕后先读游戏内细则，再安排捕获与领取。
 
 ## 11月27日感谢礼：三地分开领取，不需要兑换码
 

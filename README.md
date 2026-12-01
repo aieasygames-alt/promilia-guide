@@ -2,7 +2,9 @@
 
 蓝色星原：旅谣 / Azur Promilia 非官方攻略站。依据 `plans/` 中 2026-11-14 修订的规划开发：**Astro + TypeScript + Markdown 内容集合 + Pagefind + Cloudflare Pages**，纯静态输出，无账号、数据库或服务端适配器。
 
-正式 origin：`https://promiliaguide.com`。首版语言：简体中文 `/zh-hans/`、日语 `/ja/`。根路径提供语言选择，不按 IP 自动跳转。
+正式 origin：`https://promiliaguide.com`。当前语言：简体中文 `/zh-hans/`、日语 `/ja/`、英语 `/en/`。根路径提供语言选择，不按 IP 自动跳转。
+
+2026-12-01更新：三语言各16篇、共48篇攻略／系统文章满足发布门槛；本批修订15篇语言稿，并将中日绒心布里尼／モフリーネ补为实用详情，中日实用实体详情各2篇。当前实现、来源边界与部署状态以[当前状态](plans/CURRENT-STATUS.md)和[版本执行记录](research/2026-12-01-version-update/README.md)为准。近期GSC与Bing需求及任务结果见[更新计划](plans/SEARCH-DEMAND-UPDATE-2026-12-01.md)。下文按日期记录的旧批次数量保留为历史。
 
 前期范围已确认：**不开发 CMS、站内账号和评论**。内容通过本地 Markdown/JSON 与 Git 维护；编辑工作台用于只读检查和预览。
 

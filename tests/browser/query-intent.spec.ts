@@ -44,3 +44,18 @@ test('Metsa has published bilingual gameplay guidance with attributed sources', 
     await expect(page).toHaveURL(/#combat-loop$/);
   }
 });
+
+test('Mofurine readers can follow the egg route and its Japan source on a narrow screen', async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 780 });
+  for (const locale of ['zh-hans', 'ja']) {
+    await page.goto(`/${locale}/kibo/downybrinny/`);
+    await expect(page.locator('[data-entity-detail]')).toHaveAttribute('data-detail-status', 'published');
+    await expect(page).toHaveTitle(new RegExp(locale === 'ja' ? '入手方法' : '获取'));
+    await page.locator('nav[aria-label="攻略の目次"], nav[aria-label="攻略目录"]').getByRole('link').nth(1).click();
+    await expect(page).toHaveURL(/#egg$/);
+    await expect(page.locator('#egg')).toContainText('恒光のモフリーネのタマゴ');
+    await expect(page.locator('#egg')).toContainText('孵化ポスト');
+    await expect(page.locator('#gameplay-sources a')).toHaveAttribute('href', 'https://appmedia.jp/azurpromilia/80610340');
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
+  }
+});

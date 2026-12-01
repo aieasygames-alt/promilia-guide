@@ -7,12 +7,13 @@ title: 蓝色星原容量与配置要求：手机、iPad和PC确认表
 description: 11月24日两地官方FAQ：手机建议预留55GB以上、PC120GB以上。列日本与国服最低/推荐配置、鸿蒙差异，并区分商店包体、追加资源和实际安装占用。
 author: Promilia Guide 编辑部
 publishedAt: "2026-11-14"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-01"
 gameVersion: 公测正式版
 gameRegion: 中国大陆、日本（分地区说明）
 verification: official
 status: published
 sourceRefs:
+  - kr-official-download-specs-2026-12-01
   - cn-app-store-2026-11-14
   - cn-official-home-2026-11-14
   - jp-publishing-2025-12-15
@@ -36,7 +37,7 @@ sourceRefs:
   - sea-official-faq-2026-11-28
   - kr-official-launch-2026-11-28
   - tc-official-launch-2026-11-28
-sourceRevision: 16
+sourceRevision: 17
 translationStatus: published
 aliases:
   - 蓝色星原
@@ -56,6 +57,8 @@ related:
 order: 5
 minutes: 8
 revisions:
+  - date: "2026-12-01"
+    note: "补韩国官方PC建议160GB、安装约85GB与手机55GB，区分地区配置和下载流量。 本次按12月1日更新执行授权发布；不另称独立语言审校或游戏实测。"
   - date: "2026-11-28"
     note: "更新下载后登录受阻的排查，区分维护、认证与配置问题。"
   - date: "2026-11-14"
@@ -130,22 +133,30 @@ claimRevisions:
   cn-launch-troubleshooting: 1
   cn-login-support-rules: 1
   cn-cloud-gaming-launch: 1
-reviewer: 项目负责人（会话发布确认）
-reviewedAt: "2026-11-28"
+reviewer: "项目负责人（12月1日会话更新执行授权）"
+reviewedAt: "2026-12-01"
 readerUpdates:
+  - date: "2026-12-01"
+    note: "补韩国官方PC建议160GB、安装约85GB与手机55GB，区分地区配置和下载流量。"
   - date: "2026-11-28"
     note: "更新下载后登录受阻的排查，区分维护、认证与配置问题。"
   - date: "2026-11-28"
     note: 精简商店文件信息与预下载旧说明，保留空间、配置与故障排查。
 ---
 
-本页配置及手机55GB／PC120GB建议空间来自中日FAQ。韩国与繁中已出现官方下载，不证明要件相同；SEA FAQ设备信息尚未公布，不将中日数字改标为SEA配置。先查[地区与官方入口](/zh-hans/guides/global-release/)。
+本页配置及手机55GB／PC120GB建议空间来自中日FAQ。韩国官方的容量另见下节；繁中有官方下载不证明要件相同；SEA FAQ设备信息尚未公布，不将中日数字改标为SEA配置。先查[地区与官方入口](/zh-hans/guides/global-release/)。
 
 ## 手机要留多少空间？PC要留多少？
 
 **11月24日国服和日本各自的公测FAQ均建议：Android、iOS预留55GB以上，PC预留120GB以上；PC推荐安装在SSD。** 国服FAQ另列鸿蒙端，建议同样预留55GB以上。它们是官方建议的安装前剩余空间，不能写成“实际下载55GB”或“安装后一定占120GB”。
 
 本页配置来自[国服公测FAQ](https://azurpromilia.manjuu.com/home/news/detail/912070871064121344/)和[日本正式服务FAQ](https://azurpromilia.jp/contact)，均于11月24日发布并逐份读取。两地表格相似，各自适用范围仍分开保存；后续调整以对应地区原文为准。
+
+## 韩国Nexon版：建议160GB，PC安装约85GB
+
+12月1日读取的[Nexon韩国官方下载配置表](https://azurpromilia.nexon.com/support/download)写明：PC建议存储空间**160GB以上，实际安装容量约85GB**；手机建议空间55GB以上。约85GB是官方对韩国版安装容量的说明，不是本站实测，也不是下载流量。更新后可能变化。
+
+韩国表列Windows 10 64位、16GB内存，最低i5-9400F／GTX 1060，推荐i7-10700K／RTX 2060，DirectX 11。日本FAQ另列11.1，两地要求按各自页面确认。下文中日120GB建议不会因此改成160GB；SEA配置仍待其官方公告。
 
 ## 下载前先核对这四项
 
