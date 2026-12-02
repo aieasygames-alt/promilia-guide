@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "stage": "pre-publication local verification",
+  "stage": "production verified",
   "baseCommit": "0546641f3e70e5d1e3faf12f86cf362597a6c6b5",
   "scope": {
     "guidePaths": [
@@ -30,20 +30,41 @@
     "unchangedSourceFingerprints": 6
   },
   "production": {
-    "status": "to be recorded after the authorized publication",
-    "required": [
-      "same-commit manifest",
-      "hosted technical checks",
-      "three guide bodies match production build",
-      "three downloads match source bytes",
-      "ads.txt and robots remain unchanged",
-      "verification meta retained; ads remain disabled"
-    ]
+    "status": "passed",
+    "origin": "https://promiliaguide.com",
+    "commit": "a8186dbd0fc2fffe30569a361a573b8db71ae8a4",
+    "technicalChecksPassed": 136,
+    "technicalChecksTotal": 136,
+    "contentAndStabilityChecksPassed": 272,
+    "contentAndStabilityChecksTotal": 272,
+    "publicHtmlPagesChecked": 85,
+    "guideBodiesMatched": 3,
+    "downloadsByteMatched": 3,
+    "stableSitemapUrls": 82,
+    "stableArticlePaths": 48,
+    "unchangedSourceFingerprints": 6,
+    "browserSmoke": {
+      "query": "换设备",
+      "resultCount": 13,
+      "firstResult": "/zh-hans/guides/support/",
+      "clickedThroughToNewSection": true
+    },
+    "generatedAt": "2026-12-02T14:02:09.379Z",
+    "rawReports": "artifacts/support-refresh-2026-12-02/"
   },
   "limits": [
     "No gameplay or account recovery was performed.",
     "No independent language review was performed.",
     "No new search-analytics window or performance lift was measured.",
     "No AdSense account action or ad activation."
-  ]
+  ],
+  "release": {
+    "pullRequest": "https://github.com/aieasygames-alt/promilia-guide/pull/33",
+    "commit": "a8186dbd0fc2fffe30569a361a573b8db71ae8a4",
+    "mainWorkflow": "https://github.com/aieasygames-alt/promilia-guide/actions/runs/46897533689",
+    "preMergeQualityWorkflows": [
+      "https://github.com/aieasygames-alt/promilia-guide/actions/runs/46896043481",
+      "https://github.com/aieasygames-alt/promilia-guide/actions/runs/46896094825"
+    ]
+  }
 }
