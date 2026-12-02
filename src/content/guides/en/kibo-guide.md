@@ -48,7 +48,7 @@ claimRevisions:
 sourceRevision: 13
 translatedFromRevision: 13
 translationStatus: published
-reviewer: "Codex (catalog update authorized in conversation; editorial and translation checks, no independent gameplay or human language review)"
+reviewer: "Codex (publication authorized in conversation; catalog editorial and translation checks, no independent gameplay or human language review)"
 reviewedAt: "2026-12-02"
 aliases:
   - 柯瑞夏
