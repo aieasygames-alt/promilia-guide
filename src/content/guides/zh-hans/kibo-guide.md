@@ -32,7 +32,7 @@ sourceRefs:
   - kr-community-capture-budget-2026-11-27
   - kr-community-egg-card-2026-11-27
   - tc-community-weekly-materials-2026-11-28
-sourceRevision: 12
+sourceRevision: 13
 translationStatus: published
 aliases:
   - 柯瑞夏
@@ -54,6 +54,8 @@ related:
 order: 13
 minutes: 15
 revisions:
+  - date: "2026-12-02"
+    note: "新增森彩灵蝶、柯瑞夏实用详情入口，补绒心布里尼排查与按用途查找目录；保留地区和名称证据边界。 Codex按本次补充及既有上线授权核对编辑与译文；非独立游戏实测或母语审校。"
   - date: "2026-12-02"
     note: "Added shared planning/decision UI under the December 2 repair instruction. Codex checked arithmetic, localized copy and integration; no new gameplay test or independent human approval is claimed. Original game evidence unchanged."
   - date: "2026-12-02"
@@ -96,9 +98,11 @@ claimRevisions:
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
   jp-preregister-benefits: 1
-reviewer: "Codex（12月2日会话修复授权下的编辑与译文检查，非独立人工审校）"
+reviewer: "Codex（12月2日图鉴补充及既有上线授权下的编辑与译文检查，非独立游戏实测或母语审校）"
 reviewedAt: "2026-12-02"
 readerUpdates:
+  - date: "2026-12-02"
+    note: "新增森彩灵蝶、柯瑞夏实用详情入口，补绒心布里尼排查与按用途查找目录；保留地区和名称证据边界。"
   - date: "2026-12-02"
     note: "新增捕获卡保留量、每只投入上限与出发预算计算，区分预算份数和捕获结果。"
   - date: "2026-12-02"
@@ -115,9 +119,15 @@ readerUpdates:
     note: 重整捕获卡消耗、孵化参考与活动奇波领取条件。
 ---
 
+按个体查资料可先看[森彩灵蝶捕获与鞍具](/zh-hans/kibo/phantomfly/)、[柯瑞夏位置与周捕获机会](/zh-hans/kibo/krisha/)和[绒心布里尼地图、选蛋与孵化](/zh-hans/kibo/downybrinny/)。下文保留跨种类的捕获预算、潜能与活动规则。
+
+<span id="downybrinny-route"></span>
+
 ## 绒心布里尼与幻域兽从哪里找？
 
 绒心布里尼（モフリーネ）的[实用详情](/zh-hans/kibo/downybrinny/)已补日服地图「珍種のキボ」筛选、选蛋与孵化流程。是随机候选点，不要把官网生态中的“数量稀有”当作固定刷新规则。下面分别列中文公测资料与日本向攻略中的幻域兽路径。
+
+<span id="krisha-route"></span>
 
 ### 柯瑞夏在哪？先完成弗利斯主线，再找丰饶谷地南侧
 
@@ -148,6 +158,8 @@ readerUpdates:
 依据[AppMedia个体攻略](https://appmedia.jp/azurpromilia/80609122)：完成主线「暗雲の嵐の中で」→前往フリス的「ハーベストバレー南部」→进入幻域兽挑战→削减目标HP后使用「ステラカード」捕获。目标是上表对应的セレーシャ；未满足主线时先回任务列表。该日文任务名不直接充当国服任务名。
 
 [幻域兽总览](https://appmedia.jp/azurpromilia/80608459)称アマルテイア位于メルトレイク右上，且二者**共用每周1体的捕获机会**。选择前先看当周剩余次数；重复讨伐与捕获次数不是一回事。第三方文章的异色和选蛋表述存在不一致，本页不提供异色保证、固定成功率或另一条选蛋路线。
+
+<span id="phantomfly-route"></span>
 
 ## 森彩灵蝶在哪抓？抓到后怎么飞？
 

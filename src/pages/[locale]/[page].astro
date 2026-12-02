@@ -3,6 +3,7 @@ import BannerCharacters from '../../components/BannerCharacters.astro';
 import Base from '../../layouts/Base.astro';
 import LaunchRoster from '../../components/LaunchRoster.astro';
 import LaunchKibo from '../../components/LaunchKibo.astro';
+import KiboGuideIndex from '../../components/KiboGuideIndex.astro';
 import Icon from '../../components/Icon.astro';
 import GuideCard from '../../components/GuideCard.astro';
 import EntityCard from '../../components/EntityCard.astro';
@@ -70,7 +71,7 @@ const alternates = alternateLocales.map((l) => ({ lang: languageTag[l], href: or
     {entityKind && <FeatureVisual id={entityKind === 'character' ? 'character-meadow' : 'kibo-companions'} locale={locale} priority/>}
     {page === 'characters' && <BannerCharacters locale={locale}/>}
     {page === 'characters' && <LaunchRoster locale={locale}/>}
-    {page === 'kibo' && <LaunchKibo locale={locale}/>}
+    {page === 'kibo' && <><KiboGuideIndex locale={locale}/><LaunchKibo locale={locale}/></>}
     {entityKind && <section class="entity-catalog" data-entity-catalog={entityKind} data-pagefind-body>
       {entityKind === 'character' && <><h2>{ja ? '公測前の公式人物紹介資料' : '公测前官方人物介绍资料'}</h2><p class="notice">{ja ? '以下の5件は以前の公式紹介から照合した資料です。上の公測ガチャ対象とは別で、現在の全実装名簿ではありません。旧表記と現在の名称の対応は確認を続けています。' : '以下5项是此前核对的官方人物介绍，与上方公测卡池名单分别记录，不代表当前全部可用角色；旧表记与现名的对应继续核验。'}</p></>}
       <CatalogHelp locale={locale} kind={entityKind} count={entityEntries.filter(entity => isEntityCatalogPublishable(entity, locale, sources)).length}/>
@@ -107,7 +108,7 @@ const alternates = alternateLocales.map((l) => ({ lang: languageTag[l], href: or
           });
         });
       </script>
-      <div class="prose entity-editorial-note"><h2>{ja ? '出典と範囲' : '来源与范围'}</h2><p>{ja ? '名前、分類、公式紹介を掲載しています。スキル・育成・捕獲ルートの完全なガイドは含みません。' : '本目录提供名称、分类与官方介绍，完整技能、培养和捕获路线暂未收录。'}</p><a class="text-link" href={`/${locale}/updates/`}>{c.updates}<Icon name="arrow" size={17}/></a></div>
+      <div class="prose entity-editorial-note"><h2>{ja ? '出典と範囲' : '来源与范围'}</h2><p>{entityKind === 'kibo' ? (ja ? '名前・画像の公式資料と、第三者の入手・用途ガイドを区別しています。攻略リンクがないカードは基礎紹介です。全キボの捕獲・育成・農園適性を網羅してはいません。' : '名称、图片的官方资料与第三方获取攻略分别说明。没有攻略链接的资料卡为基础介绍，尚未覆盖全部奇波的捕获、培养与家园生产适性。') : (ja ? '名前、分類、公式紹介を掲載しています。スキル・育成・捕獲ルートの完全なガイドは含みません。' : '本目录提供名称、分类与官方介绍，完整技能、培养和捕获路线暂未收录。')}</p><a class="text-link" href={`/${locale}/updates/`}>{c.updates}<Icon name="arrow" size={17}/></a></div>
     </section>}
     {page === 'characters' && <ArtworkGallery kind="characters" locale={locale}/>}
     {page === 'kibo' && <section class="prose"><h2>{ja ? 'イラストで見るキボとの旅' : '插画中的奇波旅伴'}</h2><p>{ja ? 'キャラクターとキボが集う夜の一場面です。キボの名前や分類は上の図鑑で、入手方法はキボのシステムガイドで調べられます。' : '夜色中，角色与奇波聚在一起。上方图鉴可以查找名称和分类，奇波系统指南则整理了捕捉、蛋与活动领取的区别。'} <a href={`/${locale}/systems/kibo/`}>{ja ? 'キボの入手ガイド' : '查看奇波获取指南'} →</a></p><FeatureVisual id="kibo-night" locale={locale}/></section>}

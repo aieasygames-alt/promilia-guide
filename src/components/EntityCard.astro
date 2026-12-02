@@ -29,15 +29,15 @@ const category = entityCategory(entity);
 ---
 
 <article class={`entity-card entity-card-${entity.kind}`} data-entity-id={entity.id} data-entity-kind={entity.kind} data-entity-category={category}>
-  <figure class={`entity-media entity-media-${entity.kind}`} data-image-source={entity.imageSource}>
+  <figure class={`entity-media entity-media-${entity.kind}`} style={entity.imageWidth && entity.imageHeight ? `aspect-ratio:${entity.imageWidth}/${entity.imageHeight}` : undefined} data-image-source={entity.imageSource}>
     <img
       class="entity-image"
       src={entity.image}
       srcset={entityImageSrcSet(entity.image)}
       sizes={entityCardSizes}
       alt={entity.imageAlt[locale]}
-      width="1200"
-      height="1200"
+      width={entity.imageWidth || 1200}
+      height={entity.imageHeight || 1200}
       loading="lazy"
       decoding="async"
     />
@@ -45,17 +45,18 @@ const category = entityCategory(entity);
   </figure>
   <div class="entity-card-topline">
     <span class="entity-number">0{index + 1}</span>
-    <span class="pill">{entity.catalogStatus === 'verified' ? (ja ? '公式発表' : '官方已公布') : (ja ? '確認中' : '待核验')}</span>
+    <span class="pill">{entity.catalogStatus === 'verified' ? (entity.identifierKind === 'asset' ? (ja ? '中国本土の公式画像' : '国服官方图片') : (ja ? '公式発表' : '官方已公布')) : (ja ? '確認中' : '待核验')}</span>
   </div>
   <header class="entity-card-heading">
     <div>
       <h2>{entity.names[locale]}</h2>
-      <p class="entity-romanized">{entity.romanized}</p>
+      <p class="entity-romanized">{entity.identifierKind === 'asset' && (ja ? '画像識別子：' : '资源标识：')}{entity.romanized}</p>
     </div>
     <span class="entity-mark" aria-hidden="true"><Icon name={entity.kind === 'character' ? 'person' : 'leaf'} size={24}/></span>
   </header>
   <p class="entity-aliases" data-pagefind-weight="0.4">{entity.aliases[locale]}</p>
   <p class="entity-summary">{entity.summary[locale]}</p>
+  {entity.kind === 'kibo' && <p class="entity-aliases">{isEntityDetailPublishable(entity, locale, sources) ? (ja ? '入手・用途ガイドあり' : '已有获取与用途攻略') : (ja ? '名称・生態の基礎紹介' : '名称与生态基础介绍')}</p>}
   {entity.quote && <blockquote>{entity.quote[locale]}</blockquote>}
   {(entity.classification || entity.origin || entity.cv || entity.feature) && <dl class="entity-facts">
     {entity.cv && <div><dt>{cvLabel}</dt><dd><b>{entity.cv[locale]}</b></dd></div>}
@@ -64,7 +65,7 @@ const category = entityCategory(entity);
     {entity.feature && <div><dt>{featureLabel}</dt><dd>{entity.feature[locale]}</dd></div>}
   </dl>}
   {detailAvailable && <div class="entity-card-action" style="padding: 0 0 1rem;">
-    <a class="text-link" href={`/${locale}/${entity.kind === 'character' ? 'characters' : 'kibo'}/${entity.id}/`}>{ja ? '紹介を読む' : '查看介绍'}<Icon name="arrow" size={14}/></a>
+    <a class="text-link" href={`/${locale}/${entity.kind === 'character' ? 'characters' : 'kibo'}/${entity.id}/`}>{entity.kind === 'kibo' && isEntityDetailPublishable(entity, locale, sources) ? (ja ? '入手・用途を読む' : '查看获取与用途') : (ja ? '紹介を読む' : '查看介绍')}<Icon name="arrow" size={14}/></a>
   </div>}
   <footer class="entity-card-footer">
     <span>{ja ? '資料確認日：' : '资料核对：'}{source?.checkedAt || (ja ? '確認中' : '待核验')}</span>

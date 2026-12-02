@@ -9,13 +9,13 @@ const rows = character ? [
   [ja ? '所属から探したい' : '想按所属地区找人', ja ? '下の地域フィルターで絞り込み。所属は性能や実装地域を示しません。' : '用下方地区筛选缩小范围；所属设定不代表性能或实装区服。'],
   [ja ? '育成やリセマラを考えたい' : '想判断首抽或养成', ja ? '人物設定と技能を区別し、ガチャ・アカウント条件も確認。' : '人物设定与技能分开看，再核对目标卡池和账号奖励。'],
 ] : [
-  [ja ? '名前・分類を照合したい' : '想确认名称与分类', ja ? '一覧で原文表記・生態・英文識別子を確認。' : '在目录核对地区原名、生态介绍与英文标识。'],
+  [ja ? '名前・分類を照合したい' : '想确认名称与分类', ja ? '原文表記と生態を確認。画像の識別子は英語クライアント名と区別します。' : '核对地区原名与生态；图片资源标识和英文客户端名分别说明。'],
   [ja ? '入手先を探したい' : '想找到获取方式', ja ? 'イベント受取・野外・孵化を区別。生態から座標は推定しません。' : '先区分活动领取、野外与孵化；生态介绍不等于捕获坐标。'],
   [ja ? '農園へ配置したい' : '想安排家园岗位', ja ? '個体の能力と仕事の条件を確認。全キボがすべての仕事を担当するとは限りません。' : '核对个体能力与岗位要求；不能把所有工种套到每只奇波。'],
 ];
 ---
 <aside class="catalog-help" aria-label={ja ? '一覧の使い方' : '目录使用说明'}>
-  <div class="catalog-help-heading"><h2>{ja ? 'この一覧で分かること' : '这份目录能帮你查什么'}</h2><span class="pill">{count} {ja ? '件の公式紹介' : '项官方介绍'}</span></div>
+  <div class="catalog-help-heading"><h2>{ja ? 'この一覧で分かること' : '这份目录能帮你查什么'}</h2><span class="pill">{count} {character ? (ja ? '件の公式紹介' : '项官方介绍') : (ja ? '件の個体資料' : '份个体资料')}</span></div>
   <dl>{rows.map(([title, note]) => <div><dt>{title}</dt><dd>{note}</dd></div>)}</dl>
   <div class="catalog-help-links"><a href={`/${locale}/database/`}>{ja ? '図鑑の総合索引' : '图鉴总索引'} →</a><a href={`/${locale}/${character ? 'guides/reroll/' : 'systems/kibo/'}`}>{ja ? character ? 'リセマラの判断' : 'キボの入手と用途' : character ? '首抽与投入判断' : '奇波获取与用途'} →</a><a href={`/${locale}/${character ? 'guides/banner-rules/' : 'systems/home/'}`}>{ja ? character ? 'ガチャ規約' : '農園と配置' : character ? '卡池规则' : '家园与岗位'} →</a></div>
 </aside>

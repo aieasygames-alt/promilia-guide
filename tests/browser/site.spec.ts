@@ -128,8 +128,8 @@ test('official character and kibo catalogs render bilingual source-backed entrie
 
     await page.goto(`/${locale}/kibo/`);
     const kibo = page.locator('[data-entity-catalog="kibo"] [data-entity-id]');
-    await expect(kibo).toHaveCount(5);
-    await expect(kibo.locator('.entity-image')).toHaveCount(5);
+    await expect(kibo).toHaveCount(7);
+    await expect(kibo.locator('.entity-image')).toHaveCount(7);
     await expect(kibo.first().locator('.entity-image')).toHaveAttribute('alt', new RegExp(kiboNames[0]));
     await expect(page.locator('[data-entity-catalog="kibo"]')).toContainText(kiboNames[0]);
     await expect(page.locator('[data-entity-catalog="kibo"]')).toContainText(kiboNames[4]);

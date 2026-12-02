@@ -32,7 +32,7 @@ sourceRefs:
   - kr-community-capture-budget-2026-11-27
   - kr-community-egg-card-2026-11-27
   - tc-community-weekly-materials-2026-11-28
-sourceRevision: 12
+sourceRevision: 13
 translationStatus: published
 aliases:
   - 柯瑞夏
@@ -54,6 +54,8 @@ related:
 order: 13
 minutes: 15
 revisions:
+  - date: "2026-12-02"
+    note: "森彩灵蝶・セレーシャの個別ガイド、モフリーネの確認手順と用途別一覧を追加。地域と名前対応の根拠を区別。 Codex按本次补充及既有上线授权核对编辑与译文；非独立游戏实测或母语审校。"
   - date: "2026-12-02"
     note: "Added shared planning/decision UI under the December 2 repair instruction. Codex checked arithmetic, localized copy and integration; no new gameplay test or independent human approval is claimed. Original game evidence unchanged."
   - date: "2026-12-02"
@@ -98,10 +100,12 @@ claimRevisions:
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
   jp-preregister-benefits: 1
-translatedFromRevision: 12
+translatedFromRevision: 13
 reviewer: "Codex（12月2日の修正指示に基づく編集・翻訳確認。独立した人手の校閲ではありません）"
 reviewedAt: "2026-12-02"
 readerUpdates:
+  - date: "2026-12-02"
+    note: "森彩灵蝶・セレーシャの個別ガイド、モフリーネの確認手順と用途別一覧を追加。地域と名前対応の根拠を区別。"
   - date: "2026-12-02"
     note: "カードの確保分、1体の上限、今回の予算を計算する機能を追加。予算と捕獲結果は区別します。"
   - date: "2026-12-02"
@@ -118,9 +122,15 @@ readerUpdates:
     note: 捕獲カードの消費、卵の参考情報、特典キボの受取条件を整理しました。
 ---
 
+個体別の手順は[森彩灵蝶の捕獲と鞍（中国本土版）](/ja/kibo/phantomfly/)、[セレーシャの解放・場所と週捕獲枠](/ja/kibo/krisha/)、[モフリーネの地図検索と孵化](/ja/kibo/downybrinny/)から読めます。このページには捕獲予算・潜能・イベント受取の共通確認を残しています。
+
+<span id="downybrinny-route"></span>
+
 ## モフリーネと幻域獣を探す
 
 [モフリーネの入手・用途](/ja/kibo/downybrinny/)には、冒険マップ「珍種のキボ」で探す方法と、選択タマゴを農園で孵化する手順をまとめています。候補地点から探すキボで、固定曜日の出現は確認できていません。
+
+<span id="krisha-route"></span>
 
 ### セレーシャ：主線の解放から捕獲まで
 
@@ -153,6 +163,8 @@ readerUpdates:
 この5分52秒の動画では、戦闘・カード使用・入手画面の要所を確認しました。全編の編集の有無をフレーム単位で検証したものではなく、主線による解放の全過程も収録されていません。中国語の正確なクエスト名と数字の座標は引き続き未確認です。
 
 これは中国本土版の名称と投稿に基づく案内です。日本版のクエスト名は前節を参照してください。旧BWIKI個体ページはテスト由来の注意書きが残るため、正式サービスのルート証明には使用していません。
+
+<span id="phantomfly-route"></span>
 
 ## 森彩灵蝶の捕獲と騎乗：中国本土の投稿例
 
