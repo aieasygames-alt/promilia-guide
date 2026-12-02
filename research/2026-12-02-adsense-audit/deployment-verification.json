@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-02",
+  "timezone": "Asia/Shanghai",
+  "origin": "https://promiliaguide.com",
+  "pullRequest": "https://github.com/aieasygames-alt/promilia-guide/pull/32",
+  "functionalCommit": "754097d35e4648e02951ca5c83ce740696c09f28",
+  "cloudflare": {
+    "conclusion": "success",
+    "deploymentUrl": "https://dash.cloudflare.com/?to=/e6472b6c6172a3ac1e1596ef100543ae/pages/view/promilia-guide/2e201a46-9e90-4930-afdb-f22163b49d2c",
+    "immutableUrl": "https://2e201a46.promilia-guide.pages.dev"
+  },
+  "mainWorkflow": {
+    "url": "https://github.com/aieasygames-alt/promilia-guide/actions/runs/46807865108",
+    "conclusion": "success",
+    "jobs": [
+      {
+        "name": "verify",
+        "conclusion": "success"
+      },
+      {
+        "name": "Verify production deployment",
+        "conclusion": "success"
+      }
+    ]
+  },
+  "localValidation": {
+    "unitTests": 77,
+    "browserTests": 154,
+    "typeErrors": 0,
+    "typeWarnings": 0
+  },
+  "productionVerification": {
+    "passed": true,
+    "checks": 136,
+    "failed": 0
+  },
+  "productionContent": {
+    "passed": true,
+    "pages": 101,
+    "checks": 624,
+    "failedPages": 0,
+    "note": "Cloudflare email-protection rewrites are decoded for text comparison; the published email was also verified in the live browser."
+  },
+  "browserChecks": {
+    "privacyContactAddress": "minigameuser3@gmail.com",
+    "homeOrderInputs": {
+      "target": 7,
+      "owned": 2,
+      "yieldPerBatch": 2,
+      "ingredientPerBatch": 3,
+      "stock": 10,
+      "reserve": 2
+    },
+    "homeOrderObserved": {
+      "missing": 5,
+      "batches": 3,
+      "ingredients": 9,
+      "extraIngredients": 1,
+      "surplus": 1,
+      "reservedShortfall": 0
+    },
+    "layout": "Desktop screenshot checked; full local and CI suites include mobile."
+  },
+  "advertisingEnabled": false,
+  "adsenseAccountActions": false,
+  "detailsDirectory": "artifacts/adsense-audit-2026-12-02/release/",
+  "note": "This records the functional release. Later documentation-only commits may deploy without changing the website behavior; the current commit is reported by /build-info.json."
+}

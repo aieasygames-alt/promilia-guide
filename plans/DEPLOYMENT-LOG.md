@@ -1,5 +1,11 @@
 # GitHub 与 Cloudflare Pages 部署记录
 
+## 2026-12-02 隐私、联系与实用工具发布
+
+已按用户“部署到线上”的要求，通过[PR #32](https://github.com/aieasygames-alt/promilia-guide/pull/32)发布三语隐私政策、家园／捕获／战斗工具、联系邮箱及广告关闭约束。功能SHA为`754097d35e4648e02951ca5c83ce740696c09f28`，Cloudflare Pages生产部署与[main质量／生产验收](https://github.com/aieasygames-alt/promilia-guide/actions/runs/46807865108)均成功。
+
+主域名同SHA技术136/136通过，101个公开HTML的624项正文与边界检查通过，浏览器实测邮箱及订单计算正常。广告保持关闭，没有账户或收款操作。[发布与验收摘要](../research/2026-12-02-adsense-audit/RELEASE.md)保存实际结果。后续文档维护提交仍自动部署，最新SHA以正式域名清单和对应Actions为准。
+
 日期：2026-11-14，北京时间。
 
 用户已授权创建私有 GitHub 仓库、Cloudflare 项目并通过 GitHub 触发部署，同时确认真实人工审核已完成。
