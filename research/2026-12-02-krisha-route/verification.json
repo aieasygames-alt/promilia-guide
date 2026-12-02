@@ -51,7 +51,10 @@
     "authorization": "Current source-supplement request and standing development/release instruction; not independent gameplay or language review.",
     "productionManifest": "https://promiliaguide.com/build-info.json",
     "productionChecks": "https://github.com/aieasygames-alt/promilia-guide/actions/workflows/check.yml",
-    "note": "Local results above are measured before merge. Hosted delivery is established by the matching main-commit Actions run and production manifest, not inferred from local build."
+    "note": "Production measurements refer to the functional commit above. Later documentation-only commits also deploy; use the current manifest and its matching Actions run for current delivery.",
+    "pullRequest": "https://github.com/aieasygames-alt/promilia-guide/pull/29",
+    "functionalCommit": "c6fbc3836d0514c4f02dcf9bf1712d7d2a64a5e8",
+    "workflow": "https://github.com/aieasygames-alt/promilia-guide/actions/runs/46796359518"
   },
   "remainingUnknowns": [
     "Exact Chinese quest title and fixed unlock level",
@@ -60,5 +63,33 @@
     "Guaranteed capture card, card count or HP threshold",
     "Official multilingual glossary and English-client name",
     "Consistent egg acquisition route"
-  ]
+  ],
+  "production": {
+    "verifiedAt": "2026-12-02T02:37:59.719Z",
+    "passed": true,
+    "technicalChecks": 136,
+    "changedPagesMatchingLocalBuild": 3,
+    "allFourKeySourceLinksPresent": true,
+    "actualBrowserSearch": {
+      "locale": "zh-hans",
+      "query": "柯瑞夏",
+      "results": 3,
+      "firstResult": "/zh-hans/systems/kibo/",
+      "opened": true
+    }
+  },
+  "indexNow": {
+    "submittedUrls": 79,
+    "results": [
+      {
+        "endpoint": "https://api.indexnow.org/indexnow",
+        "status": 200
+      },
+      {
+        "endpoint": "https://www.bing.com/indexnow",
+        "status": 200
+      }
+    ],
+    "confirmsIndexation": false
+  }
 }
