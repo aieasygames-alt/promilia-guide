@@ -7,12 +7,15 @@ title: "Azur Promilia Kibo Guide: Butterfly Capture, Saddle & Training"
 description: "Follow an attributed China launch route to capture 森彩灵蝶, craft its saddle and equip it for riding. Also covers capture-card spending, potential training and regional rewards."
 author: Promilia Guide
 publishedAt: "2026-11-28"
-updatedAt: "2026-12-01"
+updatedAt: "2026-12-02"
 gameVersion: Launch version
 gameRegion: China capture and riding route; China/Japan rewards; Korean and Traditional Chinese reports attributed separately
 verification: editorial
 status: published
 sourceRefs:
+  - cn-wanzi-krisha-launch-2026-11-27
+  - cn-taptap-krisha-unlock-2026-11-30
+  - cn-gamefun-krisha-2026-12-02
   - jp-appmedia-downybrinny-2026-12-01
   - jp-appmedia-phantom-2026-12-01
   - jp-appmedia-celestia-2026-12-01
@@ -41,12 +44,15 @@ claimRevisions:
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
   jp-preregister-benefits: 1
-sourceRevision: 9
-translatedFromRevision: 9
+sourceRevision: 10
+translatedFromRevision: 10
 translationStatus: published
-reviewer: "Project owner (publication authorized by December 1 update execution instruction)"
-reviewedAt: "2026-12-01"
+reviewer: "Project owner (publication authorized under current source-supplement request and standing release instruction)"
+reviewedAt: "2026-12-02"
 aliases:
+  - 柯瑞夏
+  - セレーシャ
+  - No.196
   - 森彩灵蝶
   - 森彩灵蝶鞍具
   - Kibo flying mount
@@ -59,8 +65,10 @@ related:
   - resources
   - home
 order: 13
-minutes: 12
+minutes: 15
 revisions:
+  - date: "2026-12-02"
+    note: "Added an attributed China launch route for 柯瑞夏 and matched it to セレーシャ through catalogue number, elements, appearance and traits. Published under the current source-supplement request and standing release authorization; no independent gameplay or language review claimed."
   - date: "2026-12-01"
     note: "Linked Mofurine acquisition and added an attributed Japan phantom-beast unlock-to-capture route. Published under the December 1 execution instruction; no independent language review or gameplay test claimed."
   - date: "2026-11-28"
@@ -70,6 +78,8 @@ revisions:
   - date: "2026-11-28"
     note: Added attributed launch material, exchange and teleport routes from Traditional Chinese posts and screenshots, with regional limits. Published under standing development and deployment authorization; no independent gameplay or language review claimed.
 readerUpdates:
+  - date: "2026-12-02"
+    note: "Added an attributed China launch route for 柯瑞夏 and matched it to セレーシャ through catalogue number, elements, appearance and traits."
   - date: "2026-12-01"
     note: "Linked Mofurine acquisition and added an attributed Japan phantom-beast unlock-to-capture route."
   - date: "2026-11-28"
@@ -89,6 +99,30 @@ The [Japanese Mofurine detail](/ja/kibo/downybrinny/) now covers the 珍種の�
 According to [AppMedia's individual guide](https://appmedia.jp/azurpromilia/80609122), finish 暗雲の嵐の中で, travel to ハーベストバレー南部 in フリス, enter the phantom beast challenge, reduce セレーシャ's HP and use a ステラカード to capture it. Check story completion first if it does not appear.
 
 The [phantom beast overview](https://appmedia.jp/azurpromilia/80608459) places アマルテイア northeast of メルトレイク and describes **one shared capture per week across the two beasts**. Check the remaining allowance before choosing one. Repeating a battle is different from having another capture available. Conflicting source wording about special variants and eggs is not used to promise variants, capture rates or an alternative egg route.
+
+### Matching China's 柯瑞夏 with Japan's セレーシャ
+
+**Third-party records support this as the same Kibo under different regional names.** Compare [丸子's November 27 launch-version video, part 92](https://www.bilibili.com/video/BV1UT14zHEt7/?p=92), the [Chinese individual database entry](https://lsxy-web.gamefun66.com/pets/500537), and AppMedia's Japanese entry above:
+
+| Identity check | Chinese record | Japanese record |
+| --- | --- | --- |
+| Name and catalogue number | 柯瑞夏 / No.196 | セレーシャ / No.196 |
+| Elements and appearance | Wood/light; white long ears, red ties and gold-brown robes | Same elements and appearance |
+| Revival trait | 黄金永恒: revive the partner, restore 30% of this Kibo's base maximum HP, once per battle | 黄金の永遠: matching revival, 30% recovery and limit |
+| Attack/defence trait | 光合叶片: +0.6% each second, up to 24%, cleared on leaving the field | 光合成の葉: matching increments, cap and reset |
+
+This identifies the target through matching records; it is not an official localization glossary or confirmation that every regional skill value is identical. Neither name is presented as a confirmed English-client name.
+
+### China launch route: local story, habitat marker and weekly allowance
+
+Part 92 shows 「星临图志 → 栖息地」 with a target marker south of 丰饶谷地 in 弗利斯城邦. It describes one capture per week shared with No.197 阿玛尔蒂亚. Multiple replies in a [November 30 unlock discussion](https://www.taptap.cn/moment/876353432057808875) also tell the player to finish the local story.
+
+1. Check your 弗利斯 story progress. Being able to catch the other phantom beast does not establish that this encounter is unlocked. These Chinese sources do not establish the exact quest title or a fixed level requirement.
+2. Find No.196 柯瑞夏 in 「星临图志」 and open 「栖息地」. Follow the southern marker shown in the second half of part 92; no numeric coordinates are supplied.
+3. At the target challenge, follow the current HP, card requirements and Starlink prompts to capture it. The video does not show an uninterrupted battle-and-card sequence, so it does not establish a guaranteed card, fixed card count or exact HP threshold.
+4. Check the week's remaining allowance before capturing. Repeating a fight does not establish another capture if you already used the shared allowance on the other beast.
+
+These are Chinese edition labels and attributed launch guidance. Use the Japanese section for Japan's quest wording. The older BWIKI individual entry still warns that its data comes from a test, so it is not evidence for this launch route.
 
 ## Capture and ride 森彩灵蝶: a China launch route
 

@@ -2406,26 +2406,26 @@
     "kind": "community",
     "url": "https://appmedia.jp/azurpromilia/80609122",
     "publishedAt": "2026-11-30",
-    "checkedAt": "2026-12-01",
-    "gameVersion": "日本向け正式サービス攻略／2026-12-01閲覧",
+    "checkedAt": "2026-12-02",
+    "gameVersion": "日本向け正式サービス攻略／2026-12-02再閲覧",
     "gameRegion": "日本向け攻略。ほかの地域には未検証",
     "status": "verified",
-    "note": "本文の卵名と交換周期に不整合があるため、卵ルートは不採用。中国語の「柯瑞夏」との対応は本資料では確定しない。",
-    "excerpt": "ストーリー「暗雲の嵐の中で」クリア後、フリス「ハーベストバレー南部」の幻域獣チャレンジ。HPを削ってステラカードで捕獲する。",
-    "evidenceFile": "research/2026-12-01-version-update/README.md",
+    "note": "12月2日再读，No.196、木／光、形象和两项特性与中文公测视频及数据库交叉一致。名称对应为编辑交叉核对，非官方对照表。蛋名与周期仍不整合，不采用蛋路线。",
+    "excerpt": "No.196、木・光。黄金の永遠は復帰と30%回復・戦闘中1回、光合成の葉は毎秒0.6%・最大24%・離場時解除。主線「暗雲の嵐の中で」後、ハーベストバレー南部で捕獲。",
+    "evidenceFile": "research/2026-12-02-krisha-route/README.md",
     "localized": {
       "zh-hans": {
         "title": "セレーシャの入手方法とスキル（日服第三方攻略）",
-        "note": "日本向第三方资料，按原文归因；未作本站游戏实测。本文の卵名と交換周期に不整合があるため、卵ルートは不採用。中国語の「柯瑞夏」との対応は本資料では確定しない。"
+        "note": "12月2日再读，No.196、木／光、形象和两项特性与中文公测视频及数据库交叉一致。名称对应为编辑交叉核对，非官方对照表。蛋名与周期仍不整合，不采用蛋路线。"
       },
       "ja": {
         "title": "セレーシャの解放・位置・捕獲（AppMedia）",
-        "note": "本文の卵名と交換周期に不整合があるため、卵ルートは不採用。中国語の「柯瑞夏」との対応は本資料では確定しない。"
+        "note": "12月2日再確認。番号・属性・姿・2特性が中国語資料と一致するが、公式対照表ではない。卵名と周期の不整合は残り、卵ルートは不採用。"
       },
       "en": {
         "title": "Japan セレーシャ unlock and capture route (AppMedia, Japanese)",
         "publisher": "AppMedia editorial team",
-        "note": "Third-party Japan guide, read on December 1. Not independently gameplay-tested or verified for other servers."
+        "note": "Re-read December 2. Number, elements, appearance and two traits match Chinese sources; an editorial identity match, not an official glossary. Conflicting egg wording remains excluded."
       }
     }
   },
@@ -2478,6 +2478,96 @@
         "title": "Nexon Korea official download: specs and installation size",
         "publisher": "NEXON Korea",
         "note": "Korea PC: at least 160GB recommended space, approximately 85GB actual installed size. Mobile: at least 55GB recommended. These regional figures are not download traffic or Japan/China requirements."
+      }
+    }
+  },
+  {
+    "id": "cn-wanzi-krisha-launch-2026-11-27",
+    "title": "柯瑞夏公测版获取路线：图鉴第196号、第92集",
+    "publisher": "丸子／哔哩哔哩",
+    "kind": "community",
+    "url": "https://www.bilibili.com/video/BV1UT14zHEt7/?p=92",
+    "publishedAt": "2026-11-27",
+    "checkedAt": "2026-12-02",
+    "gameVersion": "作者明确标注公测版；2026-11-27发布",
+    "gameRegion": "中国大陆公测攻略",
+    "status": "verified",
+    "note": "直接读到第92集的说明帧及星临图志栖息地画面。没有连续展示解锁、战斗和投卡全程；主线条件另用当期讨论交叉支持。不移植卡片成功率、测试期等级或交换上限。",
+    "excerpt": "No.196柯瑞夏；弗利斯城邦丰饶谷地南侧栖息地标记；每周可抓一只，与No.197阿玛尔蒂亚共享次数。",
+    "evidenceFile": "research/2026-12-02-krisha-route/README.md",
+    "localized": {
+      "zh-hans": {
+        "title": "柯瑞夏公测版获取路线：图鉴第196号、第92集",
+        "note": "直接读到第92集的说明帧及星临图志栖息地画面。没有连续展示解锁、战斗和投卡全程；主线条件另用当期讨论交叉支持。不移植卡片成功率、测试期等级或交换上限。"
+      },
+      "ja": {
+        "title": "中国公測版の柯瑞夏：No.196・場所・共通捕獲枠（丸子氏）",
+        "note": "第92話の説明と栖息地画面を直接確認。全戦闘・投カードの連続記録ではない。中国語の名称を使い、確定成功率や固定レベルを案内しない。"
+      },
+      "en": {
+        "title": "China launch 柯瑞夏 catalogue and capture location, part 92 (丸子, Chinese)",
+        "publisher": "丸子／哔哩哔哩",
+        "note": "Read the labelled launch-version part and its habitat frame. Not an uninterrupted unlock/battle/capture demonstration; no guaranteed card or fixed level inferred."
+      }
+    }
+  },
+  {
+    "id": "cn-taptap-krisha-unlock-2026-11-30",
+    "title": "柯瑞夏未出现：当地主线解锁讨论",
+    "publisher": "Ikaros、家有呆宝、落叶飞花／TapTap",
+    "kind": "community",
+    "url": "https://www.taptap.cn/moment/876353432057808875",
+    "publishedAt": "2026-11-30",
+    "checkedAt": "2026-12-02",
+    "gameVersion": "11月30日公测玩家问答；本次按回复绝对时间记录",
+    "gameRegion": "中国大陆社区；不证明所有服务器",
+    "status": "verified",
+    "note": "原帖顶部相对日期与搜索日期有偏差，以读到的回复绝对时间为依据。属于多位玩家反馈，非官方解锁表；没有精确任务名、等级或投卡实机。蛋自选回复只作线索，不采用。",
+    "excerpt": "提问者已捕获阿玛尔蒂亚但未见柯瑞夏；多位回复者要求做完当地地图主线。",
+    "evidenceFile": "research/2026-12-02-krisha-route/README.md",
+    "localized": {
+      "zh-hans": {
+        "title": "柯瑞夏未出现：当地主线解锁讨论",
+        "note": "原帖顶部相对日期与搜索日期有偏差，以读到的回复绝对时间为依据。属于多位玩家反馈，非官方解锁表；没有精确任务名、等级或投卡实机。蛋自选回复只作线索，不采用。"
+      },
+      "ja": {
+        "title": "柯瑞夏の解放に関する11月30日の会話（TapTap）",
+        "note": "複数の返信が現地主線の完了を案内。公式条件表ではなく、正確なクエスト名・必要レベル・卵の手順は未確認。"
+      },
+      "en": {
+        "title": "China 柯瑞夏 story-unlock discussion (TapTap, Chinese)",
+        "publisher": "Ikaros、家有呆宝、落叶飞花／TapTap",
+        "note": "Uses absolute November 30 reply timestamps because relative/search dates differ. Community corroboration, not an official quest list; no exact title, level or egg route established."
+      }
+    }
+  },
+  {
+    "id": "cn-gamefun-krisha-2026-12-02",
+    "title": "柯瑞夏个体数据：编号、属性及两项特性",
+    "publisher": "蓝色星原小助手／gamefun66",
+    "kind": "community",
+    "url": "https://lsxy-web.gamefun66.com/pets/500537",
+    "publishedAt": null,
+    "checkedAt": "2026-12-02",
+    "gameVersion": "当前可见数据；页面未标具体客户端版本或更新日期",
+    "gameRegion": "中文第三方数据库；非官方多语言对照",
+    "status": "verified",
+    "note": "只用编号、属性、形象及两项特性识别个体。该页没有主线或路线细节，未标数据版本，不称本站独立拆包或游戏实测。不把全技能数值跨服等同。",
+    "excerpt": "柯瑞夏No.196，木／光；黄金永恒复起并恢复30%基础生命，每战一次；光合叶片每秒0.6%攻防，最高24%，离场清除。",
+    "evidenceFile": "research/2026-12-02-krisha-route/README.md",
+    "localized": {
+      "zh-hans": {
+        "title": "柯瑞夏个体数据：编号、属性及两项特性",
+        "note": "只用编号、属性、形象及两项特性识别个体。该页没有主线或路线细节，未标数据版本，不称本站独立拆包或游戏实测。不把全技能数值跨服等同。"
+      },
+      "ja": {
+        "title": "柯瑞夏の番号・属性・外観・特性（中国語データベース）",
+        "note": "現行表示のNo.196・木光・姿・2特性を照合に使用。データ版と更新日は未表示。全スキルの地域間同一性や正式ルートの単独証明には使わない。"
+      },
+      "en": {
+        "title": "Chinese 柯瑞夏 identity data: number, elements, appearance and traits",
+        "publisher": "蓝色星原小助手／gamefun66",
+        "note": "No explicit client version or update date. Used only for identity matching, not as standalone unlock/capture evidence or proof that all regional skill values match."
       }
     }
   }
