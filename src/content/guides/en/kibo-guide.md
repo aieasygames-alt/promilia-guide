@@ -45,10 +45,10 @@ claimRevisions:
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
   jp-preregister-benefits: 1
-sourceRevision: 12
-translatedFromRevision: 12
+sourceRevision: 13
+translatedFromRevision: 13
 translationStatus: published
-reviewer: "Codex (repair authorized in conversation; editorial and translation checks, no independent human review)"
+reviewer: "Codex (catalog update authorized in conversation; editorial and translation checks, no independent gameplay or human language review)"
 reviewedAt: "2026-12-02"
 aliases:
   - 柯瑞夏
@@ -69,6 +69,8 @@ order: 13
 minutes: 15
 revisions:
   - date: "2026-12-02"
+    note: "Added a purpose-based route index and Chinese/Japanese individual guides, retaining regional and name-evidence boundaries. Editorial and translation checks by Codex under the catalog update and standing deployment authorization; no independent gameplay or human language review claimed."
+  - date: "2026-12-02"
     note: "Added shared planning/decision UI under the December 2 repair instruction. Codex checked arithmetic, localized copy and integration; no new gameplay test or independent human approval is claimed. Original game evidence unchanged."
   - date: "2026-12-02"
     note: "Added timestamps for card use and the obtained-Kibo screen in a December 1 China launch recording; exact unlock wording and coordinates remain unconfirmed. 按本次补证要求及既有开发上线授权发布；不另称独立语言审校或游戏实测。"
@@ -83,6 +85,8 @@ revisions:
   - date: "2026-11-28"
     note: Added attributed launch material, exchange and teleport routes from Traditional Chinese posts and screenshots, with regional limits. Published under standing development and deployment authorization; no independent gameplay or language review claimed.
 readerUpdates:
+  - date: "2026-12-02"
+    note: "Added a purpose-based route index and Chinese/Japanese individual guides, retaining regional and name-evidence boundaries."
   - date: "2026-12-02"
     note: "Added a capture-card budget calculator separating reserves and per-target caps from capture outcomes."
   - date: "2026-12-02"
@@ -99,9 +103,15 @@ readerUpdates:
     note: Added English guidance with original regional names, source attribution and practical next steps.
 ---
 
+Use the [Kibo route index](/en/kibo/#practical-kibo-title) to choose a travel, recovery or light-mark route. The new individual guides are available in Chinese and Japanese; the regional steps below remain available in English. Official English client names for 森彩灵蝶 and 柯瑞夏 remain unconfirmed.
+
+<span id="downybrinny-route"></span>
+
 ## Finding Mofurine and Japan phantom beasts
 
 The [Japanese Mofurine detail](/ja/kibo/downybrinny/) now covers the 珍種のキボ map filter and a selection-egg-to-farm-hatching route. The location is a candidate spawn, not a verified fixed weekday schedule. The following phantom-beast route also uses Japan source names, not confirmed English client terms.
+
+<span id="krisha-route"></span>
 
 ### セレーシャ: story prerequisite, location and capture
 
@@ -134,6 +144,8 @@ Part 92 shows 「星临图志 → 栖息地」 with a target marker south of 丰
 Key portions of this 5:52 recording were checked for battle, card use and acquisition. Editing continuity has not been checked frame by frame, and the full story-unlock process is not shown. The exact Chinese prerequisite title and numeric coordinates still need separate evidence.
 
 These are Chinese edition labels and attributed launch guidance. Use the Japanese section for Japan's quest wording. The older BWIKI individual entry still warns that its data comes from a test, so it is not evidence for this launch route.
+
+<span id="phantomfly-route"></span>
 
 ## Capture and ride 森彩灵蝶: a China launch route
 

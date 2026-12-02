@@ -1,0 +1,81 @@
+---
+import { entities } from '../data/entities';
+import { sources } from '../lib/facts';
+import { isEntityDetailPublishable } from '../lib/entity-publication.mjs';
+import type { Locale } from '../lib/content';
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const c = {
+  'zh-hans': {
+    title: '先按获取方式与用途找奇波',
+    intro: '先从下方已有实用资料的奇波开始。下方另列官网外形图和基础生态介绍；有攻略链接的条目可继续查看获取步骤与用途。',
+    read: '获取与用途攻略', scope: '适用范围',
+    foot: '生产岗位要核对个体工作能力与岗位要求。这些详情尚无完整生产适性数据，可先查家园岗位与食物流程。',
+    home: '家园岗位、派遣与食物',
+  },
+  ja: {
+    title: '入手方法と使い道からキボを探す',
+    intro: 'まずは手順と出典があるキボを案内します。下には公式画像と基礎的な生態紹介も掲載。攻略リンクのある個体では、入手手順と使い道まで読めます。',
+    read: '入手・用途ガイド', scope: '対象地域',
+    foot: '農園の配置は個体の作業能力と仕事の条件で確認してください。ここで紹介するキボの完全な作業適性表は未確認です。',
+    home: '農園の配置・派遣・食料',
+  },
+  en: {
+    title: 'Find a Kibo by acquisition route and purpose',
+    intro: 'Start with Kibo for which we have source-dated practical routes. English links open the regional systems guide; Chinese and Japanese detail pages are labelled by language. Official English client names remain unconfirmed for 森彩灵蝶 and 柯瑞夏.',
+    read: 'Read the route in English', scope: 'Source region',
+    foot: 'Farm jobs require individual work abilities and station conditions. We do not have a complete production-suitability table for the Kibo listed here.',
+    home: 'Farm jobs, dispatch and food',
+  },
+}[locale];
+const rows = [
+  {
+    id: 'phantomfly',
+    name: '森彩灵蝶',
+    purpose: { 'zh-hans': '探索移动 · 飞行鞍具', ja: '探索移動・飛行用の鞍', en: 'Travel · flying saddle' },
+    route: { 'zh-hans': '雾叶密林捕获→家园工作台→制作鞍具→轮盘装备；附抓到不能飞的排查。', ja: '雾叶密林で捕獲→作業台で鞍を製作→輪盤に装備。飛べない時の確認先も案内。', en: 'China capture marker → farm workbench → saddle crafting → equip the wheel; includes checks when riding is unavailable.' },
+    scope: { 'zh-hans': '国服公测作者记录；日文正式名待核', ja: '中国本土公測の投稿。日本語正式名は未確認', en: 'China launch player report; Japan client name unverified' },
+  },
+  {
+    id: 'krisha',
+    name: '柯瑞夏 / セレーシャ · No.196',
+    purpose: { 'zh-hans': '幻域兽 · 恢复与支援', ja: '幻域獣・回復と支援', en: 'Phantom beast · recovery and support' },
+    route: { 'zh-hans': '分地区核对主线前置、丰饶谷地南侧标记、投卡录像与共用周捕获机会。', ja: '地域別の主線条件、ハーベストバレー南部、カード使用動画と共通の週捕獲枠を確認。', en: 'Separate China and Japan prerequisites, the southern habitat marker, card-use video and shared weekly capture allowance.' },
+    scope: { 'zh-hans': '中日资料分列；名称对应为第三方交叉核对', ja: '中国本土・日本の資料を区別。名前対応は第三者照合', en: 'China and Japan; identity matched through third-party references' },
+  },
+  {
+    id: 'downybrinny',
+    name: '绒心布里尼 / モフリーネ',
+    purpose: { 'zh-hans': '珍种寻找 · 选蛋孵化 · 光印记', ja: '珍種探し・選択タマゴ・光の刻印', en: 'Rare markers · choice egg · light marks' },
+    route: { 'zh-hans': '地图珍种筛选或检查选蛋门槛→背包选蛋→农园孵化；位置为随机候选。', ja: '珍種フィルターで探すか、交換条件を確認→バッグで選択→農園で孵化。出現位置は候補です。', en: 'Check rare map markers or egg-exchange requirements, choose the egg in the bag, then hatch at the farm. Candidate locations are not fixed spawns.' },
+    scope: { 'zh-hans': '日本向正式服攻略；国服条件未实测', ja: '日本向け正式サービス攻略', en: 'Japan launch guide; China requirements not independently tested' },
+  },
+].filter(row => {
+  const entity = entities.find(entity => entity.id === row.id)!;
+  return (locale === 'en' ? ['zh-hans', 'ja'] : [locale]).every(language => isEntityDetailPublishable(entity, language, sources));
+});
+---
+<section class="practical-kibo" aria-labelledby="practical-kibo-title" data-kibo-practical-index data-pagefind-body>
+  <h2 id="practical-kibo-title">{c.title}</h2>
+  <p>{c.intro}</p>
+  <div class="route-grid">
+    {rows.map(row => <article data-kibo-guide={row.id}>
+      <p class="purpose">{row.purpose[locale]}</p>
+      <h3>{row.name}</h3>
+      <p>{row.route[locale]}</p>
+      <p class="scope">{c.scope}：{row.scope[locale]}</p>
+      <a href={locale === 'en' ? `/en/systems/kibo/#${row.id}-route` : `/${locale}/kibo/${row.id}/`}>{c.read} →</a>
+      {locale === 'en' && <p class="languages"><a href={`/zh-hans/kibo/${row.id}/`} lang="zh-Hans">简体中文详情</a> · <a href={`/ja/kibo/${row.id}/`} lang="ja">日本語の詳細</a></p>}
+    </article>)}
+  </div>
+  <p>{c.foot} <a href={`/${locale}/systems/home/`}>{c.home} →</a></p>
+</section>
+<style>
+  .practical-kibo { margin:0 0 3rem; border-top:2px solid var(--green); padding-top:1.5rem; line-height:1.9; }
+  h2 { font-size:1.4rem; } h3 { margin:.3rem 0; font-size:1.1rem; } p { color:var(--muted); }
+  .route-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; }
+  article { min-width:0; border:1px solid var(--line); border-radius:var(--radius); padding:1.2rem; }
+  .purpose { color:var(--green); font-size:.85rem; margin:0; font-weight:700; }
+  .scope,.languages { font-size:.85rem; } a { color:var(--green); text-decoration:underline; text-underline-offset:.2em; }
+  @media(max-width:850px) { .route-grid { grid-template-columns:1fr; } }
+</style>
