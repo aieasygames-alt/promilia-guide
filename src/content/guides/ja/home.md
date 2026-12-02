@@ -7,7 +7,7 @@ title: アズールプロミリア農園攻略｜レシピ解放・栽培・注�
 description: レシピが開かない、種があるのに育たない、注文を作れないときに。繁体字版の開拓ルートを参考に、解放条件・畑・加工・相場・通貨の使い方を整理。
 author: Promilia Guide 編集部
 publishedAt: "2026-11-21"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-02"
 gameVersion: 正式サービス版
 gameRegion: 日本・中国本土、韓国・繁体字版の投稿は別記
 verification: editorial
@@ -22,7 +22,7 @@ sourceRefs:
   - jp-public-launch-2026-11-26
   - kr-community-auto-seeds-2026-11-27
   - tc-community-home-yamou-2026-11-26
-sourceRevision: 7
+sourceRevision: 8
 translationStatus: published
 aliases:
   - 家园
@@ -35,6 +35,8 @@ related:
 order: 12
 minutes: 12
 revisions:
+  - date: "2026-12-02"
+    note: "Added shared planning/decision UI under the December 2 repair instruction. Codex checked arithmetic, localized copy and integration; no new gameplay test or independent human approval is claimed. Original game evidence unchanged."
   - date: "2026-11-21"
     note: 需要調査と公式画像・日本向けイベント規約を反映。今回の本文と言語はレビュー待ち。以前の承認は旧稿の履歴として保持。
   - date: "2026-11-21"
@@ -59,10 +61,12 @@ claimRevisions:
   cn-rewards-conditions: 1
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
-translatedFromRevision: 7
-reviewer: 项目负责人（会话发布确认）
-reviewedAt: "2026-11-28"
+translatedFromRevision: 8
+reviewer: "Codex（12月2日の修正指示に基づく編集・翻訳確認。独立した人手の校閲ではありません）"
+reviewedAt: "2026-12-02"
 readerUpdates:
+  - date: "2026-12-02"
+    note: "注文の製作回数、材料不足、確保分を計算し、現在のレシピで生産計画を組めるようにしました。"
   - date: "2026-11-28"
     note: レシピ解放、畑の準備、注文から加工への逆算、通貨の購入枠、野外施設とのつながりを追加。
   - date: "2026-11-28"

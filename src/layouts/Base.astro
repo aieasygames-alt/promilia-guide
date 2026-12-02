@@ -5,11 +5,14 @@ import { t } from '../lib/i18n';
 import { preview, type Locale } from '../lib/content';
 import { origin, locales, languageTag } from '../lib/publication.mjs';
 import { visuals, pageVisuals, imageObject } from '../lib/visuals';
+import { advertisingPolicy } from '../lib/advertising.mjs';
 interface Props {
   locale?: Locale; title: string; description: string; noindex?: boolean;
   alternates?: { lang: string; href: string }[];
   languageTarget?: string; missingTranslation?: boolean;
   schema?: Record<string, unknown> | Record<string, unknown>[]; searchable?: boolean;
+  contentKind?: 'guide' | 'practical-entity' | 'utility';
+  publishedContent?: boolean;
 }
 const { locale = 'zh-hans', title, description, noindex = false, alternates = [], languageTarget, missingTranslation = false, schema, searchable = true } = Astro.props;
 const c = t(locale);
@@ -26,6 +29,8 @@ const languageOptions = locales.map((lang) => {
 });
 const active = (href: string) => href === '' ? Astro.url.pathname === root : Astro.url.pathname.startsWith(root + href);
 const indexable = !noindex && !preview;
+const adPolicy = advertisingPolicy({ kind: Astro.props.contentKind, published: Astro.props.publishedContent, noindex, preview });
+const privacyLabel = locale === 'en' ? 'Privacy policy' : locale === 'ja' ? 'プライバシー' : '隐私政策';
 const isHome = Astro.url.pathname === root || Astro.url.pathname === '/';
 const visualIds = pageVisuals(Astro.url.pathname);
 const primary = visualIds[0];
@@ -72,7 +77,7 @@ const metadata = Array.isArray(schema) ? schema.map(item => item['@type'] === 'A
     <meta name="twitter:image:alt" content={socialImage.alt} />
     <script is:inline type="application/ld+json" set:html={JSON.stringify(metadata).replace(/</g, '\\u003c')} />
   </head>
-  <body data-pagefind-ignore={searchable ? undefined : 'all'}>
+  <body data-pagefind-ignore={searchable ? undefined : 'all'} data-ad-eligible={String(adPolicy.eligible)} data-ads-enabled={String(adPolicy.loadAds)}>
     <a class="skip-link" href="#main">{c.skip}</a>
     {preview && <div class="preview-bar" data-pagefind-ignore><span>{c.preview}</span> {c.previewNote} <a href="/editorial/" style="text-decoration:underline;margin-left:12px">{locale === 'en' ? 'Editorial workspace' : locale === 'ja' ? '編集状況' : '编辑工作台'} ↗</a></div>}
     <header class="site-header" data-pagefind-ignore>
@@ -99,7 +104,7 @@ const metadata = Array.isArray(schema) ? schema.map(item => item['@type'] === 'A
     </header>
     <main id="main"><slot /></main>
     <footer class="site-footer" data-pagefind-ignore>
-      <div class="footer-inner"><div><a class="footer-brand" href={root} aria-label={`Promilia Guide — ${c.home}`}><img class="footer-logo" src="/images/logo-wordmark.webp" alt="" width="444" height="183" /></a><p>{c.footer}</p><small>{c.unofficial}</small></div><nav aria-label={locale === 'en' ? 'Site information' : locale === 'ja' ? 'サイト情報' : '站点信息'}>{locale === 'en' ? <><a href="/en/#guides">{c.guides}</a><a href="/en/faq/">{c.faq}</a><a href="/en/characters/">Characters</a><a href="/en/kibo/">Kibo</a><a href="/en/guides/support/">Game support</a><a href="/en/#about">{c.about}</a><a href="/en/#editorial-policy">{c.policy}</a><a href="/en/#corrections">{c.contact}</a></> : <><a href={root + 'faq/'}>{c.faq}</a><a href={root + 'database/'}>{c.database}</a><a href={root + 'about/'}>{c.about}</a><a href={root + 'editorial-policy/'}>{c.policy}</a><a href={root + 'contact/'}>{c.contact}</a></>}<a href="/">简中 / 日本語 / English</a></nav></div>
+      <div class="footer-inner"><div><a class="footer-brand" href={root} aria-label={`Promilia Guide — ${c.home}`}><img class="footer-logo" src="/images/logo-wordmark.webp" alt="" width="444" height="183" /></a><p>{c.footer}</p><small>{c.unofficial}</small></div><nav aria-label={locale === 'en' ? 'Site information' : locale === 'ja' ? 'サイト情報' : '站点信息'}>{locale === 'en' ? <><a href="/en/#guides">{c.guides}</a><a href="/en/faq/">{c.faq}</a><a href="/en/characters/">Characters</a><a href="/en/kibo/">Kibo</a><a href="/en/guides/support/">Game support</a><a href="/en/#about">{c.about}</a><a href="/en/#editorial-policy">{c.policy}</a><a href="/en/#corrections">{c.contact}</a></> : <><a href={root + 'faq/'}>{c.faq}</a><a href={root + 'database/'}>{c.database}</a><a href={root + 'about/'}>{c.about}</a><a href={root + 'editorial-policy/'}>{c.policy}</a><a href={root + 'contact/'}>{c.contact}</a></>}<a href={`/${locale}/privacy/`}>{privacyLabel}</a><a href="/">简中 / 日本語 / English</a></nav></div>
       <div class="footer-bottom"><span>© 2026 Promilia Guide</span><span>MADE FOR THE JOURNEY <span aria-hidden="true">✧</span></span></div>
     </footer>
     <script>

@@ -32,7 +32,7 @@ sourceRefs:
   - kr-community-capture-budget-2026-11-27
   - kr-community-egg-card-2026-11-27
   - tc-community-weekly-materials-2026-11-28
-sourceRevision: 11
+sourceRevision: 12
 translationStatus: published
 aliases:
   - 柯瑞夏
@@ -54,6 +54,8 @@ related:
 order: 13
 minutes: 15
 revisions:
+  - date: "2026-12-02"
+    note: "Added shared planning/decision UI under the December 2 repair instruction. Codex checked arithmetic, localized copy and integration; no new gameplay test or independent human approval is claimed. Original game evidence unchanged."
   - date: "2026-12-02"
     note: "12月1日の中国公測動画から、柯瑞夏のカード使用と入手結果を確認できる時刻を追加。解放条件と座標の未確認点は継続して明記。 按本次补证要求及既有开发上线授权发布；不另称独立语言审校或游戏实测。"
   - date: "2026-12-02"
@@ -96,10 +98,12 @@ claimRevisions:
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
   jp-preregister-benefits: 1
-translatedFromRevision: 11
-reviewer: "项目负责人（12月2日补证要求及既有开发上线授权）"
+translatedFromRevision: 12
+reviewer: "Codex（12月2日の修正指示に基づく編集・翻訳確認。独立した人手の校閲ではありません）"
 reviewedAt: "2026-12-02"
 readerUpdates:
+  - date: "2026-12-02"
+    note: "カードの確保分、1体の上限、今回の予算を計算する機能を追加。予算と捕獲結果は区別します。"
   - date: "2026-12-02"
     note: "12月1日の中国公測動画から、柯瑞夏のカード使用と入手結果を確認できる時刻を追加。解放条件と座標の未確認点は継続して明記。"
   - date: "2026-12-02"

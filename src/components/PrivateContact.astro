@@ -1,0 +1,11 @@
+---
+import type { Locale } from '../lib/content';
+import { contactEmail } from '../data/site-contact.mjs';
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+// The supplied address is available in every build; deployments can override it.
+const configured = (import.meta.env.PUBLIC_CONTACT_EMAIL || contactEmail).trim();
+const email = /^[^\s@?&#]+@[^\s@?&#]+\.[^\s@?&#]+$/.test(configured) ? configured : undefined;
+---
+{email && <p class="private-contact"><a href={`mailto:${email}`}>{locale === 'en' ? 'Email for corrections, privacy or rights requests: ' : locale === 'ja' ? '訂正・プライバシー・権利のご相談（メール）：' : '邮件联系（纠错、隐私与权利请求）：'}{email}</a></p>}
+<style>.private-contact { margin: 1rem 0; overflow-wrap: anywhere; } a { text-decoration: underline; text-underline-offset: .2em; }</style>

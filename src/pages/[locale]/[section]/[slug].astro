@@ -20,6 +20,8 @@ import { t } from '../../../lib/i18n';
 import { sources, claims } from '../../../lib/facts';
 import { effectiveSourceRefs, publicationIssues } from '../../../lib/editorial.mjs';
 import RelatedQuestions from '../../../components/RelatedQuestions.astro';
+import PlanningTools from '../../../components/PlanningTools.astro';
+import { planningCopy } from '../../../data/planning-tools';
 export async function getStaticPaths() {
   return (await visibleGuides()).map((entry) => ({ params: { locale: entry.data.locale, section: entry.data.section, slug: entry.data.slug }, props: { entry } }));
 }
@@ -47,9 +49,11 @@ const hasDistribution = !en && ['download', 'platforms'].includes(data.contentId
 const isRedeemCodes = !en && data.contentId === 'redeem-codes';
 const compactFacts = !en && data.claimRefs.length > 0;
 const [featureVisual, ...additionalVisuals] = pageVisuals(articlePath(data));
+const planningKind = data.contentId === 'home' ? 'home' : data.contentId === 'combat' ? 'combat' : data.contentId === 'kibo-guide' ? 'capture' : undefined;
 const toc = [
   ...(en && data.contentId === 'global-release' ? [{ id: 'english-release-answer', text: 'Global English release date' }] : []),
   ...(data.contentId === 'global-release' ? [{ id: 'regional-gateway-title', text: en ? 'Official regional entries' : locale === 'ja' ? '地域別の公式入口' : '各地区官方入口' }] : []),
+  ...(planningKind ? [{ id: 'practical-planner', text: planningCopy[locale][planningKind].title }] : []),
   ...headings.filter((heading) => heading.depth === 2).map((heading) => ({ id: heading.slug, text: heading.text })),
   ...(hasDistribution ? [{ id: 'distribution-title', text: locale === 'ja' ? '地域・端末の早見表' : '地区与设备速查' }] : []),
   { id: 'sources', text: c.sources },
@@ -59,7 +63,7 @@ const schema = [
   { '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: c.home, item: origin + `/${locale}/` }, { '@type': 'ListItem', position: 2, name: sectionLabel, item: origin + sectionPath }, { '@type': 'ListItem', position: 3, name: data.title, item: url }] },
 ];
 ---
-<Base locale={locale} title={data.title} description={data.description} noindex={!published} alternates={alternateLinks(all.filter((entry) => isPublished(entry.data, all)), data.contentId)} languageTarget={translation ? articlePath(translation.data) : `/${other}/`} missingTranslation={!translation} schema={schema}>
+<Base locale={locale} title={data.title} description={data.description} noindex={!published} alternates={alternateLinks(all.filter((entry) => isPublished(entry.data, all)), data.contentId)} languageTarget={translation ? articlePath(translation.data) : `/${other}/`} missingTranslation={!translation} schema={schema} contentKind="guide" publishedContent={published}>
   <div class="container"><nav class="breadcrumb" aria-label={en ? 'Breadcrumb' : locale === 'ja' ? 'パンくずリスト' : '面包屑'}><a href={`/${locale}/`}>{c.home}</a><span>/</span><a href={sectionPath}>{sectionLabel}</a><span>/</span>{data.title}</nav>
     <header class="page-heading"><div class="card-tags"><span class={`pill ${data.verification === 'pending' ? 'pending' : ''}`}>{c[data.verification]}</span>{!published && <span class="pill draft">{c.draft}</span>}</div><h1 data-pagefind-body data-pagefind-meta="title">{data.title}</h1><p data-pagefind-meta="description">{data.description}</p><div class="metadata"><span>{c.region}<b>{data.gameRegion}</b></span><span>{c.version}<b>{data.gameVersion}</b></span><span>{c.updated}<b><time datetime={data.updatedAt}>{data.updatedAt}</time></b></span><span>{c.author}<b>{data.author}</b></span></div></header>
     {!published && <div class="notice"><strong>{c.draft}</strong>{factsVerified ? (locale === 'ja' ? '公式資料を登録・照合しました。公開前の編集・日本語レビューはまだ完了していません。' : '已录入并核对官方资料，公开前的正文与语言审核仍待完成。') : c.sourcePending}<br/>{locale === 'ja' ? 'レビューが完了するまで、本番ビルドから除外します。' : '正式构建会排除本页；真实审核人与审核日期不会由程序自动填写。'}{issues.some((issue) => ['stale-claim', 'stale-translation'].includes(issue.code)) && <p>{locale === 'ja' ? '原稿または共有情報の改訂が進んでいます。本文を再確認してください。' : '原稿或共享事实已经更新，请重新核对正文。'}</p>}</div>}
@@ -71,6 +75,7 @@ const schema = [
       {data.contentId === 'redeem-codes' && <AnnouncedCodes locale={locale}/>}
       {isRedeemCodes && <RedeemCodeBox locale={referenceLocale}/>}
       {en && data.contentId === 'redeem-codes' && <EnglishCodeStatus/>}
+      {planningKind && <PlanningTools locale={locale} kind={planningKind}/>}
       <div class="prose"><Content/></div>
       {additionalVisuals.length > 0 && <section data-pagefind-ignore aria-label={en ? 'Related artwork' : locale === 'ja' ? '関連ビジュアル' : '相关画面'}>{additionalVisuals.map(id => <FeatureVisual id={id} locale={locale} sizes="(max-width: 650px) calc(100vw - 40px), (max-width: 1100px) calc(100vw - 80px), 780px"/>)}</section>}
       {hasDistribution && <DistributionMatrix locale={referenceLocale}/>}

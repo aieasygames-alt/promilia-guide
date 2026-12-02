@@ -1,0 +1,73 @@
+---
+import type { Locale } from '../lib/content';
+import { planningCopy } from '../data/planning-tools';
+interface Props { locale: Locale; kind: 'home' | 'capture' | 'combat' }
+const { locale, kind } = Astro.props;
+const shared = planningCopy[locale];
+const copy = shared[kind];
+const fields = kind === 'home' ? ['target', 'owned', 'yieldPerBatch', 'ingredientPerBatch', 'stock', 'reserve'] : ['cards', 'reserve', 'perEncounter'];
+const resultFields = kind === 'home' ? ['missing', 'batches', 'ingredients', 'extraIngredients', 'surplus', 'reservedShortfall'] : ['spendable', 'fullBudgets', 'remainder', 'reservedShortfall'];
+---
+<section class="planning-tool" id="practical-planner" data-planner={kind} data-invalid={shared.invalid} data-blank={shared.blank} data-success={locale === 'en' ? 'Calculated. Results follow.' : locale === 'ja' ? '計算しました。結果は下に表示されます。' : '已计算，结果如下。'} aria-labelledby="practical-planner-title">
+  <p class="tool-kicker">PROMILIA FIELD TOOLS</p><h2 id="practical-planner-title">{copy.title}</h2><p>{copy.intro}</p>
+  {kind === 'combat' ? <div class="triage-list">{shared.combat.items.map(item => <details><summary>{item.title}</summary><ol>{item.steps.map(step => <li>{step}</li>)}</ol></details>)}</div> : <>
+    <form class="planner-form" hidden>
+      <div class="planner-fields">{shared[kind].labels.map((label, i) => <label for={`planner-${fields[i]}`}>{label}<input id={`planner-${fields[i]}`} name={fields[i]} type="number" inputmode="numeric" min={['yieldPerBatch', 'ingredientPerBatch', 'perEncounter'].includes(fields[i]) ? '1' : '0'} max="1000000" step="1" required autocomplete="off"/></label>)}</div>
+      <div class="planner-actions"><button class="button" type="submit">{shared.calculate}</button><button class="button secondary" type="reset">{shared.reset}</button></div>
+      <p class="planner-message" role="status" aria-live="polite">{shared.blank}</p>
+      <dl class="planner-results" hidden>{shared[kind].results.map((label, i) => <div><dt>{label}</dt><dd data-result={resultFields[i]}>—</dd></div>)}</dl>
+    </form>
+    <noscript><p>{shared.noScript}</p></noscript>
+    <div class="planner-example"><p>{shared[kind].example}</p></div>
+    <h3>{shared[kind].stepsTitle}</h3><ol>{shared[kind].steps.map(step => <li>{step}</li>)}</ol><p class="planner-note">{shared[kind].note}</p>
+  </>}
+</section>
+<script>
+  import { planOrder, planCapture } from '../lib/planning-tools.mjs';
+  document.querySelectorAll<HTMLElement>('[data-planner]').forEach(section => {
+    const form = section.querySelector<HTMLFormElement>('form');
+    if (!form) return;
+    const status = form.querySelector<HTMLElement>('[role="status"]')!;
+    const results = form.querySelector<HTMLElement>('.planner-results')!;
+    const clear = () => { results.hidden = true; status.textContent = section.dataset.blank || ''; };
+    form.hidden = false;
+    form.addEventListener('input', clear);
+    form.addEventListener('reset', clear);
+    form.addEventListener('submit', event => {
+      event.preventDefault();
+      const value = (name: string) => {
+        const input = form.elements.namedItem(name);
+        return input instanceof HTMLInputElement && input.value.trim() !== '' ? input.valueAsNumber : NaN;
+      };
+      const result: Record<string, number> | null = section.dataset.planner === 'home'
+        ? planOrder({ target: value('target'), owned: value('owned'), yieldPerBatch: value('yieldPerBatch'), ingredientPerBatch: value('ingredientPerBatch'), stock: value('stock'), reserve: value('reserve') })
+        : planCapture({ cards: value('cards'), reserve: value('reserve'), perEncounter: value('perEncounter') });
+      if (!result) { results.hidden = true; status.textContent = section.dataset.invalid || ''; return; }
+      form.querySelectorAll<HTMLElement>('[data-result]').forEach(node => { node.textContent = String(result[node.dataset.result!]); });
+      status.textContent = section.dataset.success || '';
+      results.hidden = false;
+    });
+  });
+</script>
+<style>
+  .planning-tool { margin: 2rem 0; padding: clamp(1rem, 3vw, 2rem); border: 1px solid var(--line); border-top: 3px solid var(--green); background: var(--paper, #faf9f4); border-radius: var(--radius); scroll-margin-top: 7rem; line-height: 1.85; }
+  .tool-kicker { font-size: .72rem; letter-spacing: .16em; color: var(--green); margin-bottom: .5rem; }
+  h2 { font-size: 1.45rem; line-height: 1.5; margin-bottom: .8rem; }
+  h3 { font-size: 1.05rem; margin-top: 1.2rem; }
+  .planner-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin: 1.4rem 0; }
+  label { font-size: .9rem; min-width: 0; }
+  input { display: block; width: 100%; margin-top: .35rem; border: 1px solid var(--line); background: #fff; border-radius: 5px; padding: .6rem .75rem; color: var(--ink); font: inherit; }
+  .planner-actions { display: flex; flex-wrap: wrap; gap: .7rem; }
+  .planner-message, .planner-note { font-size: .88rem; color: var(--muted); margin-top: .8rem; }
+  .planner-results { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin: 1rem 0; }
+  [hidden] { display: none !important; }
+  .planner-results div { border-top: 1px solid var(--line); padding-top: .65rem; }
+  dt { font-size: .85rem; color: var(--muted); }
+  dd { font-size: 1.65rem; font-variant-numeric: tabular-nums; color: var(--green); margin: 0; overflow-wrap: anywhere; }
+  .planner-example { border-left: 2px solid var(--line); padding-left: 1rem; margin-top: 1.5rem; }
+  ol { padding-left: 1.3rem; margin-top: .65rem; }
+  li + li { margin-top: .5rem; }
+  details { margin-top: .8rem; border-bottom: 1px solid var(--line); padding: .5rem 0 .8rem; }
+  summary { cursor: pointer; font-weight: 600; }
+  @media (max-width: 550px) { .planner-fields { grid-template-columns: 1fr; } .planner-actions .button { width: 100%; justify-content: center; } }
+</style>

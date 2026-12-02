@@ -145,7 +145,8 @@ test('provided feature visuals appear on the intended bilingual pages', async ({
     await page.goto(`/${locale}/guides/launch/`);
     await expect(page.locator('[data-visual-id="public-beta"] img')).toHaveAttribute('src', '/images/feature/public-beta.webp');
     await expect(page.locator('[data-visual-id="public-beta"] img')).toHaveAttribute('alt', new RegExp(betaAlt));
-    await expect(page.locator('[data-visual-id="public-beta"] figcaption')).toContainText(locale === 'ja' ? 'ユーザー提供素材' : '用户提供素材');
+    await expect(page.locator('[data-visual-id="public-beta"] figcaption')).toContainText('2026-11-26');
+    await expect(page.locator('[data-visual-id="public-beta"] figcaption')).not.toContainText(/用户提供素材|ユーザー提供素材/);
 
     await page.goto(`/${locale}/kibo/`);
     await expect(page.locator('[data-visual-id="kibo-showcase"] img')).toHaveAttribute('src', '/images/feature/kibo-showcase.webp');

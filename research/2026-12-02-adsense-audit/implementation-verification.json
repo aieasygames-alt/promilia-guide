@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-02",
+  "timezone": "Asia/Shanghai",
+  "scope": "local-uncommitted-implementation",
+  "deployed": false,
+  "adsenseApplicationSubmitted": false,
+  "nodeVersion": "22.23.4",
+  "checks": {
+    "astroCheck": {
+      "errors": 0,
+      "warnings": 0,
+      "existingHints": 1
+    },
+    "unitTests": {
+      "passed": 77,
+      "failed": 0
+    },
+    "previewBrowserTests": {
+      "passed": 154,
+      "failed": 0
+    },
+    "productionFocusedBrowserTests": {
+      "passed": 14,
+      "failed": 0,
+      "note": "Same new-feature cases repeated against production artifacts; not 14 additional distinct test cases."
+    },
+    "previewBuild": {
+      "htmlPages": 106,
+      "searchPages": 69,
+      "passed": true
+    },
+    "productionBuild": {
+      "htmlPages": 102,
+      "searchPages": 69,
+      "sitemapUrls": 82,
+      "passed": true
+    },
+    "readerCopyAudit": {
+      "passed": true
+    },
+    "localProductionHttp": {
+      "passed": true,
+      "checks": 121,
+      "failed": 0,
+      "articleCount": 48,
+      "notes": [
+        "Local validation skips Pages response headers, HTTPS and DNS verification."
+      ]
+    },
+    "diffWhitespace": {
+      "passed": true
+    }
+  },
+  "advertising": {
+    "enabled": false,
+    "candidatePages": 52,
+    "excludedPages": 50,
+    "enabledPages": 0,
+    "note": "Code/build policy only; AdSense Auto ads and CMP have not been configured."
+  },
+  "privateContact": {
+    "realMailboxConfigured": false,
+    "optionalBuildVariable": "PUBLIC_CONTACT_EMAIL"
+  },
+  "sourceLogs": "artifacts/adsense-audit-2026-12-02/implementation/"
+}

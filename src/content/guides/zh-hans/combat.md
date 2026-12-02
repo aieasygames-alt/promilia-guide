@@ -7,7 +7,7 @@ title: "蓝色星原战斗与开荒配队：小玉奇波、灵子与装备"
 description: "小玉怎么配队、选灵子与装备？分别整理国服和日服来源，补刻印触发、替代选择、装备地下城奖励表、农园制作与继承流程。"
 author: "Promilia Guide 编辑部"
 publishedAt: "2026-11-14"
-updatedAt: "2026-12-01"
+updatedAt: "2026-12-02"
 gameVersion: "公测正式版"
 gameRegion: "中国大陆与日本向第三方攻略分别标注，繁中材料另列"
 verification: "editorial"
@@ -22,15 +22,17 @@ sourceRefs:
   - cn-standard-character-pool-2026-11-26
   - tc-community-weekly-materials-2026-11-28
   - tc-community-map-travel-2026-11-28
-sourceRevision: 7
+sourceRevision: 8
 translationStatus: "published"
-reviewer: "项目负责人（12月1日会话更新执行授权）"
-reviewedAt: "2026-12-01"
+reviewer: "Codex（12月2日会话修复授权下的编辑与译文检查，非独立人工审校）"
+reviewedAt: "2026-12-02"
 aliases: [ "蓝色星原", "藍色星原", "Azur Promilia", "azurpromilia", "azure promilia", "azur promillia", "アズールプロミリア" ]
 related: [ "reroll", "banner-rules", "getting-started" ]
 order: 7
 minutes: 15
 revisions:
+  - date: "2026-12-02"
+    note: "Added shared planning/decision UI under the December 2 repair instruction. Codex checked arithmetic, localized copy and integration; no new gameplay test or independent human approval is claimed. Original game evidence unchanged."
   - date: "2026-12-01"
     note: "补日服小玉刻印供给、替代灵子、套装差异与装备获取／制作／继承路径。 本次按12月1日更新执行授权发布；不另称独立语言审校或游戏实测。"
   - date: "2026-11-28"
@@ -57,6 +59,8 @@ checklist:
   - id: performance
     text: 遇到卡顿或闪退时查看设备排查指南
 readerUpdates:
+  - date: "2026-12-02"
+    note: "新增按技能发动、命中、生存和输出问题选择下一步的排查工具。"
   - date: "2026-12-01"
     note: "补日服小玉刻印供给、替代灵子、套装差异与装备获取／制作／继承路径。"
   - date: "2026-11-28"

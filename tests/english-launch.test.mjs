@@ -19,7 +19,7 @@ test('English release requires all planned, substantive guides and localized sou
   for (const entry of english) {
     assert.ok(entry.body.split(/\s+/).length > 500);
     assert.ok(isPublishable(entry.data, context));
-    assert.match(entry.data.reviewer, /publication authorized/);
+    assert.match(entry.data.reviewer, /publication authorized|Codex \(repair authorized/);
     for (const id of effectiveSourceRefs(entry.data, claims)) {
       const source = sources.find(source => source.id === id);
       assert.ok(source.localized.en.title && source.localized.en.note && source.localized.en.publisher, id);

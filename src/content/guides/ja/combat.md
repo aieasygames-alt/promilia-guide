@@ -7,7 +7,7 @@ title: "アズプロの戦闘ガイド｜塗山小玉の編成・キボ・装備
 description: "塗山小玉の編成・刻印・代用アニマと装備入手を案内。日本向けと中国本土の資料を分け、報酬部位の確認から農園の製作・継承まで整理。"
 author: "Promilia Guide 編集部"
 publishedAt: "2026-11-14"
-updatedAt: "2026-12-01"
+updatedAt: "2026-12-02"
 gameVersion: "正式サービス版"
 gameRegion: "日本向け・中国本土の編成案を分けて掲載、繁体字版の素材例は別記"
 verification: "editorial"
@@ -22,15 +22,17 @@ sourceRefs:
   - cn-standard-character-pool-2026-11-26
   - tc-community-weekly-materials-2026-11-28
   - tc-community-map-travel-2026-11-28
-sourceRevision: 7
+sourceRevision: 8
 translationStatus: "published"
-reviewer: "项目负责人（12月1日会话更新执行授权）"
-reviewedAt: "2026-12-01"
+reviewer: "Codex（12月2日の修正指示に基づく編集・翻訳確認。独立した人手の校閲ではありません）"
+reviewedAt: "2026-12-02"
 aliases: [ "蓝色星原", "藍色星原", "Azur Promilia", "azurpromilia", "azure promilia", "azur promillia", "アズールプロミリア" ]
 related: [ "reroll", "banner-rules", "getting-started" ]
 order: 7
 minutes: 15
 revisions:
+  - date: "2026-12-02"
+    note: "Added shared planning/decision UI under the December 2 repair instruction. Codex checked arithmetic, localized copy and integration; no new gameplay test or independent human approval is claimed. Original game evidence unchanged."
   - date: "2026-12-01"
     note: "日本向け小玉の刻印・代用アニマと装備入手・製作・継承の手順を追加。 本次按12月1日更新执行授权发布；不另称独立语言审校或游戏实测。"
   - date: "2026-11-28"
@@ -58,8 +60,10 @@ checklist:
     text: 必要なリソース・クールダウン・状態条件を確認する
   - id: performance
     text: コマ落ちや強制終了がある場合は動作環境ガイドを読む
-translatedFromRevision: 7
+translatedFromRevision: 8
 readerUpdates:
+  - date: "2026-12-02"
+    note: "発動、命中、生存、火力の問題から次の行動を選べる確認欄を追加しました。"
   - date: "2026-12-01"
     note: "日本向け小玉の刻印・代用アニマと装備入手・製作・継承の手順を追加。"
   - date: "2026-11-28"

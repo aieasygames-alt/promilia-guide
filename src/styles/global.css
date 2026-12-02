@@ -375,6 +375,8 @@ a:hover {
 }
 .footer-inner nav {
   display: flex;
+  flex-wrap: wrap;
+  max-width: 620px;
   gap: 24px;
   font-size: 12px;
   padding-top: 8px;

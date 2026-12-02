@@ -45,10 +45,10 @@ claimRevisions:
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
   jp-preregister-benefits: 1
-sourceRevision: 11
-translatedFromRevision: 11
+sourceRevision: 12
+translatedFromRevision: 12
 translationStatus: published
-reviewer: "Project owner (publication authorized under current source-supplement request and standing release instruction)"
+reviewer: "Codex (repair authorized in conversation; editorial and translation checks, no independent human review)"
 reviewedAt: "2026-12-02"
 aliases:
   - 柯瑞夏
@@ -69,6 +69,8 @@ order: 13
 minutes: 15
 revisions:
   - date: "2026-12-02"
+    note: "Added shared planning/decision UI under the December 2 repair instruction. Codex checked arithmetic, localized copy and integration; no new gameplay test or independent human approval is claimed. Original game evidence unchanged."
+  - date: "2026-12-02"
     note: "Added timestamps for card use and the obtained-Kibo screen in a December 1 China launch recording; exact unlock wording and coordinates remain unconfirmed. 按本次补证要求及既有开发上线授权发布；不另称独立语言审校或游戏实测。"
   - date: "2026-12-02"
     note: "Added an attributed China launch route for 柯瑞夏 and matched it to セレーシャ through catalogue number, elements, appearance and traits. Published under the current source-supplement request and standing release authorization; no independent gameplay or language review claimed."
@@ -81,6 +83,8 @@ revisions:
   - date: "2026-11-28"
     note: Added attributed launch material, exchange and teleport routes from Traditional Chinese posts and screenshots, with regional limits. Published under standing development and deployment authorization; no independent gameplay or language review claimed.
 readerUpdates:
+  - date: "2026-12-02"
+    note: "Added a capture-card budget calculator separating reserves and per-target caps from capture outcomes."
   - date: "2026-12-02"
     note: "Added timestamps for card use and the obtained-Kibo screen in a December 1 China launch recording; exact unlock wording and coordinates remain unconfirmed."
   - date: "2026-12-02"
