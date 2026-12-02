@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-02",
+  "stage": "pre-publication local verification",
+  "baseCommit": "0546641f3e70e5d1e3faf12f86cf362597a6c6b5",
+  "scope": {
+    "guidePaths": [
+      "/zh-hans/guides/support/",
+      "/ja/guides/support/",
+      "/en/guides/support/"
+    ],
+    "downloadPaths": [
+      "/downloads/launch-troubleshooting-zh-hans.txt",
+      "/downloads/launch-troubleshooting-ja.txt",
+      "/downloads/launch-troubleshooting-en.txt"
+    ]
+  },
+  "local": {
+    "typeErrors": 0,
+    "typeWarnings": 0,
+    "existingTypeHints": 1,
+    "unitTestsPassed": 77,
+    "browserTestsPassed": 154,
+    "previewHtmlPages": 106,
+    "productionHtmlPages": 86,
+    "copyAuditPassed": true,
+    "copyAuditPages": 78,
+    "publishableArticles": 48,
+    "stableArticlePaths": 48,
+    "stableSitemapUrls": 82,
+    "unchangedSourceFingerprints": 6
+  },
+  "production": {
+    "status": "to be recorded after the authorized publication",
+    "required": [
+      "same-commit manifest",
+      "hosted technical checks",
+      "three guide bodies match production build",
+      "three downloads match source bytes",
+      "ads.txt and robots remain unchanged",
+      "verification meta retained; ads remain disabled"
+    ]
+  },
+  "limits": [
+    "No gameplay or account recovery was performed.",
+    "No independent language review was performed.",
+    "No new search-analytics window or performance lift was measured.",
+    "No AdSense account action or ad activation."
+  ]
+}

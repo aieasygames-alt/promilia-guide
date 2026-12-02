@@ -1,5 +1,6 @@
 Promilia Guide — Troubleshooting record
-Edited: November 26, 2026. Filling this in does not submit a support ticket.
+Updated: December 2, 2026. Filling this in does not submit a support ticket.
+Japan and China public FAQs rechecked for shared-progress and support guidance.
 
 Regional service / platform / distribution source:
 Game version / launcher version:
@@ -7,6 +8,21 @@ Game UID, or why it is not available (do not substitute a web-event ID):
 Device model / OS:
 PC CPU / GPU / RAM, if relevant:
 Installation drive / SSD or HDD / free storage:
+If a character is missing after a device change (write unknown where needed):
+Regional service / operator:  old                 new
+Client source / channel:     old                 new
+Login method:                old                 new
+Masked account identifier:   old                 new
+Server, if displayed:        old                 new
+Character name / UID:        old                 new
+Last successful play date, time and time zone:
+Can the old device still access the original character?
+What is shown on the new device now?
+Differences and comparison results:
+Use only enough masked account information to distinguish the accounts.
+If details differ, check the original region and channel. If they match but the issue persists, send the original UID, current screen and attempted steps to official support.
+Shared progress on one account alone does not establish cross-region transfer or all event-entitlement rules.
+
 Date, time and time zone:
 Failing stage: download / verification / extra data / login / play / reward
 Screen and exact error wording:

@@ -8,6 +8,8 @@ description: Find official Azur Promilia support for Japan and China. Prepare
   login, download and missing-reward reports, with Japanese form labels and an
   English checklist.
 claimRefs:
+  - cn-public-launch-platform-rules
+  - jp-public-launch-platform-rules
   - cn-login-support-rules
   - cn-launch-troubleshooting
   - jp-launch-troubleshooting
@@ -15,6 +17,7 @@ claimRefs:
   - jp-opening-time
   - jp-account-deletion-terms
 sourceRefs:
+  - cn-launch-faq-2026-11-24
   - cn-login-troubleshooting-support-2026-11-24
   - jp-launch-faq-2026-11-24
   - jp-support-page-2026-11-24
@@ -22,6 +25,8 @@ sourceRefs:
   - cn-thanks-download-update-2026-11-27
 order: 7
 aliases:
+  - Azur Promilia missing character
+  - Azur Promilia cross save account
   - Azur Promilia support
   - Azur Promilia login error
   - Azur Promilia cannot login
@@ -33,25 +38,29 @@ related:
   - getting-started
 author: Promilia Guide
 publishedAt: "2026-11-26"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-02"
 gameVersion: Launch version
 gameRegion: Japan and mainland China, described separately
 verification: editorial
 status: published
 claimRevisions:
+  cn-public-launch-platform-rules: 1
+  jp-public-launch-platform-rules: 1
   cn-login-support-rules: 1
   cn-launch-troubleshooting: 1
   jp-launch-troubleshooting: 1
   cn-opening-time: 4
   jp-opening-time: 2
   jp-account-deletion-terms: 1
-sourceRevision: 4
-translatedFromRevision: 4
+sourceRevision: 5
+translatedFromRevision: 5
 translationStatus: published
 reviewer: Project owner (publication authorized in conversation)
-reviewedAt: "2026-11-28"
-minutes: 8
+reviewedAt: "2026-12-02"
+minutes: 10
 revisions:
+  - date: "2026-12-02"
+    note: "Added an old/new device account comparison and support handoff; refreshed farming, Kibo and daily-feature troubleshooting and the offline record. Published under the user’s content-update and deployment authorization; no independent language review, account-recovery operation or gameplay test is claimed."
   - date: "2026-11-28"
     note: "Updated login troubleshooting to distinguish current maintenance, account prompts and installation errors."
   - date: "2026-11-26"
@@ -69,6 +78,8 @@ revisions:
       authorized by the project owner’s current request and standing deployment
       instruction. No independent language review or gameplay test claimed.
 readerUpdates:
+  - date: "2026-12-02"
+    note: "Added an old/new device account comparison and support handoff; refreshed farming, Kibo and daily-feature troubleshooting and the offline record."
   - date: "2026-11-28"
     note: "Updated login troubleshooting to distinguish current maintenance, account prompts and installation errors."
   - date: "2026-11-28"
@@ -94,6 +105,25 @@ A completed download, successful installation, server opening and successful acc
 | Missing mail or a locked feature | Reward source, character, conditions and current lock message | [Rewards](/en/guides/resources/) |
 
 Check the latest regional notice for maintenance or service interruptions. A temporary service restriction needs a different response from an account or installation error; keep the exact message when contacting support.
+
+## Missing character after switching devices
+
+**Use the old device or a saved character screenshot to identify the original character, then compare the new device's region, client source and signed-in account.** The [Japan FAQ](https://azurpromilia.jp/contact) confirms shared progress across PC, Android and iOS on the same account. The [China FAQ, section 1](https://azurpromilia.manjuu.com/home/news/detail/912070871064121344/), confirms the official server's four-platform sharing and says some channel servers do not share data with it. Switching devices alone does not require a new character to “import” progress.
+
+This comparison is an editorial troubleshooting method, not an account-recovery procedure tested by this site.
+
+| Compare | Old device or saved record | Check on the new device |
+| --- | --- | --- |
+| Regional service | Original official site, operator and app name | Use the [regional entries](/en/guides/global-release/) to confirm the same service; this guide's language does not select a game region |
+| Client source | Official client or original store / distribution channel | Check the matching launch client; the same phone number alone does not establish a shared account across channels |
+| Login method and account | Original method and the masked identifier shown on the account screen | Compare the actual signed-in account; do not assume two login methods are linked without confirmation |
+| Server and character | Server name if shown, character name and UID screenshot | Compare the current server, name and UID; a web-event ID is not a character UID |
+
+- **Something differs:** follow the original region and channel's official login guidance. Recreating an account, deleting a character or repeatedly reinstalling does not replace this comparison.
+- **Everything matches but progress is missing:** send the last known successful play time, original UID, current screen and attempted steps to regional official support. If the old device is inaccessible too, state which details you could not retrieve.
+- **The character is present but a reward is missing:** check the [reward program and participating account](/en/guides/resources/). Shared character progress alone does not establish every event entitlement, paid-currency rule or cross-region transfer option.
+
+The offline record linked below includes these comparison fields. Use only enough of a masked account identifier to distinguish accounts; leave out passwords and verification codes.
 
 ## Japan: language, email replies and missing responses
 
@@ -150,7 +180,14 @@ Follow the regional steps in the [download guide](/en/guides/download/) and writ
 
 For Japan nest rewards, check the participating Yostar ID, earned items in the web bag and the first created character. For preregistration mail, check that program's distribution notice separately. A farming feature with a quest lock is different from a production failure after all stated conditions are met.
 
-Include the lock message or the missing attachment’s name when contacting support. Unlock levels and menu locations vary; check your current quest and the in-game message.
+| Problem | Check before reporting | Follow the relevant guide |
+| --- | --- | --- |
+| Farm produces nothing | Facility name and stop message; distinguish a locked recipe, untilled land and a line that stopped after starting | [Farming](/en/systems/home/) covers the Traditional Chinese workbench / insight and tilling / seed / assignment route, plus separate China and Korea entries. Match the region, then check inputs, food, timer and collection |
+| A wild Kibo is missing | Original name, region, quest progress, map marker and remaining capture allowance | [Kibo](/en/systems/kibo/) has separate regional routes for Japan's セレーシャ and China's 柯瑞夏 and 森彩灵蝶; check prerequisites and allowance before reporting a missing encounter |
+| Daily or weekly menu is missing | Current quest name and lock message; once open, check task rewards and milestone rewards separately | [Getting started](/en/guides/getting-started/) lists Japan's prerequisite and separate Traditional Chinese / Korean records. Use the reset time for your service |
+| Event reward is missing | Program, participating account, receiving character, deadline, mail and claim state | [Rewards](/en/guides/resources/) separates preregistration and nest conditions from wild captures |
+
+Include the exact lock message, stop message or missing attachment name when contacting support. The linked community routes retain their regional limits; an observed route in one client does not establish every other client's unlock task or level.
 
 ## Support questions
 
