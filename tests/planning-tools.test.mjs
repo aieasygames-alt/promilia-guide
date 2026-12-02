@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { planOrder, planCapture } from '../src/lib/planning-tools.mjs';
-import { advertisingPolicy } from '../src/lib/advertising.mjs';
+import { advertising, advertisingPolicy } from '../src/lib/advertising.mjs';
 
 test('order planning rounds whole batches and preserves the chosen ingredient reserve', () => {
   assert.deepEqual(planOrder({ target: 7, owned: 2, yieldPerBatch: 2, ingredientPerBatch: 3, stock: 10, reserve: 2 }), { missing: 5, batches: 3, ingredients: 9, extraIngredients: 1, surplus: 1, reservedShortfall: 0 });
@@ -24,6 +24,9 @@ test('planning rejects missing, fractional, negative and unbounded counts', () =
 });
 
 test('indexable utilities and thin details cannot gain advertising eligibility', () => {
+  assert.equal(advertising.enabled, false);
+  assert.equal(advertising.publisherId, 'ca-pub-6337383259370503');
+  assert.equal(advertising.adsTxt, 'google.com, pub-6337383259370503, DIRECT, f08c47fec0942fa0');
   assert.deepEqual(advertisingPolicy(), { eligible: false, loadAds: false });
   assert.equal(advertisingPolicy({ kind: 'utility', published: true }).eligible, false);
   assert.equal(advertisingPolicy({ kind: 'practical-entity', published: false }).eligible, false);

@@ -11,10 +11,12 @@ import { entityImageSrcSet, entityDetailSizes } from '../../../lib/entity-images
 
 export function getStaticPaths() {
   return ['zh-hans', 'ja'].flatMap((locale) =>
-    visibleEntitiesFor('kibo', locale as 'zh-hans' | 'ja').map((entity) => ({
-      params: { locale, id: entity.id },
-      props: { entity },
-    }))
+    visibleEntitiesFor('kibo', locale as 'zh-hans' | 'ja')
+      .filter((entity) => preview || isEntityDetailPublishable(entity, locale, sources))
+      .map((entity) => ({
+        params: { locale, id: entity.id },
+        props: { entity },
+      }))
   );
 }
 
@@ -67,7 +69,7 @@ const schema = [
   },
 ];
 
-const allKibo = visibleEntitiesFor('kibo', locale).filter((e) => e.id !== entity.id);
+const allKibo = visibleEntitiesFor('kibo', locale).filter((e) => e.id !== entity.id && (preview || isEntityDetailPublishable(e, locale, sources)));
 ---
 
 <Base
@@ -155,7 +157,7 @@ const allKibo = visibleEntitiesFor('kibo', locale).filter((e) => e.id !== entity
           </div>
         </section>
 
-        <section class="article-bottom">
+        {allKibo.length > 0 && <section class="article-bottom">
           <h2>{ja ? '他の公開キボ' : '其他已公布奇波'}</h2>
           <div class="related-list">
             {allKibo.map((k) => (
@@ -165,7 +167,7 @@ const allKibo = visibleEntitiesFor('kibo', locale).filter((e) => e.id !== entity
               </a>
             ))}
           </div>
-        </section>
+        </section>}
       </div>
 
       <aside class="article-aside">

@@ -126,6 +126,9 @@ for (const [path, { $, file }] of pages) {
   if ($('body').attr('data-ad-eligible') !== String(eligible) || $('body').attr('data-ads-enabled') !== String(enabled)) fail(`${file}: advertising must follow the published-content allowlist; noindex is not an advertising permission`);
   const hasAdLoader = $('script').toArray().some(node => /(?:googlesyndication\.com|doubleclick\.net|adsbygoogle)/i.test($(node).attr('src') || $(node).text()));
   if (!enabled && (hasAdLoader || $('ins.adsbygoogle,[data-ad-slot]').length)) fail(`${file}: advertising code found on a page where advertising is disabled`);
+  const adsenseAccount = $('meta[name="google-adsense-account"]').attr('content');
+  if (!isPreview && adsenseAccount !== advertising.publisherId) fail(`${file}: missing AdSense account verification meta tag`);
+  if (isPreview && adsenseAccount) fail(`${file}: preview must not expose AdSense account verification meta tag`);
   const locale = $('html').attr('lang') === 'zh-Hans' ? 'zh-hans' : $('html').attr('lang');
   if (!$(`footer a[href="/${locale}/privacy/"]`).length) fail(`${file}: missing localized privacy link in footer`);
   advertisingPages.push({ path, eligible, enabled });
@@ -200,6 +203,7 @@ for (const entity of entities) for (const locale of ['zh-hans', 'ja']) {
   const path = `/${locale}/${entity.kind === 'character' ? 'characters' : 'kibo'}/${entity.id}/`;
   const page = pages.get(path);
   if (!isPreview && !isEntityCatalogPublishable(entity, locale, sources) && page) fail(`Production contains pending entity ${path}`);
+  if (!isPreview && !isEntityDetailPublishable(entity, locale, sources) && page) fail(`Production contains thin unreviewed entity detail ${path}`);
   if (page && !isEntityDetailPublishable(entity, locale, sources)) {
     if (!page.$('meta[name=robots]').attr('content')?.includes('noindex')) fail(`Unreviewed entity must be noindex ${path}`);
     if (page.$('[data-pagefind-body]').length || page.$('body').attr('data-pagefind-ignore') !== 'all') fail(`Unreviewed entity must not be searchable ${path}`);
@@ -208,6 +212,10 @@ for (const entity of entities) for (const locale of ['zh-hans', 'ja']) {
 }
 if (!isPreview && [...pages.keys()].some(path => path.startsWith('/editorial/'))) fail('Editorial fixtures must not enter production');
 if (isPreview && sitemap('loc').length) fail('Preview sitemap must be empty');
+if (!isPreview) {
+  assert(allFiles.has('dist/ads.txt'), 'Production build requires dist/ads.txt');
+  assert.equal((await readFile('dist/ads.txt', 'utf8')).trim(), advertising.adsTxt, 'dist/ads.txt must match configured publisher record');
+}
 assert(allFiles.has('dist/404.html'), 'Cloudflare Pages requires a top-level 404.html');
 assert(allFiles.has('dist/pagefind/pagefind.js'), 'Pagefind bundle missing');
 if (errors.length) { console.error(errors.join('\n')); process.exit(1); }

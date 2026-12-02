@@ -11,10 +11,12 @@ import { entityImageSrcSet, entityDetailSizes } from '../../../lib/entity-images
 
 export function getStaticPaths() {
   return ['zh-hans', 'ja'].flatMap((locale) =>
-    visibleEntitiesFor('character', locale as 'zh-hans' | 'ja').map((entity) => ({
-      params: { locale, id: entity.id },
-      props: { entity },
-    }))
+    visibleEntitiesFor('character', locale as 'zh-hans' | 'ja')
+      .filter((entity) => preview || isEntityDetailPublishable(entity, locale, sources))
+      .map((entity) => ({
+        params: { locale, id: entity.id },
+        props: { entity },
+      }))
   );
 }
 
@@ -71,7 +73,7 @@ const schema = [
   },
 ];
 
-const allCharacters = visibleEntitiesFor('character', locale).filter((e) => e.id !== entity.id);
+const allCharacters = visibleEntitiesFor('character', locale).filter((e) => e.id !== entity.id && (preview || isEntityDetailPublishable(e, locale, sources)));
 ---
 
 <Base
@@ -159,7 +161,7 @@ const allCharacters = visibleEntitiesFor('character', locale).filter((e) => e.id
           </div>
         </section>
 
-        <section class="article-bottom">
+        {allCharacters.length > 0 && <section class="article-bottom">
           <h2>{ja ? '他の公開キャラクター' : '其他已公布角色'}</h2>
           <div class="related-list">
             {allCharacters.map((char) => (
@@ -169,7 +171,7 @@ const allCharacters = visibleEntitiesFor('character', locale).filter((e) => e.id
               </a>
             ))}
           </div>
-        </section>
+        </section>}
       </div>
 
       <aside class="article-aside">
