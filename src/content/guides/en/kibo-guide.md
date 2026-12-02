@@ -13,6 +13,7 @@ gameRegion: China capture and riding route; China/Japan rewards; Korean and Trad
 verification: editorial
 status: published
 sourceRefs:
+  - cn-xiyou-krisha-capture-2026-12-01
   - cn-wanzi-krisha-launch-2026-11-27
   - cn-taptap-krisha-unlock-2026-11-30
   - cn-gamefun-krisha-2026-12-02
@@ -44,8 +45,8 @@ claimRevisions:
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
   jp-preregister-benefits: 1
-sourceRevision: 10
-translatedFromRevision: 10
+sourceRevision: 11
+translatedFromRevision: 11
 translationStatus: published
 reviewer: "Project owner (publication authorized under current source-supplement request and standing release instruction)"
 reviewedAt: "2026-12-02"
@@ -68,6 +69,8 @@ order: 13
 minutes: 15
 revisions:
   - date: "2026-12-02"
+    note: "Added timestamps for card use and the obtained-Kibo screen in a December 1 China launch recording; exact unlock wording and coordinates remain unconfirmed. 按本次补证要求及既有开发上线授权发布；不另称独立语言审校或游戏实测。"
+  - date: "2026-12-02"
     note: "Added an attributed China launch route for 柯瑞夏 and matched it to セレーシャ through catalogue number, elements, appearance and traits. Published under the current source-supplement request and standing release authorization; no independent gameplay or language review claimed."
   - date: "2026-12-01"
     note: "Linked Mofurine acquisition and added an attributed Japan phantom-beast unlock-to-capture route. Published under the December 1 execution instruction; no independent language review or gameplay test claimed."
@@ -78,6 +81,8 @@ revisions:
   - date: "2026-11-28"
     note: Added attributed launch material, exchange and teleport routes from Traditional Chinese posts and screenshots, with regional limits. Published under standing development and deployment authorization; no independent gameplay or language review claimed.
 readerUpdates:
+  - date: "2026-12-02"
+    note: "Added timestamps for card use and the obtained-Kibo screen in a December 1 China launch recording; exact unlock wording and coordinates remain unconfirmed."
   - date: "2026-12-02"
     note: "Added an attributed China launch route for 柯瑞夏 and matched it to セレーシャ through catalogue number, elements, appearance and traits."
   - date: "2026-12-01"
@@ -119,8 +124,10 @@ Part 92 shows 「星临图志 → 栖息地」 with a target marker south of 丰
 
 1. Check your 弗利斯 story progress. Being able to catch the other phantom beast does not establish that this encounter is unlocked. These Chinese sources do not establish the exact quest title or a fixed level requirement.
 2. Find No.196 柯瑞夏 in 「星临图志」 and open 「栖息地」. Follow the southern marker shown in the second half of part 92; no numeric coordinates are supplied.
-3. At the target challenge, follow the current HP, card requirements and Starlink prompts to capture it. The video does not show an uninterrupted battle-and-card sequence, so it does not establish a guaranteed card, fixed card count or exact HP threshold.
+3. Fight the target, then follow the current Starlink prompts to use a card. [三颗西柚树’s December 1 capture recording](https://www.bilibili.com/video/BV1oo18zyE82/) shows aiming and card selection from about 04:49, then a 柯瑞夏 acquisition screen marked “NEW” at 05:46. Check HP and card requirements in your own client. This successful attempt does not establish a guaranteed card, fixed card count or exact HP threshold.
 4. Check the week's remaining allowance before capturing. Repeating a fight does not establish another capture if you already used the shared allowance on the other beast.
+
+Key portions of this 5:52 recording were checked for battle, card use and acquisition. Editing continuity has not been checked frame by frame, and the full story-unlock process is not shown. The exact Chinese prerequisite title and numeric coordinates still need separate evidence.
 
 These are Chinese edition labels and attributed launch guidance. Use the Japanese section for Japan's quest wording. The older BWIKI individual entry still warns that its data comes from a test, so it is not evidence for this launch route.
 

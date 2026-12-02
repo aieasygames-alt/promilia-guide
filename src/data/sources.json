@@ -2570,5 +2570,35 @@
         "note": "No explicit client version or update date. Used only for identity matching, not as standalone unlock/capture evidence or proof that all regional skill values match."
       }
     }
+  },
+  {
+    "id": "cn-xiyou-krisha-capture-2026-12-01",
+    "title": "三颗西柚树：抓捕（柯瑞夏）恢复类型",
+    "publisher": "三颗西柚树／哔哩哔哩",
+    "kind": "community",
+    "url": "https://www.bilibili.com/video/BV1oo18zyE82/",
+    "publishedAt": "2026-12-01",
+    "checkedAt": "2026-12-02",
+    "gameVersion": "页面标注蓝色星原旅谣公测；2026-12-01 11:22:26发布",
+    "gameRegion": "中国大陆公测作者录像",
+    "status": "verified",
+    "note": "直接核对5:52视频的战斗、投卡与获得结果关键片段；约04:49起瞄准选卡，05:46柯瑞夏NEW获得界面。未逐帧审查剪辑连续性，不证明主线解锁全过程、数字坐标、固定卡片或成功率。",
+    "excerpt": "同一条视频含柯瑞夏战斗、投卡以及带NEW标记的获得个体界面。04:49起投卡画面，05:46获得界面。",
+    "evidenceFile": "research/2026-12-02-krisha-route/FOLLOWUP.md",
+    "localized": {
+      "zh-hans": {
+        "title": "三颗西柚树：柯瑞夏公测战斗、投卡与获得录像",
+        "note": "已核对关键片段，未逐帧核查剪辑连续性；未展示完整主线解锁，不推出固定卡数或成功率。"
+      },
+      "ja": {
+        "title": "柯瑞夏の中国公測捕獲動画（三颗西柚树氏）",
+        "note": "約04:49からカード使用、05:46にNEW付きの入手画面。要所の確認であり全編の編集検証ではない。解放条件・座標・確定成功率は示さない。"
+      },
+      "en": {
+        "title": "China launch 柯瑞夏 battle, card use and acquisition recording (三颗西柚树, Chinese)",
+        "publisher": "三颗西柚树／哔哩哔哩",
+        "note": "Card use from about 04:49; NEW acquisition screen at 05:46. Key portions checked, not a frame-by-frame continuity audit or proof of the full unlock process, coordinates, fixed card count or success rate."
+      }
+    }
   }
 ]
