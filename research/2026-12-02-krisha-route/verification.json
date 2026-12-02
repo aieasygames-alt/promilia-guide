@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-02",
+  "scope": [
+    "/zh-hans/systems/kibo/",
+    "/ja/systems/kibo/",
+    "/en/systems/kibo/"
+  ],
+  "content": {
+    "articles": 48,
+    "publishable": 48,
+    "awaitingReview": 0,
+    "staleArticles": 0,
+    "sources": 101,
+    "verifiedSources": 97,
+    "claims": 43,
+    "verifiedClaims": 40
+  },
+  "local": {
+    "typecheck": {
+      "errors": 0,
+      "warnings": 0,
+      "existingHints": 1
+    },
+    "unitTests": {
+      "passed": 73,
+      "failed": 0
+    },
+    "browserTests": {
+      "passed": 140,
+      "failed": 0
+    },
+    "productionBuild": {
+      "htmlPages": 99,
+      "searchPages": 69,
+      "internalLinksAndAnchors": true,
+      "canonicalAndHreflang": true,
+      "draftIsolation": true
+    },
+    "readerCopyAudit": {
+      "passed": true,
+      "pages": 91,
+      "articles": 48
+    },
+    "manual": {
+      "viewport": "390x844",
+      "nameComparisonTable": "readable",
+      "horizontalPageOverflow": false
+    }
+  },
+  "publication": {
+    "authorization": "Current source-supplement request and standing development/release instruction; not independent gameplay or language review.",
+    "productionManifest": "https://promiliaguide.com/build-info.json",
+    "productionChecks": "https://github.com/aieasygames-alt/promilia-guide/actions/workflows/check.yml",
+    "note": "Local results above are measured before merge. Hosted delivery is established by the matching main-commit Actions run and production manifest, not inferred from local build."
+  },
+  "remainingUnknowns": [
+    "Exact Chinese quest title and fixed unlock level",
+    "Numeric coordinates",
+    "Uninterrupted China unlock/battle/card/capture footage",
+    "Guaranteed capture card, card count or HP threshold",
+    "Official multilingual glossary and English-client name",
+    "Consistent egg acquisition route"
+  ]
+}
