@@ -37,4 +37,4 @@
 
 三语文章修订号9→10，补名称对照、国服归因路线、来源限制及检索别名；新增3条社区来源、重读1条既有来源。正文日期随实质内容更新，不修改首次发布日期。发布依据为当前补证要求及本会话既有开发上线授权；不另称独立母语审校、独立游戏实测或官方确认。
 
-验收与实际发布结果见同目录 `verification.json`（完成后填写）；当前项目状态见 [CURRENT-STATUS](../../plans/CURRENT-STATUS.md)。
+已通过 [PR #29](https://github.com/aieasygames-alt/promilia-guide/pull/29) 发布，功能提交 `c6fbc3836d0514c4f02dcf9bf1712d7d2a64a5e8`。正式站同SHA技术136/136通过，三语正文与本地构建一致，实际搜索“柯瑞夏”可进入路线。IndexNow两入口HTTP 200，不代表已收录。验收与实际发布结果见同目录 [verification.json](verification.json)；当前项目状态见 [CURRENT-STATUS](../../plans/CURRENT-STATUS.md)。后续文档维护提交也会部署，当前版本以线上manifest和对应Actions为准。
