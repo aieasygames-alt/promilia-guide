@@ -7,7 +7,7 @@ title: 蓝色星原家园进阶攻略：心得解锁、种田、订单加工与�
 description: 家园配方锁住、有种子却不种、订单材料不会做？按心得解锁、开地派遣、加工交单、行情和家园币购物梳理公测生产路线，附地区菜单对照。
 author: Promilia Guide 编辑部
 publishedAt: "2026-11-21"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-02"
 gameVersion: 公测正式版
 gameRegion: 中国大陆、日本；韩语／繁中社区记录分区说明
 verification: editorial
@@ -22,7 +22,7 @@ sourceRefs:
   - jp-public-launch-2026-11-26
   - kr-community-auto-seeds-2026-11-27
   - tc-community-home-yamou-2026-11-26
-sourceRevision: 7
+sourceRevision: 8
 translationStatus: published
 aliases:
   - 家园
@@ -35,6 +35,8 @@ related:
 order: 12
 minutes: 12
 revisions:
+  - date: "2026-12-02"
+    note: "Added shared planning/decision UI under the December 2 repair instruction. Codex checked arithmetic, localized copy and integration; no new gameplay test or independent human approval is claimed. Original game evidence unchanged."
   - date: "2026-11-21"
     note: 按社区需求扩充并核对官方配图、日本活动规则；当前修订待正文与语言审核，历史审核记录仅适用于旧稿。
   - date: "2026-11-21"
@@ -59,9 +61,11 @@ claimRevisions:
   cn-rewards-conditions: 1
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
-reviewer: 项目负责人（会话发布确认）
-reviewedAt: "2026-11-28"
+reviewer: "Codex（12月2日会话修复授权下的编辑与译文检查，非独立人工审校）"
+reviewedAt: "2026-12-02"
 readerUpdates:
+  - date: "2026-12-02"
+    note: "新增订单批数、原料缺口和保留库存计算，可用当前配方逐项规划生产。"
   - date: "2026-11-28"
     note: 新增心得解锁、开地与种子检查、订单加工顺序、家园币购买取舍和野外设施衔接。
   - date: "2026-11-28"

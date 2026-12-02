@@ -32,7 +32,7 @@ sourceRefs:
   - kr-community-capture-budget-2026-11-27
   - kr-community-egg-card-2026-11-27
   - tc-community-weekly-materials-2026-11-28
-sourceRevision: 11
+sourceRevision: 12
 translationStatus: published
 aliases:
   - 柯瑞夏
@@ -54,6 +54,8 @@ related:
 order: 13
 minutes: 15
 revisions:
+  - date: "2026-12-02"
+    note: "Added shared planning/decision UI under the December 2 repair instruction. Codex checked arithmetic, localized copy and integration; no new gameplay test or independent human approval is claimed. Original game evidence unchanged."
   - date: "2026-12-02"
     note: "补充12月1日柯瑞夏公测捕获录像与投卡、获得个体时间点，保留解锁任务和坐标的证据边界。 按本次补证要求及既有开发上线授权发布；不另称独立语言审校或游戏实测。"
   - date: "2026-12-02"
@@ -94,9 +96,11 @@ claimRevisions:
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
   jp-preregister-benefits: 1
-reviewer: "项目负责人（12月2日补证要求及既有开发上线授权）"
+reviewer: "Codex（12月2日会话修复授权下的编辑与译文检查，非独立人工审校）"
 reviewedAt: "2026-12-02"
 readerUpdates:
+  - date: "2026-12-02"
+    note: "新增捕获卡保留量、每只投入上限与出发预算计算，区分预算份数和捕获结果。"
   - date: "2026-12-02"
     note: "补充12月1日柯瑞夏公测捕获录像与投卡、获得个体时间点，保留解锁任务和坐标的证据边界。"
   - date: "2026-12-02"

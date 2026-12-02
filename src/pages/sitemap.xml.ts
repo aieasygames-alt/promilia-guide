@@ -7,7 +7,7 @@ import { isEntityDetailPublishable } from '../lib/entity-publication.mjs';
 import { visuals, pageVisuals } from '../lib/visuals';
 
 export const GET: APIRoute = async () => {
-  const staticPaths = ['/en/', '/en/faq/', '/en/characters/', '/en/kibo/', '/', ...locales.flatMap((locale) => ['', 'about/', 'editorial-policy/', 'contact/', 'updates/', 'characters/', 'kibo/', 'database/', 'faq/'].map((path) => `/${locale}/${path}`))];
+  const staticPaths = ['/en/', '/en/faq/', '/en/characters/', '/en/kibo/', '/en/privacy/', '/', ...locales.flatMap((locale) => ['', 'about/', 'editorial-policy/', 'contact/', 'privacy/', 'updates/', 'characters/', 'kibo/', 'database/', 'faq/'].map((path) => `/${locale}/${path}`))];
   const all = await allGuides();
   const entries = all.filter(({ data }) => isPublished(data, all));
   const catalogs = locales.flatMap((locale) => ['guides', 'systems'].filter((section) => entries.filter(({ data }) => data.locale === locale && data.section === section).length >= 2).map((section) => `/${locale}/${section}/`));

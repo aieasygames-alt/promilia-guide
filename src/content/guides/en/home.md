@@ -8,7 +8,7 @@ description: "Plan a useful home production chain: recipe unlocks, farmland, see
   orders, market previews and currency priorities, with regional menu references."
 author: Promilia Guide
 publishedAt: "2026-11-28"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-02"
 gameVersion: Launch version
 gameRegion: China and Japan official information; Traditional Chinese, China and Korean community reports attributed separately
 verification: editorial
@@ -30,11 +30,11 @@ claimRevisions:
   cn-rewards-conditions: 1
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
-sourceRevision: 7
-translatedFromRevision: 7
+sourceRevision: 8
+translatedFromRevision: 8
 translationStatus: published
-reviewer: Project owner (publication authorized in conversation)
-reviewedAt: "2026-11-28"
+reviewer: "Codex (repair authorized in conversation; editorial and translation checks, no independent human review)"
+reviewedAt: "2026-12-02"
 aliases:
   - Azur Promilia farm
   - Azur Promilia home
@@ -47,6 +47,8 @@ related:
 order: 12
 minutes: 10
 revisions:
+  - date: "2026-12-02"
+    note: "Added shared planning/decision UI under the December 2 repair instruction. Codex checked arithmetic, localized copy and integration; no new gameplay test or independent human approval is claimed. Original game evidence unchanged."
   - date: "2026-11-28"
     note: Published a localized English guide under the project owner’s standing development and
       deployment authorization. No independent language review or gameplay test is claimed.
@@ -54,6 +56,8 @@ revisions:
     note: Expanded with an attributed launch-day Traditional Chinese community route. Published under
       standing authorization; no independent language review or gameplay test claimed.
 readerUpdates:
+  - date: "2026-12-02"
+    note: "Added a recipe-based order calculator for batches, ingredient shortfalls and reserved stock."
   - date: "2026-11-28"
     note: Added recipe unlocks, field preparation, processing orders, market previews, home-currency
       choices and exploration links.

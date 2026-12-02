@@ -83,6 +83,8 @@ const allCharacters = visibleEntitiesFor('character', locale).filter((e) => e.id
   schema={schema}
   noindex={!detailPublished}
   searchable={detailPublished}
+  contentKind="practical-entity"
+  publishedContent={detailPublished}
 >
   <div class="container">
     <nav class="breadcrumb" aria-label={ja ? 'パンくずリスト' : '面包屑'}>

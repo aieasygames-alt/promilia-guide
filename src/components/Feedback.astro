@@ -1,11 +1,14 @@
 ---
 import type { ReferenceLocale as Locale } from '../lib/content';
+import PrivateContact from './PrivateContact.astro';
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const ja = locale === 'ja';
 const endpoint = import.meta.env.PUBLIC_FEEDBACK_URL;
 ---
 <div class="notice">{ja ? '下のフォームで修正メモをコピー・保存できます。メモは自動送信されません。' : '下方表单可复制或保存纠错内容，填写后不会自动发送。'}{endpoint && <a href={endpoint} target="_blank" rel="noopener noreferrer">{ja ? 'お問い合わせ窓口を開く' : '打开反馈入口'} ↗</a>} <a href="https://github.com/aieasygames-alt/promilia-guide/issues/new" target="_blank" rel="noopener noreferrer">{ja ? 'GitHubで修正内容を送る（ログインが必要）' : '通过GitHub提交纠错（需登录）'} ↗</a></div>
+<p>{ja ? 'GitHubのissueは通常公開されます。個人情報や非公開の資料は投稿せず、非公開のご相談には下記のメール窓口をご利用ください。パスワードや認証コードは送らないでください。' : 'GitHub issue 通常公开，请勿在其中提交个人资料或非公开材料。需要私密处理时，请使用下方邮箱；不要发送密码或验证码。'}</p>
+<PrivateContact locale={locale}/>
 <form class="feedback-form" data-locale={locale}>
   <label for="feedback-page">{ja ? '該当ページの URL' : '相关页面 URL'}</label><input id="feedback-page" name="page" type="text" maxlength="2000" placeholder="https://promiliaguide.com/…"/>
   <label for="feedback-kind">{ja ? '内容の種類' : '问题类型'}</label><select id="feedback-kind" name="kind">{(ja ? ['情報の誤り', '古い情報', '出典の補足', '翻訳・用語', '不具合・その他'] : ['事实错误', '版本过期', '补充来源', '翻译与术语', '功能或其他问题']).map((kind) => <option>{kind}</option>)}</select>

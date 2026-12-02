@@ -7,7 +7,7 @@ title: "Azur Promilia Combat Guide: Xiaoyu Build, Teams & Kibo"
 description: "Xiaoyu team and anima alternatives, mark triggers and an equipment acquisition-to-inheritance route. Japan and China sources are separated with original client names."
 author: Promilia Guide
 publishedAt: "2026-11-28"
-updatedAt: "2026-12-01"
+updatedAt: "2026-12-02"
 gameVersion: Launch version
 gameRegion: "Japan and China build sources separated; Traditional Chinese material routes separately attributed"
 verification: editorial
@@ -23,11 +23,11 @@ sourceRefs:
   - tc-community-map-travel-2026-11-28
 claimRefs: []
 claimRevisions: {}
-sourceRevision: 7
-translatedFromRevision: 7
+sourceRevision: 8
+translatedFromRevision: 8
 translationStatus: published
-reviewer: "Project owner (publication authorized by December 1 update execution instruction)"
-reviewedAt: "2026-12-01"
+reviewer: "Codex (repair authorized in conversation; editorial and translation checks, no independent human review)"
+reviewedAt: "2026-12-02"
 aliases:
   - Xiaoyu build
   - 涂山小玉
@@ -41,6 +41,8 @@ related:
 order: 7
 minutes: 15
 revisions:
+  - date: "2026-12-02"
+    note: "Added shared planning/decision UI under the December 2 repair instruction. Codex checked arithmetic, localized copy and integration; no new gameplay test or independent human approval is claimed. Original game evidence unchanged."
   - date: "2026-12-01"
     note: "Added Japan Xiaoyu mark support, anima alternatives, regional set differences and an equipment acquisition-to-inheritance route. Published under the December 1 execution instruction; no independent language review or gameplay test claimed."
   - date: "2026-11-28"
@@ -50,6 +52,8 @@ revisions:
   - date: "2026-11-28"
     note: Added attributed launch material, exchange and teleport routes from Traditional Chinese posts and screenshots, with regional limits. Published under standing development and deployment authorization; no independent gameplay or language review claimed.
 readerUpdates:
+  - date: "2026-12-02"
+    note: "Added a symptom-based decision aid for skill activation, accuracy, survival and damage bottlenecks."
   - date: "2026-12-01"
     note: "Added Japan Xiaoyu mark support, anima alternatives, regional set differences and an equipment acquisition-to-inheritance route."
   - date: "2026-11-28"

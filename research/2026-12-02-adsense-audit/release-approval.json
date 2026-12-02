@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-02",
+  "timezone": "Asia/Shanghai",
+  "authorization": "部署到线上",
+  "scope": "Publish the website privacy, contact, planning tools, image caption cleanup and advertising exclusion safeguards prepared in this conversation.",
+  "target": "https://promiliaguide.com",
+  "contactEmail": "minigameuser3@gmail.com",
+  "advertisingEnabled": false,
+  "adsenseAccountActions": false,
+  "note": "Deployment authorization for the website changes only. No independent gameplay or language-review claim, advertising activation, account association or payment setup. Deployment success must be verified against the deployed commit."
+}

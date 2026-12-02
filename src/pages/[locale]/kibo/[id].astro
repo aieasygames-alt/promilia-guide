@@ -79,6 +79,8 @@ const allKibo = visibleEntitiesFor('kibo', locale).filter((e) => e.id !== entity
   schema={schema}
   noindex={!detailPublished}
   searchable={detailPublished}
+  contentKind="practical-entity"
+  publishedContent={detailPublished}
 >
   <div class="container">
     <nav class="breadcrumb" aria-label={ja ? 'パンくずリスト' : '面包屑'}>

@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-02",
+  "timezone": "Asia/Shanghai",
+  "scope": "local-production-build",
+  "deployed": false,
+  "emailAddress": "minigameuser3@gmail.com",
+  "contactPages": [
+    {
+      "path": "/zh-hans/privacy/",
+      "contactEmailVisible": true,
+      "mailto": "mailto:minigameuser3@gmail.com"
+    },
+    {
+      "path": "/ja/privacy/",
+      "contactEmailVisible": true,
+      "mailto": "mailto:minigameuser3@gmail.com"
+    },
+    {
+      "path": "/en/privacy/",
+      "contactEmailVisible": true,
+      "mailto": "mailto:minigameuser3@gmail.com"
+    },
+    {
+      "path": "/zh-hans/contact/",
+      "contactEmailVisible": true,
+      "mailto": "mailto:minigameuser3@gmail.com"
+    },
+    {
+      "path": "/ja/contact/",
+      "contactEmailVisible": true,
+      "mailto": "mailto:minigameuser3@gmail.com"
+    },
+    {
+      "path": "/en/",
+      "contactEmailVisible": true,
+      "mailto": "mailto:minigameuser3@gmail.com"
+    }
+  ],
+  "mailDeliveryTested": false,
+  "adsEnabled": false,
+  "adLoaderPages": 0,
+  "productionHtmlPages": 102,
+  "checks": {
+    "astroErrors": 0,
+    "astroWarnings": 0,
+    "unitTestsPassed": 77,
+    "focusedDesktopMobileTestsPassed": 14,
+    "productionBuildPassed": true,
+    "readerCopyAuditPassed": true,
+    "diffWhitespacePassed": true
+  },
+  "logs": "artifacts/adsense-audit-2026-12-02/contact-followup/"
+}

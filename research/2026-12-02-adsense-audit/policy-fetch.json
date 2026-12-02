@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-02",
+  "method": "terminal Node fetch",
+  "result": "All direct requests rejected; original error objects were serialized as empty objects, so exact causes are not preserved.",
+  "requested": [
+    {
+      "key": "eligibility",
+      "url": "https://support.google.com/adsense/answer/9724?hl=en"
+    },
+    {
+      "key": "quality",
+      "url": "https://support.google.com/adsense/answer/7299563?hl=en"
+    },
+    {
+      "key": "program",
+      "url": "https://support.google.com/adsense/answer/48182?hl=en"
+    },
+    {
+      "key": "privacy",
+      "url": "https://support.google.com/adsense/answer/1348695?hl=en"
+    },
+    {
+      "key": "publisher",
+      "url": "https://support.google.com/publisherpolicies/answer/10502938?hl=en"
+    },
+    {
+      "key": "cmp",
+      "url": "https://support.google.com/adsense/answer/13554116?hl=en"
+    },
+    {
+      "key": "age",
+      "url": "https://support.google.com/adsense/answer/14230?hl=en"
+    },
+    {
+      "key": "adsTxt",
+      "url": "https://support.google.com/adsense/answer/12171612?hl=en"
+    },
+    {
+      "key": "verify",
+      "url": "https://support.google.com/adsense/answer/12169212?hl=en"
+    }
+  ],
+  "followUp": "Seven official pages successfully read in browser. See policy-evidence.md for observed excerpts and links; this file does not imply Google pages were unavailable."
+}

@@ -9,6 +9,7 @@ import { articlePath, origin } from '../src/lib/publication.mjs';
 import { isPublishable } from '../src/lib/editorial.mjs';
 import { guideSchema } from '../src/lib/editorial-schema.mjs';
 import { readEditorialData } from './editorial-data.mjs';
+import { advertising } from '../src/lib/advertising.mjs';
 
 async function files(folder) {
   const result = [];
@@ -113,6 +114,26 @@ for (const [path, { $, file }] of pages) {
 const entries = (await readEntries()).map((entry) => ({ ...entry, data: guideSchema.parse(entry.data) }));
 const { sources, claims } = await readEditorialData();
 const context = { entries, sources, claims };
+const advertisingCandidates = new Set([
+  ...entries.filter(({ data }) => isPublishable(data, context)).map(({ data }) => articlePath(data)),
+  ...entities.flatMap(entity => ['zh-hans', 'ja'].filter(locale => isEntityDetailPublishable(entity, locale, sources)).map(locale => `/${locale}/${entity.kind === 'character' ? 'characters' : 'kibo'}/${entity.id}/`)),
+]);
+const advertisingPages = [];
+for (const [path, { $, file }] of pages) {
+  const noindex = $('meta[name=robots]').attr('content')?.includes('noindex');
+  const eligible = !isPreview && !noindex && advertisingCandidates.has(path);
+  const enabled = advertising.enabled && eligible;
+  if ($('body').attr('data-ad-eligible') !== String(eligible) || $('body').attr('data-ads-enabled') !== String(enabled)) fail(`${file}: advertising must follow the published-content allowlist; noindex is not an advertising permission`);
+  const hasAdLoader = $('script').toArray().some(node => /(?:googlesyndication\.com|doubleclick\.net|adsbygoogle)/i.test($(node).attr('src') || $(node).text()));
+  if (!enabled && (hasAdLoader || $('ins.adsbygoogle,[data-ad-slot]').length)) fail(`${file}: advertising code found on a page where advertising is disabled`);
+  const locale = $('html').attr('lang') === 'zh-Hans' ? 'zh-hans' : $('html').attr('lang');
+  if (!$(`footer a[href="/${locale}/privacy/"]`).length) fail(`${file}: missing localized privacy link in footer`);
+  advertisingPages.push({ path, eligible, enabled });
+}
+for (const locale of ['zh-hans', 'ja', 'en']) {
+  const page = pages.get(`/${locale}/privacy/`);
+  if (!page || page.$('[data-advertising-status="disabled"]').length !== 1 || page.$('body').attr('data-pagefind-ignore') !== 'all') fail(`Privacy page must describe actual advertising state and stay outside guide search: ${locale}`);
+}
 for (const { data } of entries) {
   if (!isPreview && !isPublishable(data, context) && pages.has(articlePath(data))) fail(`Production contains unpublished article ${articlePath(data)}`);
   if ((isPreview || isPublishable(data, context)) && !pages.has(articlePath(data))) fail(`Missing article ${articlePath(data)}`);
@@ -146,6 +167,7 @@ for (const node of sitemap('url').toArray()) {
 if (!isPreview) for (const path of articleUpdates.keys()) {
   if (!sitemapPaths.has(path)) fail(`Published article missing from sitemap ${path}`);
 }
+if (!isPreview) for (const locale of ['zh-hans', 'ja', 'en']) if (!sitemapPaths.has(`/${locale}/privacy/`)) fail(`Privacy page missing from sitemap: ${locale}`);
 
 // Check the generic crawler's longest matching rule, with Allow winning ties.
 function robotsAllows(robots, path) {
@@ -193,6 +215,7 @@ if (isPreview) {
   const headers = await readFile('dist/_headers', 'utf8');
   await writeFile('dist/_headers', headers.replace('/*\n', '/*\n  X-Robots-Tag: noindex, nofollow\n'));
 }
+await writeFile('dist/advertising-policy.json', JSON.stringify({ schemaVersion: 1, enabled: advertising.enabled, mode: isPreview ? 'editorial-preview' : 'production', note: 'Build policy only; this does not configure AdSense Auto ads. Advertising is currently disabled.', pages: advertisingPages.sort((a, b) => a.path.localeCompare(b.path)) }, null, 2) + '\n');
 await writeFile('dist/build-info.json', JSON.stringify({
   schemaVersion: 1,
   mode: isPreview ? 'editorial-preview' : 'production',
