@@ -1074,7 +1074,8 @@
       "requirements",
       "getting-started",
       "launch",
-      "global-release"
+      "global-release",
+      "support"
     ],
     "conflicts": [],
     "value": {
@@ -1115,7 +1116,8 @@
       "requirements",
       "getting-started",
       "launch",
-      "global-release"
+      "global-release",
+      "support"
     ],
     "conflicts": [],
     "value": {
