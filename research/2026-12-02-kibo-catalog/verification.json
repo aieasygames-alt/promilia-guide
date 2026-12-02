@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-02",
+  "timezone": "Asia/Shanghai",
+  "pullRequest": "https://github.com/aieasygames-alt/promilia-guide/pull/34",
+  "featureCommit": "d530cf19f9033c4a9ee5e2a51d97d64bf1844564",
+  "mainWorkflow": "https://github.com/aieasygames-alt/promilia-guide/actions/runs/46906055930",
+  "mainWorkflowConclusion": "success",
+  "newDetailUrls": [
+    "/zh-hans/kibo/phantomfly/",
+    "/zh-hans/kibo/krisha/",
+    "/ja/kibo/phantomfly/",
+    "/ja/kibo/krisha/"
+  ],
+  "updatedDetailUrls": [
+    "/zh-hans/kibo/downybrinny/",
+    "/ja/kibo/downybrinny/"
+  ],
+  "local": {
+    "unitTestsPassed": 77,
+    "browserTestsPassed": 162,
+    "laterRelatedTestsPassed": 68,
+    "lastCatalogTestsPassed": 8,
+    "typeErrors": 0,
+    "typeWarnings": 0,
+    "existingTypeHints": 1,
+    "productionHtml": 90,
+    "sitemapUrls": 86,
+    "guideArticles": 48,
+    "copyAuditPassed": true
+  },
+  "production": {
+    "technicalChecksPassed": 136,
+    "technicalChecks": 136,
+    "contentChecksPassed": 373,
+    "contentChecks": 373,
+    "publicHtmlChecked": 89,
+    "legacyDetails": [
+      {
+        "route": "/zh-hans/kibo/staray/",
+        "status": 200,
+        "noindex": true
+      },
+      {
+        "route": "/ja/kibo/cabbird/",
+        "status": 200,
+        "noindex": true
+      },
+      {
+        "route": "/en/kibo/krisha/",
+        "status": 404,
+        "noindex": true
+      }
+    ],
+    "passed": true
+  },
+  "browser": {
+    "observedQuery": "森彩灵蝶",
+    "matchingLanguage": "zh-hans",
+    "detailSearchResultObserved": true,
+    "openedPublishedDetail": true
+  },
+  "limits": [
+    "No independent gameplay test or human native-language review.",
+    "Chinese exact unlock quest and numeric coordinates remain unverified.",
+    "Capture video key portions were checked previously; continuous unedited unlock-to-capture remains unverified.",
+    "Third-party China–Japan identity match is not an official multilingual glossary.",
+    "phantomfly and krisha are website image resource IDs, not verified English client names.",
+    "Cloudflare email obfuscation was decoded for semantically equivalent content comparison; original contact settings unchanged.",
+    "Legacy basic detail /zh-hans/kibo/staray/ still serves HTTP 200 with noindex and search exclusion; not present in the current production build or sitemap."
+  ],
+  "generatedAt": "2026-12-02T14:48:45.596Z"
+}
