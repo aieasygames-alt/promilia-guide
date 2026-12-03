@@ -1034,7 +1034,7 @@ export const entities: readonly Entity[] = [
       "ja": "柯瑞夏の中国本土公式紹介画像"
     },
     "imageSource": "official",
-    "revision": 1,
+    "revision": 2,
     "catalogStatus": "verified",
     "gameRegion": {
       "zh-hans": "中国大陆与日本正式服资料分区说明",
@@ -1058,7 +1058,8 @@ export const entities: readonly Entity[] = [
       "cn-gamefun-krisha-2026-12-02",
       "cn-xiyou-krisha-capture-2026-12-01",
       "jp-appmedia-celestia-2026-12-01",
-      "jp-appmedia-phantom-2026-12-01"
+      "jp-appmedia-phantom-2026-12-01",
+      "cn-yingkong-krisha-fullpart-2026-11-27"
     ],
     "detailSections": {
       "zh-hans": [
@@ -1101,7 +1102,8 @@ export const entities: readonly Entity[] = [
           "title": "操作录像：04:49投卡、05:46获得",
           "paragraphs": [
             "三颗西柚树12月1日的05:52录像《抓捕（柯瑞夏）恢复类型》包含具名目标的战斗；约04:49起可见瞄准和选卡，05:46为柯瑞夏带NEW的获得界面。原视频链接在下方来源列表。",
-            "已核关键片段，未逐帧检查整段剪辑连续性，也未展示主线解锁全过程。画面中的一次成功不证明某种卡必成、固定投卡数量或精确削血阈值。"
+            "已核关键片段，未逐帧检查整段剪辑连续性，也未展示主线解锁全过程。画面中的一次成功不证明某种卡必成、固定投卡数量或精确削血阈值。",
+            "另找到映空Evileve11月27日的第二分集「抓捕全流程」（21:54；第一分集01:35）。已切入第二集并确认开头战斗，但约一分钟后出现登录限制，未核完整段及片尾，不能认证全程无剪辑，也不补成主线解锁全过程。下方来源提供第二集入口。"
           ]
         },
         {
@@ -1161,7 +1163,8 @@ export const entities: readonly Entity[] = [
           "title": "中国公測動画：04:49カード使用、05:46入手",
           "paragraphs": [
             "三颗西柚树氏の12月1日公開・05:52の動画に戦闘、約04:49から照準とカード選択、05:46に柯瑞夏のNEW付き入手画面があります。下の出典から元動画を開けます。",
-            "確認済みなのは要所です。全編の編集連続性や主線解放の全過程は未検証で、この成功例から確定カード・固定枚数・HP閾値は示せません。"
+            "確認済みなのは要所です。全編の編集連続性や主線解放の全過程は未検証で、この成功例から確定カード・固定枚数・HP閾値は示せません。",
+            "映空Evileve氏の11月27日の第2話「抓捕全流程」（21:54、最初の分集は01:35）も見つかりました。第2話冒頭の戦闘は確認できましたが、約1分でログイン制限が表示され、全編・末尾・無編集の連続性は未検証です。主線解放全体の証明にもしていません。下の出典から第2話を開けます。"
           ]
         },
         {
@@ -1185,9 +1188,9 @@ export const entities: readonly Entity[] = [
     "detailReview": {
       "zh-hans": {
         "status": "published",
-        "revision": 1,
-        "reviewer": "Codex（按12月2日图鉴补充及既有上线授权完成编辑与译文检查；非独立游戏实测或母语审校）",
-        "reviewedAt": "2026-12-02",
+        "revision": 2,
+        "reviewer": "Codex（按用户第三方补证要求及既有上线授权核对编辑与译文；非独立游戏实测或母语审校）",
+        "reviewedAt": "2026-12-03",
         "sourceChecks": {
           "cn-kibo-showcase-2026-11-27": "2026-11-27",
           "cn-wanzi-krisha-launch-2026-11-27": "2026-12-02",
@@ -1195,14 +1198,15 @@ export const entities: readonly Entity[] = [
           "cn-gamefun-krisha-2026-12-02": "2026-12-02",
           "cn-xiyou-krisha-capture-2026-12-01": "2026-12-02",
           "jp-appmedia-celestia-2026-12-01": "2026-12-02",
-          "jp-appmedia-phantom-2026-12-01": "2026-12-01"
+          "jp-appmedia-phantom-2026-12-01": "2026-12-01",
+          "cn-yingkong-krisha-fullpart-2026-11-27": "2026-12-03"
         }
       },
       "ja": {
         "status": "published",
-        "revision": 1,
-        "reviewer": "Codex（按12月2日图鉴补充及既有上线授权完成编辑与译文检查；非独立游戏实测或母语审校）",
-        "reviewedAt": "2026-12-02",
+        "revision": 2,
+        "reviewer": "Codex（按用户第三方补证要求及既有上线授权核对编辑与译文；非独立游戏实测或母语审校）",
+        "reviewedAt": "2026-12-03",
         "sourceChecks": {
           "cn-kibo-showcase-2026-11-27": "2026-11-27",
           "cn-wanzi-krisha-launch-2026-11-27": "2026-12-02",
@@ -1210,9 +1214,10 @@ export const entities: readonly Entity[] = [
           "cn-gamefun-krisha-2026-12-02": "2026-12-02",
           "cn-xiyou-krisha-capture-2026-12-01": "2026-12-02",
           "jp-appmedia-celestia-2026-12-01": "2026-12-02",
-          "jp-appmedia-phantom-2026-12-01": "2026-12-01"
+          "jp-appmedia-phantom-2026-12-01": "2026-12-01",
+          "cn-yingkong-krisha-fullpart-2026-11-27": "2026-12-03"
         },
-        "translatedFromRevision": 1
+        "translatedFromRevision": 2
       }
     }
   },

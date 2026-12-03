@@ -13,6 +13,11 @@ gameRegion: 中国大陆、日本；韩语／繁中社区记录分区说明
 verification: editorial
 status: published
 sourceRefs:
+  - cn-community-xiaoyu-shicha-2026-11-26
+  - jp-appmedia-kibo-maps-2026-12-03
+  - cn-yumo-moqiu-location-2026-11-27
+  - cn-suziyan-moqiu-track-2026-11-29
+  - cn-yingkong-krisha-fullpart-2026-11-27
   - jp-appmedia-kibo-selection-2026-12-03
   - jp-appmedia-morphore-route-2026-12-03
   - cn-xiyou-krisha-capture-2026-12-01
@@ -34,7 +39,7 @@ sourceRefs:
   - kr-community-capture-budget-2026-11-27
   - kr-community-egg-card-2026-11-27
   - tc-community-weekly-materials-2026-11-28
-sourceRevision: 14
+sourceRevision: 15
 translationStatus: published
 aliases:
   - 柯瑞夏
@@ -56,6 +61,8 @@ related:
 order: 13
 minutes: 15
 revisions:
+  - date: "2026-12-03"
+    note: "补风音花No.42分布图、摩空球No.86公测找图与追踪操作，以及柯瑞夏21:54录像分集入口和访问边界。"
   - date: "2026-12-03"
     note: "补No.171森彩灵蝶与モルフォーレ第三方对应、日本主线捕获、鞍具材料及飞行许可，国服路线分开保留。"
   - date: "2026-12-02"
@@ -105,6 +112,8 @@ claimRevisions:
 reviewer: "Codex (publication authorized in conversation; editorial and translation checks, no independent gameplay or human language review)"
 reviewedAt: "2026-12-03"
 readerUpdates:
+  - date: "2026-12-03"
+    note: "补风音花No.42分布图、摩空球No.86公测找图与追踪操作，以及柯瑞夏21:54录像分集入口和访问边界。"
   - date: "2026-12-03"
     note: "补No.171森彩灵蝶与モルフォーレ第三方对应、日本主线捕获、鞍具材料及飞行许可，国服路线分开保留。"
   - date: "2026-12-02"
@@ -164,6 +173,30 @@ readerUpdates:
 依据[AppMedia个体攻略](https://appmedia.jp/azurpromilia/80609122)：完成主线「暗雲の嵐の中で」→前往フリス的「ハーベストバレー南部」→进入幻域兽挑战→削减目标HP后使用「ステラカード」捕获。目标是上表对应的セレーシャ；未满足主线时先回任务列表。该日文任务名不直接充当国服任务名。
 
 [幻域兽总览](https://appmedia.jp/azurpromilia/80608459)称アマルテイア位于メルトレイク右上，且二者**共用每周1体的捕获机会**。选择前先看当周剩余次数；重复讨伐与捕获次数不是一回事。第三方文章的异色和选蛋表述存在不一致，本页不提供异色保证、固定成功率或另一条选蛋路线。
+
+另找到[映空Evileve11月27日的第二分集「抓捕全流程」](https://www.bilibili.com/video/BV1WW1JztE5D/?p=2)，时长21:54；第一分集仅01:35，观看时需选第二集。已确认第二集开头的战斗画面，但约一分钟后出现登录限制，未核完整段及片尾，不能将作者的分集标题认定为本站验证过的“全程无剪辑”。它也未补齐中文任务名、数字坐标或主线解锁全过程。
+
+<span id="wind-kibo-locations"></span>
+
+## 风音花与摩空球：先对编号，再找地图标记
+
+**已有第三方分布图和摩空球公测带跑，可以先按图找目标。** [时差的中文小玉配装图](https://www.taptap.cn/moment/875006988424055551)使用风音花 No.42、摩空球 No.86；[AppMedia图鉴](https://appmedia.jp/azurpromilia/80571718)对应编号列为フルネフィ、モーキュン。这里采用编号比对，尚不称官方中日名称对照。
+
+| 目标 | 可以直接参考哪里 | 找图方法与适用范围 |
+| --- | --- | --- |
+| 风音花／No.42；日文图鉴フルネフィ | [No.42原始分布图](https://appmedia.jp/wp-content/uploads/2025/06/151927_c987k.webp) | 图中芽吹の谷中央大型旋涡的北侧有三个目标图标；作者标注昼夜共通。先在自己的图鉴核对No.42，再对照地形；此图不提供国服任务解锁或行走全程。 |
+| 摩空球／No.86；日文图鉴モーキュン | [No.86原始分布图](https://appmedia.jp/wp-content/uploads/2025/06/164521_ud71w.webp) | フリス城邦西南至南侧有多个标记，作者标注昼夜共通；国服可另用下列公测实录核对地图和追踪入口。 |
+
+### 摩空球怎么找：看公测带跑，再用图鉴追踪
+
+[苏子岩11月29日的57秒视频](https://www.bilibili.com/video/BV1p81yz8EAm/)在约00:27展示摩空球地图，00:33为滑翔接近画面，00:47显示具名「摩空球」详情与「追踪」按钮。地图标记位于花环苗境东侧河道附近、南北向长桥的西侧，可按河道、长桥和目标头像三项对图。
+
+1. 在「星临图志」先找到摩空球，核对名称与No.86；已开放栖息地时查看地图。
+2. 对照视频00:27及00:47的地形和标记前往。作者提示可以先找一只，其他地点再点追踪；尚未显示追踪时，以自己的解锁和图鉴提示为准。
+3. [雨墨会黑11月27日的18秒位置视频](https://www.bilibili.com/video/BV1C61tzUEN1/)提供另一处缩放地图参考：约00:06看弗利斯大图，00:11看河道与蓝色植被旁标记。两位作者展示的点不必视为同一点。
+4. 到场后按当前星结提示决定是否投卡。上述短片主要支持找位置和追踪操作，不证明固定刷新时间、必定成功或统一卡片消耗。
+
+分布图上的“100%”标记不在这里解释为捕获成功率，也不将图片像素换算成游戏数字坐标。风音花的中文连续带跑与捕获实录仍未核到；检索到的“岚音花”视频明确属于旧二测，不能据此改写正式服名称或获取路线。
 
 <span id="phantomfly-route"></span>
 
