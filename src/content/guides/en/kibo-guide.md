@@ -13,6 +13,10 @@ gameRegion: China capture and riding route; China/Japan rewards; Korean and Trad
 verification: editorial
 status: published
 sourceRefs:
+  - jp-appmedia-kibo-maps-2026-12-03
+  - cn-yumo-moqiu-location-2026-11-27
+  - cn-suziyan-moqiu-track-2026-11-29
+  - cn-yingkong-krisha-fullpart-2026-11-27
   - jp-appmedia-kibo-selection-2026-12-03
   - jp-appmedia-morphore-route-2026-12-03
   - cn-xiyou-krisha-capture-2026-12-01
@@ -47,8 +51,8 @@ claimRevisions:
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
   jp-preregister-benefits: 1
-sourceRevision: 14
-translatedFromRevision: 14
+sourceRevision: 15
+translatedFromRevision: 15
 translationStatus: published
 reviewer: "Codex (publication authorized in conversation; editorial and translation checks, no independent gameplay or human language review)"
 reviewedAt: "2026-12-03"
@@ -71,6 +75,8 @@ order: 13
 minutes: 15
 revisions:
   - date: "2026-12-03"
+    note: "Added No.42/86 distribution maps, China launch tracking footage for 摩空球 and the 21:54 柯瑞夏 recording with its access limit."
+  - date: "2026-12-03"
     note: "Added the third-party No.171 name comparison and Japan story, capture, saddle and regional flight requirements."
   - date: "2026-12-02"
     note: "Added a purpose-based route index and Chinese/Japanese individual guides, retaining regional and name-evidence boundaries. Editorial and translation checks by Codex under the catalog update and standing deployment authorization; no independent gameplay or human language review claimed."
@@ -89,6 +95,8 @@ revisions:
   - date: "2026-11-28"
     note: Added attributed launch material, exchange and teleport routes from Traditional Chinese posts and screenshots, with regional limits. Published under standing development and deployment authorization; no independent gameplay or language review claimed.
 readerUpdates:
+  - date: "2026-12-03"
+    note: "Added No.42/86 distribution maps, China launch tracking footage for 摩空球 and the 21:54 柯瑞夏 recording with its access limit."
   - date: "2026-12-03"
     note: "Added the third-party No.171 name comparison and Japan story, capture, saddle and regional flight requirements."
   - date: "2026-12-02"
@@ -150,6 +158,30 @@ Part 92 shows 「星临图志 → 栖息地」 with a target marker south of 丰
 Key portions of this 5:52 recording were checked for battle, card use and acquisition. Editing continuity has not been checked frame by frame, and the full story-unlock process is not shown. The exact Chinese prerequisite title and numeric coordinates still need separate evidence.
 
 These are Chinese edition labels and attributed launch guidance. Use the Japanese section for Japan's quest wording. The older BWIKI individual entry still warns that its data comes from a test, so it is not evidence for this launch route.
+
+Another source is [映空Evileve’s November 27 recording, part 2, labelled 抓捕全流程](https://www.bilibili.com/video/BV1WW1JztE5D/?p=2). Select the **21:54 second part**, rather than the 01:35 first part. Its opening battle was checked, but a login restriction appeared around one minute, preventing a full review or ending check. The author’s part title is not an independently verified claim of unedited continuity, and it does not fill the missing Chinese quest title, coordinates or complete unlock sequence.
+
+<span id="wind-kibo-locations"></span>
+
+## Find No.42 and No.86 using attributed maps
+
+The Chinese Xiaoyu build image labels 风音花 as No.42 and 摩空球 as No.86. The [AppMedia catalog](https://appmedia.jp/azurpromilia/80571718) lists フルネフィ and モーキュン at those numbers. This is a comparison between third-party records, not an official multilingual naming table or confirmed English client terminology.
+
+| Target | Original distribution map | What to look for |
+| --- | --- | --- |
+| No.42 フルネフィ; 风音花 in the Chinese build record | [芽吹の谷 map](https://appmedia.jp/wp-content/uploads/2025/06/151927_c987k.webp) | Three target icons north of the large central vortex. The author marks the map as shared between day and night. Match your own catalog number and terrain; this does not establish a Chinese unlock quest or a continuous walking route. |
+| No.86 モーキュン; 摩空球 in the Chinese build record | [フリス map](https://appmedia.jp/wp-content/uploads/2025/06/164521_ud71w.webp) | Multiple markers southwest and south of the city, also marked for day and night. China launch footage below offers a separate map and tracking reference. |
+
+### 摩空球 in the China launch: terrain and tracking
+
+[苏子岩’s 57-second November 29 video](https://www.bilibili.com/video/BV1p81yz8EAm/) shows a map at about 00:27, a gliding approach at 00:33, and the named 摩空球 map detail with a **追踪** tracking button at 00:47. Its marker is by the river east of 花环苗境, west of a long bridge running north to south.
+
+1. Find 摩空球 in **星临图志**, match No.86 and open **栖息地** if available.
+2. Compare the river, long bridge and target icon at 00:27 and 00:47. The author suggests finding one first, then tracking other locations; availability depends on your own catalog and unlock state.
+3. [雨墨会黑’s 18-second November 27 location video](https://www.bilibili.com/video/BV1C61tzUEN1/) offers another zoomed map: about 00:06 shows the wider 弗利斯 region and 00:11 a marker near a river and blue vegetation. The two authors’ points are not assumed to be identical.
+4. On arrival, check your current capture prompt before spending cards. These short clips support locating and tracking, without establishing a fixed respawn schedule, guaranteed capture or card count.
+
+The maps’ “100%” labels are not treated as capture probabilities, and image positions are not converted into invented game coordinates. A continuous China launch route and capture recording for 风音花 remain unverified. The 岚音花 video found in search is explicitly from an older second test, so it does not establish a launch name change or acquisition route.
 
 <span id="phantomfly-route"></span>
 

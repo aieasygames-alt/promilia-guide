@@ -13,6 +13,10 @@ gameRegion: 日本・中国本土、韓国・繁体字版の投稿は別記
 verification: editorial
 status: published
 sourceRefs:
+  - jp-appmedia-kibo-maps-2026-12-03
+  - cn-yumo-moqiu-location-2026-11-27
+  - cn-suziyan-moqiu-track-2026-11-29
+  - cn-yingkong-krisha-fullpart-2026-11-27
   - jp-appmedia-kibo-selection-2026-12-03
   - jp-appmedia-morphore-route-2026-12-03
   - cn-xiyou-krisha-capture-2026-12-01
@@ -34,7 +38,7 @@ sourceRefs:
   - kr-community-capture-budget-2026-11-27
   - kr-community-egg-card-2026-11-27
   - tc-community-weekly-materials-2026-11-28
-sourceRevision: 14
+sourceRevision: 15
 translationStatus: published
 aliases:
   - 柯瑞夏
@@ -56,6 +60,8 @@ related:
 order: 13
 minutes: 15
 revisions:
+  - date: "2026-12-03"
+    note: "No.42・86の分布図、中国公測の摩空球追跡動画、柯瑞夏21:54分集と確認範囲を追加。"
   - date: "2026-12-03"
     note: "モルフォーレNo.171の第三者照合、日本の主線・捕獲・鞍素材・飛行許可を追記。"
   - date: "2026-12-02"
@@ -104,10 +110,12 @@ claimRevisions:
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
   jp-preregister-benefits: 1
-translatedFromRevision: 14
+translatedFromRevision: 15
 reviewer: "Codex (publication authorized in conversation; editorial and translation checks, no independent gameplay or human language review)"
 reviewedAt: "2026-12-03"
 readerUpdates:
+  - date: "2026-12-03"
+    note: "No.42・86の分布図、中国公測の摩空球追跡動画、柯瑞夏21:54分集と確認範囲を追加。"
   - date: "2026-12-03"
     note: "モルフォーレNo.171の第三者照合、日本の主線・捕獲・鞍素材・飛行許可を追記。"
   - date: "2026-12-02"
@@ -169,6 +177,30 @@ readerUpdates:
 この5分52秒の動画では、戦闘・カード使用・入手画面の要所を確認しました。全編の編集の有無をフレーム単位で検証したものではなく、主線による解放の全過程も収録されていません。中国語の正確なクエスト名と数字の座標は引き続き未確認です。
 
 これは中国本土版の名称と投稿に基づく案内です。日本版のクエスト名は前節を参照してください。旧BWIKI個体ページはテスト由来の注意書きが残るため、正式サービスのルート証明には使用していません。
+
+別途、[映空Evileve氏の11月27日・第2話「抓捕全流程」](https://www.bilibili.com/video/BV1WW1JztE5D/?p=2)を確認しました。第1話は01:35、第2話は21:54です。第2話冒頭の戦闘は確認できましたが、約1分でログイン制限が表示され、全編と末尾は未検証です。作者の分集名を無編集の認定とは扱わず、中国語任務名・座標・主線解放全体の証明にもしていません。
+
+<span id="wind-kibo-locations"></span>
+
+## フルネフィとモーキュン：番号を確認して分布図へ
+
+中国の小玉向け配装図では风音花がNo.42、摩空球がNo.86です。[AppMedia図鑑](https://appmedia.jp/azurpromilia/80571718)は同じ番号にフルネフィ、モーキュンを掲載しています。第三者資料の番号による照合で、公式多言語対照表ではありません。
+
+| 対象 | 元の分布図 | 見る場所と範囲 |
+| --- | --- | --- |
+| No.42 フルネフィ／中国資料の风音花 | [芽吹の谷の分布図](https://appmedia.jp/wp-content/uploads/2025/06/151927_c987k.webp) | 中央の大きな渦の北側に3つの対象アイコンがあり、昼夜共通の表示です。自分の図鑑番号と地形を照合してください。中国版の解放任務や連続移動の実録は示していません。 |
+| No.86 モーキュン／中国資料の摩空球 | [フリスの分布図](https://appmedia.jp/wp-content/uploads/2025/06/164521_ud71w.webp) | 城邦の南西から南側に複数のマーカーがあり、昼夜共通の表示です。中国公測の動画は次の手順を参照できます。 |
+
+### 中国公測の摩空球：地形と追跡ボタンを確認
+
+[苏子岩氏の11月29日・57秒の動画](https://www.bilibili.com/video/BV1p81yz8EAm/)は約00:27に地図、00:33に滑空で近づく場面、00:47に「摩空球」の詳細と「追踪」を表示します。花环苗境の東側の川付近、南北に延びる長い橋の西側に対象マーカーがあります。
+
+1. 中国版「星临图志」で摩空球とNo.86を照合し、開放済みなら「栖息地」を確認します。
+2. 動画00:27と00:47の川・長橋・対象アイコンを照合して移動します。作者はまず1体を見つけ、別地点には追跡を使う方法を案内しています。自分の解放状態を優先してください。
+3. [雨墨会黑氏の11月27日・18秒の位置動画](https://www.bilibili.com/video/BV1C61tzUEN1/)も参考になります。約00:06にフリス全体、00:11に川と青い植生のそばのマーカーを表示します。2本の地点を同一とは扱いません。
+4. 到着後は自分の捕獲表示に従って判断します。短編は場所と追跡操作の参考で、固定リポップ、確定捕獲、カード消費枚数の証明ではありません。
+
+分布図の「100%」は捕獲成功率として案内せず、画像上の位置からゲーム内座標も作りません。风音花の中国公測の連続ルート・捕獲実録は未確認です。「岚音花」の検索で見つかった動画は旧二次テストのため、正式版の名前や経路を変更する根拠にしていません。
 
 <span id="phantomfly-route"></span>
 

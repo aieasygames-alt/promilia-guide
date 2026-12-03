@@ -2756,5 +2756,109 @@
         "publisher": "AppMedia editorial team"
       }
     }
+  },
+  {
+    "id": "jp-appmedia-kibo-maps-2026-12-03",
+    "title": "No.42与No.86：昼夜分布图",
+    "publisher": "AppMedia編集部",
+    "url": "https://appmedia.jp/azurpromilia/80571718",
+    "gameRegion": "日本向け攻略。中国大陆名称按编号比对",
+    "excerpt": "页面12月3日11:52更新。展开No.42フルネフィ的芽吹の谷地图：中央大型旋涡北侧有3个图标；No.86モーキュン的フリス图：城邦西南至南侧多个图标。两图均标昼夜共通。",
+    "note": "直接查看卡片及弹出分布图。仅链接原图，不转载；图上100%不解释为捕获成功率，也不由地图像素生成游戏坐标。编号对应为第三方比对，非官方多语表。",
+    "kind": "community",
+    "checkedAt": "2026-12-03",
+    "gameVersion": "公测后公开资料",
+    "status": "verified",
+    "evidenceFile": "research/2026-12-03-kibo-evidence/README.md",
+    "publishedAt": null,
+    "localized": {
+      "ja": {
+        "title": "No.42・86の昼夜共通の分布図",
+        "note": "12月3日に公開ページと該当画面を確認。分布図・要所の動画確認であり、実機再現や全編の無編集認定ではありません。地域・名前・未確認事項は本文で区別しています。"
+      },
+      "en": {
+        "title": "Distribution maps for No.42 and No.86",
+        "publisher": "AppMedia編集部",
+        "note": "Public page and relevant map or video portions checked on December 3. No independent gameplay test, official multilingual naming table or unedited-continuity certification. Scope and access limits are stated in the guide."
+      }
+    }
+  },
+  {
+    "id": "cn-yumo-moqiu-location-2026-11-27",
+    "title": "摩空球公测位置：地图缩放实录",
+    "publisher": "雨墨会黑",
+    "url": "https://www.bilibili.com/video/BV1C61tzUEN1/",
+    "publishedAt": "2026-11-27",
+    "gameRegion": "中国大陆公测作者记录",
+    "excerpt": "2026-11-27 22:56:31发布，00:18，公测标签。约00:06为弗利斯大图，00:11放大至河流西侧、蓝色植被旁目标标记，后有具名详情与追踪入口。",
+    "note": "已核地图关键画面；短片为位置参考，不是战斗捕获全流程，不提供数字坐标、固定刷新或捕获率。结束后网站自动切到云泽omo的旧视频，自动续播内容未采纳为公测证据。",
+    "kind": "community",
+    "checkedAt": "2026-12-03",
+    "gameVersion": "公测后公开资料",
+    "status": "verified",
+    "evidenceFile": "research/2026-12-03-kibo-evidence/README.md",
+    "localized": {
+      "ja": {
+        "title": "中国公測の摩空球位置動画",
+        "note": "12月3日に公開ページと該当画面を確認。分布図・要所の動画確認であり、実機再現や全編の無編集認定ではありません。地域・名前・未確認事項は本文で区別しています。"
+      },
+      "en": {
+        "title": "China launch map footage for 摩空球",
+        "publisher": "雨墨会黑",
+        "note": "Public page and relevant map or video portions checked on December 3. No independent gameplay test, official multilingual naming table or unedited-continuity certification. Scope and access limits are stated in the guide."
+      }
+    }
+  },
+  {
+    "id": "cn-suziyan-moqiu-track-2026-11-29",
+    "title": "摩空球带跑与星临图志追踪演示",
+    "publisher": "苏子岩",
+    "url": "https://www.bilibili.com/video/BV1p81yz8EAm/",
+    "publishedAt": "2026-11-29",
+    "gameRegion": "中国大陆公测作者记录",
+    "excerpt": "2026-11-29 22:01:07，00:57，公测标签。摩空球章节约00:27显示地图与可以先找一只、其他地点点追踪字幕；00:33滑翔接近；00:47摩空球具名地图详情与追踪按钮，标记在花环苗境东侧河道、南北向长桥西侧。",
+    "note": "按画面地形提供找图线索，未独立进游戏复现。星临图志追踪可用性以玩家当前解锁为准，不证明成功捕获或固定刷新。",
+    "kind": "community",
+    "checkedAt": "2026-12-03",
+    "gameVersion": "公测后公开资料",
+    "status": "verified",
+    "evidenceFile": "research/2026-12-03-kibo-evidence/README.md",
+    "localized": {
+      "ja": {
+        "title": "中国公測の摩空球ルートと追跡操作",
+        "note": "12月3日に公開ページと該当画面を確認。分布図・要所の動画確認であり、実機再現や全編の無編集認定ではありません。地域・名前・未確認事項は本文で区別しています。"
+      },
+      "en": {
+        "title": "China launch route and tracking UI for 摩空球",
+        "publisher": "苏子岩",
+        "note": "Public page and relevant map or video portions checked on December 3. No independent gameplay test, official multilingual naming table or unedited-continuity certification. Scope and access limits are stated in the guide."
+      }
+    }
+  },
+  {
+    "id": "cn-yingkong-krisha-fullpart-2026-11-27",
+    "title": "柯瑞夏公测录像：第二分集抓捕全流程",
+    "publisher": "映空Evileve",
+    "url": "https://www.bilibili.com/video/BV1WW1JztE5D/?p=2",
+    "publishedAt": "2026-11-27",
+    "gameRegion": "中国大陆公测作者记录",
+    "excerpt": "2026-11-27 00:32:09发布。合集总23:29，第一分集01:35；第二分集题为抓捕全流程，21:54。已实际切入p=2，约01:01可见战斗。",
+    "note": "播放约一分钟后出现登录限制，未登录、未绕过限制，也未审完整段。只能确认作者提供该分集及开头战斗，不能认证无剪辑、片尾投卡成功或完整任务解锁。标题50级无装备及全服第一均为作者个人表述，不作门槛或排名。",
+    "kind": "community",
+    "checkedAt": "2026-12-03",
+    "gameVersion": "公测后公开资料",
+    "status": "verified",
+    "evidenceFile": "research/2026-12-03-kibo-evidence/README.md",
+    "localized": {
+      "ja": {
+        "title": "柯瑞夏の公測動画・第2話「抓捕全流程」",
+        "note": "12月3日に公開ページと該当画面を確認。分布図・要所の動画確認であり、実機再現や全編の無編集認定ではありません。地域・名前・未確認事項は本文で区別しています。"
+      },
+      "en": {
+        "title": "China 柯瑞夏 recording: part 2 labelled full capture",
+        "publisher": "映空Evileve",
+        "note": "Public page and relevant map or video portions checked on December 3. No independent gameplay test, official multilingual naming table or unedited-continuity certification. Scope and access limits are stated in the guide."
+      }
+    }
   }
 ]

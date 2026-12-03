@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-03",
+  "baselineCommit": "a31abf9078dd1b9cdc87e00b885f1ab02634f775",
+  "scope": "Three Kibo guides and two Krisha practical details; four third-party records",
+  "local": {
+    "typeErrors": 0,
+    "typeWarnings": 0,
+    "existingHints": 1,
+    "unitTestsPassed": 77,
+    "productionBrowserTestsPassed": 8,
+    "strictReleaseBuild": true,
+    "readerCopyAudit": true,
+    "productionHtml": 94,
+    "indexedPages": 77,
+    "sitemapUrls": 90
+  },
+  "release": { "status": "prepared; deployment verification pending" },
+  "limits": [
+    "No.42 distribution map is an attributed Japan reference, not a Chinese continuous capture route",
+    "The 21:54 Krisha second part is identified, but login restriction prevented a complete continuity and ending audit",
+    "Exact Chinese unlock quest, numerical coordinates, official multilingual table and English client name remain unverified",
+    "No AdSense backend action or ad activation"
+  ]
+}
