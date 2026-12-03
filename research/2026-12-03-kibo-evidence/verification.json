@@ -14,7 +14,25 @@
     "indexedPages": 77,
     "sitemapUrls": 90
   },
-  "release": { "status": "prepared; deployment verification pending" },
+  "release": {
+    "status": "published and production-verified",
+    "pr": "https://github.com/aieasygames-alt/promilia-guide/pull/36",
+    "featureCommit": "26580be08b3a2bf8c4ba5ada3ba7e83311a5d7a0",
+    "prChecks": "success; both current-head validation runs and Cloudflare preview",
+    "productionTechnicalPassed": 136,
+    "productionTechnicalChecks": 136,
+    "productionContentPassed": 51,
+    "productionContentChecks": 51,
+    "verifiedPaths": [
+      "/zh-hans/systems/kibo/",
+      "/ja/systems/kibo/",
+      "/en/systems/kibo/",
+      "/zh-hans/kibo/krisha/",
+      "/ja/kibo/krisha/"
+    ],
+    "discoveryAndAdVerificationUnchanged": true,
+    "currentCommitNote": "Documentation commits deploy too; build-info.json identifies the current production commit."
+  },
   "limits": [
     "No.42 distribution map is an attributed Japan reference, not a Chinese continuous capture route",
     "The 21:54 Krisha second part is identified, but login restriction prevented a complete continuity and ending audit",

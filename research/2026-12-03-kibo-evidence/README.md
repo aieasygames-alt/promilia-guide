@@ -25,3 +25,5 @@ Google各目标聚焦查询及Bilibili风音花、摩空球、柯瑞夏原生搜
 验证与发布结果见同目录verification.json；当前发布SHA以正式站build-info.json和对应Actions为准。
 
 本地类型检查0错误／0警告、1项既有hint，77项单元测试、8项正式产物桌面／手机奇波目录与搜索回归通过。严格正式构建94个HTML、77个搜索页、90条Sitemap URL，内链／锚点／canonical／hreflang／JSON-LD／草稿隔离及文案审计通过。站点公开URL数保持；本次仅内容与来源变化，没有新UI或新测试。
+
+已通过[PR #36](https://github.com/aieasygames-alt/promilia-guide/pull/36)合并发布，功能SHA `26580be08b3a2bf8c4ba5ada3ba7e83311a5d7a0`。该SHA正式站技术136/136、受影响5页正文与新来源／边界等51/51通过；48篇攻略、90条Sitemap URL以及robots、ads.txt保持。PR最新提交的两次完整质量检查与Cloudflare预览均成功。未声称本轮新读取GSC/Bing或获得AdSense审批变化。
