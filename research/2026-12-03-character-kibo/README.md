@@ -41,4 +41,6 @@ content-refresher维度为编辑估分（0–100），不是搜索或广告审�
 
 浏览器视觉点验：桌面小玉宽幅官方图片、375px日本メイプル详情与目录正常；正式模式搜索“枫糖”显示9条结果、第一条为新增个体详情，点击进入成功。未改变AdSense验证配置、广告禁用设置或robots源文件。
 
-全量浏览器测试中修正了目录数量、最新更新日期和预览noindex的旧断言；文案审计发现中文战斗文出现“本轮”编辑措辞，已改为面向读者的证据范围说明并重新通过正式构建与审计。部署及线上结果待本批提交验收后记录。
+全量浏览器测试中修正了目录数量、最新更新日期和预览noindex的旧断言；文案审计发现中文战斗文出现“本轮”编辑措辞，已改为面向读者的证据范围说明并重新通过正式构建与审计。已通过[PR #35](https://github.com/aieasygames-alt/promilia-guide/pull/35)合并发布，功能提交`51877cf542a85990246a86c701035ec9d4a1accd`。主域名同SHA技术136/136、93个公开HTML正文／hreflang／广告边界及图片等492/492通过；90条Sitemap URL只新增4个中日角色详情。线上日语搜索“塗山小玉”可进入新实用详情，旧薄页继续保持noindex／搜索排除。正式产物另16项相关桌面／手机回归通过。实际结果见[验收摘要](verification.json)。后续仅记录提交也会部署，当前SHA以线上build-info.json与对应Actions为准。
+
+main质量及生产工作流均成功（[Actions](https://github.com/aieasygames-alt/promilia-guide/actions/runs/47027259504)）。IndexNow提交90个URL，两入口均HTTP 200，仅表示通知接收，不代表Google收录。

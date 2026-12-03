@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-03",
+  "timezone": "Asia/Shanghai",
+  "pullRequest": "https://github.com/aieasygames-alt/promilia-guide/pull/35",
+  "featureCommit": "51877cf542a85990246a86c701035ec9d4a1accd",
+  "mainWorkflow": "https://github.com/aieasygames-alt/promilia-guide/actions/runs/47027259504",
+  "newDetailUrls": [
+    "/zh-hans/characters/xiaoyu/",
+    "/zh-hans/characters/maple/",
+    "/ja/characters/xiaoyu/",
+    "/ja/characters/maple/"
+  ],
+  "updatedDetailUrls": [
+    "/zh-hans/kibo/phantomfly/",
+    "/ja/kibo/phantomfly/"
+  ],
+  "local": {
+    "unitTestsPassed": 77,
+    "browserTestsPassed": 170,
+    "productionRelatedBrowserTestsPassed": 16,
+    "typeErrors": 0,
+    "typeWarnings": 0,
+    "existingTypeHints": 1,
+    "previewHtml": 114,
+    "productionHtml": 94,
+    "sitemapUrls": 90,
+    "indexedPages": 77,
+    "guideArticles": 48,
+    "copyAuditPassed": true
+  },
+  "production": {
+    "technicalChecksPassed": 136,
+    "technicalChecks": 136,
+    "contentChecksPassed": 492,
+    "contentChecks": 492,
+    "publicHtmlChecked": 93,
+    "sitemapUrls": 90,
+    "passed": true
+  },
+  "browser": {
+    "observedQuery": "塗山小玉",
+    "matchingLanguage": "ja",
+    "detailSearchResultObserved": true,
+    "openedPublishedDetail": true,
+    "localVisualChecks": [
+      "desktop Xiaoyu official image",
+      "375px Maple detail and Japanese directory"
+    ],
+    "localSearchQuery": "枫糖",
+    "localSearchResultCount": 9
+  },
+  "limits": [
+    "No independent gameplay or human native-language review.",
+    "China exact quest, numeric coordinates and full recipe remain unverified for the butterfly. Japan route does not fill those gaps.",
+    "Krisha continuous unedited unlock-to-capture footage and official multilingual names remain unverified.",
+    "Maple post-switch state inheritance is a first-duplicate effect.",
+    "Third-party No.171 identity comparison is not an official multilingual glossary.",
+    "Website Roman-letter names and image IDs are not verified English client names.",
+    "Windflower and Mokyuu lack complete acquisition evidence; no standalone pages added.",
+    "GSC/Bing were not reread in this batch; no traffic or AdSense approval change is claimed.",
+    "Cloudflare email obfuscation decoded for content comparison.",
+    "Legacy thin URLs may return HTTP 200 with noindex; excluded from current output and sitemap."
+  ],
+  "mainWorkflowConclusion": "success",
+  "indexNow": {
+    "urls": 90,
+    "endpoints": {
+      "api.indexnow.org": 200,
+      "www.bing.com": 200
+    },
+    "meaning": "Submission receipt only, not a Google indexation or ranking guarantee."
+  }
+}
