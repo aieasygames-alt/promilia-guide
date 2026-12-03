@@ -13,6 +13,7 @@ gameRegion: China capture and riding route; China/Japan rewards; Korean and Trad
 verification: editorial
 status: published
 sourceRefs:
+  - cn-community-xiaoyu-shicha-2026-11-26
   - jp-appmedia-kibo-maps-2026-12-03
   - cn-yumo-moqiu-location-2026-11-27
   - cn-suziyan-moqiu-track-2026-11-29
@@ -165,7 +166,7 @@ Another source is [映空Evileve’s November 27 recording, part 2, labelled 抓
 
 ## Find No.42 and No.86 using attributed maps
 
-The Chinese Xiaoyu build image labels 风音花 as No.42 and 摩空球 as No.86. The [AppMedia catalog](https://appmedia.jp/azurpromilia/80571718) lists フルネフィ and モーキュン at those numbers. This is a comparison between third-party records, not an official multilingual naming table or confirmed English client terminology.
+[时差’s Chinese Xiaoyu build image](https://www.taptap.cn/moment/875006988424055551) labels 风音花 as No.42 and 摩空球 as No.86. The [AppMedia catalog](https://appmedia.jp/azurpromilia/80571718) lists フルネフィ and モーキュン at those numbers. This is a comparison between third-party records, not an official multilingual naming table or confirmed English client terminology.
 
 | Target | Original distribution map | What to look for |
 | --- | --- | --- |

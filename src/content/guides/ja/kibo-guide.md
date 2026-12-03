@@ -13,6 +13,7 @@ gameRegion: 日本・中国本土、韓国・繁体字版の投稿は別記
 verification: editorial
 status: published
 sourceRefs:
+  - cn-community-xiaoyu-shicha-2026-11-26
   - jp-appmedia-kibo-maps-2026-12-03
   - cn-yumo-moqiu-location-2026-11-27
   - cn-suziyan-moqiu-track-2026-11-29
@@ -184,7 +185,7 @@ readerUpdates:
 
 ## フルネフィとモーキュン：番号を確認して分布図へ
 
-中国の小玉向け配装図では风音花がNo.42、摩空球がNo.86です。[AppMedia図鑑](https://appmedia.jp/azurpromilia/80571718)は同じ番号にフルネフィ、モーキュンを掲載しています。第三者資料の番号による照合で、公式多言語対照表ではありません。
+[时差氏の中国版小玉配装図](https://www.taptap.cn/moment/875006988424055551)では风音花がNo.42、摩空球がNo.86です。[AppMedia図鑑](https://appmedia.jp/azurpromilia/80571718)は同じ番号にフルネフィ、モーキュンを掲載しています。第三者資料の番号による照合で、公式多言語対照表ではありません。
 
 | 対象 | 元の分布図 | 見る場所と範囲 |
 | --- | --- | --- |

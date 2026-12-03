@@ -13,6 +13,7 @@ gameRegion: 中国大陆、日本；韩语／繁中社区记录分区说明
 verification: editorial
 status: published
 sourceRefs:
+  - cn-community-xiaoyu-shicha-2026-11-26
   - jp-appmedia-kibo-maps-2026-12-03
   - cn-yumo-moqiu-location-2026-11-27
   - cn-suziyan-moqiu-track-2026-11-29
@@ -179,7 +180,7 @@ readerUpdates:
 
 ## 风音花与摩空球：先对编号，再找地图标记
 
-**已有第三方分布图和摩空球公测带跑，可以先按图找目标。** 中文小玉配装图使用风音花 No.42、摩空球 No.86；[AppMedia图鉴](https://appmedia.jp/azurpromilia/80571718)对应编号列为フルネフィ、モーキュン。这里采用编号比对，尚不称官方中日名称对照。
+**已有第三方分布图和摩空球公测带跑，可以先按图找目标。** [时差的中文小玉配装图](https://www.taptap.cn/moment/875006988424055551)使用风音花 No.42、摩空球 No.86；[AppMedia图鉴](https://appmedia.jp/azurpromilia/80571718)对应编号列为フルネフィ、モーキュン。这里采用编号比对，尚不称官方中日名称对照。
 
 | 目标 | 可以直接参考哪里 | 找图方法与适用范围 |
 | --- | --- | --- |
