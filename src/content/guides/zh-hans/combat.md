@@ -7,12 +7,18 @@ title: "蓝色星原战斗与开荒配队：小玉奇波、灵子与装备"
 description: "小玉怎么配队、选灵子与装备？分别整理国服和日服来源，补刻印触发、替代选择、装备地下城奖励表、农园制作与继承流程。"
 author: "Promilia Guide 编辑部"
 publishedAt: "2026-11-14"
-updatedAt: "2026-12-02"
+updatedAt: "2026-12-03"
 gameVersion: "公测正式版"
 gameRegion: "中国大陆与日本向第三方攻略分别标注，繁中材料另列"
 verification: "editorial"
 status: "published"
 sourceRefs:
+  - cn-character-pair-official-2026-12-03
+  - jp-character-pair-official-2026-12-03
+  - jp-appmedia-xiaoyu-2026-12-03
+  - jp-appmedia-maple-2026-12-03
+  - jp-appmedia-kibo-selection-2026-12-03
+  - jp-appmedia-morphore-route-2026-12-03
   - jp-appmedia-equipment-2026-12-01
   - jp-appmedia-xiaoyu-2026-12-01
   - cn-community-xiaoyu-shicha-2026-11-26
@@ -22,15 +28,17 @@ sourceRefs:
   - cn-standard-character-pool-2026-11-26
   - tc-community-weekly-materials-2026-11-28
   - tc-community-map-travel-2026-11-28
-sourceRevision: 8
+sourceRevision: 9
 translationStatus: "published"
-reviewer: "Codex（12月2日会话修复授权下的编辑与译文检查，非独立人工审校）"
-reviewedAt: "2026-12-02"
+reviewer: "Codex (publication authorized in conversation; editorial and translation checks, no independent gameplay or human language review)"
+reviewedAt: "2026-12-03"
 aliases: [ "蓝色星原", "藍色星原", "Azur Promilia", "azurpromilia", "azure promilia", "azur promillia", "アズールプロミリア" ]
 related: [ "reroll", "banner-rules", "getting-started" ]
 order: 7
 minutes: 15
 revisions:
+  - date: "2026-12-03"
+    note: "新增小玉与枫糖独立详情入口，补日本辅助二段技能及前期奇波用途对照。"
   - date: "2026-12-02"
     note: "Added shared planning/decision UI under the December 2 repair instruction. Codex checked arithmetic, localized copy and integration; no new gameplay test or independent human approval is claimed. Original game evidence unchanged."
   - date: "2026-12-01"
@@ -59,6 +67,8 @@ checklist:
   - id: performance
     text: 遇到卡顿或闪退时查看设备排查指南
 readerUpdates:
+  - date: "2026-12-03"
+    note: "新增小玉与枫糖独立详情入口，补日本辅助二段技能及前期奇波用途对照。"
   - date: "2026-12-02"
     note: "新增按技能发动、命中、生存和输出问题选择下一步的排查工具。"
   - date: "2026-12-01"
@@ -73,6 +83,7 @@ readerUpdates:
     note: 改为技能不触发与命中问题排查，清单同步调整为操作检查。
 ---
 
+<span id="xiaoyu-build"></span>
 ## 日服小玉：先看印记供给，再选已有装备
 
 [AppMedia 12月1日的小玉攻略](https://appmedia.jp/azurpromilia/80593519)给出的日服参考队伍是**塗山小玉＋主人公＋メイプル**：メイプル提供光刻印，主人公补风刻印。主人公只占一个位置。已有国服配队见下文；这里的名称与数值只对应日本向资料，不覆盖国服。
@@ -118,6 +129,24 @@ readerUpdates:
 图中套装说明为：两件增加超限强度110；四件在**携带者消耗印记时**提升其超限伤害7%，持续15秒，最多叠3层。先在自己的装备详情确认套装件数和当前版本说明，再读角色如何消耗印记；仅凑齐外观相近的装备，不足以判断效果已经触发。
 
 图中各件装备的风伤、会心与超限强度是作者展示的单件数值，不能当作人人都要达到的毕业线。原帖未给出完整掉落点、制作配方或技能循环，缺装备时先沿游戏内来源提示找，不按名称猜材料。
+
+<span id="maple-support"></span>
+## 枫糖／メイプル：先让辅助技能完整触发
+
+日本[AppMedia 12月3日的メイプル攻略](https://appmedia.jp/azurpromilia/80593516)建议先用蓄力取得「ニャンニャンラッシュ」，再衔接**星響→星極→星響二段**。状态中的星響可在10秒内发动二段，分别补光刻印与全队支援；星極另提供光／木刻印和支援法阵。先确认二段实际发动，再切回输出。换人后状态继承是原表一凸内容，不能当作基础技能。
+
+国服枫糖与日本メイプル的Maple表记、外观及幸运色蓝、喜欢果冻等介绍可由[国服官网](https://azurpromilia.manjuu.com/home)与[日本官网](https://azurpromilia.jp/character)交叉核对；以上具体机制仍来自日本攻略。完整选择见[小玉详情](/zh-hans/characters/xiaoyu/)与[枫糖辅助详情](/zh-hans/characters/maple/)。
+
+### 前期奇波候选：推荐顺序与技能缺口分别看
+
+| 资料范围 | 候选与用途 | 目前能确认到哪里 |
+| --- | --- | --- |
+| 中文公测配装图 | 风音花No.42、摩空球No.86 | 作者列为小玉候选；具体捕获路线尚未核实 |
+| 日本小玉攻略 | フルネフィ：风属性伤害支援 | 与供应风刻印的效果分开判断；图鉴No.42列芽吹の谷 |
+| 日本メイプル攻略 | モーキュン：回复与EX强度支援 | 图鉴No.86列フリス；不能只因风属性就视为供应风刻印 |
+| 日本攻略与中文图鉴交叉 | No.171モルフォーレ／森彩灵蝶：风刻印、风伙伴EX与飞行 | 已有[地区分别标注的获取与鞍具详情](/zh-hans/kibo/phantomfly/) |
+
+日本技能用途来自上述角色攻略，[图鉴卡片](https://appmedia.jp/azurpromilia/80571718)只补编号和大区域。No.42／86的中日名称尚无官方对照表支持，大区域也不能作为精确点位。缺光印记另看[绒心布里尼／モフリーネ](/zh-hans/kibo/downybrinny/)。
 
 ## 国服公测配队案例：先按已有角色组一队
 

@@ -2600,5 +2600,161 @@
         "note": "Card use from about 04:49; NEW acquisition screen at 05:46. Key portions checked, not a frame-by-frame continuity audit or proof of the full unlock process, coordinates, fixed card count or success rate."
       }
     }
+  },
+  {
+    "id": "cn-character-pair-official-2026-12-03",
+    "title": "国服官网：涂山小玉与枫糖人物展示",
+    "publisher": "Manjuu / Yostar",
+    "kind": "official",
+    "url": "https://azurpromilia.manjuu.com/home",
+    "checkedAt": "2026-12-03",
+    "gameVersion": "正式服务／公测后公开资料",
+    "gameRegion": "中国大陆官网角色展示",
+    "status": "verified",
+    "excerpt": "Tushan Xiaoyu／涂山小玉：风、光、猛攻；Maple／枫糖：光、木、增幅。小玉自述结缘红线与桃花季节；枫糖自述幸运色蓝、喜欢果冻、模仿浮云。",
+    "note": "实际切换到对应角色，读取名称、属性和定位；背景图对应所选角色。英文为官网展示表记，不证明英文客户端。",
+    "evidenceFile": "research/2026-12-03-character-kibo/README.md",
+    "publishedAt": null,
+    "localized": {
+      "ja": {
+        "title": "中国本土公式：涂山小玉・枫糖の名前と表示",
+        "note": "名前・属性・役割と中国本土の展示画像を確認。英字は公式サイトの表示で、英語クライアント名とは確認していません。"
+      },
+      "en": {
+        "title": "China official character display: 涂山小玉 and 枫糖",
+        "note": "Read on December 3, 2026. Official regional website display; website lettering does not verify an English client name or a complete multilingual table.",
+        "publisher": "Manjuu / Yostar"
+      }
+    }
+  },
+  {
+    "id": "jp-character-pair-official-2026-12-03",
+    "title": "日本官网：メイプル与塗山小玉展示",
+    "publisher": "Manjuu / Yostar",
+    "kind": "official",
+    "url": "https://azurpromilia.jp/character",
+    "checkedAt": "2026-12-03",
+    "gameVersion": "正式服务／公测后公开资料",
+    "gameRegion": "日本官网角色展示",
+    "status": "verified",
+    "excerpt": "角色列表包括メイプル与塗山小玉；メイプル展示MAPLE，介绍幸运色蓝、喜欢果冻、模仿クロディーメ。配图中的金发兽耳、蓝白服饰与国服枫糖一致。",
+    "note": "メイプル的公开介绍和立绘已读；塗山小玉名称来自官网列表，未把第三方人物设定冒充官网原文。两地名称按公开表记、外观及介绍交叉核对，不称官方多语表。",
+    "evidenceFile": "research/2026-12-03-character-kibo/README.md",
+    "publishedAt": null,
+    "localized": {
+      "ja": {
+        "title": "日本公式：メイプル・塗山小玉の公開表示",
+        "note": "メイプルの公開紹介・姿と塗山小玉の名簿表示を確認。中国本土との比較は公式多言語表の取得を意味しません。"
+      },
+      "en": {
+        "title": "Japan official character display: メイプル and 塗山小玉",
+        "note": "Read on December 3, 2026. Official regional website display; website lettering does not verify an English client name or a complete multilingual table.",
+        "publisher": "Manjuu / Yostar"
+      }
+    }
+  },
+  {
+    "id": "jp-appmedia-xiaoyu-2026-12-03",
+    "title": "塗山小玉：刻印、縁結び与操作循环（12月3日复核）",
+    "publisher": "AppMedia編集部",
+    "kind": "community",
+    "url": "https://appmedia.jp/azurpromilia/80593519",
+    "checkedAt": "2026-12-03",
+    "gameVersion": "正式服务／公测后公开资料",
+    "gameRegion": "日本向け正式サービス攻略。中国大陆条件另列",
+    "status": "verified",
+    "excerpt": "12月3日08:59更新。小玉、主人公、メイプル；縁結び値100后进入10秒状态，特殊蓄力消耗风印记，星響消耗光印记；星極最多消耗风光各3。大空の調べ2件EX强度120，4件消耗刻印后EX伤害8%／15秒／3层。モルフォーレ风印记、モフリーネ光印记、フログレーミ风印记与回复。",
+    "note": "重读正文与技能表；视频显示无法播放，未声称观看动作录像。保留日本术语，只整理操作和选择依据，不转载技能全文、推荐抽取重复角色或受控伤害排名。",
+    "evidenceFile": "research/2026-12-03-character-kibo/README.md",
+    "publishedAt": null,
+    "localized": {
+      "ja": {
+        "title": "塗山小玉の刻印・縁結び・装備（12月3日確認）",
+        "note": "本文・技能表を確認。動画は再生できず、操作映像の検証とは扱いません。中国本土と数値を混ぜず、独立した火力比較や調律取得の推奨は行いません。"
+      },
+      "en": {
+        "title": "Japan Xiaoyu marks, state and equipment (December 3 check)",
+        "note": "Read on December 3, 2026. Attributed Japan guide. Not independently gameplay-tested; broad regions and regional mechanics do not establish China capture routes or identical values.",
+        "publisher": "AppMedia editorial team"
+      }
+    }
+  },
+  {
+    "id": "jp-appmedia-maple-2026-12-03",
+    "title": "メイプル：光刻印支援与技能触发",
+    "publisher": "AppMedia編集部",
+    "kind": "community",
+    "url": "https://appmedia.jp/azurpromilia/80593516",
+    "checkedAt": "2026-12-03",
+    "gameVersion": "正式服务／公测后公开资料",
+    "gameRegion": "日本向け正式サービス攻略。中国大陆条件另列",
+    "status": "verified",
+    "excerpt": "12月3日07:55更新。四星、光／木、増幅。蓄力取得ニャンニャンラッシュ，星響→星極→星響；星響加攻击与光印记，状态中10秒内可用二段，星極给光2木1及法阵EX支援。未来のスター按星響触发；破陣の勇志四件按星極触发。",
+    "note": "正文与技能表已读，技能数值只作为日本攻略记录，不作国服同值或满凸必需结论。状态在换人后是否继承受调律影响，不把一凸效果当基础能力。",
+    "evidenceFile": "research/2026-12-03-character-kibo/README.md",
+    "publishedAt": null,
+    "localized": {
+      "ja": {
+        "title": "メイプルの刻印支援・星響2段目",
+        "note": "状態・星響2段目・星極・装備を確認。切り替え時の状態引き継ぎは1凸の記載。中国本土で同じ数値、完凸必須という結論にはしません。"
+      },
+      "en": {
+        "title": "Japan メイプル support state and second skill stage",
+        "note": "Read on December 3, 2026. Attributed Japan guide. Not independently gameplay-tested; broad regions and regional mechanics do not establish China capture routes or identical values.",
+        "publisher": "AppMedia editorial team"
+      }
+    }
+  },
+  {
+    "id": "jp-appmedia-kibo-selection-2026-12-03",
+    "title": "日本奇波图鉴：No.42、86、171的区域与技能标识",
+    "publisher": "AppMedia編集部",
+    "kind": "community",
+    "url": "https://appmedia.jp/azurpromilia/80571718",
+    "checkedAt": "2026-12-03",
+    "gameVersion": "正式服务／公测后公开资料",
+    "gameRegion": "日本向け正式サービス攻略。中国大陆条件另列",
+    "status": "verified",
+    "excerpt": "12月3日11:06更新。No.42フルネフィ：风、芽吹の谷、固有フルネフィの飛舞；No.86モーキュン：风、フリス、固有モーキュンの速達；No.171モルフォーレ：风／光、芽吹の谷、飞行、活性燐粉／利発でかわいい、幻惑の風。",
+    "note": "查看42与86可见卡片，搜索171后读取唯一结果并看图。区域不是精确捕获点；不以站外215条总数作为本站全图鉴或实装总数。",
+    "evidenceFile": "research/2026-12-03-character-kibo/README.md",
+    "publishedAt": null,
+    "localized": {
+      "ja": {
+        "title": "日本キボ図鑑：No.42・86・171の表示",
+        "note": "No.42・86のカードと171の検索結果を確認。大地域は正確な捕獲地点ではなく、掲載総数をゲーム全実装数とは扱いません。"
+      },
+      "en": {
+        "title": "Japan Kibo catalog cards No.42, 86 and 171",
+        "note": "Read on December 3, 2026. Attributed Japan guide. Not independently gameplay-tested; broad regions and regional mechanics do not establish China capture routes or identical values.",
+        "publisher": "AppMedia editorial team"
+      }
+    }
+  },
+  {
+    "id": "jp-appmedia-morphore-route-2026-12-03",
+    "title": "モルフォーレ：正式服捕获、风刻印与鞍具",
+    "publisher": "AppMedia編集部",
+    "kind": "community",
+    "url": "https://appmedia.jp/azurpromilia/80604331",
+    "checkedAt": "2026-12-03",
+    "gameVersion": "正式服务／公测后公开资料",
+    "gameRegion": "日本向け正式サービス攻略。中国大陆条件另列",
+    "status": "verified",
+    "excerpt": "12月2日18:59更新。主线迫り来る影击败后，芽吹の谷东北霧幻の幽境出现首领；FURY结束削最后血条，出现捕获率后投卡。幻惑の風给风刻印并支援风伙伴EX。鞍具在农园作业台冒険，軟らかい木10、繊維20；飞行许可按地区解锁。",
+    "note": "读取路线、技能与鞍具正文；日本地点、任务及配方独立标示，不反推国服中文任务／配方。进化路线仅此一篇，未纳入本批。No.171与中文作者图编号、风光属性及外观支持第三方名称交叉对应，未取得官方多语表。",
+    "evidenceFile": "research/2026-12-03-character-kibo/README.md",
+    "publishedAt": null,
+    "localized": {
+      "ja": {
+        "title": "モルフォーレの主線・捕獲・鞍と飛行許可",
+        "note": "主線・FURY後の捕獲・鞍素材・地域の飛行許可を確認。日本の任務名・配方で中国本土の未知を埋めません。名前対応は第三者照合で、公式多言語表ではありません。"
+      },
+      "en": {
+        "title": "Japan モルフォーレ story, capture, saddle and flight permission",
+        "note": "Read on December 3, 2026. Attributed Japan guide. Not independently gameplay-tested; broad regions and regional mechanics do not establish China capture routes or identical values.",
+        "publisher": "AppMedia editorial team"
+      }
+    }
   }
 ]

@@ -152,5 +152,33 @@
       "src": "/images/entities/characters/metsa-official.webp",
       "width": 1200
     }
+  ],
+  "/images/entities/characters/xiaoyu-official.webp": [
+    {
+      "src": "/images/entities/characters/xiaoyu-official-400w.webp",
+      "width": 400
+    },
+    {
+      "src": "/images/entities/characters/xiaoyu-official-800w.webp",
+      "width": 800
+    },
+    {
+      "src": "/images/entities/characters/xiaoyu-official.webp",
+      "width": 1200
+    }
+  ],
+  "/images/entities/characters/maple-official.webp": [
+    {
+      "src": "/images/entities/characters/maple-official-400w.webp",
+      "width": 400
+    },
+    {
+      "src": "/images/entities/characters/maple-official-800w.webp",
+      "width": 800
+    },
+    {
+      "src": "/images/entities/characters/maple-official.webp",
+      "width": 1200
+    }
   ]
 }

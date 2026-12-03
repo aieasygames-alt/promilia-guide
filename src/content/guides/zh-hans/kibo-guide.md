@@ -7,12 +7,14 @@ title: "蓝色星原奇波攻略：森彩灵蝶捕获、鞍具与潜能培养"
 description: "森彩灵蝶在哪抓、抓到为什么不能飞？按公测作者原图整理雾叶密林捕获、珍贵的星结卡、工作台鞍具和轮盘装备步骤，附潜能补给与活动领取。"
 author: Promilia Guide 编辑部
 publishedAt: "2026-11-21"
-updatedAt: "2026-12-02"
+updatedAt: "2026-12-03"
 gameVersion: 公测正式版
 gameRegion: 中国大陆、日本；韩语／繁中社区记录分区说明
 verification: editorial
 status: published
 sourceRefs:
+  - jp-appmedia-kibo-selection-2026-12-03
+  - jp-appmedia-morphore-route-2026-12-03
   - cn-xiyou-krisha-capture-2026-12-01
   - cn-wanzi-krisha-launch-2026-11-27
   - cn-taptap-krisha-unlock-2026-11-30
@@ -32,7 +34,7 @@ sourceRefs:
   - kr-community-capture-budget-2026-11-27
   - kr-community-egg-card-2026-11-27
   - tc-community-weekly-materials-2026-11-28
-sourceRevision: 13
+sourceRevision: 14
 translationStatus: published
 aliases:
   - 柯瑞夏
@@ -54,6 +56,8 @@ related:
 order: 13
 minutes: 15
 revisions:
+  - date: "2026-12-03"
+    note: "补No.171森彩灵蝶与モルフォーレ第三方对应、日本主线捕获、鞍具材料及飞行许可，国服路线分开保留。"
   - date: "2026-12-02"
     note: "新增森彩灵蝶、柯瑞夏实用详情入口，补绒心布里尼排查与按用途查找目录；保留地区和名称证据边界。 Codex按本次补充及既有上线授权核对编辑与译文；非独立游戏实测或母语审校。"
   - date: "2026-12-02"
@@ -98,9 +102,11 @@ claimRevisions:
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
   jp-preregister-benefits: 1
-reviewer: "Codex（12月2日图鉴补充及既有上线授权下的编辑与译文检查，非独立游戏实测或母语审校）"
-reviewedAt: "2026-12-02"
+reviewer: "Codex (publication authorized in conversation; editorial and translation checks, no independent gameplay or human language review)"
+reviewedAt: "2026-12-03"
 readerUpdates:
+  - date: "2026-12-03"
+    note: "补No.171森彩灵蝶与モルフォーレ第三方对应、日本主线捕获、鞍具材料及飞行许可，国服路线分开保留。"
   - date: "2026-12-02"
     note: "新增森彩灵蝶、柯瑞夏实用详情入口，补绒心布里尼排查与按用途查找目录；保留地区和名称证据边界。"
   - date: "2026-12-02"
@@ -180,6 +186,12 @@ readerUpdates:
 | 鞍具已做好，仍无法调出 | 是否装入轮盘，以及当前键位和场景提示 |
 
 **捕获、制作鞍具、装备使用是三个步骤。** 这条路线也没有给出飞行耐力、全地图可用性或必定捕获的概率。若为了配合小玉而来，另看[小玉奇波与装备选择](/zh-hans/systems/combat/#涂山小玉怎么配队枫糖加一位现有辅助起步)：移动用途和战斗培养投入要分别判断。
+
+### 日本No.171モルフォーレ：另查主线、FURY与飞行许可
+
+[日本个体攻略](https://appmedia.jp/azurpromilia/80604331)记载先在主线「迫り来る影」击败，再到芽吹の谷东北「霧幻の幽境」的首领图标挑战。等FURY结束，压低最后一条血量，出现捕获率后投ステラカード。鞍具在农园作业台「冒険」制作，原文材料为軟らかい木×10、繊維×20；设为坐骑后，仍需检查当前地区飞行许可。
+
+[日本图鉴](https://appmedia.jp/azurpromilia/80571718)的No.171、风／光和外观，与中文No.171森彩灵蝶形成第三方交叉对应，尚无官方多语表。技能「幻惑の風」提供风刻印与风伙伴EX支援；可衔接[小玉角色攻略](/zh-hans/characters/xiaoyu/)。这些日本任务与配方不补成国服精确名称或材料表，完整地区说明见[个体详情](/zh-hans/kibo/phantomfly/)。
 
 ## 捕获卡消耗太快，什么时候先停手？
 

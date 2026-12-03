@@ -7,12 +7,18 @@ title: "アズプロの戦闘ガイド｜塗山小玉の編成・キボ・装備
 description: "塗山小玉の編成・刻印・代用アニマと装備入手を案内。日本向けと中国本土の資料を分け、報酬部位の確認から農園の製作・継承まで整理。"
 author: "Promilia Guide 編集部"
 publishedAt: "2026-11-14"
-updatedAt: "2026-12-02"
+updatedAt: "2026-12-03"
 gameVersion: "正式サービス版"
 gameRegion: "日本向け・中国本土の編成案を分けて掲載、繁体字版の素材例は別記"
 verification: "editorial"
 status: "published"
 sourceRefs:
+  - cn-character-pair-official-2026-12-03
+  - jp-character-pair-official-2026-12-03
+  - jp-appmedia-xiaoyu-2026-12-03
+  - jp-appmedia-maple-2026-12-03
+  - jp-appmedia-kibo-selection-2026-12-03
+  - jp-appmedia-morphore-route-2026-12-03
   - jp-appmedia-equipment-2026-12-01
   - jp-appmedia-xiaoyu-2026-12-01
   - cn-community-xiaoyu-shicha-2026-11-26
@@ -22,15 +28,17 @@ sourceRefs:
   - cn-standard-character-pool-2026-11-26
   - tc-community-weekly-materials-2026-11-28
   - tc-community-map-travel-2026-11-28
-sourceRevision: 8
+sourceRevision: 9
 translationStatus: "published"
-reviewer: "Codex（12月2日の修正指示に基づく編集・翻訳確認。独立した人手の校閲ではありません）"
-reviewedAt: "2026-12-02"
+reviewer: "Codex (publication authorized in conversation; editorial and translation checks, no independent gameplay or human language review)"
+reviewedAt: "2026-12-03"
 aliases: [ "蓝色星原", "藍色星原", "Azur Promilia", "azurpromilia", "azure promilia", "azur promillia", "アズールプロミリア" ]
 related: [ "reroll", "banner-rules", "getting-started" ]
 order: 7
 minutes: 15
 revisions:
+  - date: "2026-12-03"
+    note: "小玉・メイプルの個別ガイド、支援の2段目と序盤キボの役割比較を追加。"
   - date: "2026-12-02"
     note: "Added shared planning/decision UI under the December 2 repair instruction. Codex checked arithmetic, localized copy and integration; no new gameplay test or independent human approval is claimed. Original game evidence unchanged."
   - date: "2026-12-01"
@@ -60,8 +68,10 @@ checklist:
     text: 必要なリソース・クールダウン・状態条件を確認する
   - id: performance
     text: コマ落ちや強制終了がある場合は動作環境ガイドを読む
-translatedFromRevision: 8
+translatedFromRevision: 9
 readerUpdates:
+  - date: "2026-12-03"
+    note: "小玉・メイプルの個別ガイド、支援の2段目と序盤キボの役割比較を追加。"
   - date: "2026-12-02"
     note: "発動、命中、生存、火力の問題から次の行動を選べる確認欄を追加しました。"
   - date: "2026-12-01"
@@ -76,6 +86,7 @@ readerUpdates:
     note: スキルが発動しない・当たらない場合の案内に改め、操作チェックをまとめました。
 ---
 
+<span id="xiaoyu-build"></span>
 ## 日本版の小玉：刻印を補う3人と手持ちのアニマ
 
 [AppMediaの12月1日の攻略](https://appmedia.jp/azurpromilia/80593519)は、**塗山小玉＋主人公＋メイプル**を紹介しています。メイプルで光の刻印、主人公で風の刻印を補う案です。主人公を2枠に重複して数えません。下にある中国本土の投稿例とは、名称・数値を分けて参照してください。
@@ -141,6 +152,24 @@ readerUpdates:
 「発動しない」「当たらない」「倒されやすい」「ダメージが足りない」のどれに近いかで、見直す場所が変わります。操作や命中なら上の表を、育成を見直すなら手持ちのスキル・装備説明を先に確認しましょう。
 
 一度の失敗で編成全体を変えるより、同じステージで一つずつ調整すると原因を探しやすくなります。パートナーの用途は[キボガイド](/ja/systems/kibo/)へ。名前や人物紹介は[キャラクター一覧](/ja/characters/)で調べられますが、一覧は性能ランキングではありません。
+
+<span id="maple-support"></span>
+## メイプルの支援は状態と2段目まで確認
+
+[AppMediaの12月3日のメイプル記事](https://appmedia.jp/azurpromilia/80593516)は、チャージで「ニャンニャンラッシュ」を準備し、**星響→星極→星響2段目**につなぐ流れを紹介しています。状態中の星響は10秒以内に2段目を使え、光の刻印と全体支援を追加。星極は光・木の刻印と陣を準備します。2段目が発動したことを確認してからアタッカーへ戻しましょう。切り替え後の状態引き継ぎは1凸の記載で、基礎能力には含めません。
+
+[中国本土公式](https://azurpromilia.manjuu.com/home)の枫糖と[日本公式](https://azurpromilia.jp/character)のメイプルは、Mapleの表示、姿、ラッキーカラーの青・ゼリーの紹介を照合できます。上の技能は日本向け攻略の説明です。[小玉の個別ガイド](/ja/characters/xiaoyu/)と[メイプルの使い方](/ja/characters/maple/)で、アニマ・装備と代役も確認できます。
+
+### キボは風属性と風の刻印を区別して選ぶ
+
+| 資料 | 候補・役割 | 入手情報の範囲 |
+| --- | --- | --- |
+| 中国本土の公測配装図 | 风音花No.42・摩空球No.86 | 小玉の候補。今回、具体的な捕獲経路までは確認できていません |
+| 日本の小玉攻略 | フルネフィ：風属性ダメージ支援 | 図鑑No.42は芽吹の谷。風の刻印供給と同じ効果ではありません |
+| 日本のメイプル攻略 | モーキュン：回復・EX強度支援 | 図鑑No.86はフリス。風属性だから刻印も供給できる、とは扱いません |
+| 日本攻略・中国語資料の照合 | モルフォーレNo.171：風の刻印・風パートナーEX・飛行 | [地域別の捕獲・鞍ガイド](/ja/kibo/phantomfly/)あり |
+
+役割は上のキャラ攻略、番号と大地域は[図鑑カード](https://appmedia.jp/azurpromilia/80571718)を参照。No.42・86の中国語名との対応を公式対照表とはせず、大地域を正確な捕獲地点に置き換えません。光の刻印が足りなければ[モフリーネの入手ガイド](/ja/kibo/downybrinny/)も候補です。
 
 ## 中国本土の公測編成例：手持ちから1組を選ぶ
 

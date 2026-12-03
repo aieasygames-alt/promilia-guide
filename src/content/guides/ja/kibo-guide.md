@@ -7,12 +7,14 @@ title: "キボ攻略：森彩灵蝶の捕獲・鞍と潜能訓練の入手先"
 description: "中国本土の投稿から森彩灵蝶の捕獲、作業台での鞍製作、ホイールへの装備を案内。日本の特典条件や潜能訓練用アイテムの交換先もまとめています。"
 author: Promilia Guide 編集部
 publishedAt: "2026-11-21"
-updatedAt: "2026-12-02"
+updatedAt: "2026-12-03"
 gameVersion: 正式サービス版
 gameRegion: 日本・中国本土、韓国・繁体字版の投稿は別記
 verification: editorial
 status: published
 sourceRefs:
+  - jp-appmedia-kibo-selection-2026-12-03
+  - jp-appmedia-morphore-route-2026-12-03
   - cn-xiyou-krisha-capture-2026-12-01
   - cn-wanzi-krisha-launch-2026-11-27
   - cn-taptap-krisha-unlock-2026-11-30
@@ -32,7 +34,7 @@ sourceRefs:
   - kr-community-capture-budget-2026-11-27
   - kr-community-egg-card-2026-11-27
   - tc-community-weekly-materials-2026-11-28
-sourceRevision: 13
+sourceRevision: 14
 translationStatus: published
 aliases:
   - 柯瑞夏
@@ -54,6 +56,8 @@ related:
 order: 13
 minutes: 15
 revisions:
+  - date: "2026-12-03"
+    note: "モルフォーレNo.171の第三者照合、日本の主線・捕獲・鞍素材・飛行許可を追記。"
   - date: "2026-12-02"
     note: "森彩灵蝶・セレーシャの個別ガイド、モフリーネの確認手順と用途別一覧を追加。地域と名前対応の根拠を区別。 Codex按本次补充及既有上线授权核对编辑与译文；非独立游戏实测或母语审校。"
   - date: "2026-12-02"
@@ -100,10 +104,12 @@ claimRevisions:
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
   jp-preregister-benefits: 1
-translatedFromRevision: 13
-reviewer: "Codex（12月2日の修正指示に基づく編集・翻訳確認。独立した人手の校閲ではありません）"
-reviewedAt: "2026-12-02"
+translatedFromRevision: 14
+reviewer: "Codex (publication authorized in conversation; editorial and translation checks, no independent gameplay or human language review)"
+reviewedAt: "2026-12-03"
 readerUpdates:
+  - date: "2026-12-03"
+    note: "モルフォーレNo.171の第三者照合、日本の主線・捕獲・鞍素材・飛行許可を追記。"
   - date: "2026-12-02"
     note: "森彩灵蝶・セレーシャの個別ガイド、モフリーネの確認手順と用途別一覧を追加。地域と名前対応の根拠を区別。"
   - date: "2026-12-02"
@@ -185,6 +191,12 @@ readerUpdates:
 | 鞍はあるが呼び出せない | ホイールへの装備、キー設定、現在地の表示 |
 
 捕獲だけでは、鞍の製作と装備まで終わりません。飛行スタミナ、全マップでの使用条件、捕獲確率はこの資料だけでは分かりません。小玉の候補キボとして探している場合は[小玉の編成・装備例](/ja/systems/combat/#塗山小玉の編成例枫糖と手持ちの補助役から)も参照し、移動用の入手と戦闘の育成費用を分けて考えましょう。
+
+### 日本版モルフォーレ：主線・捕獲・鞍を順に確認
+
+[12月2日更新の個体記事](https://appmedia.jp/azurpromilia/80604331)では、主線「迫り来る影」で倒すと芽吹の谷北東「霧幻の幽境」にボスとして出現。FURYが終わってから最後のHPゲージを減らし、捕獲率表示後にステラカードを投げます。鞍は農園作業台「冒険」で軟らかい木×10・繊維×20から製作し、マウントに設定。飛べないときは現在地の地域の飛行許可を確認してください。
+
+[図鑑](https://appmedia.jp/azurpromilia/80571718)のNo.171、風・光と姿を中国語No.171森彩灵蝶と照合し、第三者資料の名前対応として掲載します。公式多言語表は未取得です。「幻惑の風」は風の刻印と風パートナーのEX支援を行い、[小玉の編成](/ja/characters/xiaoyu/)にもつなげられます。日本の任務名や素材数を中国本土の条件に置き換えず、[地域別の個別ガイド](/ja/kibo/phantomfly/)で確認しましょう。
 
 ## 捕獲でカードを消費し続ける前に
 

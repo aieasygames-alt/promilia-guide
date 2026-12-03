@@ -1,7 +1,7 @@
 ---
 import Base from '../../../layouts/Base.astro';
 import Icon from '../../../components/Icon.astro';
-import { type Entity } from '../../../data/entities';
+import { entities, type Entity } from '../../../data/entities';
 import { referenceLocales as locales, origin, languageTag } from '../../../lib/publication.mjs';
 import { t } from '../../../lib/i18n';
 import { sources } from '../../../lib/facts';
@@ -74,6 +74,7 @@ const schema = [
 ];
 
 const allCharacters = visibleEntitiesFor('character', locale).filter((e) => e.id !== entity.id && (preview || isEntityDetailPublishable(e, locale, sources)));
+const relatedEntities = entities.filter(e => entity.relatedEntities?.includes(e.id) && isEntityDetailPublishable(e, locale, sources));
 ---
 
 <Base
@@ -110,15 +111,15 @@ const allCharacters = visibleEntitiesFor('character', locale).filter((e) => e.id
     <article class:list={['article-grid', { 'character-guide': detailSections.length > 0 }]} data-pagefind-body={detailPublished || undefined}>
       <div>
         <div class="entity-card entity-card-character" style="margin-bottom: 2rem;">
-          <figure class="entity-media entity-media-character" data-image-source={entity.imageSource}>
+          <figure class="entity-media entity-media-character" style={entity.imageWidth && entity.imageHeight ? `aspect-ratio:${entity.imageWidth}/${entity.imageHeight}` : undefined} data-image-source={entity.imageSource}>
             <img
               class="entity-image"
               src={entity.image}
               srcset={entityImageSrcSet(entity.image)}
               sizes={entityDetailSizes}
               alt={entity.imageAlt[locale]}
-              width="1200"
-              height="1200"
+              width={entity.imageWidth || 1200}
+              height={entity.imageHeight || 1200}
               fetchpriority="high"
               decoding="async"
             />
@@ -132,6 +133,7 @@ const allCharacters = visibleEntitiesFor('character', locale).filter((e) => e.id
           <div class="prose" style="padding: 1.5rem 0;">
             {entity.quote && <blockquote>{entity.quote[locale]}</blockquote>}
             <p>{entity.summary[locale]}</p>
+            {detailPublished && entity.gameRegion && <p class="notice">{entity.gameRegion[locale]} · {ja ? '更新' : '更新'}：<time datetime={entity.detailReview[locale]!.reviewedAt}>{entity.detailReview[locale]!.reviewedAt}</time></p>}
             {showDetail && <section data-entity-detail data-detail-status={detailPublished ? 'published' : 'draft'}><h2>{ja ? '人物紹介とゲーム内情報' : '人物介绍与游戏信息'}</h2>{entity.detailContent![locale]!.split(/\n{2,}/).map((paragraph) => <p>{paragraph}</p>)}</section>}
             {detailSections.length > 0 && <nav aria-label={ja ? '攻略の目次' : '攻略目录'}><ul>{detailSections.map(section => <li><a href={`#${section.id}`}>{section.title}</a></li>)}</ul></nav>}
             {detailSections.map(section => <section id={section.id} data-entity-guide-section><h2>{section.title}</h2>{section.paragraphs.map(paragraph => <p>{paragraph}</p>)}{section.steps && <ol>{section.steps.map(step => <li>{step}</li>)}</ol>}</section>)}
@@ -154,6 +156,8 @@ const allCharacters = visibleEntitiesFor('character', locale).filter((e) => e.id
         <section class="article-bottom">
           <h2>{ja ? '関連する攻略情報' : '相关推荐指南'}</h2>
           <div class="related-list">
+            <a href={`/${locale}/systems/combat/`}>{ja ? '戦闘・刻印と装備の入手手順' : '战斗刻印与装备获取流程'}<Icon name="arrow" size={18}/></a>
+            {relatedEntities.map(related => <a href={`/${locale}/${related.kind === 'character' ? 'characters' : 'kibo'}/${related.id}/`}>{related.names[locale]}<Icon name="arrow" size={18}/></a>)}
             <a href={`/${locale}/guides/launch/`}>{ja ? '配信日と対象地域' : '公测日期与地区'}<Icon name="arrow" size={18}/></a>
             <a href={`/${locale}/guides/download/`}>{ja ? '公式の配布先と端末' : '官方入口与设备速查'}<Icon name="arrow" size={18}/></a>
             <a href={`/${locale}/guides/getting-started/`}>{ja ? 'サービス開始準備チェックリスト' : '开服准备与新手行动清单'}<Icon name="arrow" size={18}/></a>
@@ -177,7 +181,7 @@ const allCharacters = visibleEntitiesFor('character', locale).filter((e) => e.id
       <aside class="article-aside">
         <div class="notice">
           <strong>{ja ? '公式根拠について' : '资料说明'}</strong>
-          <p>{detailReferences.length > 0 ? (ja ? '人物設定は日本公式、性能・育成は出典付きの日本向け第三者攻略から整理しています。現在の技能や排出条件はゲーム内の説明をご確認ください。' : '人物设定来自日本官方；玩法与培养建议注明日本向第三方攻略来源。当前技能和卡池条件请以游戏内说明为准。') : (ja ? '公式人物紹介の名前と概要を掲載しています。スキルや育成素材は、プレイ中のゲーム内説明をご確認ください。' : '本页的名称与简介来自官方人物介绍。实际技能和培养材料请查看所玩版本的游戏内说明。')}</p>
+          <p>{entity.detailSourceNote?.[locale] || (detailReferences.length > 0 ? (ja ? '人物設定は日本公式、性能・育成は出典付きの日本向け第三者攻略から整理しています。現在の技能や排出条件はゲーム内の説明をご確認ください。' : '人物设定来自日本官方；玩法与培养建议注明日本向第三方攻略来源。当前技能和卡池条件请以游戏内说明为准。') : (ja ? '公式人物紹介の名前と概要を掲載しています。スキルや育成素材は、プレイ中のゲーム内説明をご確認ください。' : '本页的名称与简介来自官方人物介绍。实际技能和培养材料请查看所玩版本的游戏内说明。'))}</p>
         </div>
         <div style="margin-top: 1rem;">
           <a class="text-link" href={`/${locale}/characters/`}>← {ja ? 'キャラクター一覧へ戻る' : '返回角色图鉴总览'}</a>

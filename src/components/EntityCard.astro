@@ -56,6 +56,7 @@ const category = entityCategory(entity);
   </header>
   <p class="entity-aliases" data-pagefind-weight="0.4">{entity.aliases[locale]}</p>
   <p class="entity-summary">{entity.summary[locale]}</p>
+  {entity.kind === 'character' && <p class="entity-aliases">{isEntityDetailPublishable(entity, locale, sources) ? (ja ? '編成・使い方ガイドあり' : '已有配队与使用攻略') : (ja ? '名前・人物の基礎紹介' : '名称与人物基础介绍')}</p>}
   {entity.kind === 'kibo' && <p class="entity-aliases">{isEntityDetailPublishable(entity, locale, sources) ? (ja ? '入手・用途ガイドあり' : '已有获取与用途攻略') : (ja ? '名称・生態の基礎紹介' : '名称与生态基础介绍')}</p>}
   {entity.quote && <blockquote>{entity.quote[locale]}</blockquote>}
   {(entity.classification || entity.origin || entity.cv || entity.feature) && <dl class="entity-facts">
@@ -65,7 +66,7 @@ const category = entityCategory(entity);
     {entity.feature && <div><dt>{featureLabel}</dt><dd>{entity.feature[locale]}</dd></div>}
   </dl>}
   {detailAvailable && <div class="entity-card-action" style="padding: 0 0 1rem;">
-    <a class="text-link" href={`/${locale}/${entity.kind === 'character' ? 'characters' : 'kibo'}/${entity.id}/`}>{entity.kind === 'kibo' && isEntityDetailPublishable(entity, locale, sources) ? (ja ? '入手・用途を読む' : '查看获取与用途') : (ja ? '紹介を読む' : '查看介绍')}<Icon name="arrow" size={14}/></a>
+    <a class="text-link" href={`/${locale}/${entity.kind === 'character' ? 'characters' : 'kibo'}/${entity.id}/`}>{isEntityDetailPublishable(entity, locale, sources) ? (entity.kind === 'kibo' ? (ja ? '入手・用途を読む' : '查看获取与用途') : (ja ? '編成・使い方を読む' : '查看配队与使用')) : (ja ? '紹介を読む' : '查看介绍')}<Icon name="arrow" size={14}/></a>
   </div>}
   <footer class="entity-card-footer">
     <span>{ja ? '資料確認日：' : '资料核对：'}{source?.checkedAt || (ja ? '確認中' : '待核验')}</span>
