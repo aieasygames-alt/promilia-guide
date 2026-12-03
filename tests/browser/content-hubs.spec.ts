@@ -4,7 +4,7 @@ test('bilingual database and FAQ connect actual profiles, answers and guides on 
   await page.setViewportSize({ width: 320, height: 900 });
   for (const locale of ['zh-hans', 'ja']) {
     await page.goto(`/${locale}/database/`);
-    await expect(page.locator('section[aria-labelledby="characters"] tbody tr')).toHaveCount(5);
+    await expect(page.locator('section[aria-labelledby="characters"] tbody tr')).toHaveCount(7);
     await expect(page.locator('section[aria-labelledby="kibo"] tbody tr')).toHaveCount(7);
     await expect(page.locator('.world-regions dt')).toHaveCount(5);
     await expect(page.getByRole('link', { name: locale === 'ja' ? '資料の読み方' : '资料怎么看', exact: false })).toHaveAttribute('href', `/${locale}/faq/#database`);
@@ -35,16 +35,16 @@ test('region filter includes the Japanese-name Metsa and matches its count and p
     await expect(page.locator('[data-entity-id="metsa"]')).toBeVisible();
     await expect(page.locator('[data-entity-id="symphoria"]')).toBeVisible();
     await page.locator('[data-filter-target="all"]').click();
-    await expect(page.locator('.entity-card:visible')).toHaveCount(await page.locator('.preview-bar').count() ? 6 : 5);
+    await expect(page.locator('.entity-card:visible')).toHaveCount(await page.locator('.preview-bar').count() ? 8 : 7);
   }
 });
 
 test('updates show latest releases first and consolidate official announcement links', async ({ page }) => {
   for (const locale of ['zh-hans', 'ja']) {
     await page.goto(`/${locale}/updates/`);
-    await expect(page.locator('[data-site-update]').first()).toHaveAttribute('data-site-update', '2026-11-28');
-    await expect(page.locator('[data-site-update]').first()).toContainText(locale === 'ja' ? '読みやすく' : '阅读体验');
-    await expect(page.locator('[data-site-update]').first().locator(`a[href="/${locale}/guides/getting-started/"]`)).toBeVisible();
+    await expect(page.locator('[data-site-update]').first()).toHaveAttribute('data-site-update', '2026-12-03');
+    await expect(page.locator('[data-site-update]').first()).toContainText(locale === 'ja' ? 'メイプル' : '枫糖');
+    await expect(page.locator('[data-site-update]').first().locator(`a[href="/${locale}/systems/combat/"]`)).toBeVisible();
     const links = await page.locator('[data-announcement-url]').evaluateAll(nodes => nodes.map(node => node.getAttribute('data-announcement-url')!.replace(/\/$/, '')));
     expect(links.length).toBe(new Set(links).size);
     const dates = await page.locator('[data-announcement-url] time').allTextContents();

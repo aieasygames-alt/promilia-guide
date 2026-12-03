@@ -7,12 +7,14 @@ title: "Azur Promilia Kibo Guide: Butterfly Capture, Saddle & Training"
 description: "Follow an attributed China launch route to capture 森彩灵蝶, craft its saddle and equip it for riding. Also covers capture-card spending, potential training and regional rewards."
 author: Promilia Guide
 publishedAt: "2026-11-28"
-updatedAt: "2026-12-02"
+updatedAt: "2026-12-03"
 gameVersion: Launch version
 gameRegion: China capture and riding route; China/Japan rewards; Korean and Traditional Chinese reports attributed separately
 verification: editorial
 status: published
 sourceRefs:
+  - jp-appmedia-kibo-selection-2026-12-03
+  - jp-appmedia-morphore-route-2026-12-03
   - cn-xiyou-krisha-capture-2026-12-01
   - cn-wanzi-krisha-launch-2026-11-27
   - cn-taptap-krisha-unlock-2026-11-30
@@ -45,11 +47,11 @@ claimRevisions:
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
   jp-preregister-benefits: 1
-sourceRevision: 13
-translatedFromRevision: 13
+sourceRevision: 14
+translatedFromRevision: 14
 translationStatus: published
-reviewer: "Codex (publication authorized in conversation; catalog editorial and translation checks, no independent gameplay or human language review)"
-reviewedAt: "2026-12-02"
+reviewer: "Codex (publication authorized in conversation; editorial and translation checks, no independent gameplay or human language review)"
+reviewedAt: "2026-12-03"
 aliases:
   - 柯瑞夏
   - セレーシャ
@@ -68,6 +70,8 @@ related:
 order: 13
 minutes: 15
 revisions:
+  - date: "2026-12-03"
+    note: "Added the third-party No.171 name comparison and Japan story, capture, saddle and regional flight requirements."
   - date: "2026-12-02"
     note: "Added a purpose-based route index and Chinese/Japanese individual guides, retaining regional and name-evidence boundaries. Editorial and translation checks by Codex under the catalog update and standing deployment authorization; no independent gameplay or human language review claimed."
   - date: "2026-12-02"
@@ -85,6 +89,8 @@ revisions:
   - date: "2026-11-28"
     note: Added attributed launch material, exchange and teleport routes from Traditional Chinese posts and screenshots, with regional limits. Published under standing development and deployment authorization; no independent gameplay or language review claimed.
 readerUpdates:
+  - date: "2026-12-03"
+    note: "Added the third-party No.171 name comparison and Japan story, capture, saddle and regional flight requirements."
   - date: "2026-12-02"
     note: "Added a purpose-based route index and Chinese/Japanese individual guides, retaining regional and name-evidence boundaries."
   - date: "2026-12-02"
@@ -166,6 +172,12 @@ These are Chinese edition labels and attributed launch guidance. Use the Japanes
 | Crafted the saddle, but cannot call it | Wheel equipment, current bindings and scene prompts |
 
 Capture, saddle crafting and equipping are separate steps. Flight stamina, access across every map and exact capture probabilities are not established by this post. If you came for a Xiaoyu companion, also read the [Xiaoyu build choices](/en/systems/combat/#xiaoyu-build-start-with-枫糖-and-one-available-support); obtaining transport and investing in combat upgrades are separate decisions.
+
+### Japan’s No.171 モルフォーレ: story, FURY and flight permission
+
+The [Japan individual guide updated December 2](https://appmedia.jp/azurpromilia/80604331) says to defeat the boss in **迫り来る影**, then use the boss marker in **霧幻の幽境**, northeast 芽吹の谷. Wait for FURY to end, lower the final health bar and throw a ステラカード once capture probability appears. Its saddle is crafted under the farm workbench’s **冒険** category using **軟らかい木 ×10 and 繊維 ×20**. Set it as a mount and check the flight permission for the current region.
+
+The [Japan catalog](https://appmedia.jp/azurpromilia/80571718) lists No.171, wind/light elements and matching artwork. These support a third-party correspondence with the Chinese No.171 森彩灵蝶; an official multilingual table and English client name remain unverified. **幻惑の風** supplies a wind mark and wind-partner EX support, useful context for the [Xiaoyu team guide](/en/systems/combat/#xiaoyu-build). Japan’s task and ingredient labels do not establish the exact Chinese unlock quest or recipe. The individual guide is available in [Chinese](/zh-hans/kibo/phantomfly/) and [Japanese](/ja/kibo/phantomfly/).
 
 ## Before spending another Kibo capture card
 

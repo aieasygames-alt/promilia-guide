@@ -1,0 +1,68 @@
+[
+  {
+    "id": "xiaoyu",
+    "source": "https://webstatic.manjuu.com/web/static/azurpromilia.manjuu.com/home/assets/background-BPOao-rT.png",
+    "sourceSize": [
+      3840,
+      2160
+    ],
+    "sourceSha256": "d61680828a1a0db49e08e7f442b3845eb415b783e670c8bfa0d39eae1bd9a9af",
+    "transform": "Full image resized; no crop or generated content",
+    "outputs": [
+      {
+        "path": "public/images/entities/characters/xiaoyu-official-400w.webp",
+        "width": 400,
+        "height": 225,
+        "bytes": 13364,
+        "sha256": "339a241abf8149a040bf3404d8a47c341622ef7499eb684d63251e230e0ae75b"
+      },
+      {
+        "path": "public/images/entities/characters/xiaoyu-official-800w.webp",
+        "width": 800,
+        "height": 450,
+        "bytes": 39634,
+        "sha256": "bae178c80e340cb737ca4b2571dd1b7a9956933d1dfa79e50656b5e954a90c2c"
+      },
+      {
+        "path": "public/images/entities/characters/xiaoyu-official.webp",
+        "width": 1200,
+        "height": 675,
+        "bytes": 109228,
+        "sha256": "773900e3533d28f97021793331d2609c236aab98eccd7d9c47ebaa429aba4ce9"
+      }
+    ]
+  },
+  {
+    "id": "maple",
+    "source": "https://webstatic.manjuu.com/web/static/azurpromilia.manjuu.com/home/assets/background-Dy2nDOVJ.png",
+    "sourceSize": [
+      3840,
+      2160
+    ],
+    "sourceSha256": "adf8dd0fc36c14eb0ec505a6cb294699edad093962f6b7fb0e2dc2a0f81d21eb",
+    "transform": "Full image resized; no crop or generated content",
+    "outputs": [
+      {
+        "path": "public/images/entities/characters/maple-official-400w.webp",
+        "width": 400,
+        "height": 225,
+        "bytes": 7940,
+        "sha256": "fe624575782c19b5c255c9cb5b1cd7e3fb3efd05159e0f6a46a15573e94f356d"
+      },
+      {
+        "path": "public/images/entities/characters/maple-official-800w.webp",
+        "width": 800,
+        "height": 450,
+        "bytes": 23336,
+        "sha256": "4aa6d169d573f5d638d7b9faf2078f9cb29f2d384b809488de15ccdcf71a6082"
+      },
+      {
+        "path": "public/images/entities/characters/maple-official.webp",
+        "width": 1200,
+        "height": 675,
+        "bytes": 90254,
+        "sha256": "cdd1996d24a8ea5fe7779a649fffefac56dfcebb47ff987fac6579b3da35f5fd"
+      }
+    ]
+  }
+]

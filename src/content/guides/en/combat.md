@@ -7,12 +7,18 @@ title: "Azur Promilia Combat Guide: Xiaoyu Build, Teams & Kibo"
 description: "Xiaoyu team and anima alternatives, mark triggers and an equipment acquisition-to-inheritance route. Japan and China sources are separated with original client names."
 author: Promilia Guide
 publishedAt: "2026-11-28"
-updatedAt: "2026-12-02"
+updatedAt: "2026-12-03"
 gameVersion: Launch version
 gameRegion: "Japan and China build sources separated; Traditional Chinese material routes separately attributed"
 verification: editorial
 status: published
 sourceRefs:
+  - cn-character-pair-official-2026-12-03
+  - jp-character-pair-official-2026-12-03
+  - jp-appmedia-xiaoyu-2026-12-03
+  - jp-appmedia-maple-2026-12-03
+  - jp-appmedia-kibo-selection-2026-12-03
+  - jp-appmedia-morphore-route-2026-12-03
   - jp-appmedia-equipment-2026-12-01
   - jp-appmedia-xiaoyu-2026-12-01
   - cn-community-xiaoyu-shicha-2026-11-26
@@ -23,11 +29,11 @@ sourceRefs:
   - tc-community-map-travel-2026-11-28
 claimRefs: []
 claimRevisions: {}
-sourceRevision: 8
-translatedFromRevision: 8
+sourceRevision: 9
+translatedFromRevision: 9
 translationStatus: published
-reviewer: "Codex (repair authorized in conversation; editorial and translation checks, no independent human review)"
-reviewedAt: "2026-12-02"
+reviewer: "Codex (publication authorized in conversation; editorial and translation checks, no independent gameplay or human language review)"
+reviewedAt: "2026-12-03"
 aliases:
   - Xiaoyu build
   - 涂山小玉
@@ -41,6 +47,8 @@ related:
 order: 7
 minutes: 15
 revisions:
+  - date: "2026-12-03"
+    note: "Added individual character-guide links, the Japan support skill sequence and early Kibo role comparisons."
   - date: "2026-12-02"
     note: "Added shared planning/decision UI under the December 2 repair instruction. Codex checked arithmetic, localized copy and integration; no new gameplay test or independent human approval is claimed. Original game evidence unchanged."
   - date: "2026-12-01"
@@ -52,6 +60,8 @@ revisions:
   - date: "2026-11-28"
     note: Added attributed launch material, exchange and teleport routes from Traditional Chinese posts and screenshots, with regional limits. Published under standing development and deployment authorization; no independent gameplay or language review claimed.
 readerUpdates:
+  - date: "2026-12-03"
+    note: "Added individual character-guide links, the Japan support skill sequence and early Kibo role comparisons."
   - date: "2026-12-02"
     note: "Added a symptom-based decision aid for skill activation, accuracy, survival and damage bottlenecks."
   - date: "2026-12-01"
@@ -75,6 +85,7 @@ checklist:
     text: Use device troubleshooting for stutters or crashes
 ---
 
+<span id="xiaoyu-build"></span>
 ## Japan Xiaoyu build: supply marks before replacing equipment
 
 [AppMedia's December 1 Japan guide](https://appmedia.jp/azurpromilia/80593519) suggests **Xiaoyu (塗山小玉), the protagonist (主人公), and メイプル**. メイプル supplies light marks; the protagonist helps supply wind marks. The protagonist occupies one slot. Keep this Japan recommendation separate from the China launch examples below.
@@ -120,6 +131,24 @@ The third image recommends the weapon 「云啸风吟」 alongside four pieces o
 The pictured set description grants 「超限强度 +110」 at two pieces. At four pieces, **the wearer consuming a mark** raises their 「超限」 damage by 7% for 15 seconds, stacking up to three times. These terms and numbers describe the author’s screenshot. Match your current regional item description, equipped piece count and the character’s mark-consumption condition before building around the effect.
 
 The individual wind-damage, critical and other stats pictured on the items are examples, not universal endgame targets. The post does not provide a complete drop-location list, crafting recipe or tested skill rotation. Use each missing item’s current source entry rather than guessing materials from its name.
+
+<span id="maple-support"></span>
+## メイプル support: check the state and second skill stage
+
+[AppMedia’s December 3 メイプル guide](https://appmedia.jp/azurpromilia/80593516) starts with a charged attack to obtain **ニャンニャンラッシュ**, followed by **星響 → 星極 → the second stage of 星響**. While the state is active, the second stage is available within ten seconds and adds a light mark and team support. 星極 supplies light/wood marks and a support field. Confirm that the second stage actually activates before switching back to your attacker. Carrying the state through a character switch is listed under the first duplicate upgrade; it is not treated as a base ability here.
+
+China’s 枫糖 and Japan’s メイプル can be cross-checked through their Maple website lettering, artwork and the blue lucky colour/jelly introduction on the [China](https://azurpromilia.manjuu.com/home) and [Japan](https://azurpromilia.jp/character) official sites. This is a comparison of regional pages, not an official multilingual name table or proof of an English client name. The skill sequence above comes from the Japan guide. Individual guides are available for Xiaoyu in [Chinese](/zh-hans/characters/xiaoyu/) and [Japanese](/ja/characters/xiaoyu/), and for メイプル / 枫糖 in [Chinese](/zh-hans/characters/maple/) and [Japanese](/ja/characters/maple/).
+
+### Early Kibo: separate wind damage support from wind marks
+
+| Source scope | Candidate and role | Acquisition evidence |
+| --- | --- | --- |
+| China launch build image | 风音花 No.42 and 摩空球 No.86 | Suggested Xiaoyu candidates; a complete capture route was not verified in this update |
+| Japan Xiaoyu guide | フルネフィ: wind damage support | Japan catalog No.42 lists 芽吹の谷; damage support does not establish mark supply |
+| Japan メイプル guide | モーキュン: healing and EX-strength support | Japan catalog No.86 lists フリス; a wind element alone does not establish wind-mark supply |
+| Japan guide and Chinese reference comparison | No.171 モルフォーレ / 森彩灵蝶: wind marks, wind-partner EX support and flight | [Capture and saddle context](/en/systems/kibo/#phantomfly-route) separates regional requirements |
+
+Roles come from the character guides; the [Japan catalog cards](https://appmedia.jp/azurpromilia/80571718) add numbers and broad regions. The No.42/86 rows are not presented as official cross-language name mappings or exact capture locations. For a light-mark option, see the [モフリーネ acquisition context](/en/systems/kibo/#downybrinny-route).
 
 ## Build one usable team, then solve the fight’s main problem
 
