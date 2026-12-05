@@ -3225,5 +3225,32 @@
         "note": "Post and first promotional image verify the Japanese name and KRISHA spelling. This is not an English client screenshot or official multilingual glossary. Development image used only for naming and appearance."
       }
     }
+  },
+  {
+    "id": "cn-ios-store-reaudit-2026-12-05",
+    "title": "中国区App Store：12月5日版本1.0.2与3.9GB快照",
+    "publisher": "Apple / 蛮啾游戏",
+    "kind": "official-store",
+    "url": "https://apps.apple.com/cn/app/id6754017631",
+    "publishedAt": null,
+    "checkedAt": "2026-12-05",
+    "gameVersion": "中国区商店1.0.2展示",
+    "gameRegion": "中国大陆",
+    "status": "verified",
+    "excerpt": "页面新功能显示版本1.0.2、11月28日；信息显示大小3.9GB、iOS15.0或更高版本、简体中文。",
+    "note": "本轮浏览器直接读取产品页；不是安装、资源下载或运行测试。日本产品入口本次重定向到商店首页，未取得当前日服大小。",
+    "evidenceFile": "research/2026-12-05-content-reaudit/SOURCES.md",
+    "localized": {
+      "ja": {
+        "title": "中国区App Store：12月5日確認の1.0.2・3.9GB",
+        "note": "商品ページの表示のみ。インストール、全データ量、動作の検証ではありません。",
+        "publisher": "Apple / Manjuu"
+      },
+      "en": {
+        "title": "China App Store: version 1.0.2 and 3.9GB snapshot, December 5",
+        "note": "Product-page display only; no installation, full-resource download or gameplay test.",
+        "publisher": "Apple / Manjuu"
+      }
+    }
   }
 ]

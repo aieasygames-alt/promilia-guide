@@ -8,7 +8,7 @@ description: Japan and China launched November 26. Follow the opening checklist 
   client, account, mail, first pulls and post-launch login problems.
 author: Promilia Guide
 publishedAt: "2026-11-28"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-05"
 gameVersion: Launch version
 gameRegion: Japan and mainland China, described separately
 verification: official
@@ -44,11 +44,11 @@ claimRevisions:
   jp-preload-status: 6
   cn-public-launch-requirements: 1
   jp-public-launch-requirements: 1
-sourceRevision: 14
-translatedFromRevision: 14
+sourceRevision: 15
+translatedFromRevision: 15
 translationStatus: published
-reviewer: Project owner (publication authorized in conversation)
-reviewedAt: "2026-11-28"
+reviewer: Codex (content review; publication authorized in conversation)
+reviewedAt: "2026-12-05"
 aliases:
   - Azur Promilia launch checklist
   - Azur Promilia launch day
@@ -60,10 +60,14 @@ related:
 order: 1
 minutes: 5
 revisions:
+  - date: "2026-12-05"
+    note: "Site review: clarified dated notices and snapshots, aligned existing route references and shared facts, and retained verification limits."
   - date: "2026-11-28"
     note: Published a localized English guide under the project owner’s standing development and
       deployment authorization. No independent language review or gameplay test is claimed.
 readerUpdates:
+  - date: "2026-12-05"
+    note: "Site review: clarified dated notices and snapshots, aligned existing route references and shared facts, and retained verification limits."
   - date: "2026-11-28"
     note: Added English guidance with original regional names, source attribution and practical next
       steps.

@@ -7,12 +7,13 @@ title: 蓝色星原容量与配置要求：手机、iPad和PC确认表
 description: 11月24日两地官方FAQ：手机建议预留55GB以上、PC120GB以上。列日本与国服最低/推荐配置、鸿蒙差异，并区分商店包体、追加资源和实际安装占用。
 author: Promilia Guide 编辑部
 publishedAt: "2026-11-14"
-updatedAt: "2026-12-01"
+updatedAt: "2026-12-05"
 gameVersion: 公测正式版
 gameRegion: 中国大陆、日本（分地区说明）
 verification: official
 status: published
 sourceRefs:
+  - cn-ios-store-reaudit-2026-12-05
   - kr-official-download-specs-2026-12-01
   - cn-app-store-2026-11-14
   - cn-official-home-2026-11-14
@@ -37,7 +38,7 @@ sourceRefs:
   - sea-official-faq-2026-11-28
   - kr-official-launch-2026-11-28
   - tc-official-launch-2026-11-28
-sourceRevision: 17
+sourceRevision: 18
 translationStatus: published
 aliases:
   - 蓝色星原
@@ -57,6 +58,8 @@ related:
 order: 5
 minutes: 8
 revisions:
+  - date: "2026-12-05"
+    note: "全站复审：修正公告时态与日期快照，同步已补路线和共享事实；保留未核实范围。"
   - date: "2026-12-01"
     note: "补韩国官方PC建议160GB、安装约85GB与手机55GB，区分地区配置和下载流量。 本次按12月1日更新执行授权发布；不另称独立语言审校或游戏实测。"
   - date: "2026-11-28"
@@ -133,9 +136,11 @@ claimRevisions:
   cn-launch-troubleshooting: 1
   cn-login-support-rules: 1
   cn-cloud-gaming-launch: 1
-reviewer: "项目负责人（12月1日会话更新执行授权）"
-reviewedAt: "2026-12-01"
+reviewer: Codex（按既有开发发布授权进行内容复审）
+reviewedAt: "2026-12-05"
 readerUpdates:
+  - date: "2026-12-05"
+    note: "全站复审：修正公告时态与日期快照，同步已补路线和共享事实；保留未核实范围。"
   - date: "2026-12-01"
     note: "补韩国官方PC建议160GB、安装约85GB与手机55GB，区分地区配置和下载流量。"
   - date: "2026-11-28"
@@ -222,8 +227,8 @@ iOS机型与内存是公告分别列出的字段，本页按原文并列保留�
 
 | 数值 / 字段 | 来源与含义 | 不能据此判断什么 |
 | --- | --- | --- |
-| 3.9GB | 中国区App Store当前分发大小 | 日本版大小、全部资源或安装后占用 |
-| 3,644,462,080字节，约3.64GB（十进制） | Apple日本区商店应用信息，版本1.0.0 | 完整空间、追加资源大小或当前可安装状态 |
+| 3.9GB，版本1.0.2 | 中国区App Store于12月5日核对的分发大小 | 日本版大小、全部资源或安装后占用 |
+| 3,644,462,080字节，约3.64GB（十进制） | Apple日本区11月24日元数据快照，版本1.0.0；当前大小尚未另行核实 | 完整空间、追加资源大小或当前可安装状态 |
 | 手机55GB以上 / PC120GB以上 | 两地FAQ建议预留的剩余存储空间 | 实际下载量、实际安装占用或最低空间 |
 | 客户端追加资源大小 | 按客户端当次提示确认 | 尚未看到的后续更新量 |
 

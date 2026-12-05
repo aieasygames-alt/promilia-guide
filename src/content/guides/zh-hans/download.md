@@ -7,12 +7,13 @@ title: 蓝色星原官方下载：国服、日服、繁中与韩国PC手机入�
 description: 查国服、日服、繁中与韩国官方PC、Android、iPhone下载入口，区分SEA预约与英语版计划；按启动器、本体、追加资源和登录核对安装，附空间与故障排查。
 author: Promilia Guide 编辑部
 publishedAt: "2026-11-14"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-05"
 gameVersion: 公测正式版
 gameRegion: 中国大陆、日本、繁中、韩国、SEA及英语版（分地区说明）
 verification: official
 status: published
 sourceRefs:
+  - cn-ios-store-reaudit-2026-12-05
   - cn-launch-announcement-2026-10-23
   - cn-official-home-2026-11-14
   - cn-app-store-2026-11-14
@@ -55,7 +56,7 @@ sourceRefs:
   - sea-official-news-2026-11-28
   - en-release-window-2026-10-13
   - cn-thanks-download-update-2026-11-27
-sourceRevision: 20
+sourceRevision: 21
 translationStatus: published
 aliases:
   - 蓝色星原
@@ -78,6 +79,8 @@ related:
 order: 3
 minutes: 11
 revisions:
+  - date: "2026-12-05"
+    note: "全站复审：修正公告时态与日期快照，同步已补路线和共享事实；保留未核实范围。"
   - date: "2026-11-28"
     note: "更新公测后的下载与循环校验排查，衔接官方仍在优化的公告。"
   - date: "2026-11-14"
@@ -157,11 +160,11 @@ claimRefs:
 claimRevisions:
   cn-launch-date: 2
   cn-official-entry: 1
-  cn-ios-store: 3
+  cn-ios-store: 4
   cn-platform-details: 3
   cn-preload-status: 6
   cn-test-client-history: 1
-  jp-release-status: 2
+  jp-release-status: 3
   cn-ios-compatibility: 1
   jp-official-entry: 2
   jp-platform-plan: 1
@@ -179,9 +182,11 @@ claimRevisions:
   cn-launch-troubleshooting: 1
   cn-login-support-rules: 1
   cn-cloud-gaming-launch: 1
-reviewer: 项目负责人（会话发布确认）
-reviewedAt: "2026-11-28"
+reviewer: Codex（按既有开发发布授权进行内容复审）
+reviewedAt: "2026-12-05"
 readerUpdates:
+  - date: "2026-12-05"
+    note: "全站复审：修正公告时态与日期快照，同步已补路线和共享事实；保留未核实范围。"
   - date: "2026-11-28"
     note: "更新公测后的下载与循环校验排查，衔接官方仍在优化的公告。"
   - date: "2026-11-28"
@@ -252,7 +257,7 @@ readerUpdates:
 
 ## 商店大小为什么不等于完整空间？
 
-中国区App Store展示3.9GB。Apple日本区元数据的分发体积为3,644,462,080字节，约3.64GB（十进制）。它们都不是完整下载量或安装后占用。
+12月5日核对的中国区App Store显示1.0.2版、3.9GB。11月24日取得的Apple日本区元数据为1.0.0版、3,644,462,080字节，约3.64GB（十进制）；后者是历史快照，当前版本和大小尚未另行核实。它们都不是完整下载量或安装后占用。
 
 两地FAQ的手机55GB以上、PC120GB以上是建议预留空间，不是下载进度条最终会显示的大小。不要相加或用固定倍数换算；本体、追加资源、展开临时空间与安装后占用分别记录。
 
@@ -260,7 +265,7 @@ readerUpdates:
 
 11月27日核查的[TapTap玩家原帖](https://www.taptap.cn/moment/875190460434352579)描述预下载、上线后又多次追加资源。这是国服个人经历，帖中大小是个人记录，不能当作统一补丁体积，也不能证明所有追加下载都是故障。两地FAQ原本就说明安装本体后还需追加数据。
 
-如果每次启动都重复同一份内容，先记录启动器／游戏版本、每轮资源名与大小、是否完成校验、剩余空间、安装目录及完整错误。检查是否实际使用同一目录、下载是否成功写入且保存，再按本页对应地区FAQ重试与重启。不同版本追加新资源，与同版本反复校验失败应分开反馈。[11月27日国服公告](https://www.taptap.cn/moment/875477210155189543)说明优化仍在进行，尚未宣布全部修复；遇到循环失败时，先保留记录再联系官方，不必反复卸载。
+如果每次启动都重复同一份内容，先记录启动器／游戏版本、每轮资源名与大小、是否完成校验、剩余空间、安装目录及完整错误。检查是否实际使用同一目录、下载是否成功写入且保存，再按本页对应地区FAQ重试与重启。不同版本追加新资源，与同版本反复校验失败应分开反馈。[11月27日国服公告](https://www.taptap.cn/moment/875477210155189543)当时说明优化仍在进行；这不代表当前修复状态，需结合当前版本与后续公告判断；遇到循环失败时，先保留记录再联系官方，不必反复卸载。
 
 客户端能进但画面掉帧，与下载失败是不同问题，见[配置与掉帧排查](/zh-hans/guides/requirements/)；仍失败时带记录联系[对应地区客服](/zh-hans/guides/support/)。
 
@@ -343,8 +348,9 @@ readerUpdates:
 
 两地开始公告均说明追加资源以增量方式提供，PC资源较大，但没有公布固定追加GB数。不需要重新下载完整客户端，也不等于无需更新。建议预留120GB／55GB见[配置与空间表](/zh-hans/guides/requirements/)，实际追加量以客户端提示为准。
 
-## 国服首次下载专项优化仍在进行
+<span id="国服首次下载专项优化仍在进行"></span>
+## 国服11月27日下载优化公告说明
 
-[11月27日官方说明](https://www.taptap.cn/moment/875477210155189543)确认：资源包较大和网络波动时，部分iOS设备下载／校验等待偏长，个别进度停滞或登录页反复校验。官方已定位问题，正调整资源分包、校验逻辑与断点续传，按端分批推送、iOS优先。**这不是全部修复完成公告。**
+[国服11月27日公告](https://www.taptap.cn/moment/875477210155189543)记录了当时资源包较大和网络波动下，部分iOS设备下载／校验等待偏长、个别进度停滞或登录页反复校验的反馈。公告当时说明已定位问题，正调整资源分包、校验逻辑与断点续传，按端分批推送、iOS优先。**该历史公告不证明当前仍有相同故障，也不证明全部修复；请结合当前版本与后续官方说明判断。**
 
 记录卡在本体、追加资源、校验还是登录，以及设备、版本、错误和时间，再按对应国服FAQ处理，仍失败找官方客服。不据此认定日服同样故障，也不反复删除已下载资源。空间紧张可另查官方[云游戏](/zh-hans/guides/cloud-gaming/)，网络和账号条件单独确认。

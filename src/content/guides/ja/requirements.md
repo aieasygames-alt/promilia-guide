@@ -7,12 +7,13 @@ title: アズールプロミリアの容量・推奨スペック｜スマホ・P
 description: 日本公式FAQはスマホ55GB以上・PC120GB以上の空き容量を推奨。最低・推奨スペック、iPhone・iPadの確認点、ストアサイズと追加データの違いを解説。
 author: Promilia Guide 編集部
 publishedAt: "2026-11-14"
-updatedAt: "2026-12-01"
+updatedAt: "2026-12-05"
 gameVersion: 正式サービス版
 gameRegion: 中国本土・日本（地域別に記載）
 verification: official
 status: published
 sourceRefs:
+  - cn-ios-store-reaudit-2026-12-05
   - kr-official-download-specs-2026-12-01
   - cn-app-store-2026-11-14
   - cn-official-home-2026-11-14
@@ -37,7 +38,7 @@ sourceRefs:
   - sea-official-faq-2026-11-28
   - kr-official-launch-2026-11-28
   - tc-official-launch-2026-11-28
-sourceRevision: 17
+sourceRevision: 18
 translationStatus: published
 aliases:
   - 蓝色星原
@@ -57,6 +58,8 @@ related:
 order: 5
 minutes: 8
 revisions:
+  - date: "2026-12-05"
+    note: "全体再点検で告知時点と現在を区別し、日付付き記録・既存ガイドとの整合を修正。未確認事項の範囲を保持。"
   - date: "2026-12-01"
     note: "韓国公式のPC推奨160GB・インストール約85GBを追加し、日本の要件と分離。 本次按12月1日更新执行授权发布；不另称独立语言审校或游戏实测。"
   - date: "2026-11-28"
@@ -102,7 +105,7 @@ revisions:
     note: 地域・言語、公式ギフト、コード告知、DL最適化の該当箇所を更新。会話内の開発・公開承認に基づき、独立した言語校閲や実機検証は示しません。
   - date: "2026-11-28"
     note: 読者向け表現・地域別の順序を修正。既存の公開指示に基づく編集更新であり、独立言語校閲やゲーム実機検証の記録ではありません。
-translatedFromRevision: 17
+translatedFromRevision: 18
 claimRefs:
   - cn-opening-time
   - jp-opening-time
@@ -137,9 +140,11 @@ claimRevisions:
   cn-launch-troubleshooting: 1
   cn-login-support-rules: 1
   cn-cloud-gaming-launch: 1
-reviewer: "项目负责人（12月1日会话更新执行授权）"
-reviewedAt: "2026-12-01"
+reviewer: Codex（按既有开发发布授权进行内容复审）
+reviewedAt: "2026-12-05"
 readerUpdates:
+  - date: "2026-12-05"
+    note: "全体再点検で告知時点と現在を区別し、日付付き記録・既存ガイドとの整合を修正。未確認事項の範囲を保持。"
   - date: "2026-12-01"
     note: "韓国公式のPC推奨160GB・インストール約85GBを追加し、日本の要件と分離。"
   - date: "2026-11-28"
@@ -226,8 +231,8 @@ iOSの機種名とメモリーは原文の別々の項目をそのまま記載�
 
 | 値・項目 | 出典と意味 | この値だけでは分からないこと |
 | --- | --- | --- |
-| 3,644,462,080バイト、約3.64GB（十進表記） | Appleの日本向けストア情報、バージョン1.0.0 | 全データ容量、追加データ量、現在のインストール可否 |
-| 3.9GB | 中国区App Storeの配布サイズ | 日本版のサイズや全データ容量 |
+| 3,644,462,080バイト、約3.64GB（十進表記） | 11月24日のApple日本向けメタデータ、1.0.0。現在の容量は今回未確認 | 全データ容量、追加データ量、現在のインストール可否 |
+| 3.9GB、1.0.2 | 12月5日確認の中国区App Store配布サイズ | 日本版のサイズや全データ容量 |
 | スマホ55GB以上・PC120GB以上 | 各地域FAQが推奨する空き容量 | 実際のダウンロード量、占有量、最低空き容量 |
 | クライアント内の追加データ表示 | その時点で取得する資源の案内 | まだ案内されていない更新データ量 |
 

@@ -7,7 +7,7 @@ title: アズールプロミリア初心者攻略｜序盤・特典・デイリ�
 description: 始めたら何をする？アカウント選び、メインストーリー、メール特典、初回ガチャの順に案内。デイリーが見つからないときや短時間で遊ぶ日の進め方も。
 author: Promilia Guide 編集部
 publishedAt: "2026-11-14"
-updatedAt: "2026-12-01"
+updatedAt: "2026-12-05"
 gameVersion: 正式サービス版
 gameRegion: 日本・中国本土、韓国・繁体字版の投稿は別記
 verification: editorial
@@ -43,7 +43,7 @@ sourceRefs:
   - kr-community-auto-seeds-2026-11-27
   - tc-community-weekly-materials-2026-11-28
   - tc-community-map-travel-2026-11-28
-sourceRevision: 22
+sourceRevision: 23
 translationStatus: published
 aliases:
   - 蓝色星原
@@ -67,6 +67,8 @@ related:
 order: 6
 minutes: 14
 revisions:
+  - date: "2026-12-05"
+    note: "全体再点検で告知時点と現在を区別し、日付付き記録・既存ガイドとの整合を修正。未確認事項の範囲を保持。"
   - date: "2026-12-01"
     note: "日本版「活躍」の前提・段階報酬の受取・日本時間の更新を追加。 本次按12月1日更新执行授权发布；不另称独立语言审校或游戏实测。"
   - date: "2026-11-28"
@@ -123,7 +125,7 @@ revisions:
     note: 読者向け表現・地域別の順序を修正。既存の公開指示に基づく編集更新であり、独立言語校閲やゲーム実機検証の記録ではありません。
   - date: "2026-11-28"
     note: 繁体字版の公測投稿と画像から素材・交換・転送の手順を追加。地域差を明記。 既存の開発・公開指示に基づく更新で、独立言語校閲や実機検証は主張しません。
-translatedFromRevision: 22
+translatedFromRevision: 23
 checklist:
   - id: region
     text: 遊ぶ地域・サーバー・アカウントを選ぶ
@@ -165,7 +167,7 @@ claimRevisions:
   cn-launch-date: 2
   cn-official-entry: 1
   cn-opening-time: 4
-  jp-release-status: 2
+  jp-release-status: 3
   jp-official-entry: 2
   jp-preload-status: 6
   jp-opening-time: 2
@@ -185,9 +187,11 @@ claimRevisions:
   cn-login-support-rules: 1
   cn-service-status: 1
   jp-service-status: 1
-reviewer: "项目负责人（12月1日会话更新执行授权）"
-reviewedAt: "2026-12-01"
+reviewer: Codex（按既有开发发布授权进行内容复审）
+reviewedAt: "2026-12-05"
 readerUpdates:
+  - date: "2026-12-05"
+    note: "全体再点検で告知時点と現在を区別し、日付付き記録・既存ガイドとの整合を修正。未確認事項の範囲を保持。"
   - date: "2026-12-01"
     note: "日本版「活躍」の前提・段階報酬の受取・日本時間の更新を追加。"
   - date: "2026-11-28"
@@ -204,7 +208,7 @@ readerUpdates:
 
 「活躍」を開く→デイリーの目標を確認する→任務を達成して報酬を受け取る→活躍度100まで進める→画面下の段階報酬も回収、の順です。任務達成と段階報酬の受取は別々に確認してください。同資料の更新時刻は**日本時間で毎日5:00、ウィークリーは月曜日5:00**。ほかの地域のサーバーには流用しません。
 
-[12月3日開始予定の「キボ偵察隊」](/ja/guides/resources/#日本予告12月3日開始のキボ偵察隊)には別の主線条件があります。開始前に前提を進め、具体的な対象は開催後の案内を確認しましょう。
+[「キボ偵察隊」の12月3日～17日の日程と前提](/ja/guides/resources/#日本予告12月3日開始のキボ偵察隊)も確認できます。別の主線条件があるため、現在の対象と受取状態をゲーム内で照合しましょう。
 
 ## 始めたばかりなら何をする？
 

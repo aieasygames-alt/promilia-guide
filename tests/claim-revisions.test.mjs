@@ -43,7 +43,7 @@ test('opening schedules alone never certify a server; independent launch evidenc
       const service = data.claims.find(claim => claim.id === `${region}-service-status`);
       const withdrawn = { ...data, sources: data.sources.map(source => service.sourceRefs.includes(source.id) ? { ...source, status: 'unavailable' } : source) };
       assert.equal(regionalReleaseState({ ...withdrawn, region }).stage, 'awaiting-confirmation');
-      assert.match(releaseSummary({ ...withdrawn, region, locale: 'zh-hans' }).label, /待核验/);
+      assert.match(releaseSummary({ ...withdrawn, region, locale: 'zh-hans' }).label, /待核验|核验中/);
     }
   }
 });

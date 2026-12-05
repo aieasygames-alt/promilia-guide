@@ -45,7 +45,7 @@ test('mobile registration cannot become a PC client and Japanese evidence fails 
     assert.equal(row.entryUrl, null);
     assert.equal(row.date, null);
   }
-  assert.equal(result.find((row) => row.id === 'cn-ios').stage, 'preload');
+  assert.equal(result.find((row) => row.id === 'cn-ios').stage, 'download');
   assert.equal(result.find((row) => row.id === 'cn-ios').date, '2026-11-26');
 });
 

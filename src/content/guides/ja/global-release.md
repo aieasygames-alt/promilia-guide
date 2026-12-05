@@ -7,12 +7,13 @@ title: アズールプロミリアの海外版｜韓国・繁体字・SEAと英�
 description: 日本・中国本土・繁体字・韓国とSEA版の公式入口を比較。英語版は2027年夏が目標。言語・アカウント・時期を版ごとに確認します。
 author: Promilia Guide 編集部
 publishedAt: "2026-11-14"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-05"
 gameVersion: 正式サービス版
 gameRegion: 日本・中国本土・繁体字・韓国・SEAと英語版予定（版別）
 verification: official
 status: published
 sourceRefs:
+  - cn-ios-store-reaudit-2026-12-05
   - cn-launch-announcement-2026-10-23
   - cn-official-home-2026-11-14
   - cn-app-store-2026-11-14
@@ -41,7 +42,7 @@ sourceRefs:
   - sea-official-home-2026-11-28
   - sea-official-news-2026-11-28
   - en-release-window-2026-10-13
-sourceRevision: 15
+sourceRevision: 16
 translationStatus: published
 aliases:
   - 蓝色星原
@@ -63,6 +64,8 @@ related:
 order: 2
 minutes: 8
 revisions:
+  - date: "2026-12-05"
+    note: "全体再点検で告知時点と現在を区別し、日付付き記録・既存ガイドとの整合を修正。未確認事項の範囲を保持。"
   - date: "2026-11-14"
     note: 編集用の下書きを作成。ゲーム情報と公式用語は確認中。
   - date: "2026-11-14"
@@ -104,7 +107,7 @@ revisions:
     note: 地域・言語、公式ギフト、コード告知、DL最適化の該当箇所を更新。会話内の開発・公開承認に基づき、独立した言語校閲や実機検証は示しません。
   - date: "2026-11-28"
     note: 読者向け表現・地域別の順序を修正。既存の公開指示に基づく編集更新であり、独立言語校閲やゲーム実機検証の記録ではありません。
-translatedFromRevision: 15
+translatedFromRevision: 16
 claimRefs:
   - cn-launch-date
   - cn-ios-store
@@ -125,9 +128,9 @@ claimRefs:
   - jp-service-status
 claimRevisions:
   cn-launch-date: 2
-  cn-ios-store: 3
+  cn-ios-store: 4
   cn-opening-time: 4
-  jp-release-status: 2
+  jp-release-status: 3
   tc-official-announcement: 2
   jp-official-entry: 2
   jp-platform-plan: 1
@@ -141,9 +144,11 @@ claimRevisions:
   jp-public-launch-platform-rules: 1
   cn-service-status: 1
   jp-service-status: 1
-reviewer: 项目负责人（会话发布确认）
-reviewedAt: "2026-11-28"
+reviewer: Codex（按既有开发发布授权进行内容复审）
+reviewedAt: "2026-12-05"
 readerUpdates:
+  - date: "2026-12-05"
+    note: "全体再点検で告知時点と現在を区別し、日付付き記録・既存ガイドとの整合を修正。未確認事項の範囲を保持。"
   - date: "2026-11-28"
     note: 地域別の説明を簡潔にし、各版の入口とSEA・英語版の予定を区別しました。
 ---

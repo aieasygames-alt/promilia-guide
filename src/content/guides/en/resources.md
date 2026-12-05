@@ -50,13 +50,15 @@ claimRevisions:
   jp-kibo-web-rewards: 1
   cn-kibo-web-rewards: 1
   cn-preregister-mail-benefits: 1
-sourceRevision: 18
-translatedFromRevision: 18
+sourceRevision: 19
+translatedFromRevision: 19
 translationStatus: published
-reviewer: "Codex (publication authorized by December 5 evidence request and standing authorization; editorial and translation checks, no independent gameplay or human language review)"
+reviewer: Codex (content review; publication authorized in conversation)
 reviewedAt: "2026-12-05"
 minutes: 8
 revisions:
+  - date: "2026-12-05"
+    note: "Site review: clarified dated notices and snapshots, aligned existing route references and shared facts, and retained verification limits."
   - date: "2026-12-05"
     note: "Added three China shop prices and period allowances, including a 360-currency budget for two egg selections; full inventory and fixed reset times remain unverified."
   - date: "2026-12-05"
@@ -86,6 +88,8 @@ revisions:
       authorized by the project owner’s current request and standing deployment
       instruction. No independent language review or gameplay test claimed.
 readerUpdates:
+  - date: "2026-12-05"
+    note: "Site review: clarified dated notices and snapshots, aligned existing route references and shared facts, and retained verification limits."
   - date: "2026-12-05"
     note: "Added three China shop prices and period allowances, including a 360-currency budget for two egg selections; full inventory and fixed reset times remain unverified."
   - date: "2026-12-05"
@@ -140,12 +144,13 @@ The label means a current-period allowance, without specifying a week or month. 
 
 The official source says “cycle reset” without specifying a weekday, hour or cycle length. Follow the current China game timer and later announcements. This guide does not classify it as a fixed weekly task or establish matching rules and names for Japan, Traditional Chinese or English versions.
 
-## Japan preview: Kibo scout event on December 3
+<span id="japan-preview-kibo-scout-event-on-december-3"></span>
+## Japan Kibo scout event: December 3–17 schedule and prerequisite
 
 The [official Japan November 30 notice](https://x.com/AzurPromilia_JP/status/2127342167895237117) previews キボ偵察隊. The details below follow that announcement; check the current in-game screen for targets and claim status. The post gives **December 3, 2026 at 05:00 through December 17 at 04:59**, without a separate time-zone label. Check the Japan event screen; do not apply these hours to another server.
 
 - Prerequisite: complete 先へ進む in chapter one, はじめての芽吹の谷.
-- After opening, Starlink with the specified Kibo to collect points and claim rewards at the target thresholds. Content unlocks or updates over seven days, so the full set will not necessarily appear on day one.
+- When participating, check the day’s specified Kibo and Starlink with them to collect points and claim rewards at the target thresholds. Content unlocks or updates over seven days, so the full set will not necessarily appear on day one.
 - Announced rewards include 曙光のタマゴ, 大粒の源脈の実 and 完熟の星満の果実. The preview does not give every target, point threshold or quantity.
 
 This Japan in-game event is separate from [redeem codes](/en/guides/redeem-codes/), thank-you mail and the web Kibo adventure. Follow the current in-game event details.

@@ -36,7 +36,7 @@ sourceRefs:
   - tc-thanks-mail-2026-11-27
   - jp-thanks-mail-2026-11-27
   - jp-redeem-azpr1126-2026-11-26
-sourceRevision: 18
+sourceRevision: 19
 translationStatus: published
 aliases:
   - 开荒资源
@@ -58,6 +58,8 @@ related:
 order: 8
 minutes: 18
 revisions:
+  - date: "2026-12-05"
+    note: "全站复审：修正公告时态与日期快照，同步已补路线和共享事实；保留未核实范围。"
   - date: "2026-12-05"
     note: "补国服日渡尘影商店三项实机价格与本期限购、自选蛋360代币预算；完整商店及固定重置时刻仍待核。"
   - date: "2026-12-05"
@@ -122,9 +124,11 @@ claimRevisions:
   jp-preregister-benefits: 1
   cn-test-recharge-return: 1
   cn-preregister-mail-benefits: 1
-reviewer: "Codex (publication authorized by December 5 evidence request and standing authorization; editorial and translation checks, no independent gameplay or human language review)"
+reviewer: Codex（按既有开发发布授权进行内容复审）
 reviewedAt: "2026-12-05"
 readerUpdates:
+  - date: "2026-12-05"
+    note: "全站复审：修正公告时态与日期快照，同步已补路线和共享事实；保留未核实范围。"
   - date: "2026-12-05"
     note: "补国服日渡尘影商店三项实机价格与本期限购、自选蛋360代币预算；完整商店及固定重置时刻仍待核。"
   - date: "2026-12-05"
@@ -198,15 +202,16 @@ readerUpdates:
 
 各行只用于对应地区的购买／领取条件。装扮公告不能证明增加战斗能力、解锁飞行或赠送奇波本体；日服第2天礼包奖励也不等于所有玩家登录第2天免费获得。是否购买请先核对当前商城说明。
 
-## 日服预告：12月3日「キボ偵察隊」
+<span id="日服预告12月3日キボ偵察隊"></span>
+## 日服「キボ偵察隊」：12月3日至17日日程与前置
 
 [日本官方11月30日原帖](https://x.com/AzurPromilia_JP/status/2127342167895237117)预告了「キボ偵察隊」。本文按该次公告整理；当前目标和领取状态请查看游戏内活动页。原文期间为**2026年12月3日05:00～12月17日04:59**，未另列时区；请以日服活动画面时间为准，不套用到其他服务器。
 
 - 前置：完成主线第一章「はじめての芽吹の谷」中的「先へ進む」。
-- 开幕后：查看当日开放的指定奇波，与其「スターリンク」收集积分，再在达到目标后领取奖励。内容分7天依次开放／更新，首日未出现全部内容不一定是异常。
+- 参与时：查看当日开放的指定奇波，与其「スターリンク」收集积分，再在达到目标后领取奖励。内容分7天依次开放／更新，首日未出现全部内容不一定是异常。
 - 告知列举的奖励为「曙光のタマゴ」「大粒の源脈の実」「完熟の星満の果実」等；没有公布的具体积分、全部目标和数量不补造。
 
-这是日服游戏内活动预告，和[兑换码](/zh-hans/guides/redeem-codes/)、邮件感谢礼、Web巢穴探索分别处理。请先读当前游戏内细则，再安排捕获与领取。
+这是日服游戏内活动的公告日程，和[兑换码](/zh-hans/guides/redeem-codes/)、邮件感谢礼、Web巢穴探索分别处理。请先读当前游戏内细则，再安排捕获与领取。
 
 ## 11月27日感谢礼：三地分开领取，不需要兑换码
 

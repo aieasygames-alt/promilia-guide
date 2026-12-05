@@ -7,7 +7,7 @@ title: アズールプロミリア配信日・開始時間｜ダウンロード�
 description: 日本版は11月26日に正式サービス開始。PC・スマホのダウンロード、初回特典、ガチャとログインできないときの対処法を案内します。
 author: Promilia Guide 編集部
 publishedAt: "2026-11-14"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-05"
 gameVersion: 正式サービス版
 gameRegion: 中国本土・日本（地域別に記載）
 verification: official
@@ -43,7 +43,7 @@ sourceRefs:
   - sea-official-home-2026-11-28
   - sea-official-news-2026-11-28
   - en-release-window-2026-10-13
-sourceRevision: 14
+sourceRevision: 15
 translationStatus: published
 aliases:
   - 蓝色星原
@@ -63,6 +63,8 @@ related:
 order: 1
 minutes: 4
 revisions:
+  - date: "2026-12-05"
+    note: "全体再点検で告知時点と現在を区別し、日付付き記録・既存ガイドとの整合を修正。未確認事項の範囲を保持。"
   - date: "2026-11-14"
     note: 編集用の下書きを作成。ゲーム情報と公式用語は確認中。
   - date: "2026-11-14"
@@ -99,7 +101,7 @@ revisions:
     note: 正式サービス開始告知と出典を更新。プレイヤー投稿は個別報告として明記。責任者の開発・公開指示に基づき公開し、独立言語校閲・実機検証を完了したとは記録しません。
   - date: "2026-11-28"
     note: 読者向け表現・地域別の順序を修正。既存の公開指示に基づく編集更新であり、独立言語校閲やゲーム実機検証の記録ではありません。
-translatedFromRevision: 14
+translatedFromRevision: 15
 claimRefs:
   - cn-launch-date
   - cn-official-entry
@@ -119,7 +121,7 @@ claimRevisions:
   cn-launch-date: 2
   cn-official-entry: 1
   cn-opening-time: 4
-  jp-release-status: 2
+  jp-release-status: 3
   jp-official-entry: 2
   jp-preload-status: 6
   jp-opening-time: 2
@@ -130,9 +132,11 @@ claimRevisions:
   jp-public-launch-platform-rules: 1
   cn-service-status: 1
   jp-service-status: 1
-reviewer: 项目负责人（会话发布确认）
-reviewedAt: "2026-11-28"
+reviewer: Codex（按既有开发发布授权进行内容复审）
+reviewedAt: "2026-12-05"
 readerUpdates:
+  - date: "2026-12-05"
+    note: "全体再点検で告知時点と現在を区別し、日付付き記録・既存ガイドとの整合を修正。未確認事項の範囲を保持。"
   - date: "2026-11-28"
     note: 配信状況、ダウンロード、特典、ログインの案内を目的別に整理しました。
 ---

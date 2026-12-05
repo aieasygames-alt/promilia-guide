@@ -46,7 +46,7 @@ related:
   - global-release
 author: Promilia Guide
 publishedAt: "2026-11-26"
-updatedAt: "2026-12-01"
+updatedAt: "2026-12-05"
 gameVersion: Launch version
 gameRegion: Japan and mainland China; Korean and Traditional Chinese reports labeled separately
 verification: editorial
@@ -64,13 +64,15 @@ claimRevisions:
   jp-account-deletion-terms: 1
   cn-service-status: 1
   jp-service-status: 1
-sourceRevision: 22
-translatedFromRevision: 22
+sourceRevision: 23
+translatedFromRevision: 23
 translationStatus: published
-reviewer: "Project owner (publication authorized by December 1 update execution instruction)"
-reviewedAt: "2026-12-01"
+reviewer: Codex (content review; publication authorized in conversation)
+reviewedAt: "2026-12-05"
 minutes: 10
 revisions:
+  - date: "2026-12-05"
+    note: "Site review: clarified dated notices and snapshots, aligned existing route references and shared facts, and retained verification limits."
   - date: "2026-12-01"
     note: "Added Japan daily prerequisites, milestone collection and explicitly Japan-time daily and weekly resets. Published under the December 1 execution instruction; no independent language review or gameplay test claimed."
   - date: "2026-11-28"
@@ -101,6 +103,8 @@ checklist:
   - id: rules
     text: Read current reward conditions and regional banner details
 readerUpdates:
+  - date: "2026-12-05"
+    note: "Site review: clarified dated notices and snapshots, aligned existing route references and shared facts, and retained verification limits."
   - date: "2026-12-01"
     note: "Added Japan daily prerequisites, milestone collection and explicitly Japan-time daily and weekly resets."
   - date: "2026-11-28"
@@ -117,7 +121,7 @@ readerUpdates:
 
 Open 活躍, check the daily objectives, complete tasks and collect their rewards, reach 100 activity, then collect the milestone rewards along the bottom. Completing tasks and claiming milestones are separate checks. The source explicitly labels resets in **Japan time: daily at 05:00, weekly on Monday at 05:00**. This does not establish the reset schedule for other servers.
 
-Japan players can also prepare the separate story prerequisite for the [December 3 キボ偵察隊 event](/en/guides/resources/#japan-preview-kibo-scout-event-on-december-3). Specific targets will be available in the event after it opens.
+Japan players can check the [December 3–17 キボ偵察隊 announcement schedule and separate story prerequisite](/en/guides/resources/#japan-preview-kibo-scout-event-on-december-3). Use the current in-game event page for targets and claim status.
 
 ## What should you do first in Azur Promilia?
 

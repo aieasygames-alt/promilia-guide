@@ -7,12 +7,13 @@ title: "Azur Promilia System Requirements & Size: PC, Android, iOS"
 description: "Azur Promilia system requirements and size: PC, Android and iOS specs, 120GB PC / 55GB mobile recommended free space, and what is known about download size."
 author: Promilia Guide
 publishedAt: "2026-11-25"
-updatedAt: "2026-12-01"
+updatedAt: "2026-12-05"
 gameVersion: Launch version
 gameRegion: Japan and mainland China, described separately
 verification: official
 status: published
 sourceRefs:
+  - cn-ios-store-reaudit-2026-12-05
   - kr-official-download-specs-2026-12-01
   - cn-ios-store-followup-2026-11-24
   - cn-cloud-launch-2026-11-26
@@ -48,11 +49,11 @@ claimRevisions:
   cn-launch-troubleshooting: 1
   cn-login-support-rules: 1
   cn-cloud-gaming-launch: 1
-sourceRevision: 17
-translatedFromRevision: 17
+sourceRevision: 18
+translatedFromRevision: 18
 translationStatus: published
-reviewer: "Project owner (publication authorized by December 1 update execution instruction)"
-reviewedAt: "2026-12-01"
+reviewer: Codex (content review; publication authorized in conversation)
+reviewedAt: "2026-12-05"
 aliases:
   - Azur Promilia
   - azurpromilia
@@ -69,6 +70,8 @@ related:
   - getting-started
   - support
 revisions:
+  - date: "2026-12-05"
+    note: "Site review: clarified dated notices and snapshots, aligned existing route references and shared facts, and retained verification limits."
   - date: "2026-12-01"
     note: "Added official Korea PC storage and installed-size figures, separated from Japan/China free-space recommendations and download traffic. Published under the December 1 execution instruction; no independent language review or gameplay test claimed."
   - date: "2026-11-28"
@@ -107,6 +110,8 @@ revisions:
 order: 3
 minutes: 8
 readerUpdates:
+  - date: "2026-12-05"
+    note: "Site review: clarified dated notices and snapshots, aligned existing route references and shared facts, and retained verification limits."
   - date: "2026-12-01"
     note: "Added official Korea PC storage and installed-size figures, separated from Japan/China free-space recommendations and download traffic."
   - date: "2026-11-28"
@@ -227,8 +232,8 @@ The store's base-app payload and the FAQ's recommended free space describe diffe
 
 | Checked value | Source / meaning | What it does not establish |
 | --- | --- | --- |
-| 3.9GB, version 1.0.1 | China App Store distribution display checked November 24 | Complete resources, Japan app size or final installed space |
-| 3,644,462,080 bytes, about 3.64GB in decimal units; version 1.0.0 | Japan [Apple metadata lookup](https://itunes.apple.com/lookup?id=6787982572&country=jp), checked November 24 | Full game size, additional-resource size or personal installation eligibility |
+| 3.9GB, version 1.0.2 | China App Store distribution display checked December 5 | Complete resources, Japan app size or final installed space |
+| 3,644,462,080 bytes, about 3.64GB in decimal units; version 1.0.0 | Japan [Apple metadata lookup](https://itunes.apple.com/lookup?id=6787982572&country=jp), historical snapshot checked November 24; current Japan version and size not reverified this round | Full game size, additional-resource size or personal installation eligibility |
 | At least 55GB mobile / 120GB PC | Regional FAQ recommended free space | An exact download amount or measured final installed size |
 
 Both FAQs describe additional resources after the base client. Do not add the store payload to the free-space recommendation and call the result a “total download.” Sizes may change with later versions; use the live client prompts for the actual download you are offered.

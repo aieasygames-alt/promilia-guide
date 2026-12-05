@@ -7,7 +7,7 @@ title: 蓝色星原新手攻略：主线、福利、首次抽卡与每日任务
 description: 新手从哪里开始？按创角、主线、邮箱福利和首次抽卡安排开局，查每日周常入口、账号奖励绑定，以及时间少时的游玩顺序。
 author: Promilia Guide 编辑部
 publishedAt: "2026-11-14"
-updatedAt: "2026-12-01"
+updatedAt: "2026-12-05"
 gameVersion: 公测正式版
 gameRegion: 中国大陆、日本；韩语／繁中社区记录分区说明
 verification: editorial
@@ -43,7 +43,7 @@ sourceRefs:
   - kr-community-auto-seeds-2026-11-27
   - tc-community-weekly-materials-2026-11-28
   - tc-community-map-travel-2026-11-28
-sourceRevision: 22
+sourceRevision: 23
 translationStatus: published
 aliases:
   - 蓝色星原
@@ -67,6 +67,8 @@ related:
 order: 6
 minutes: 14
 revisions:
+  - date: "2026-12-05"
+    note: "全站复审：修正公告时态与日期快照，同步已补路线和共享事实；保留未核实范围。"
   - date: "2026-12-01"
     note: "补日服活跃入口前置、奖励领取闭环和日本时间的日周重置说明。 本次按12月1日更新执行授权发布；不另称独立语言审校或游戏实测。"
   - date: "2026-11-28"
@@ -162,7 +164,7 @@ claimRevisions:
   cn-launch-date: 2
   cn-official-entry: 1
   cn-opening-time: 4
-  jp-release-status: 2
+  jp-release-status: 3
   jp-official-entry: 2
   jp-preload-status: 6
   jp-opening-time: 2
@@ -182,9 +184,11 @@ claimRevisions:
   cn-login-support-rules: 1
   cn-service-status: 1
   jp-service-status: 1
-reviewer: "项目负责人（12月1日会话更新执行授权）"
-reviewedAt: "2026-12-01"
+reviewer: Codex（按既有开发发布授权进行内容复审）
+reviewedAt: "2026-12-05"
 readerUpdates:
+  - date: "2026-12-05"
+    note: "全站复审：修正公告时态与日期快照，同步已补路线和共享事实；保留未核实范围。"
   - date: "2026-12-01"
     note: "补日服活跃入口前置、奖励领取闭环和日本时间的日周重置说明。"
   - date: "2026-11-28"
@@ -201,7 +205,7 @@ readerUpdates:
 
 进入「活躍」→查看日常目标→完成任务并领取任务奖励→累计活跃度100→领取画面底部的阶段奖励。完成任务与领完阶段奖励是两步。该资料明确标注日本时间：每日05:00更新，周常周一05:00更新；这不是国服或其他地区的重置时间。
 
-日服玩家还可提前完成[12月3日「キボ偵察隊」的主线前置](/zh-hans/guides/resources/#日服预告12月3日キボ偵察隊)，活动详细目标以开幕后游戏内说明为准。
+日服玩家可查看[「キボ偵察隊」12月3日至17日的公告日程与主线前置](/zh-hans/guides/resources/#日服预告12月3日キボ偵察隊)，当前目标和领取状态以游戏内活动页为准。
 
 ## 新手先做什么？
 

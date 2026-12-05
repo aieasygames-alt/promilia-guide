@@ -224,7 +224,7 @@
           "en": "Why does the game keep downloading resources?"
         },
         "answer": {
-          "en": "New updates may need additional resources. If the same content downloads on every start, record the game and launcher versions, resource names, verification result, free space and install path, then follow the regional FAQ. China’s November 27 official notice says download and verification improvements are still in progress, with iOS prioritized; it does not announce a completed fix or establish the same issue in Japan."
+          "en": "New updates may need additional resources. If the same content downloads on every start, record the game and launcher versions, resource names, verification result, free space and install path, then follow the regional FAQ. China’s November 27 notice described download and verification improvements at that time, prioritizing iOS. Check the current version and later notices for today’s fix status; this China notice does not establish the same issue in Japan."
         }
       }
     ]

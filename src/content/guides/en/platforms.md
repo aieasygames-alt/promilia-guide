@@ -8,7 +8,7 @@ description: Check PC/mobile cross-save for Japan and China, channel-account lim
   Windows downloads and the difference between Mac cloud play and a native client.
 author: Promilia Guide
 publishedAt: "2026-11-28"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-05"
 gameVersion: Launch version
 gameRegion: Japan and mainland China, described separately
 verification: official
@@ -30,11 +30,11 @@ claimRevisions:
   cn-public-launch-requirements: 1
   jp-public-launch-requirements: 1
   cn-cloud-gaming-launch: 1
-sourceRevision: 13
-translatedFromRevision: 13
+sourceRevision: 14
+translatedFromRevision: 14
 translationStatus: published
-reviewer: Project owner (publication authorized in conversation)
-reviewedAt: "2026-11-28"
+reviewer: Codex (content review; publication authorized in conversation)
+reviewedAt: "2026-12-05"
 aliases:
   - Azur Promilia cross save
   - Azur Promilia Steam
@@ -47,10 +47,14 @@ related:
 order: 4
 minutes: 6
 revisions:
+  - date: "2026-12-05"
+    note: "Site review: clarified dated notices and snapshots, aligned existing route references and shared facts, and retained verification limits."
   - date: "2026-11-28"
     note: Published a localized English guide under the project owner’s standing development and
       deployment authorization. No independent language review or gameplay test is claimed.
 readerUpdates:
+  - date: "2026-12-05"
+    note: "Site review: clarified dated notices and snapshots, aligned existing route references and shared facts, and retained verification limits."
   - date: "2026-11-28"
     note: Added English guidance with original regional names, source attribution and practical next
       steps.

@@ -7,12 +7,13 @@ title: アズールプロミリアのPC版・対応機種｜PS5・Steam・デー
 description: 日本公式FAQはPC・Android・iOSの同一アカウントでのプレイデータ共有を案内。Yostarランチャー、Steam・PS5、地域と有償通貨の確認範囲を整理。
 author: Promilia Guide 編集部
 publishedAt: "2026-11-14"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-05"
 gameVersion: 正式サービス版
 gameRegion: 中国本土・日本（地域別に記載）
 verification: official
 status: published
 sourceRefs:
+  - cn-ios-store-reaudit-2026-12-05
   - cn-official-home-2026-11-14
   - cn-app-store-2026-11-14
   - jp-launch-announcement-2026-10-23
@@ -35,7 +36,7 @@ sourceRefs:
   - jp-preload-open-2026-11-24
   - jp-pc-download-page-2026-11-24
   - cn-cloud-launch-2026-11-26
-sourceRevision: 13
+sourceRevision: 14
 translationStatus: published
 aliases:
   - 蓝色星原
@@ -52,6 +53,8 @@ related:
 order: 4
 minutes: 4
 revisions:
+  - date: "2026-12-05"
+    note: "全体再点検で告知時点と現在を区別し、日付付き記録・既存ガイドとの整合を修正。未確認事項の範囲を保持。"
   - date: "2026-11-28"
     note: "対応機種と公式ランチャーの説明を読みやすくしました。"
   - date: "2026-11-14"
@@ -90,7 +93,7 @@ revisions:
     note: 补入中国大陆官方云游戏与Mac网页方式，区分云配置、原生客户端及日本版本。项目负责人本轮继续开发及既有部署授权适用当前修订，不声称登录或独立语言审核。
   - date: "2026-11-28"
     note: 読者向け表現・地域別の順序を修正。既存の公開指示に基づく編集更新であり、独立言語校閲やゲーム実機検証の記録ではありません。
-translatedFromRevision: 13
+translatedFromRevision: 14
 claimRefs:
   - cn-ios-store
   - cn-ios-compatibility
@@ -112,10 +115,10 @@ claimRefs:
   - jp-public-launch-platform-rules
   - cn-cloud-gaming-launch
 claimRevisions:
-  cn-ios-store: 3
+  cn-ios-store: 4
   cn-ios-compatibility: 1
   cn-platform-details: 3
-  jp-release-status: 2
+  jp-release-status: 3
   cn-launch-date: 2
   cn-preload-status: 6
   cn-test-client-history: 1
@@ -131,9 +134,11 @@ claimRevisions:
   cn-public-launch-platform-rules: 1
   jp-public-launch-platform-rules: 1
   cn-cloud-gaming-launch: 1
-reviewer: 项目负责人（会话发布确认）
-reviewedAt: "2026-11-28"
+reviewer: Codex（按既有开发发布授权进行内容复审）
+reviewedAt: "2026-12-05"
 readerUpdates:
+  - date: "2026-12-05"
+    note: "全体再点検で告知時点と現在を区別し、日付付き記録・既存ガイドとの整合を修正。未確認事項の範囲を保持。"
   - date: "2026-11-28"
     note: "対応機種と公式ランチャーの説明を読みやすくしました。"
   - date: "2026-11-28"

@@ -1,0 +1,628 @@
+{
+  "verdict": "FIX",
+  "scope": "site-shared assessment, not independently scored per page",
+  "weightsBasis": "custom project weights, not benchmark standard",
+  "weightedScore": 80.43859649122807,
+  "GEO": 85.41666666666667,
+  "SEOExcludingInsufficientAuthority": 65,
+  "dimensions": [
+    {
+      "id": "C",
+      "weight": 15,
+      "count": 10,
+      "insufficient": false,
+      "score": 95
+    },
+    {
+      "id": "O",
+      "weight": 10,
+      "count": 10,
+      "insufficient": false,
+      "score": 85
+    },
+    {
+      "id": "R",
+      "weight": 20,
+      "count": 10,
+      "insufficient": false,
+      "score": 95
+    },
+    {
+      "id": "E",
+      "weight": 10,
+      "count": 9,
+      "insufficient": false,
+      "score": 66.66666666666667
+    },
+    {
+      "id": "Exp",
+      "weight": 10,
+      "count": 10,
+      "insufficient": false,
+      "score": 25
+    },
+    {
+      "id": "Ept",
+      "weight": 15,
+      "count": 10,
+      "insufficient": false,
+      "score": 75
+    },
+    {
+      "id": "A",
+      "weight": 5,
+      "count": 2,
+      "insufficient": true,
+      "score": 75
+    },
+    {
+      "id": "T",
+      "weight": 15,
+      "count": 10,
+      "insufficient": false,
+      "score": 95
+    }
+  ],
+  "items": [
+    {
+      "id": "C01",
+      "name": "Intent Alignment",
+      "status": "Pass",
+      "points": 10,
+      "note": "指南标题与首段均有对应任务；资料目录声明范围。"
+    },
+    {
+      "id": "C02",
+      "name": "Direct Answer",
+      "status": "Pass",
+      "points": 10,
+      "note": "配置、卡池、奇波与家园核心段落给出先做什么。"
+    },
+    {
+      "id": "C03",
+      "name": "Query Coverage",
+      "status": "Partial",
+      "points": 5,
+      "note": "已覆盖16主题，完整材料表和更多实体仍缺。"
+    },
+    {
+      "id": "C04",
+      "name": "Definition First",
+      "status": "Pass",
+      "points": 10,
+      "note": "包体／存储／RAM、票数／观察数、产物／照料有区分。"
+    },
+    {
+      "id": "C05",
+      "name": "Topic Scope",
+      "status": "Pass",
+      "points": 10,
+      "note": "地区、版本和未核实范围明确；目录本轮修正概述。"
+    },
+    {
+      "id": "C06",
+      "name": "Audience Targeting",
+      "status": "Pass",
+      "points": 10,
+      "note": "新手、对应地区与设备使用场景可辨。"
+    },
+    {
+      "id": "C07",
+      "name": "Semantic Coherence",
+      "status": "Pass",
+      "points": 10,
+      "note": "来源到步骤再到异常处理；修正旧公告“当前”推断。"
+    },
+    {
+      "id": "C08",
+      "name": "Use Case Mapping",
+      "status": "Pass",
+      "points": 10,
+      "note": "需求表、缺料反查与队伍候选按具体问题组织。"
+    },
+    {
+      "id": "C09",
+      "name": "FAQ Coverage",
+      "status": "Pass",
+      "points": 10,
+      "note": "中日各33问、英语26问，链接完整指南。"
+    },
+    {
+      "id": "C10",
+      "name": "Semantic Closure",
+      "status": "Pass",
+      "points": 10,
+      "note": "不能解决时给出下一指南或地区客服。"
+    },
+    {
+      "id": "O01",
+      "name": "Heading Hierarchy",
+      "status": "Pass",
+      "points": 10,
+      "note": "构建检查与页面矩阵检查标题、章节层级。"
+    },
+    {
+      "id": "O02",
+      "name": "Summary Box",
+      "status": "Partial",
+      "points": 5,
+      "note": "多数首段直接回答，但长系统文缺少统一短摘要。"
+    },
+    {
+      "id": "O03",
+      "name": "Data Tables",
+      "status": "Pass",
+      "points": 10,
+      "note": "配置、限购与地区差异采用表格并保留范围。"
+    },
+    {
+      "id": "O04",
+      "name": "List Formatting",
+      "status": "Pass",
+      "points": 10,
+      "note": "步骤与注意事项可扫描。"
+    },
+    {
+      "id": "O05",
+      "name": "Schema Markup",
+      "status": "Pass",
+      "points": 10,
+      "note": "构建验证JSON-LD语法与索引边界；不保证富结果。"
+    },
+    {
+      "id": "O06",
+      "name": "Section Chunking",
+      "status": "Partial",
+      "points": 5,
+      "note": "奇波和福利文较长，多轮追加可继续压缩重复提示。"
+    },
+    {
+      "id": "O07",
+      "name": "Visual Hierarchy",
+      "status": "Pass",
+      "points": 10,
+      "note": "目录、正文、来源与资料卡分区。"
+    },
+    {
+      "id": "O08",
+      "name": "Anchor Navigation",
+      "status": "Pass",
+      "points": 10,
+      "note": "目录与既有锚点检查；改标题保留9个旧锚点。"
+    },
+    {
+      "id": "O09",
+      "name": "Information Density",
+      "status": "Partial",
+      "points": 5,
+      "note": "地区／未知说明有必要但重复较多，可进一步精简。"
+    },
+    {
+      "id": "O10",
+      "name": "Multimedia Structure",
+      "status": "Pass",
+      "points": 10,
+      "note": "配图与机制证据用途分开，图片不代替路线证据。"
+    },
+    {
+      "id": "R01",
+      "name": "Data Precision",
+      "status": "Pass",
+      "points": 10,
+      "note": "数字附地区与出处；日本包体改为历史快照。"
+    },
+    {
+      "id": "R02",
+      "name": "Citation Density",
+      "status": "Pass",
+      "points": 10,
+      "note": "关键规则有原链接，引用正文和来源记录相互对应。"
+    },
+    {
+      "id": "R03",
+      "name": "Source Hierarchy",
+      "status": "Pass",
+      "points": 10,
+      "note": "官方规则、社区案例、测试资料与规划分开。"
+    },
+    {
+      "id": "R04",
+      "name": "Evidence-Claim Mapping",
+      "status": "Partial",
+      "points": 5,
+      "note": "43共享事实有依赖；部分长段落仍需人工逐句映射。"
+    },
+    {
+      "id": "R05",
+      "name": "Methodology Transparency",
+      "status": "Pass",
+      "points": 10,
+      "note": "保留观看时间点、受限页面与未核范围。"
+    },
+    {
+      "id": "R06",
+      "name": "Timestamp & Versioning",
+      "status": "Pass",
+      "points": 10,
+      "note": "本轮修正时态；不将全部旧来源日期刷新。"
+    },
+    {
+      "id": "R07",
+      "name": "Entity Precision",
+      "status": "Pass",
+      "points": 10,
+      "note": "No.42／86／171／196、官方罗马字与英文客户端分别处理。"
+    },
+    {
+      "id": "R08",
+      "name": "Internal Link Graph",
+      "status": "Pass",
+      "points": 10,
+      "note": "构建检查链接／锚点，目录导向已有实用详情。"
+    },
+    {
+      "id": "R09",
+      "name": "HTML Semantics",
+      "status": "Pass",
+      "points": 10,
+      "note": "正文、表格、链接与语言替代由模板生成并验证。"
+    },
+    {
+      "id": "R10",
+      "name": "Content Consistency",
+      "status": "Pass",
+      "points": 10,
+      "note": "本轮修正正文／摘要／FAQ／目录冲突；不是对全部外部事实的认证。"
+    },
+    {
+      "id": "E01",
+      "name": "Original Data",
+      "status": "Partial",
+      "points": 5,
+      "note": "有原始网页核查记录，无独立游戏实验数据集。"
+    },
+    {
+      "id": "E02",
+      "name": "Novel Framework",
+      "status": "Partial",
+      "points": 5,
+      "note": "编辑整理缺料、账号与卡片预算决策表，非独有机制。"
+    },
+    {
+      "id": "E03",
+      "name": "Primary Research",
+      "status": "Partial",
+      "points": 5,
+      "note": "浏览器原始来源读取；游戏规则大多依赖外部资料。"
+    },
+    {
+      "id": "E04",
+      "name": "Contrarian View",
+      "status": "N/A",
+      "points": null,
+      "note": "操作指南无需刻意反共识。"
+    },
+    {
+      "id": "E05",
+      "name": "Proprietary Visuals",
+      "status": "Partial",
+      "points": 5,
+      "note": "有用户提供图片与本地呈现；不是独立机制拍摄。"
+    },
+    {
+      "id": "E06",
+      "name": "Gap Filling",
+      "status": "Pass",
+      "points": 10,
+      "note": "关联国服、日本资料并明确无法对应的名称与条件。"
+    },
+    {
+      "id": "E07",
+      "name": "Practical Tools",
+      "status": "Pass",
+      "points": 10,
+      "note": "订单、捕获预算、战斗排查、派工清单有可用交互。"
+    },
+    {
+      "id": "E08",
+      "name": "Depth Advantage",
+      "status": "Partial",
+      "points": 5,
+      "note": "少量详情较深入；不声称完整数据库或最全。"
+    },
+    {
+      "id": "E09",
+      "name": "Synthesis Value",
+      "status": "Pass",
+      "points": 10,
+      "note": "将获取、用途、前置、花费和求助分流连成任务。"
+    },
+    {
+      "id": "E10",
+      "name": "Forward Insights",
+      "status": "Partial",
+      "points": 5,
+      "note": "能提示下一步检查，尚无受控长期趋势。"
+    },
+    {
+      "id": "Exp01",
+      "name": "First-Person Narrative",
+      "status": "Fail",
+      "points": 0,
+      "note": "无独立客户端游玩过程；保持如实。"
+    },
+    {
+      "id": "Exp02",
+      "name": "Sensory Details",
+      "status": "Fail",
+      "points": 0,
+      "note": "无自有手感或游戏体验观察。"
+    },
+    {
+      "id": "Exp03",
+      "name": "Process Documentation",
+      "status": "Partial",
+      "points": 5,
+      "note": "编辑研究有记录，完整游戏内操作复现不足。"
+    },
+    {
+      "id": "Exp04",
+      "name": "Tangible Proof",
+      "status": "Partial",
+      "points": 5,
+      "note": "第三方画面与原帖可追溯，不能计为本站亲测。"
+    },
+    {
+      "id": "Exp05",
+      "name": "Usage Duration",
+      "status": "Fail",
+      "points": 0,
+      "note": "无本站连续游玩时长证据。"
+    },
+    {
+      "id": "Exp06",
+      "name": "Problems Encountered",
+      "status": "Partial",
+      "points": 5,
+      "note": "故障与卡点来自归因案例，不是自有实测。"
+    },
+    {
+      "id": "Exp07",
+      "name": "Before/After Comparison",
+      "status": "Fail",
+      "points": 0,
+      "note": "没有受控培养／设备前后对照。"
+    },
+    {
+      "id": "Exp08",
+      "name": "Quantified Metrics",
+      "status": "Fail",
+      "points": 0,
+      "note": "无独立产量、伤害、捕获概率测量。"
+    },
+    {
+      "id": "Exp09",
+      "name": "Repeated Testing",
+      "status": "Fail",
+      "points": 0,
+      "note": "代码回归不是游戏重复试验。"
+    },
+    {
+      "id": "Exp10",
+      "name": "Limitations Acknowledged",
+      "status": "Pass",
+      "points": 10,
+      "note": "明示资料、语言审校与实测限制。"
+    },
+    {
+      "id": "Ept01",
+      "name": "Author Identity",
+      "status": "Partial",
+      "points": 5,
+      "note": "编辑部与维护渠道可见，个人资历不详。"
+    },
+    {
+      "id": "Ept02",
+      "name": "Credentials Display",
+      "status": "Fail",
+      "points": 0,
+      "note": "不具备可核职业资历或游戏研究履历。"
+    },
+    {
+      "id": "Ept03",
+      "name": "Professional Vocabulary",
+      "status": "Pass",
+      "points": 10,
+      "note": "地区原名、菜单名和数值单位保留。"
+    },
+    {
+      "id": "Ept04",
+      "name": "Technical Depth",
+      "status": "Pass",
+      "points": 10,
+      "note": "计数、分段返还与跨端条件解释具体。"
+    },
+    {
+      "id": "Ept05",
+      "name": "Methodology Rigor",
+      "status": "Partial",
+      "points": 5,
+      "note": "来源核查有边界，仍缺游戏内复现。"
+    },
+    {
+      "id": "Ept06",
+      "name": "Edge Case Awareness",
+      "status": "Pass",
+      "points": 10,
+      "note": "异地账号、共享次数、期限与目标资格分别处理。"
+    },
+    {
+      "id": "Ept07",
+      "name": "Historical Context",
+      "status": "Pass",
+      "points": 10,
+      "note": "测试版、开服公告与后续变化有记录。"
+    },
+    {
+      "id": "Ept08",
+      "name": "Reasoning Transparency",
+      "status": "Pass",
+      "points": 10,
+      "note": "说明候选为何可用、不能推出什么。"
+    },
+    {
+      "id": "Ept09",
+      "name": "Cross-domain Integration",
+      "status": "Partial",
+      "points": 5,
+      "note": "地区、设备、账号与玩法有连接，仍待拓展。"
+    },
+    {
+      "id": "Ept10",
+      "name": "Editorial Process",
+      "status": "Pass",
+      "points": 10,
+      "note": "修订号、事实依赖、发布及核查日志可追溯。"
+    },
+    {
+      "id": "A01",
+      "name": "Backlink Profile",
+      "status": "N/A",
+      "points": null,
+      "note": "本轮没有外链数据。"
+    },
+    {
+      "id": "A02",
+      "name": "Media Mentions",
+      "status": "N/A",
+      "points": null,
+      "note": "本轮未调查外部媒体提及。"
+    },
+    {
+      "id": "A03",
+      "name": "Industry Awards",
+      "status": "N/A",
+      "points": null,
+      "note": "无可核材料。"
+    },
+    {
+      "id": "A04",
+      "name": "Publishing Record",
+      "status": "Partial",
+      "points": 5,
+      "note": "本仓库有持续交付记录，但站龄短。"
+    },
+    {
+      "id": "A05",
+      "name": "Brand Recognition",
+      "status": "N/A",
+      "points": null,
+      "note": "本轮无品牌认知调查。"
+    },
+    {
+      "id": "A06",
+      "name": "Social Proof",
+      "status": "N/A",
+      "points": null,
+      "note": "没有可归属本站的用户评价样本。"
+    },
+    {
+      "id": "A07",
+      "name": "Knowledge Graph Presence",
+      "status": "N/A",
+      "points": null,
+      "note": "未独立核查知识图谱。"
+    },
+    {
+      "id": "A08",
+      "name": "Entity Consistency",
+      "status": "Pass",
+      "points": 10,
+      "note": "品牌、官网关系、语言标识与联系信息一致。"
+    },
+    {
+      "id": "A09",
+      "name": "Partnership Signals",
+      "status": "N/A",
+      "points": null,
+      "note": "无已核官方合作；不暗示隶属。"
+    },
+    {
+      "id": "A10",
+      "name": "Community Standing",
+      "status": "N/A",
+      "points": null,
+      "note": "第三方攻略播放不等于本站声誉。"
+    },
+    {
+      "id": "T01",
+      "name": "Legal Compliance",
+      "status": "Partial",
+      "points": 5,
+      "note": "有版权／隐私说明；非法律意见或全面法务审计。"
+    },
+    {
+      "id": "T02",
+      "name": "Contact Transparency",
+      "status": "Pass",
+      "points": 10,
+      "note": "邮箱、公开纠错入口与不自动提交说明清楚。"
+    },
+    {
+      "id": "T03",
+      "name": "Security Standards",
+      "status": "Pass",
+      "points": 10,
+      "note": "HTTPS与无站点账号；不收密码验证码。"
+    },
+    {
+      "id": "T04",
+      "name": "Disclosure Statements",
+      "status": "Pass",
+      "points": 10,
+      "note": "非官方、AI协助与发布确认／语言审校边界明确。"
+    },
+    {
+      "id": "T05",
+      "name": "Editorial Policy",
+      "status": "Pass",
+      "points": 10,
+      "note": "来源优先级、日期与跨语言更新规则可读。"
+    },
+    {
+      "id": "T06",
+      "name": "Correction & Update Policy",
+      "status": "Pass",
+      "points": 10,
+      "note": "有纠错渠道、逐篇修订及更新列表。"
+    },
+    {
+      "id": "T07",
+      "name": "Ad Experience",
+      "status": "Pass",
+      "points": 10,
+      "note": "关闭广告；现有发布商验证保持，不操作申请状态。"
+    },
+    {
+      "id": "T08",
+      "name": "Risk Disclaimers",
+      "status": "Pass",
+      "points": 10,
+      "note": "放生、账号删除、付费与概率不作无证保证。"
+    },
+    {
+      "id": "T09",
+      "name": "Review Authenticity",
+      "status": "Pass",
+      "points": 10,
+      "note": "未虚构游玩、评分、母语审校或用户评论。"
+    },
+    {
+      "id": "T10",
+      "name": "Customer Support",
+      "status": "Pass",
+      "points": 10,
+      "note": "站点纠错与游戏官方客服分开。"
+    }
+  ]
+}
