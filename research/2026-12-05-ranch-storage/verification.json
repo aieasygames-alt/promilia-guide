@@ -35,7 +35,24 @@
     "updateFeedRegression": "Replaced stale Metsa-first assertion with current release title, descending dates and working topic links; 8 hub tests pass after repair."
   },
   "publication": {
-    "status": "local-verified-pending-publication"
+    "status": "published-and-verified",
+    "pullRequest": "https://github.com/aieasygames-alt/promilia-guide/pull/39",
+    "featureCommit": "432f5eb4d851b52f25a8527ad25519baf1923f21",
+    "pullRequestCi": "https://github.com/aieasygames-alt/promilia-guide/actions/runs/47488177359",
+    "fullBrowserTests": {
+      "passed": 170,
+      "failed": 0
+    },
+    "featureProductionTechnicalChecks": {
+      "passed": 136,
+      "total": 136
+    },
+    "featureProductionContentChecks": {
+      "passed": 102,
+      "total": 102,
+      "pages": 6
+    },
+    "note": "Later records commits may deploy again; live build-info.json and same-commit hosted verification identify the current production SHA."
   },
   "limits": [
     "Community compilation, not an official name map or site gameplay test",

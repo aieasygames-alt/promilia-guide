@@ -46,3 +46,5 @@
 验证结果记录在同目录 verification.json。后续记录提交可能再次部署，线上版本以 `/build-info.json` 和对应Actions为准。
 
 CI首轮发现content-hubs测试将上一批メーツァ标题和战斗链接固定在第一条。已改为读取当前发布数据、核对首条标题／日期、全列表日期降序及主题链接HTTP成功，保留官方公告去重与日期断言；本地8项桌面／手机专项回归通过。
+
+通过[PR #39](https://github.com/aieasygames-alt/promilia-guide/pull/39)发布，功能SHA `432f5eb4d851b52f25a8527ad25519baf1923f21`。修复后PR完整CI成功、170项浏览器测试通过；该SHA主域名技术136/136、6页正文／来源／链接及边界102/102通过。正式94 HTML、48篇攻略、77搜索页、90 Sitemap URL保持；robots.txt、ads.txt与基线一致，所验页面广告关闭。后续记录提交会继续部署，当前SHA以线上manifest及对应Actions为准。
