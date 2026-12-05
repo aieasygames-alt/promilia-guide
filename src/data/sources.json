@@ -2860,5 +2860,57 @@
         "note": "Public page and relevant map or video portions checked on December 3. No independent gameplay test, official multilingual naming table or unedited-continuity certification. Scope and access limits are stated in the guide."
       }
     }
+  },
+  {
+    "id": "jp-game8-metsa-followup-2026-12-05",
+    "title": "Game8：メーツァ种子回收、奇波搭配与支援条件（12月5日复核）",
+    "publisher": "Game8 / アズプロ攻略班",
+    "kind": "community",
+    "url": "https://game8.jp/azurpromilia/846242",
+    "publishedAt": null,
+    "checkedAt": "2026-12-05",
+    "gameVersion": "日本正式服务攻略／页面更新2026-12-05 05:34",
+    "gameRegion": "日本",
+    "status": "verified",
+    "excerpt": "蝶生の種回复生命、霊木の種回复星极充能；交替后的角色可拾取。早期奇波候选リーフォ、ブラウディ供木刻印，フログレーミ供风刻印及回复。新生须木或风刻印获得后6秒内蓄力。",
+    "note": "浏览器直接读取玩法、种子表、奇波、灵子、装备、声优与获取章节。只摘取事实并独立整理；未复刻全文或图片，未独立实测，不采用抽取专属或重复角色的消费推荐。旧11月28日来源快照保留。",
+    "evidenceFile": "research/2026-12-05-search-intent/README.md",
+    "localized": {
+      "ja": {
+        "title": "Game8：メーツァの種・キボ・アニマ（12月5日確認）",
+        "note": "日本向け第三者攻略を12月5日に確認。数値や名称を他地域へ移さず、独立した実機検証とは扱いません。"
+      },
+      "en": {
+        "title": "Game8: Metsa seeds, Kibo and Anima (December 5 check)",
+        "publisher": "Game8 / Azur Promilia guide team",
+        "note": "Japan community guide read December 5. Original names retained; not a gameplay test or evidence of equivalent regional rules."
+      }
+    }
+  },
+  {
+    "id": "jp-game8-ranch-2026-12-05",
+    "title": "Game8：日本版牧场解锁、生产品与回收派遣",
+    "publisher": "Game8 / アズプロ攻略班",
+    "kind": "community",
+    "url": "https://game8.jp/azurpromilia/847879",
+    "publishedAt": null,
+    "checkedAt": "2026-12-05",
+    "gameVersion": "日本正式服务攻略／页面更新2026-11-28 18:43",
+    "gameRegion": "日本",
+    "status": "verified",
+    "excerpt": "星識15级及主线はじめての芽吹の谷完成后解锁牧场。放牧生产与世話回收分别配置；蜂蜜、奶、蛋的候选包括ツーモ／ツリィフ、カメレウス／ガドリ、キャベッコ／キャバード。",
+    "note": "12月5日从メーツァ攻略侧栏实际链接进入，读取完整牧场正文与表格。保留日本原名及地区，不猜官方中文或英文名称、固定产量、时间、栏位数和全地区解锁条件。不转载第三方图片。",
+    "evidenceFile": "research/2026-12-05-search-intent/README.md",
+    "localized": {
+      "ja": {
+        "title": "Game8：牧場の解放・生産役と回収役",
+        "note": "日本向け第三者攻略を12月5日に確認。数値や名称を他地域へ移さず、独立した実機検証とは扱いません。"
+      },
+      "en": {
+        "title": "Game8: Japan ranch unlocks, producers and collection",
+        "publisher": "Game8 / Azur Promilia guide team",
+        "note": "Japan community guide read December 5. Original names retained; not a gameplay test or evidence of equivalent regional rules."
+      }
+    }
   }
 ]

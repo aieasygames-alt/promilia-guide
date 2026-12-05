@@ -42,8 +42,8 @@ test('region filter includes the Japanese-name Metsa and matches its count and p
 test('updates show latest releases first and consolidate official announcement links', async ({ page }) => {
   for (const locale of ['zh-hans', 'ja']) {
     await page.goto(`/${locale}/updates/`);
-    await expect(page.locator('[data-site-update]').first()).toHaveAttribute('data-site-update', '2026-12-03');
-    await expect(page.locator('[data-site-update]').first()).toContainText(locale === 'ja' ? 'メイプル' : '枫糖');
+    await expect(page.locator('[data-site-update]').first()).toHaveAttribute('data-site-update', '2026-12-05');
+    await expect(page.locator('[data-site-update]').first()).toContainText('メーツァ');
     await expect(page.locator('[data-site-update]').first().locator(`a[href="/${locale}/systems/combat/"]`)).toBeVisible();
     const links = await page.locator('[data-announcement-url]').evaluateAll(nodes => nodes.map(node => node.getAttribute('data-announcement-url')!.replace(/\/$/, '')));
     expect(links.length).toBe(new Set(links).size);

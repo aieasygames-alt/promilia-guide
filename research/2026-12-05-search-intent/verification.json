@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-05",
+  "scope": "Metsa bilingual details, three-language combat/home, character directory and update feed",
+  "local": {
+    "typecheck": "0 errors, 0 warnings; 1 existing hint",
+    "unitTests": "77/77 passed",
+    "affectedBrowserTests": "24/24 desktop and mobile passed against production build",
+    "releaseBuild": "passed; 48 publishable guides, 94 HTML, 77 search pages, 90 sitemap URLs",
+    "readerCopyAudit": "passed",
+    "browserSpotCheck": "English character directory Metsa link opens /en/systems/combat/#metsa-support; Japanese ranch section visually checked at 375px, no horizontal page overflow"
+  },
+  "limitations": [
+    "No gameplay, installation or account test",
+    "No independent human language review",
+    "No claim of post-update SEO growth or AdSense approval",
+    "No source evidence for official English Kibo names or cross-region equivalence"
+  ],
+  "release": "PR, hosted CI and exact-commit production verification pending at this record"
+}

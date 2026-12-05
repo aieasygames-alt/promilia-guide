@@ -7,12 +7,13 @@ title: アズールプロミリア農園攻略｜レシピ解放・栽培・注�
 description: レシピが開かない、種があるのに育たない、注文を作れないときに。繁体字版の開拓ルートを参考に、解放条件・畑・加工・相場・通貨の使い方を整理。
 author: Promilia Guide 編集部
 publishedAt: "2026-11-21"
-updatedAt: "2026-12-02"
+updatedAt: "2026-12-05"
 gameVersion: 正式サービス版
 gameRegion: 日本・中国本土、韓国・繁体字版の投稿は別記
 verification: editorial
 status: published
 sourceRefs:
+  - jp-game8-ranch-2026-12-05
   - cn-launch-benefits-images-2026-11-21
   - cn-store-gameplay-2026-11-21
   - jp-google-play-2026-11-21
@@ -22,7 +23,7 @@ sourceRefs:
   - jp-public-launch-2026-11-26
   - kr-community-auto-seeds-2026-11-27
   - tc-community-home-yamou-2026-11-26
-sourceRevision: 8
+sourceRevision: 9
 translationStatus: published
 aliases:
   - 家园
@@ -35,6 +36,8 @@ related:
 order: 12
 minutes: 12
 revisions:
+  - date: "2026-12-05"
+    note: "牧場の解放、ハチミツ・ミルク・卵の生産例と回収役を追加。"
   - date: "2026-12-02"
     note: "Added shared planning/decision UI under the December 2 repair instruction. Codex checked arithmetic, localized copy and integration; no new gameplay test or independent human approval is claimed. Original game evidence unchanged."
   - date: "2026-11-21"
@@ -61,10 +64,12 @@ claimRevisions:
   cn-rewards-conditions: 1
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
-translatedFromRevision: 8
-reviewer: "Codex（12月2日の修正指示に基づく編集・翻訳確認。独立した人手の校閲ではありません）"
-reviewedAt: "2026-12-02"
+translatedFromRevision: 9
+reviewer: "Codex (publication authorized by December 5 content instruction and standing authorization; editorial and translation checks, no independent gameplay or human language review)"
+reviewedAt: "2026-12-05"
 readerUpdates:
+  - date: "2026-12-05"
+    note: "牧場の解放、ハチミツ・ミルク・卵の生産例と回収役を追加。"
   - date: "2026-12-02"
     note: "注文の製作回数、材料不足、確保分を計算し、現在のレシピで生産計画を組めるようにしました。"
   - date: "2026-11-28"
@@ -139,6 +144,28 @@ readerUpdates:
 夜某はマップの移動拠点を開き、道中の採鉱場・伐採場・元素祭壇などに触れて解放することを勧めています。原投稿は農園の資源収入や一部の作物解放と関連づけています。新しい注文の材料を作れないときは、配置だけでなく未解放の野外施設も見直す手がかりになります。
 
 往復は **注文の不足を見る→材料の入手先を見る→道中の拠点・関連施設を開く→農園で生産可能な物を確認→種と加工を設定** の順にすると、目的を持って動けます。この順番は当サイトの整理で、全回収ルートではありません。座標・解放レベル・生産倍率は提示できません。担当選びは[キボの用途ガイド](/ja/systems/kibo/)も参考にしてください。
+
+<span id="japan-ranch"></span>
+## 牧場の解放とハチミツ・ミルク・卵の生産
+
+**牧場は生産するキボの放牧と、「世話」適性を持つ回収役の派遣を分けて設定します。** [Game8の牧場ガイド](https://game8.jp/azurpromilia/847879)（11月28日更新、12月5日確認）は、**星識レベル15とメインストーリー「はじめての芽吹の谷」のクリア**を解放条件として掲載しています。レベルだけを上げて終わりにせず、現在の解放表示も確認しましょう。日本向け第三者攻略の情報です。
+
+畑の種まき・水やり・収穫とは別に、牧場ではキボが作る素材を選びます。料理や注文で足りない食材を先に見て、管理画面の生産物を照合してください。
+
+| 足りない食材 | 生産役の例 | 配置前に確認 |
+| --- | --- | --- |
+| ハチミツ | ツーモ、ツリィフ | そのキボの牧場生産物がハチミツか |
+| ミルク | カメレウス、ガドリ | 料理・注文の必要数と現在の在庫 |
+| 卵 | キャベッコ、キャバード | 食材の用途と空いている放牧枠 |
+
+表は掲載元の候補の一部です。最強順位や固定の取得順ではありません。未確認の時間当たり生産量・捕獲地点・他言語の公式名は示していません。
+
+1. レベルと主線の両条件を確認し、未解放なら現在の画面の案内に沿って進める。
+2. 足りない素材を作るキボを管理画面で選んで放牧する。
+3. 生産役とは別に「世話」適性のキボを回収役として派遣する。掲載元は回収役がいないと牧場内に生産物が溜まると説明しています。
+4. 在庫と牧場内の生産物を比べる。作られているのに残っている場合は回収役、何も作られていない場合は生産側の設定や表示を先に調べる。
+
+料理で使う食材の確保から始め、在庫に合わせて生産役を入れ替えましょう。この資料だけでは全アカウント共通の最高利益、オフライン上限や地域共通の生産速度は判断できません。食料・食卓・保管場所の問題は、下の停止時の確認と合わせて調べてください。
 
 ## 中国本土・韓国版の種と食料メニュー
 

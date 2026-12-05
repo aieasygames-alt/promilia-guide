@@ -7,12 +7,13 @@ title: "Azur Promilia Combat Guide: Xiaoyu Build, Teams & Kibo"
 description: "Xiaoyu team and anima alternatives, mark triggers and an equipment acquisition-to-inheritance route. Japan and China sources are separated with original client names."
 author: Promilia Guide
 publishedAt: "2026-11-28"
-updatedAt: "2026-12-03"
+updatedAt: "2026-12-05"
 gameVersion: Launch version
 gameRegion: "Japan and China build sources separated; Traditional Chinese material routes separately attributed"
 verification: editorial
 status: published
 sourceRefs:
+  - jp-game8-metsa-followup-2026-12-05
   - cn-character-pair-official-2026-12-03
   - jp-character-pair-official-2026-12-03
   - jp-appmedia-xiaoyu-2026-12-03
@@ -29,11 +30,11 @@ sourceRefs:
   - tc-community-map-travel-2026-11-28
 claimRefs: []
 claimRevisions: {}
-sourceRevision: 9
-translatedFromRevision: 9
+sourceRevision: 10
+translatedFromRevision: 10
 translationStatus: published
-reviewer: "Codex (publication authorized in conversation; editorial and translation checks, no independent gameplay or human language review)"
-reviewedAt: "2026-12-03"
+reviewer: "Codex (publication authorized by December 5 content instruction and standing authorization; editorial and translation checks, no independent gameplay or human language review)"
+reviewedAt: "2026-12-05"
 aliases:
   - Xiaoyu build
   - 涂山小玉
@@ -47,6 +48,8 @@ related:
 order: 7
 minutes: 15
 revisions:
+  - date: "2026-12-05"
+    note: "Added Metsa support setup for Xiaoyu teams, seed collection, Anima triggers and wood/wind Kibo choices."
   - date: "2026-12-03"
     note: "Added individual character-guide links, the Japan support skill sequence and early Kibo role comparisons."
   - date: "2026-12-02"
@@ -60,6 +63,8 @@ revisions:
   - date: "2026-11-28"
     note: Added attributed launch material, exchange and teleport routes from Traditional Chinese posts and screenshots, with regional limits. Published under standing development and deployment authorization; no independent gameplay or language review claimed.
 readerUpdates:
+  - date: "2026-12-05"
+    note: "Added Metsa support setup for Xiaoyu teams, seed collection, Anima triggers and wood/wind Kibo choices."
   - date: "2026-12-03"
     note: "Added individual character-guide links, the Japan support skill sequence and early Kibo role comparisons."
   - date: "2026-12-02"
@@ -149,6 +154,23 @@ China’s 枫糖 and Japan’s メイプル can be cross-checked through their M
 | Japan guide and Chinese reference comparison | No.171 モルフォーレ / 森彩灵蝶: wind marks, wind-partner EX support and flight | [Capture and saddle context](/en/systems/kibo/#phantomfly-route) separates regional requirements |
 
 Roles come from the character guides; the [Japan catalog cards](https://appmedia.jp/azurpromilia/80571718) add numbers and broad regions. The No.42/86 rows are not presented as official cross-language name mappings or exact capture locations. For a light-mark option, see the [モフリーネ acquisition context](/en/systems/kibo/#downybrinny-route).
+
+<span id="metsa-support"></span>
+## Metsa support for a Xiaoyu team: collect seeds before swapping
+
+[Game8's Metsa guide](https://game8.jp/azurpromilia/846242), updated and checked December 5, gives **塗山小玉 + メイプル + メーツァ** as a Japan team example. This is an alternative to the protagonist lineup above. Choose the support slot around your owned characters, light-mark supply and healing needs; do not assume every account should replace the protagonist.
+
+| Check | Metsa action described in the Japan source | What to observe |
+| --- | --- | --- |
+| HP recovery | Hit with the third normal attack, then collect 蝶生の種 | Creating a seed and collecting it are separate steps |
+| 星極 charge recovery | Generate and collect 霊木の種 with the 星響 skill | Check charge separately from HP |
+| Gathering scattered seeds | Use a charged attack; the swapped-in attacker can also collect leftovers | Keep collecting useful seeds after swapping |
+| Support before Xiaoyu attacks | Use 星極 for healing and wood/wind damage support | Check the active effects before the damage phase |
+| 新生 Anima activation | The wearer uses a charged attack within six seconds of gaining a wood or wind mark | Having the Anima equipped alone does not meet its trigger |
+
+The source also lists 木漏れ日の眼差し as an alternative Anima using healing. Start with an owned option you can activate; this is not a requirement to pull a signature or duplicates.
+
+Its provisional early Kibo choices include **リーフォ and ブラウディ for wood marks**, and **フログレーミ for wind marks and recovery**. フログレーミ's energy recovery for wind teammates is separate from the 星極 charge recovered by 霊木の種. Compare the resource and mark you actually lack. These Japanese labels are retained for identification, not presented as confirmed official English names, a tested ranking or capture instructions. The [Japanese Metsa detail](/ja/characters/metsa/) has further seed checks and equipment choices.
 
 ## Build one usable team, then solve the fight’s main problem
 
