@@ -7,12 +7,14 @@ title: "キボ攻略：森彩灵蝶の捕獲・鞍と潜能訓練の入手先"
 description: "中国本土の投稿から森彩灵蝶の捕獲、作業台での鞍製作、ホイールへの装備を案内。日本の特典条件や潜能訓練用アイテムの交換先もまとめています。"
 author: Promilia Guide 編集部
 publishedAt: "2026-11-21"
-updatedAt: "2026-12-03"
+updatedAt: "2026-12-05"
 gameVersion: 正式サービス版
 gameRegion: 日本・中国本土、韓国・繁体字版の投稿は別記
 verification: editorial
 status: published
 sourceRefs:
+  - cn-xianjiu-kibo-storage-2026-12-05
+  - cn-taptap-home-jobs-2026-12-05
   - cn-community-xiaoyu-shicha-2026-11-26
   - jp-appmedia-kibo-maps-2026-12-03
   - cn-yumo-moqiu-location-2026-11-27
@@ -39,7 +41,7 @@ sourceRefs:
   - kr-community-capture-budget-2026-11-27
   - kr-community-egg-card-2026-11-27
   - tc-community-weekly-materials-2026-11-28
-sourceRevision: 15
+sourceRevision: 16
 translationStatus: published
 aliases:
   - 柯瑞夏
@@ -61,6 +63,8 @@ related:
 order: 13
 minutes: 15
 revisions:
+  - date: "2026-12-05"
+    note: "中国本土の小屋整理・重複比較表とロック表示を追加。一括処分と返還仕様の未検証点を明記。"
   - date: "2026-12-03"
     note: "No.42・86の分布図、中国公測の摩空球追跡動画、柯瑞夏21:54分集と確認範囲を追加。"
   - date: "2026-12-03"
@@ -111,10 +115,12 @@ claimRevisions:
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
   jp-preregister-benefits: 1
-translatedFromRevision: 15
-reviewer: "Codex (publication authorized in conversation; editorial and translation checks, no independent gameplay or human language review)"
-reviewedAt: "2026-12-03"
+translatedFromRevision: 16
+reviewer: "Codex (publication authorized by December 5 continuation instruction and standing authorization; editorial and translation checks, no independent gameplay or human language review)"
+reviewedAt: "2026-12-05"
 readerUpdates:
+  - date: "2026-12-05"
+    note: "中国本土の小屋整理・重複比較表とロック表示を追加。一括処分と返還仕様の未検証点を明記。"
   - date: "2026-12-03"
     note: "No.42・86の分布図、中国公測の摩空球追跡動画、柯瑞夏21:54分集と確認範囲を追加。"
   - date: "2026-12-03"
@@ -138,6 +144,23 @@ readerUpdates:
 ---
 
 個体別の手順は[森彩灵蝶の捕獲と鞍（中国本土版）](/ja/kibo/phantomfly/)、[セレーシャの解放・場所と週捕獲枠](/ja/kibo/krisha/)、[モフリーネの地図検索と孵化](/ja/kibo/downybrinny/)から読めます。このページには捕獲予算・潜能・イベント受取の共通確認を残しています。
+
+<span id="kibo-storage"></span>
+## 小屋がいっぱいのとき：残す個体と重複の比べ方
+
+**使用中・特別な入手元・比較前の個体を先に残し、通常の重複はその後で確認します。** [羡鸠丶の12月1日動画](https://www.bilibili.com/video/BV1HG1ezwEjp/)では、中国本土版の「奇波小屋」、ロック表示、「出战中」「家园中」、照料作業の評価と天賦説明を確認できます。小屋を用途別に分ける構成は投稿者の整理例であり、強制分類や収容上限ではありません。日本版のメニュー手順を証明する資料でもありません。
+
+| 個体の用途・状態 | 整理前の判断 | 比較する情報 |
+| --- | --- | --- |
+| 戦闘・騎乗・仕掛けで使用中 | 保留し、ロック状態を確認 | 編成、ホイール、現在使える能力。総合評価だけで決めない |
+| 農園の作業役・牧場の生産役 | 担当と不足素材を確認し、代役も残す | 作業評価と関連天賦。放養の生産物と照料役は別に見る |
+| イベント入手・特別な表示・集めたい姿 | 別に残し、原名と入手元を確認 | 受取条件と収集目的。見た目から性能を推測しない |
+| 通常の重複 | 比較待ちに分け、個別詳細を読む | スキル、天賦、作業適性、育成済みの内容と代役の有無 |
+| 任務用途や返還条件が不明 | 逃がす判断を保留 | 現在の任務、操作の案内、確認画面の内容 |
+
+使用中・生産用・収集用・比較待ちに小屋を分け、用途が分かる名前にすると確認しやすくなります。これは手作業を助ける整理案です。残す個体は一体ずつロック表示を確認し、小屋を移しただけでロック済みとは考えないでください。一括選択が重要な個体をすべて除外するとも仮定しません。中国本土版の生産候補は[蜜汁・乳・卵の表](/ja/systems/home/#china-ranch-shortages)へ。
+
+動画の関連部分から確認できるのは上記の画面情報です。一括選択の全手順、返還素材と数量、取り消しの可否、ロックとお気に入りの全仕様は未検証です。これだけを根拠に低評価や重複を一括で処分しないでください。対象や返還説明が分からない場合は、確認画面を閉じて保留してください。
 
 <span id="downybrinny-route"></span>
 

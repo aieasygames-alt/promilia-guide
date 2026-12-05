@@ -1,4 +1,5 @@
 import { test, expect } from '@playwright/test';
+import siteUpdates from '../../src/data/site-updates.json' with { type: 'json' };
 
 test('bilingual database and FAQ connect actual profiles, answers and guides on narrow screens', async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 900 });
@@ -40,11 +41,21 @@ test('region filter includes the Japanese-name Metsa and matches its count and p
 });
 
 test('updates show latest releases first and consolidate official announcement links', async ({ page }) => {
-  for (const locale of ['zh-hans', 'ja']) {
+  const latest = [...siteUpdates].sort((a, b) => b.date.localeCompare(a.date))[0];
+  for (const locale of ['zh-hans', 'ja'] as const) {
     await page.goto(`/${locale}/updates/`);
-    await expect(page.locator('[data-site-update]').first()).toHaveAttribute('data-site-update', '2026-12-05');
-    await expect(page.locator('[data-site-update]').first()).toContainText('メーツァ');
-    await expect(page.locator('[data-site-update]').first().locator(`a[href="/${locale}/systems/combat/"]`)).toBeVisible();
+    const first = page.locator('[data-site-update]').first();
+    await expect(first).toHaveAttribute('data-site-update', latest.date);
+    await expect(first).toContainText(latest.title[locale]);
+    await expect(first.locator('a')).toHaveCount(latest.topics.length);
+    const siteDates = await page.locator('[data-site-update]').evaluateAll(nodes => nodes.map(node => node.getAttribute('data-site-update')!));
+    expect(siteDates).toEqual([...siteDates].sort().reverse());
+    for (const link of await first.locator('a').all()) {
+      const href = await link.getAttribute('href');
+      expect(href).toMatch(new RegExp(`^/${locale}/(?:guides|systems)/`));
+      const response = await page.request.get(href!);
+      expect(response.ok()).toBe(true);
+    }
     const links = await page.locator('[data-announcement-url]').evaluateAll(nodes => nodes.map(node => node.getAttribute('data-announcement-url')!.replace(/\/$/, '')));
     expect(links.length).toBe(new Set(links).size);
     const dates = await page.locator('[data-announcement-url] time').allTextContents();

@@ -13,6 +13,7 @@ gameRegion: 日本・中国本土、韓国・繁体字版の投稿は別記
 verification: editorial
 status: published
 sourceRefs:
+  - cn-taptap-home-jobs-2026-12-05
   - jp-game8-ranch-2026-12-05
   - cn-launch-benefits-images-2026-11-21
   - cn-store-gameplay-2026-11-21
@@ -23,7 +24,7 @@ sourceRefs:
   - jp-public-launch-2026-11-26
   - kr-community-auto-seeds-2026-11-27
   - tc-community-home-yamou-2026-11-26
-sourceRevision: 9
+sourceRevision: 10
 translationStatus: published
 aliases:
   - 家园
@@ -36,6 +37,8 @@ related:
 order: 12
 minutes: 12
 revisions:
+  - date: "2026-12-05"
+    note: "中国本土版の蜜汁・乳・卵の候補と照料役を追加。日平均値の検証範囲を明記。"
   - date: "2026-12-05"
     note: "牧場の解放、ハチミツ・ミルク・卵の生産例と回収役を追加。"
   - date: "2026-12-02"
@@ -64,10 +67,12 @@ claimRevisions:
   cn-rewards-conditions: 1
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
-translatedFromRevision: 9
-reviewer: "Codex (publication authorized by December 5 content instruction and standing authorization; editorial and translation checks, no independent gameplay or human language review)"
+translatedFromRevision: 10
+reviewer: "Codex (publication authorized by December 5 continuation instruction and standing authorization; editorial and translation checks, no independent gameplay or human language review)"
 reviewedAt: "2026-12-05"
 readerUpdates:
+  - date: "2026-12-05"
+    note: "中国本土版の蜜汁・乳・卵の候補と照料役を追加。日平均値の検証範囲を明記。"
   - date: "2026-12-05"
     note: "牧場の解放、ハチミツ・ミルク・卵の生産例と回収役を追加。"
   - date: "2026-12-02"
@@ -166,6 +171,23 @@ readerUpdates:
 4. 在庫と牧場内の生産物を比べる。作られているのに残っている場合は回収役、何も作られていない場合は生産側の設定や表示を先に調べる。
 
 料理で使う食材の確保から始め、在庫に合わせて生産役を入れ替えましょう。この資料だけでは全アカウント共通の最高利益、オフライン上限や地域共通の生産速度は判断できません。食料・食卓・保管場所の問題は、下の停止時の確認と合わせて調べてください。
+
+<span id="china-ranch-shortages"></span>
+## 中国本土版：蜜汁・乳・卵が足りないときの候補
+
+**必要な素材から放養するキボを選び、照料役は別に確認します。** TapTap掲載の[「家园奇波派工指南」](https://www.taptap.cn/tools/35760)は、中国本土PC公測の設定を使うと明記した第三者ツールです。投稿者の表示は「来自网络」で、公式資料や当サイトの生産量テストではありません。以下は中国語の原名を残した候補であり、上の日本名との対応表ではありません。
+
+| 不足する素材（ツールの原名） | 放養候補 | 配置前の確認 |
+| --- | --- | --- |
+| 蜜汁 | 木灵苞、木灵朵、小浮蝶、浮蝶 | 個体の牧場生産物に蜜汁があるか。花や蝶の見た目だけで決めない |
+| 醇厚的奶 | 加多利、加杜、叶冠驼、焰羊羊 | 手持ちの個体と素材説明を照合。全候補を揃えてから始める必要はない |
+| 新鲜的蛋 | 苗鸡、菜鸡、柔风鹰、旋风鹰 | 一部の同名項目は番号別に掲載。自分の図鑑と個体説明を確認する |
+
+ツールは素材を決める**放养奇波**と、照料能力を見る**牧场监工**を分けています。照料役は作業の評価と関連する天賦も確認しましょう。作業適性の高さだけで、必要な乳や卵を作れるとは判断できません。整理前には[小屋の保留判断表](/ja/systems/kibo/#kibo-storage)も参照してください。
+
+乳だけが足りないなら、まずレシピの必要数と在庫の差を調べ、手持ちの生産可能な個体から配置します。在庫が増えなければ、生産状態・照料・食料・回収を確認します。卵が十分で蜜汁が足りないときは、卵の生産役をさらに増やすより、不足素材に合わせて放養を調整してください。加工と注文に使う原料を残してから売却を考えます。
+
+ツールの「基础日均」は転記していません。レベル、照料、天賦、農園の補正、計測手順が十分に示されておらず、安定した時間当たり生産量・週収入・最終構成を比較できないためです。放養枠と実際の生産量は現在のクライアント表示で確認してください。
 
 ## 中国本土・韓国版の種と食料メニュー
 

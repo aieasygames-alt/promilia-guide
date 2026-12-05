@@ -14,6 +14,7 @@ gameRegion: China and Japan official information; Traditional Chinese, China and
 verification: editorial
 status: published
 sourceRefs:
+  - cn-taptap-home-jobs-2026-12-05
   - jp-game8-ranch-2026-12-05
   - cn-launch-benefits-images-2026-11-21
   - cn-store-gameplay-2026-11-21
@@ -31,10 +32,10 @@ claimRevisions:
   cn-rewards-conditions: 1
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
-sourceRevision: 9
-translatedFromRevision: 9
+sourceRevision: 10
+translatedFromRevision: 10
 translationStatus: published
-reviewer: "Codex (publication authorized by December 5 content instruction and standing authorization; editorial and translation checks, no independent gameplay or human language review)"
+reviewer: "Codex (publication authorized by December 5 continuation instruction and standing authorization; editorial and translation checks, no independent gameplay or human language review)"
 reviewedAt: "2026-12-05"
 aliases:
   - Azur Promilia farm
@@ -49,6 +50,8 @@ order: 12
 minutes: 10
 revisions:
   - date: "2026-12-05"
+    note: "Added China ranch shortage candidates, separate care assignments and the limits of unverified daily estimates."
+  - date: "2026-12-05"
     note: "Added the Japan ranch unlock, honey/milk/egg producer examples and separate collection assignments."
   - date: "2026-12-02"
     note: "Added shared planning/decision UI under the December 2 repair instruction. Codex checked arithmetic, localized copy and integration; no new gameplay test or independent human approval is claimed. Original game evidence unchanged."
@@ -59,6 +62,8 @@ revisions:
     note: Expanded with an attributed launch-day Traditional Chinese community route. Published under
       standing authorization; no independent language review or gameplay test claimed.
 readerUpdates:
+  - date: "2026-12-05"
+    note: "Added China ranch shortage candidates, separate care assignments and the limits of unverified daily estimates."
   - date: "2026-12-05"
     note: "Added the Japan ranch unlock, honey/milk/egg producer examples and separate collection assignments."
   - date: "2026-12-02"
@@ -161,6 +166,23 @@ These are selected examples, with Japanese names retained for matching the Japan
 4. Compare stock with products left in the ranch. Existing products left uncollected call for checking collection; no visible production calls for checking the producer assignment and facility message first.
 
 The source recommends ingredients used in cooking. It does not prove one most-profitable material, a universal hourly yield or an offline earnings cap. Adjust producers to your recipes and stock, then use the food and storage checks below for other interruptions. The English ingredient glosses explain the Japanese source; this site has not tested ranch operation.
+
+<span id="china-ranch-shortages"></span>
+## China ranch shortages: candidates for honey, milk and eggs
+
+**Choose a grazing producer for the missing ingredient, then check the care assignment separately.** TapTap’s [家园奇波派工指南](https://www.taptap.cn/tools/35760), a community home-job tool, states that it uses China PC launch settings. Its uploader is labelled “来自网络” (from the web). The table below selects candidates from that compilation; it is not an official recommendation or a production test by this site. Chinese labels remain as published and are not matched to the Japanese names above or presented as English-client names.
+
+| Missing material (original tool label) | Grazing candidates to check | Before assigning |
+| --- | --- | --- |
+| 蜜汁 — honey | 木灵苞, 木灵朵, 小浮蝶, 浮蝶 | Confirm that the individual’s ranch products include 蜜汁; flower or butterfly appearance is insufficient |
+| 醇厚的奶 — milk | 加多利, 加杜, 叶冠驼, 焰羊羊 | Compare the material description with Kibo you already own; you need not collect every candidate first |
+| 新鲜的蛋 — eggs | 苗鸡, 菜鸡, 柔风鹰, 旋风鹰 | The tool separates some same-name entries by number; check your own catalogue and individual details |
+
+The tool separates **放养奇波**, the grazing Kibo that determine material types, from **牧场监工**, a separately assigned ranch supervisor selected for **照料** care ability. Read the care job’s rating and relevant traits as well. A high job rating does not establish that the same Kibo produces the milk or eggs you need. Before clearing duplicates, use the [storage retention table](/en/systems/kibo/#kibo-storage).
+
+If only milk is missing, compare the recipe quantity with your stock and assign an available milk producer. If stock does not rise, check production status, care, food and collection. If eggs are plentiful but honey is missing, adjust grazing toward the shortage rather than adding more egg producers. Reserve ingredients needed for processing and orders before selling a surplus.
+
+This guide does not reproduce the tool’s “基础日均” daily estimates. It does not provide enough detail about level, care, traits, home bonuses or timing methods to establish stable hourly output, weekly profit or a final setup. Check available grazing slots and actual output in your current client.
 
 ## China and Korean seed-management references
 

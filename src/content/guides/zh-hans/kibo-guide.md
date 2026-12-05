@@ -7,12 +7,14 @@ title: "蓝色星原奇波攻略：森彩灵蝶捕获、鞍具与潜能培养"
 description: "森彩灵蝶在哪抓、抓到为什么不能飞？按公测作者原图整理雾叶密林捕获、珍贵的星结卡、工作台鞍具和轮盘装备步骤，附潜能补给与活动领取。"
 author: Promilia Guide 编辑部
 publishedAt: "2026-11-21"
-updatedAt: "2026-12-03"
+updatedAt: "2026-12-05"
 gameVersion: 公测正式版
 gameRegion: 中国大陆、日本；韩语／繁中社区记录分区说明
 verification: editorial
 status: published
 sourceRefs:
+  - cn-xianjiu-kibo-storage-2026-12-05
+  - cn-taptap-home-jobs-2026-12-05
   - cn-community-xiaoyu-shicha-2026-11-26
   - jp-appmedia-kibo-maps-2026-12-03
   - cn-yumo-moqiu-location-2026-11-27
@@ -39,7 +41,7 @@ sourceRefs:
   - kr-community-capture-budget-2026-11-27
   - kr-community-egg-card-2026-11-27
   - tc-community-weekly-materials-2026-11-28
-sourceRevision: 15
+sourceRevision: 16
 translationStatus: published
 aliases:
   - 柯瑞夏
@@ -61,6 +63,8 @@ related:
 order: 13
 minutes: 15
 revisions:
+  - date: "2026-12-05"
+    note: "补国服奇波小屋保留与重复个体比较表，标明锁定画面的核查范围及批量放生、返还规则的未验证项。"
   - date: "2026-12-03"
     note: "补风音花No.42分布图、摩空球No.86公测找图与追踪操作，以及柯瑞夏21:54录像分集入口和访问边界。"
   - date: "2026-12-03"
@@ -109,9 +113,11 @@ claimRevisions:
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
   jp-preregister-benefits: 1
-reviewer: "Codex (publication authorized in conversation; editorial and translation checks, no independent gameplay or human language review)"
-reviewedAt: "2026-12-03"
+reviewer: "Codex (publication authorized by December 5 continuation instruction and standing authorization; editorial and translation checks, no independent gameplay or human language review)"
+reviewedAt: "2026-12-05"
 readerUpdates:
+  - date: "2026-12-05"
+    note: "补国服奇波小屋保留与重复个体比较表，标明锁定画面的核查范围及批量放生、返还规则的未验证项。"
   - date: "2026-12-03"
     note: "补风音花No.42分布图、摩空球No.86公测找图与追踪操作，以及柯瑞夏21:54录像分集入口和访问边界。"
   - date: "2026-12-03"
@@ -135,6 +141,23 @@ readerUpdates:
 ---
 
 按个体查资料可先看[森彩灵蝶捕获与鞍具](/zh-hans/kibo/phantomfly/)、[柯瑞夏位置与周捕获机会](/zh-hans/kibo/krisha/)和[绒心布里尼地图、选蛋与孵化](/zh-hans/kibo/downybrinny/)。下文保留跨种类的捕获预算、潜能与活动规则。
+
+<span id="kibo-storage"></span>
+## 奇波小屋满了：哪些先保留，重复个体怎么比较？
+
+**先把仍有用途、特殊来源和待比较的个体保留下来，再检查普通重复个体。** [羡鸠丶12月1日《奇波放生保姆攻略》](https://www.bilibili.com/video/BV1HG1ezwEjp/)的国服画面可见「奇波小屋」、锁定标记、「出战中」「家园中」状态，以及照料岗位的评分与天赋说明。作者用不同小屋分组，这是个人整理方法，不是游戏强制分类或小屋容量上限。
+
+| 你手里的个体 | 整理前怎么处理 | 比较时重点看 |
+| --- | --- | --- |
+| 出战、坐骑或解谜仍在使用 | 先保留并核对锁定状态 | 当前编队、轮盘和已能使用的能力；别只看总评分 |
+| 家园工人或牧场生产者 | 先对照岗位和缺料表，再留替补 | 工位评分、相关天赋；放养产物与照料岗位分开看 |
+| 活动获得、特殊标记或你想收藏的形态 | 单独保留，核对原名和来源 | 领取条件及自己的收藏目的；不凭外观推断性能 |
+| 普通重复个体 | 放在待比较组，逐只读详情 | 技能、天赋、适用岗位和已有培养投入，确认有无替代者 |
+| 任务用途或返还规则还没弄清 | 暂缓放生 | 当前任务、交互提示和放生确认内容 |
+
+可先把正在用、生产用、收藏用和待比较个体分到不同小屋，按用途命名；这只是便于人工检查。保留个体逐只核对锁定标记，不把“移动到另一间小屋”当作已锁定，也不假定某个批量选项必定排除所有重要个体。家园筛选可接着看[国服蜜汁、奶、蛋候选](/zh-hans/systems/home/#china-ranch-shortages)。
+
+视频相关片段支持上述界面信息，但完整批量选择流程、放生返还材料／数量、能否撤回，以及锁定与收藏的全部规则仍未验证。不要据此“一键清空低评分／重复个体”。若确认界面的对象或返还说明不清楚，就退出并继续保留，待核清后再决定。
 
 <span id="downybrinny-route"></span>
 
