@@ -1,0 +1,46 @@
+{
+  "checkedAt": "2026-12-05",
+  "scope": "8 illustrated language pages; 3 resources revisions; unchanged 48-guide publication set",
+  "local": {
+    "typecheck": {
+      "errors": 0,
+      "warnings": 0,
+      "existingHints": 1
+    },
+    "unitTests": {
+      "passed": 77,
+      "failed": 0
+    },
+    "affectedBrowserTests": {
+      "passed": 24,
+      "failed": 0,
+      "projects": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    "strictProductionBuild": {
+      "passed": true,
+      "htmlPages": 94,
+      "searchPages": 77,
+      "sitemapUrls": 90
+    },
+    "copyAudit": {
+      "passed": true,
+      "pages": 86,
+      "articles": 48
+    },
+    "imageAudit": {
+      "pages": 8,
+      "viewportChecks": 16,
+      "brokenImages": 0,
+      "horizontalOverflow": 0,
+      "conditions": "Unthrottled local Chromium; not field CWV"
+    },
+    "visualReview": "Desktop combat; 320px Japanese home/Metsa and Chinese resources, including mobile table and TOC navigation."
+  },
+  "publication": {
+    "status": "pending",
+    "note": "Remote CI, merge and exact-commit production verification are recorded after publication."
+  }
+}

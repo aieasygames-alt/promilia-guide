@@ -3,16 +3,18 @@ contentId: resources
 locale: en
 slug: resources
 section: guides
-title: "Azur Promilia Launch Rewards & First Event: Gifts, Endings, Dates"
-description: "Compare 10-pull thank-you gifts in Japan, mainland China and the
-  Traditional Chinese edition: mail conditions, January 5 deadlines, ticket
-  types and Japan’s first story event."
+title: "Azur Promilia Rewards: Kibo Scout Events, Gifts & Skin Conditions"
+description: "Check regional Kibo scout dates and prerequisites, China’s earlier-capture credit, 10-pull thank-you mail and Japan’s paid-pack skin login conditions."
 claimRefs:
   - jp-preregister-benefits
   - jp-kibo-web-rewards
   - cn-kibo-web-rewards
   - cn-preregister-mail-benefits
 sourceRefs:
+  - cn-kibo-scout-2026-12-05
+  - cn-cabbird-outfit-2026-12-05
+  - cn-protagonist-outfit-2026-12-05
+  - jp-cabbird-outfit-2026-12-05
   - jp-kibo-scout-event-2026-11-30
   - jp-preregister-benefits-2026-11-24
   - jp-launch-faq-2026-11-24
@@ -36,7 +38,7 @@ related:
   - banner-rules
 author: Promilia Guide
 publishedAt: "2026-11-26"
-updatedAt: "2026-12-01"
+updatedAt: "2026-12-05"
 gameVersion: Launch version
 gameRegion: Japan, mainland China and Traditional Chinese editions, described separately
 verification: editorial
@@ -46,13 +48,15 @@ claimRevisions:
   jp-kibo-web-rewards: 1
   cn-kibo-web-rewards: 1
   cn-preregister-mail-benefits: 1
-sourceRevision: 15
-translatedFromRevision: 15
+sourceRevision: 16
+translatedFromRevision: 16
 translationStatus: published
-reviewer: "Project owner (publication authorized by December 1 update execution instruction)"
-reviewedAt: "2026-12-01"
+reviewer: "Codex (publication authorized by December 5 update instruction and standing authorization; editorial and translation checks, no independent gameplay or human language review)"
+reviewedAt: "2026-12-05"
 minutes: 8
 revisions:
+  - date: "2026-12-05"
+    note: "Added China scout-event dates, prerequisite and earlier-capture credit; separated regional outfit purchases from free gifts."
   - date: "2026-12-01"
     note: "Added the Japan December 3 event preview with its story prerequisite, seven-day opening and announced reward limits. Published under the December 1 execution instruction; no independent language review or gameplay test claimed."
   - date: "2026-11-28"
@@ -76,6 +80,8 @@ revisions:
       authorized by the project owner’s current request and standing deployment
       instruction. No independent language review or gameplay test claimed.
 readerUpdates:
+  - date: "2026-12-05"
+    note: "Added China scout-event dates, prerequisite and earlier-capture credit; separated regional outfit purchases from free gifts."
   - date: "2026-12-01"
     note: "Added the Japan December 3 event preview with its story prerequisite, seven-day opening and announced reward limits."
   - date: "2026-11-28"
@@ -87,13 +93,33 @@ readerUpdates:
 
 ## Japan preview: Kibo scout event on December 3
 
-The [official Japan November 30 notice](https://x.com/AzurPromilia_JP/status/2127342167895237117) previews キボ偵察隊. It has **not opened as of December 1**. The post gives **December 3, 2026 at 05:00 through December 17 at 04:59**, without a separate time-zone label. Check the Japan event screen; do not apply these hours to another server.
+The [official Japan November 30 notice](https://x.com/AzurPromilia_JP/status/2127342167895237117) previews キボ偵察隊. The details below follow that announcement; check the current in-game screen for targets and claim status. The post gives **December 3, 2026 at 05:00 through December 17 at 04:59**, without a separate time-zone label. Check the Japan event screen; do not apply these hours to another server.
 
 - Prerequisite: complete 先へ進む in chapter one, はじめての芽吹の谷.
 - After opening, Starlink with the specified Kibo to collect points and claim rewards at the target thresholds. Content unlocks or updates over seven days, so the full set will not necessarily appear on day one.
 - Announced rewards include 曙光のタマゴ, 大粒の源脈の実 and 完熟の星満の果実. The preview does not give every target, point threshold or quantity.
 
-This Japan in-game event is separate from [redeem codes](/en/guides/redeem-codes/), thank-you mail and the web Kibo adventure. Follow the in-game details when the event opens.
+This Japan in-game event is separate from [redeem codes](/en/guides/redeem-codes/), thank-you mail and the web Kibo adventure. Follow the current in-game event details.
+
+## Mainland China: 奇波侦查队 dates, prerequisite and earlier captures
+
+The [official November 30 China notice](https://www.taptap.cn/moment/875057995979949724) lists **December 3, 2026 at 04:00 through December 17 at 03:59 (UTC+8)**. Complete the main quest 初见新芽山谷 to unlock it. These conditions apply to mainland China; Japan has a separate prerequisite and announcement schedule.
+
+- Check the specified Kibo in the event screen, Starlink with them for points, then claim rewards at the daily target thresholds.
+- Content opens over seven days. The China notice explicitly says **Kibo Starlinked before that content unlocks also count toward points**. An earlier capture is not automatically wasted for this event.
+- Reward examples are 曦光之蛋, 饱满的源脉果 and 甘甜星语果. The notice does not list every daily target, threshold or quantity; use the in-game event page for those details.
+
+Check the prerequisite, existing Starlink records, today's points and reward-claim status in that order. This is an in-game Kibo points event, separate from the web adventure, mail and codes. Do not assume China's earlier-capture rule applies to Japan. Original quest and item names are retained; these are not official English client labels.
+
+## Recent outfit notices: purchase terms and free gifts
+
+| Edition and official notice | Verified acquisition terms |
+| --- | --- |
+| [Japan: キャバード, 大空の飛翔](https://x.com/AzurPromilia_JP/status/2128806873612902749) | Buy the 旅立ちのトランク・軽装 pack to receive this skin as the second cumulative login-day reward. The notice gives a sales start after the November 26 launch, with no end date. |
+| [China: 菜鸡·穹顶翱翔](https://www.taptap.cn/moment/877247355169014816) | Listed as on sale in the shop. The same post's comment giveaway awards merchandise; it does not establish a free in-game skin claim. |
+| [China: protagonist outfit 绮夜誓仪](https://www.taptap.cn/moment/877245423725578000) | 星虹 ×1180 or RMB 88 direct purchase, on sale after the November 26 launch. View it in the protagonist's 装扮 screen after purchase. |
+
+Each row applies to its own edition. These notices do not establish combat bonuses, flight unlocks or a free Kibo itself. Japan's pack reward is conditional on purchase, rather than a universal free day-two login gift. Check the current shop description before buying. Original outfit and pack labels are retained, without asserting an official cross-language name table.
 
 ## November 27 thank-you gifts: claim by region
 
