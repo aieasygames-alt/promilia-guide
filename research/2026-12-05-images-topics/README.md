@@ -48,6 +48,8 @@ Implemented the official scout-event and purchase-condition answers in existing 
 
 Next queue and estimated repair priority are recorded in `plans/CONTENT-TOPICS-2026-12-05.md`. The next strongest practical opportunities are ranch choices by resource shortfall, safe Kibo inventory/release decisions and shiny-form identification. These require direct gameplay/table verification; the visible view counts only select the research priority. Existing Krisha quest-name/coordinate/full-unedited-video and official multilingual/English-client-name evidence gaps are not filled by unrelated popular posts.
 
-Verification results and publication identifiers will be recorded after the checks complete. Local raw checks remain under ignored `artifacts/images-topics-2026-12-05/`.
+Verification results and publication identifiers are recorded in `verification.json`. Local raw checks remain under ignored `artifacts/images-topics-2026-12-05/`.
 
 Local validation passed: type checking (0 errors/0 warnings, one existing hint), 77 unit tests, 24 affected desktop/mobile browser checks, strict production build (94 HTML / 77 search pages / 90 sitemap URLs), and copy audit (86 pages / 48 guides). Eight illustrated pages passed 16 desktop/mobile image audits with no broken images or horizontal overflow. These are local checks, not field performance measurements.
+
+Published via [PR #38](https://github.com/aieasygames-alt/promilia-guide/pull/38), feature commit `e5fa579f34e9d3c20a81d3e20229db80f08cbd0f`. Pull-request CI passed all 170 desktop/mobile browser tests. The canonical production origin at that exact feature SHA passed 136/136 technical checks and 132/132 content/image/source checks across 11 affected pages. Later records commits may deploy again; current production identity is read from `build-info.json` and verified against that commit. No new full maintenance changelog, gameplay test, field-CWV result or search-growth claim is implied.

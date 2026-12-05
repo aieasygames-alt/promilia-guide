@@ -40,7 +40,23 @@
     "visualReview": "Desktop combat; 320px Japanese home/Metsa and Chinese resources, including mobile table and TOC navigation."
   },
   "publication": {
-    "status": "pending",
-    "note": "Remote CI, merge and exact-commit production verification are recorded after publication."
+    "status": "published-and-verified",
+    "pullRequest": "https://github.com/aieasygames-alt/promilia-guide/pull/38",
+    "featureCommit": "e5fa579f34e9d3c20a81d3e20229db80f08cbd0f",
+    "pullRequestCi": "https://github.com/aieasygames-alt/promilia-guide/actions/runs/47485146073",
+    "fullBrowserTests": {
+      "passed": 170,
+      "failed": 0
+    },
+    "featureProductionTechnicalChecks": {
+      "passed": 136,
+      "total": 136
+    },
+    "featureProductionContentChecks": {
+      "passed": 132,
+      "total": 132,
+      "pages": 11
+    },
+    "note": "Later records commits may deploy again; the live build-info.json and same-commit hosted checks identify the current production SHA."
   }
 }
