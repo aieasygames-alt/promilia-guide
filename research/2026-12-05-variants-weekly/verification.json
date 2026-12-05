@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-05",
+  "scope": "kibo-guide and resources, three locales, revisions 16 to 17",
+  "authorization": "December 5 continuation instruction and standing development/publication authorization",
+  "local": {
+    "typeErrors": 0,
+    "typeWarnings": 0,
+    "existingHints": 1,
+    "unitTestsPassed": 77,
+    "relatedBrowserTestsPassed": 40,
+    "releaseBuild": "passed",
+    "readerCopyAudit": "passed",
+    "htmlPages": 94,
+    "guidePages": 48,
+    "searchPages": 77,
+    "sitemapUrls": 90,
+    "manualBrowser": "320px China resource table scroll; Japanese variant contents jump and keyboard focus; no document overflow"
+  },
+  "publication": "pending deployment verification",
+  "ads": "disabled; account, review and advertising configuration unchanged",
+  "limits": [
+    "Third-party video sampling, no independent gameplay or human language review",
+    "No verified universal icon key, probability, pity, daily quota or capture-card guarantee",
+    "Official source does not give fixed cycle reset weekday, hour or cycle length, nor full shop limits and prices",
+    "Chinese names retained without a claim of official cross-language correspondence"
+  ]
+}

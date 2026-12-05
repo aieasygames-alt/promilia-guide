@@ -13,6 +13,8 @@ gameRegion: 日本・中国本土、韓国・繁体字版の投稿は別記
 verification: editorial
 status: published
 sourceRefs:
+  - cn-kibo-variants-manman-2026-12-05
+  - cn-kibo-variants-correction-2026-12-05
   - cn-xianjiu-kibo-storage-2026-12-05
   - cn-taptap-home-jobs-2026-12-05
   - cn-community-xiaoyu-shicha-2026-11-26
@@ -41,9 +43,11 @@ sourceRefs:
   - kr-community-capture-budget-2026-11-27
   - kr-community-egg-card-2026-11-27
   - tc-community-weekly-materials-2026-11-28
-sourceRevision: 16
+sourceRevision: 17
 translationStatus: published
 aliases:
+  - 异色 星彩 闪光
+  - Kibo variants
   - 柯瑞夏
   - セレーシャ
   - No.196
@@ -63,6 +67,8 @@ related:
 order: 13
 minutes: 15
 revisions:
+  - date: "2026-12-05"
+    note: "中国本土版の特殊外見の判別例を追加。因子・潜能と分けて確認し、確率・カード保証の未確認点を明記。"
   - date: "2026-12-05"
     note: "中国本土の小屋整理・重複比較表とロック表示を追加。一括処分と返還仕様の未検証点を明記。"
   - date: "2026-12-03"
@@ -115,10 +121,12 @@ claimRevisions:
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
   jp-preregister-benefits: 1
-translatedFromRevision: 16
+translatedFromRevision: 17
 reviewer: "Codex (publication authorized by December 5 continuation instruction and standing authorization; editorial and translation checks, no independent gameplay or human language review)"
 reviewedAt: "2026-12-05"
 readerUpdates:
+  - date: "2026-12-05"
+    note: "中国本土版の特殊外見の判別例を追加。因子・潜能と分けて確認し、確率・カード保証の未確認点を明記。"
   - date: "2026-12-05"
     note: "中国本土の小屋整理・重複比較表とロック表示を追加。一括処分と返還仕様の未検証点を明記。"
   - date: "2026-12-03"
@@ -144,6 +152,23 @@ readerUpdates:
 ---
 
 個体別の手順は[森彩灵蝶の捕獲と鞍（中国本土版）](/ja/kibo/phantomfly/)、[セレーシャの解放・場所と週捕獲枠](/ja/kibo/krisha/)、[モフリーネの地図検索と孵化](/ja/kibo/downybrinny/)から読めます。このページには捕獲予算・潜能・イベント受取の共通確認を残しています。
+
+<span id="kibo-variants"></span>
+## 中国本土版の「异色・星彩・闪光」：外見と育成を別々に確認
+
+**配色・動くエフェクト・個体の詳細を確認してから、因子や潜能を比較しましょう。** 希少な外見だけで育成の完成度は判断できません。[慢慢等-_-_の12月1日の解説](https://www.bilibili.com/video/BV1zn1ezdEVn/)は中国本土版の森彩灵蝶を例に、約01:08で异色の配色、02:00で星彩の流光、02:31で闪光の粒子を紹介しています。第三者による分類であり、公式の確率表や全種共通の見た目を保証する資料ではありません。
+
+| 確認する項目 | この中国本土版解説での手掛かり | 入手後に確認すること |
+| --- | --- | --- |
+| 异色 | 同種の別の固定配色 | 図鑑・個体詳細と比較し、照明・スキン・映像フィルターを区別 |
+| 星彩 | モデルに動く変色・流光 | 静止画の「ピンク・金色」だけで決めず、動きを見る |
+| 闪光 | 周囲に星形のきらめく粒子。元の配色の例もある | 詳細と因子の説明を読み、発光だけで星彩と判断しない |
+| 因子・天賦 | 詳細の名称・効果・発動条件 | 戦闘や農園などの用途に合うかを読む |
+| 潜能 | 個体の潜能・訓練画面 | 現在値・必要素材・育成量を項目ごとに見る |
+
+複数の特徴が重なる場合もあるため、「固定配色の変化＋星形粒子、詳細の表記は……」と分けて記録すると比較しやすくなります。特殊な個体は先に保留し、[小屋の整理表](#kibo-storage)を利用してください。訓練素材は下記の潜能補給の案内で確認できます。
+
+[轴心流の判別動画](https://www.bilibili.com/video/BV1e41RzGERE/)には野外表示の例と、第2分集の言い間違い訂正があります。説明中の順序や一つの表示だけで形態を決めないでください。全種のアイコン対応、特殊因子の全条件、出現率・天井・幻彩星结卡の完全な説明は未確認です。討伐数による確定出現、日ごとの固定数、カードによる保証は案内しません。中国語の呼称を日本の「星彩」配布、韓国語の表記、英語クライアント名へ自動的に対応付けることもできません。
 
 <span id="kibo-storage"></span>
 ## 小屋がいっぱいのとき：残す個体と重複の比べ方
