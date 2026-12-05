@@ -13,6 +13,9 @@ gameRegion: 日本・中国本土、韓国・繁体字版の投稿は別記
 verification: editorial
 status: published
 sourceRefs:
+  - cn-prismatic-card-mefisto-2026-12-05
+  - cn-cycle-shop-weilai-2026-12-05
+  - jp-krisha-official-2026-12-02
   - cn-kibo-variants-manman-2026-12-05
   - cn-kibo-variants-correction-2026-12-05
   - cn-xianjiu-kibo-storage-2026-12-05
@@ -43,7 +46,7 @@ sourceRefs:
   - kr-community-capture-budget-2026-11-27
   - kr-community-egg-card-2026-11-27
   - tc-community-weekly-materials-2026-11-28
-sourceRevision: 17
+sourceRevision: 18
 translationStatus: published
 aliases:
   - 异色 星彩 闪光
@@ -67,6 +70,8 @@ related:
 order: 13
 minutes: 15
 revisions:
+  - date: "2026-12-05"
+    note: "中国本土版カードの説明と野外幻域獣の制限、日本公式セレーシャ／KRISHA表記を追記。英語クライアント名・確率・天井は未確認。"
   - date: "2026-12-05"
     note: "中国本土版の特殊外見の判別例を追加。因子・潜能と分けて確認し、確率・カード保証の未確認点を明記。"
   - date: "2026-12-05"
@@ -121,10 +126,12 @@ claimRevisions:
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
   jp-preregister-benefits: 1
-translatedFromRevision: 17
-reviewer: "Codex (publication authorized by December 5 continuation instruction and standing authorization; editorial and translation checks, no independent gameplay or human language review)"
+translatedFromRevision: 18
+reviewer: "Codex (publication authorized by December 5 evidence request and standing authorization; editorial and translation checks, no independent gameplay or human language review)"
 reviewedAt: "2026-12-05"
 readerUpdates:
+  - date: "2026-12-05"
+    note: "中国本土版カードの説明と野外幻域獣の制限、日本公式セレーシャ／KRISHA表記を追記。英語クライアント名・確率・天井は未確認。"
   - date: "2026-12-05"
     note: "中国本土版の特殊外見の判別例を追加。因子・潜能と分けて確認し、確率・カード保証の未確認点を明記。"
   - date: "2026-12-05"
@@ -168,7 +175,18 @@ readerUpdates:
 
 複数の特徴が重なる場合もあるため、「固定配色の変化＋星形粒子、詳細の表記は……」と分けて記録すると比較しやすくなります。特殊な個体は先に保留し、[小屋の整理表](#kibo-storage)を利用してください。訓練素材は下記の潜能補給の案内で確認できます。
 
-[轴心流の判別動画](https://www.bilibili.com/video/BV1e41RzGERE/)には野外表示の例と、第2分集の言い間違い訂正があります。説明中の順序や一つの表示だけで形態を決めないでください。全種のアイコン対応、特殊因子の全条件、出現率・天井・幻彩星结卡の完全な説明は未確認です。討伐数による確定出現、日ごとの固定数、カードによる保証は案内しません。中国語の呼称を日本の「星彩」配布、韓国語の表記、英語クライアント名へ自動的に対応付けることもできません。
+[轴心流の判別動画](https://www.bilibili.com/video/BV1e41RzGERE/)には野外表示の例と、第2分集の言い間違い訂正があります。説明中の順序や一つの表示だけで形態を決めないでください。全種のアイコン対応、特殊因子の全条件、出現率・天井は未確認です。討伐数による確定出現や日ごとの固定数は案内しません。カードの中国語説明は別途確認できたため、次の項目に掲載します。中国語の呼称を日本の「星彩」配布、韓国語の表記、英語クライアント名へ自動的に対応付けることもできません。
+
+<span id="prismatic-card"></span>
+### 中国本土版「幻彩的星结卡」の説明で確認できる効果
+
+[梅菲Mefisto氏の12月3日の中国本土版動画](https://www.bilibili.com/video/BV1UNk6zJEQV/)の約00:21で、所持品「幻彩的星结卡」の説明を確認できます。
+
+> 和奇波进行星结的凭证，使用后星结必定成功，且会令该奇波变为星彩奇波或异色奇波。
+
+中国語の説明は、使用時の星結が必ず成功し、対象を「星彩」または「异色」に変えるとしています。入手元欄は「家园-闪亮奇珍」です。現在の商品詳細を開き、対象に使用できるか、残りの星結回数、使用時の案内を確認してください。動画の同じショップ画面でも購入上限の期間や割引段階は商品ごとに異なります。売切れ後の残数から元の上限は分からず、本項ではカードの固定価格・補充周期を示しません。
+
+この説明から、星彩と异色の選択、両者の確率、闪光や最大潜能の保証、幻域獣の週枠を無視できることは確認できません。第三者動画内の中国本土版テキストであり、日本語アイテムや英語クライアント名との公式対応ではありません。
 
 <span id="kibo-storage"></span>
 ## 小屋がいっぱいのとき：残す個体と重複の比べ方
@@ -213,6 +231,12 @@ readerUpdates:
 | 攻防の特性 | 光合叶片：毎秒0.6%、最大24%、離場時に解除 | 光合成の葉：同じ0.6%・24%・解除条件 |
 
 公式の多言語対照表ではなく、同じ個体を探すための照合結果です。全スキルの数値や解放条件まで地域間で同一とは扱いません。英語クライアントの正式名も未確認です。
+
+[日本公式の12月2日の図鑑投稿](https://x.com/AzurPromilia_JP/status/2128074262275825732)は本文に「セレーシャ」を使い、[1枚目の公式紹介画像](https://pbs.twimg.com/media/HYhwQp_aYAAUrWp?format=jpg&name=large)には **KRISHA / セレーシャ** と印字されています。KRISHAは画像ファイルの識別子だけでなく、日本公式の紹介画像で確認できるローマ字表記です。中国語名との対応は上表の照合に基づき、公式の中日英対照表や英語クライアント正式名を確認したものではありません。開発中画面の注意書きがある画像のため、名称と姿の確認に限って使います。
+
+### 中国本土版：幻域獣の週枠と野外の特殊個体
+
+[未来可惜r氏の11月29日の中国本土版動画](https://www.bilibili.com/video/BV1761yzXENu/)の約01:10以降には、幻域獣は週の星結枠を共有し、今週いずれかを星結済みなら再度はできないとのマップ説明があります。同じ説明には「野外的幻域兽不会出现异色、闪光、星彩个体」とあります。映っている対象は別の幻域獣ですが、説明はカテゴリ全体についてのものです。通常の野外個体の厳選方法をそのまま当てはめず、カード効果と対象への使用資格は別々に確認してください。この野外の制限だけで、他の入手経路すべての特殊個体を否定することもできません。
 
 ### 中国本土版：弗利斯の主線と「丰饶谷地」南側を確認
 

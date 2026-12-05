@@ -13,6 +13,9 @@ gameRegion: 中国大陆、日本；韩语／繁中社区记录分区说明
 verification: editorial
 status: published
 sourceRefs:
+  - cn-prismatic-card-mefisto-2026-12-05
+  - cn-cycle-shop-weilai-2026-12-05
+  - jp-krisha-official-2026-12-02
   - cn-kibo-variants-manman-2026-12-05
   - cn-kibo-variants-correction-2026-12-05
   - cn-xianjiu-kibo-storage-2026-12-05
@@ -43,7 +46,7 @@ sourceRefs:
   - kr-community-capture-budget-2026-11-27
   - kr-community-egg-card-2026-11-27
   - tc-community-weekly-materials-2026-11-28
-sourceRevision: 17
+sourceRevision: 18
 translationStatus: published
 aliases:
   - 异色 星彩 闪光
@@ -67,6 +70,8 @@ related:
 order: 13
 minutes: 15
 revisions:
+  - date: "2026-12-05"
+    note: "补幻彩的星结卡实机说明、幻域兽野外特殊形态限制，以及日本官方セレーシャ／KRISHA宣传图；英文客户端名、概率与保底继续待核。"
   - date: "2026-12-05"
     note: "补国服异色、星彩、闪光的第三方辨识线索，将外观、因子和潜能分开检查，保留概率与卡片保证的证据边界。"
   - date: "2026-12-05"
@@ -119,9 +124,11 @@ claimRevisions:
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
   jp-preregister-benefits: 1
-reviewer: "Codex (publication authorized by December 5 continuation instruction and standing authorization; editorial and translation checks, no independent gameplay or human language review)"
+reviewer: "Codex (publication authorized by December 5 evidence request and standing authorization; editorial and translation checks, no independent gameplay or human language review)"
 reviewedAt: "2026-12-05"
 readerUpdates:
+  - date: "2026-12-05"
+    note: "补幻彩的星结卡实机说明、幻域兽野外特殊形态限制，以及日本官方セレーシャ／KRISHA宣传图；英文客户端名、概率与保底继续待核。"
   - date: "2026-12-05"
     note: "补国服异色、星彩、闪光的第三方辨识线索，将外观、因子和潜能分开检查，保留概率与卡片保证的证据边界。"
   - date: "2026-12-05"
@@ -165,7 +172,18 @@ readerUpdates:
 
 这些观察项可能同时出现。记录时可写成“固定配色变化＋星形粒子，详情标签为……”，比只写“异闪／异彩”更容易与他人核对。遇到特殊个体先保留，整理方法见[小屋保留与重复比较](#kibo-storage)；潜能物资另看[训练补给入口](#奇波潜能训练补给在哪换从危机讨伐进商店)。
 
-[轴心流的另一条辨识录像](https://www.bilibili.com/video/BV1e41RzGERE/)另附第2分集口误更正，可见野外标记与画面示例；不能只听一句顺序说明或凭一个标记猜具体形态。本站尚未核齐各物种的完整图标对照、特殊因子全部条件、刷新概率、保底和幻彩星结卡完整说明，故不提供“杀几只必出”“每天固定几只”或特定卡片保证教程。这里的中文俗称也不自动对应日服「星彩」奖励、韩语标签或英文客户端正式名称。
+[轴心流的另一条辨识录像](https://www.bilibili.com/video/BV1e41RzGERE/)另附第2分集口误更正，可见野外标记与画面示例；不能只听一句顺序说明或凭一个标记猜具体形态。本站尚未核齐各物种的完整图标对照、特殊因子全部条件、刷新概率和保底，故不提供“杀几只必出”或“每天固定几只”的结论。幻彩卡的道具文本已另行核到，见下节。这里的中文俗称也不自动对应日服「星彩」奖励、韩语标签或英文客户端正式名称。
+
+<span id="prismatic-card"></span>
+### 幻彩的星结卡：已核到哪些保证？
+
+[梅菲Mefisto 12月3日的国服实机讲解](https://www.bilibili.com/video/BV1UNk6zJEQV/)约00:21展示背包道具「幻彩的星结卡」的说明原文：
+
+> 和奇波进行星结的凭证，使用后星结必定成功，且会令该奇波变为星彩奇波或异色奇波。
+
+**这段道具说明明确了星结成功，以及变为星彩或异色两项效果。** 来源栏显示「家园-闪亮奇珍」。先到该入口查看当前商品与道具详情，再核对目标是否可用、剩余星结次数及使用提示。视频商店同页有不同限购周期和折扣档位；已售罄的剩余数量不能反推原始额度，本页不据此给幻彩卡指定价格或固定补货周期。
+
+原文没有让玩家指定星彩或异色，也没有公布二者概率，更不代表必出闪光、满潜能或可绕过幻域兽周次数。这里采用的是第三方录像中的国服道具文本，不将它自动等同于日文物品或英文客户端名称。
 
 <span id="kibo-storage"></span>
 ## 奇波小屋满了：哪些先保留，重复个体怎么比较？
@@ -215,6 +233,12 @@ readerUpdates:
 | 特性二 | 光合叶片：每秒提高自身攻防0.6%，最高24%，离场清除 | 光合成の葉：相同的0.6%／24%与离场清除 |
 
 这些信息用于识别目标，不是官方发布的多语言对照表，也不表示各服全部技能数值、任务文本或捕获规则相同。旧BWIKI页仍提示资料来自测试，未用于证明本次公测路线；英文客户端名称也不由日文音译推定。
+
+[日本官方12月2日图鉴原帖](https://x.com/AzurPromilia_JP/status/2128074262275825732)的正文使用「セレーシャ」，[第一张官方宣传图](https://pbs.twimg.com/media/HYhwQp_aYAAUrWp?format=jpg&name=large)同时印有 **KRISHA / セレーシャ**。因此，KRISHA已不只是官网资源文件名，而是已核到的日本官方宣传图罗马字拼写。中文「柯瑞夏」与日文个体的对应仍由上表交叉信息支持；该原帖不是官方中日英对照表，也不证明英文客户端正式名称。图片带开发中画面提示，本页只用它核名称与形象，不用它推当前机制。
+
+### 国服幻域兽：周星结次数与野外特殊形态
+
+[未来可惜r 11月29日实机录像](https://www.bilibili.com/video/BV1761yzXENu/)约01:10起的地图说明还直接写明：幻域兽每周共享星结次数，本周已星结任意幻域兽便无法再星结；**野外的幻域兽不会出现异色、闪光、星彩个体**。画面目标是另一只幻域兽，说明对象是该类别。不要把普通野外刷特殊形态的办法直接套到柯瑞夏；这条野外限制也不等于所有其他获取途径都不可能有特殊形态。卡片的效果与目标使用资格须分别核对。
 
 ### 日服「セレーシャ」的前置、位置与捕获
 

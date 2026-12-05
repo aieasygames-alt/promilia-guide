@@ -13,6 +13,9 @@ gameRegion: China capture and riding route; China/Japan rewards; Korean and Trad
 verification: editorial
 status: published
 sourceRefs:
+  - cn-prismatic-card-mefisto-2026-12-05
+  - cn-cycle-shop-weilai-2026-12-05
+  - jp-krisha-official-2026-12-02
   - cn-kibo-variants-manman-2026-12-05
   - cn-kibo-variants-correction-2026-12-05
   - cn-xianjiu-kibo-storage-2026-12-05
@@ -56,10 +59,10 @@ claimRevisions:
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
   jp-preregister-benefits: 1
-sourceRevision: 17
-translatedFromRevision: 17
+sourceRevision: 18
+translatedFromRevision: 18
 translationStatus: published
-reviewer: "Codex (publication authorized by December 5 continuation instruction and standing authorization; editorial and translation checks, no independent gameplay or human language review)"
+reviewer: "Codex (publication authorized by December 5 evidence request and standing authorization; editorial and translation checks, no independent gameplay or human language review)"
 reviewedAt: "2026-12-05"
 aliases:
   - 异色 星彩 闪光
@@ -81,6 +84,8 @@ related:
 order: 13
 minutes: 15
 revisions:
+  - date: "2026-12-05"
+    note: "Added China card tooltip effects, wild phantom-beast restrictions and the Japanese official セレーシャ / KRISHA promotional spelling; English client name, rates and pity remain unverified."
   - date: "2026-12-05"
     note: "Added attributed China variant-identification clues, separating appearance, factors and potential while retaining probability and card-guarantee limits."
   - date: "2026-12-05"
@@ -106,6 +111,8 @@ revisions:
   - date: "2026-11-28"
     note: Added attributed launch material, exchange and teleport routes from Traditional Chinese posts and screenshots, with regional limits. Published under standing development and deployment authorization; no independent gameplay or language review claimed.
 readerUpdates:
+  - date: "2026-12-05"
+    note: "Added China card tooltip effects, wild phantom-beast restrictions and the Japanese official セレーシャ / KRISHA promotional spelling; English client name, rates and pity remain unverified."
   - date: "2026-12-05"
     note: "Added attributed China variant-identification clues, separating appearance, factors and potential while retaining probability and card-guarantee limits."
   - date: "2026-12-05"
@@ -149,7 +156,18 @@ Use the [Kibo route index](/en/kibo/#practical-kibo-title) to choose a travel, r
 
 Features can overlap. A note such as “changed fixed palette plus star particles; detail label reads…” is easier to compare than an unexplained community abbreviation. Keep special individuals while checking them; use the [storage retention table](#kibo-storage) and the potential-supply guidance below for separate decisions.
 
-[轴心流’s identification footage](https://www.bilibili.com/video/BV1e41RzGERE/) includes field-display examples and a second part correcting a verbal mix-up. Do not infer the exact variant from a spoken ordering or one marker. A complete species-by-species icon key, all special-factor conditions, spawn rates, pity rules and the full 幻彩星结卡 description remain unverified here. No kill-count guarantee, fixed daily quota or card guarantee follows from this guide. These China terms are also not an established mapping to Japan’s 「星彩」 rewards, Korean labels or English client terminology.
+[轴心流’s identification footage](https://www.bilibili.com/video/BV1e41RzGERE/) includes field-display examples and a second part correcting a verbal mix-up. Do not infer the exact variant from a spoken ordering or one marker. A complete species-by-species icon key, all special-factor conditions, spawn rates and pity rules remain unverified here. No kill-count guarantee or fixed daily quota follows from these appearance examples. The card’s China item text has now been checked separately below. These China terms are also not an established mapping to Japan’s 「星彩」 rewards, Korean labels or English client terminology.
+
+<span id="prismatic-card"></span>
+### China 幻彩的星结卡: what the item text guarantees
+
+[梅菲Mefisto’s December 3 China recording](https://www.bilibili.com/video/BV1UNk6zJEQV/) shows the inventory tooltip for 「幻彩的星结卡」 around 00:21:
+
+> 和奇波进行星结的凭证，使用后星结必定成功，且会令该奇波变为星彩奇波或异色奇波。
+
+The Chinese text states that using the card guarantees a successful Starlink and turns that Kibo into either 星彩 or 异色. Its source field reads 「家园-闪亮奇珍」. Check the current shop and item details, target eligibility, remaining Starlink allowance and use prompts before spending it. The recorded shop has different allowance periods and discount tiers across its items; a sold-out balance cannot establish the original allowance. No fixed card price or restock schedule is given here.
+
+The text does not establish a choice between the two variants, their relative probabilities, a guaranteed 闪光 result, maximum potential or an exemption from the phantom-beast weekly allowance. This is China item text observed in third-party footage, without a confirmed mapping to Japanese items or English client terminology.
 
 <span id="kibo-storage"></span>
 ## Kibo storage full: what to retain before comparing duplicates
@@ -194,6 +212,12 @@ The [phantom beast overview](https://appmedia.jp/azurpromilia/80608459) places �
 | Attack/defence trait | 光合叶片: +0.6% each second, up to 24%, cleared on leaving the field | 光合成の葉: matching increments, cap and reset |
 
 This identifies the target through matching records; it is not an official localization glossary or confirmation that every regional skill value is identical. Neither name is presented as a confirmed English-client name.
+
+The [Japanese official December 2 catalog post](https://x.com/AzurPromilia_JP/status/2128074262275825732) uses 「セレーシャ」 in its text; its [first official promotional image](https://pbs.twimg.com/media/HYhwQp_aYAAUrWp?format=jpg&name=large) prints **KRISHA / セレーシャ**. KRISHA is therefore a verified Roman-letter spelling in Japanese official promotional material, beyond its earlier use as an image asset identifier. The China/Japan identity match still rests on the comparison above. This post is neither an official Chinese/Japanese/English glossary nor evidence of the English client’s name. The image carries a development-footage notice, so it is used here for the name and appearance only.
+
+### China phantom beasts: weekly allowance and wild variants
+
+In [未来可惜r’s November 29 China footage](https://www.bilibili.com/video/BV1761yzXENu/), the map explanation around 01:10 onward explicitly says phantom beasts share a weekly Starlink allowance: linking any one prevents another that week. It also states 「野外的幻域兽不会出现异色、闪光、星彩个体」—wild phantom beasts do not appear as those variants. The visible target is the other phantom beast; the tooltip describes the category. Do not apply ordinary wild-variant farming advice directly to this encounter. This field restriction does not rule out every other possible acquisition method. Check card effects and target eligibility separately.
 
 ### China launch route: local story, habitat marker and weekly allowance
 

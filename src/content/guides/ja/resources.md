@@ -13,6 +13,7 @@ gameRegion: 日本・中国本土・繁体字版（地域別に記載）
 verification: official
 status: published
 sourceRefs:
+  - cn-cycle-shop-weilai-2026-12-05
   - cn-ridu-rules-2026-12-05
   - cn-kibo-scout-2026-12-05
   - cn-cabbird-outfit-2026-12-05
@@ -35,9 +36,9 @@ sourceRefs:
   - tc-thanks-mail-2026-11-27
   - jp-thanks-mail-2026-11-27
   - jp-redeem-azpr1126-2026-11-26
-sourceRevision: 17
+sourceRevision: 18
 translationStatus: published
-translatedFromRevision: 17
+translatedFromRevision: 18
 aliases:
   - リソース計画
   - 序盤攻略
@@ -58,6 +59,8 @@ related:
 order: 8
 minutes: 18
 revisions:
+  - date: "2026-12-05"
+    note: "中国本土版ショップ3項目の価格・当期上限とタマゴ2回分360通貨の計算を追加。全商品・固定更新時刻は未確認。"
   - date: "2026-12-05"
     note: "中国本土版の日渡尘影の常設・周期報酬、必要編成と効果、2週目の資源確認を追加。固定の更新時刻は未確認。"
   - date: "2026-12-05"
@@ -122,9 +125,11 @@ claimRevisions:
   jp-preregister-benefits: 1
   cn-test-recharge-return: 1
   cn-preregister-mail-benefits: 1
-reviewer: "Codex (publication authorized by December 5 update instruction and standing authorization; editorial and translation checks, no independent gameplay or human language review)"
+reviewer: "Codex (publication authorized by December 5 evidence request and standing authorization; editorial and translation checks, no independent gameplay or human language review)"
 reviewedAt: "2026-12-05"
 readerUpdates:
+  - date: "2026-12-05"
+    note: "中国本土版ショップ3項目の価格・当期上限とタマゴ2回分360通貨の計算を追加。全商品・固定更新時刻は未確認。"
   - date: "2026-12-05"
     note: "中国本土版の日渡尘影の常設・周期報酬、必要編成と効果、2週目の資源確認を追加。固定の更新時刻は未確認。"
   - date: "2026-12-05"
@@ -161,6 +166,21 @@ readerUpdates:
 汐变圜影は周期更新で敵と環境効果も変わります。常設にはステージごとに異なる「星沙砺痕」の戦闘効果、汐变圜影には全ステージに適用され周期で変わる「圜影遗响」の環境効果があります。汐变圜影の編成時には各チームに合う効果も選べます。当期の敵・効果・星の条件を読んで育成先を決め、[戦闘・編成の確認](/ja/systems/combat/)へ進んでください。
 
 集星報酬には素材に加え、日渡尘影ショップでタマゴなどと交換する通貨が含まれます。公式画像の例は「恒光之蛋·自选」です。交換できることから週1回の交換とは判断できません。全商品の価格・上限・補充周期・当期の報酬総数は未掲載のため、現在の商品詳細を確認してください。
+
+<span id="china-cycle-shop"></span>
+### 中国本土版ショップ：確認できた3商品の価格と当期上限
+
+[未来可惜r氏の11月29日の中国本土版動画](https://www.bilibili.com/video/BV1761yzXENu/)の最初の1分にある「资源兑换→日渡尘影」画面から読める項目です。録画時の商品・上限のため、利用時は現在のクライアントと照合してください。未掲載の商品が存在しないという意味ではありません。
+
+| 商品の中国語原名 | 1回の通貨価格 | 「本期限购」残数／上限 |
+| --- | --- | --- |
+| 恒光之蛋·自选 | 180 | 2/2 |
+| 尤尼×4000 | 12 | 50/50 |
+| 纯澈的星脉结晶 | 12 | 75/75 |
+
+現在も選択タマゴの枠が2回残っているなら、必要通貨は **180×2＝360** です。毎期360を稼げる、毎週タマゴを2個もらえるという意味ではありません。詳細では恒光奇波のタマゴを1種類選べると説明し、一部のタマゴは闪光個体が孵化しないと個別に注意しています。選びたいタマゴの説明を開いて確認してください。
+
+表示は「本期限购」（当期の上限）で、週・月上限とは読めません。約32日08時間の残り時間もありますが、録画の絶対時刻・時区が確定しておらず、固定曜日・時刻・周期長は算出できません。これは3項目の確認に限られ、全商品、更新後の枠、当期の総収入は未確認です。日本版ショップの価格表でもありません。
 
 ### 2週目の資源確認：項目ごとの残り時間を見る
 
