@@ -3068,5 +3068,83 @@
         "note": "Relevant footage inspected for storage, locks, assignment labels and care details. Bulk selection, returned items, reversibility and full protection rules remain unverified."
       }
     }
+  },
+  {
+    "id": "cn-ridu-rules-2026-12-05",
+    "title": "国服官方：星旅指南Vol.08「日渡尘影」完整规则长图",
+    "publisher": "蓝色星原：旅谣官方 / TapTap",
+    "kind": "official",
+    "url": "https://www.taptap.cn/moment/876568445884302617",
+    "publishedAt": null,
+    "checkedAt": "2026-12-05",
+    "gameVersion": "公测正式版",
+    "gameRegion": "中国大陆",
+    "status": "verified",
+    "excerpt": "通关常驻关卡「塑流圜影」「恒溯圜影」后挑战「汐变圜影」。常驻关卡按总星数领取一次性奖励；汐变圜影进度、敌人、环境加成和集星奖励随周期重置。塑流圜影一队，恒溯圜影与汐变圜影两队。",
+    "note": "直接读取官方正文并在浏览器放大核对两张完整规则图。确认随主线进度开启、常驻与周期奖励、多队伍、星沙砺痕与圜影遗响，以及商店兑换示例。固定重置星期、小时、周期长度、精确任务名、等级、全商品限购与价格未在资料中列出。页面更新时间12/02，不推造精确首发日；未将图中示例报酬当作全部现行奖励。",
+    "evidenceFile": "research/2026-12-05-variants-weekly/README.md",
+    "localized": {
+      "ja": {
+        "title": "中国本土の公式：日渡尘影の常設・周期報酬ルール",
+        "note": "本文とルール画像2枚を確認。固定曜日・時刻・周期長、全商品価格・上限は未掲載。"
+      },
+      "en": {
+        "title": "China official: 日渡尘影 permanent and rotating challenge rules",
+        "publisher": "China official / TapTap",
+        "note": "Post and both rules images inspected. Fixed reset day, hour, cycle length and full shop prices and limits are not specified."
+      }
+    }
+  },
+  {
+    "id": "cn-kibo-variants-manman-2026-12-05",
+    "title": "慢慢等-_-_：异色、星彩、闪光的特殊形态讲解",
+    "publisher": "慢慢等-_-_ / Bilibili",
+    "kind": "community",
+    "url": "https://www.bilibili.com/video/BV1zn1ezdEVn/",
+    "publishedAt": "2026-12-01",
+    "checkedAt": "2026-12-05",
+    "gameVersion": "国服公测讲解",
+    "gameRegion": "中国大陆",
+    "status": "verified",
+    "excerpt": "森彩灵蝶示例：约01:08异色固定配色，02:00星彩动态流光，02:31闪光星形粒子。作者另有因子说明画面。",
+    "note": "浏览器播放器片段采样与暂停画面核对，非全程观看、官方概率公告或独立实测。仅用于归因的外观辨识参考及分项检查，不采纳其概率、权重、保底、刷新数、图鉴覆盖量、卡片保证或全物种通用断言；不转载视频画面。",
+    "evidenceFile": "research/2026-12-05-variants-weekly/README.md",
+    "localized": {
+      "ja": {
+        "title": "慢慢等-_-_：中国本土版のキボ特殊外見の解説",
+        "note": "森彩灵蝶の外見例の関連箇所を確認。確率・天井・更新数・カード保証は採用しません。"
+      },
+      "en": {
+        "title": "慢慢等-_-_: China Kibo variant appearance explanation",
+        "publisher": "慢慢等-_-_ / Bilibili",
+        "note": "Relevant appearance examples sampled, not continuous viewing or independent gameplay. Probabilities, pity, spawn counts and card guarantees are not adopted."
+      }
+    }
+  },
+  {
+    "id": "cn-kibo-variants-correction-2026-12-05",
+    "title": "轴心流：大世界辨识示例及第2分集口误更正",
+    "publisher": "轴心流 / Bilibili",
+    "kind": "community",
+    "url": "https://www.bilibili.com/video/BV1e41RzGERE/",
+    "publishedAt": "2026-12-01",
+    "checkedAt": "2026-12-05",
+    "gameVersion": "国服公测录像",
+    "gameRegion": "中国大陆",
+    "status": "verified",
+    "excerpt": "第1分集含野外SPECIAL标记和奇波画面；第2分集标题为“上一期视频出现的错误的指出以及道歉”，片头写“口误了，口误了，是闪光第一个”。",
+    "note": "实际切换第2分集并读更正字幕，仅用于提醒勿凭讲述顺序或单一野外标记推断具体形态。不建立全图标对照，不据此采用刷新、概率和卡片保证。非全程连续观看或独立实测，未转载画面。",
+    "evidenceFile": "research/2026-12-05-variants-weekly/README.md",
+    "localized": {
+      "ja": {
+        "title": "轴心流：野外判別例と第2分集の言い間違い訂正",
+        "note": "関連画面と訂正を確認。表示一つから形態の詳細を断定する根拠にはしません。"
+      },
+      "en": {
+        "title": "轴心流: field identification examples and part-two correction",
+        "publisher": "轴心流 / Bilibili",
+        "note": "Field examples and the part-two verbal correction inspected; not a complete icon key or evidence of probabilities and guarantees."
+      }
+    }
   }
 ]

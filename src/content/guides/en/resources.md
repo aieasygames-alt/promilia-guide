@@ -11,6 +11,7 @@ claimRefs:
   - cn-kibo-web-rewards
   - cn-preregister-mail-benefits
 sourceRefs:
+  - cn-ridu-rules-2026-12-05
   - cn-kibo-scout-2026-12-05
   - cn-cabbird-outfit-2026-12-05
   - cn-protagonist-outfit-2026-12-05
@@ -48,13 +49,15 @@ claimRevisions:
   jp-kibo-web-rewards: 1
   cn-kibo-web-rewards: 1
   cn-preregister-mail-benefits: 1
-sourceRevision: 16
-translatedFromRevision: 16
+sourceRevision: 17
+translatedFromRevision: 17
 translationStatus: published
 reviewer: "Codex (publication authorized by December 5 update instruction and standing authorization; editorial and translation checks, no independent gameplay or human language review)"
 reviewedAt: "2026-12-05"
 minutes: 8
 revisions:
+  - date: "2026-12-05"
+    note: "Added China permanent and rotating challenge rewards, team requirements, effects and a second-week resource check; fixed reset times remain unverified."
   - date: "2026-12-05"
     note: "Added China scout-event dates, prerequisite and earlier-capture credit; separated regional outfit purchases from free gifts."
   - date: "2026-12-01"
@@ -81,6 +84,8 @@ revisions:
       instruction. No independent language review or gameplay test claimed.
 readerUpdates:
   - date: "2026-12-05"
+    note: "Added China permanent and rotating challenge rewards, team requirements, effects and a second-week resource check; fixed reset times remain unverified."
+  - date: "2026-12-05"
     note: "Added China scout-event dates, prerequisite and earlier-capture credit; separated regional outfit purchases from free gifts."
   - date: "2026-12-01"
     note: "Added the Japan December 3 event preview with its story prerequisite, seven-day opening and announced reward limits."
@@ -90,6 +95,30 @@ readerUpdates:
     note: Shortened reward-claim advice while preserving regional conditions and
       deadlines.
 ---
+
+<span id="china-cycle-rewards"></span>
+## China 日渡尘影: permanent rewards and rotating rewards
+
+**Clear the permanent prerequisites, then check the current 汐变圜影 timer and star rewards.** The [China official Starborn’s Guide Vol.08 post](https://www.taptap.cn/moment/876568445884302617) and its two rules images explain that story progress unlocks the mode. Clear 塑流圜影 and 恒溯圜影 before challenging 汐变圜影. The post does not name the exact unlock quest or a required level. Chinese names are retained below; official English client equivalents have not been verified.
+
+| Stage | Teams and reward type | What to check for resource planning |
+| --- | --- | --- |
+| 塑流圜影 | One team; permanent stages | Meet stage conditions to earn stars and claim one-time rewards for total stars |
+| 恒溯圜影 | Two teams; follows 塑流圜影 | Also permanent star rewards; do not budget them as a fresh weekly payout |
+| 汐变圜影 | Two teams; requires clearing both permanent groups | Progress and star rewards reset each cycle; challenge again for the new cycle’s rewards |
+
+Rotations also change the enemies and environmental effects. Permanent stages have different 「星沙砺痕」 combat bonuses per stage. 汐变圜影 has a 「圜影遗响」 environmental effect across its stages that changes with the cycle; its team setup also lets you choose suitable bonuses for different teams. Read the current enemies, effects and star conditions before investing in a team. Continue with the [combat and team checks](/en/systems/combat/).
+
+Star rewards include materials and shop currency exchangeable for eggs and other rewards in this mode’s shop. The official image gives 「恒光之蛋·自选」 as an example. Availability does not establish a weekly exchange: the announcement does not list every price, purchase limit, restock cycle or total reward amount. Read the current item details before spending.
+
+### Second-week resource check: use each item’s own timer
+
+1. **Rotating challenge:** check the remaining 汐变圜影 time, stars earned and unclaimed tiers. If locked, continue its story and permanent-stage prerequisites.
+2. **Limited event:** check the China 奇波侦查队 targets and claimed rewards below. Its deadline is December 17 at 03:59 UTC+8; that event deadline does not establish a dungeon reset time.
+3. **Limited purchases:** inspect your region’s remaining allowance, prices and item uses. The Kibo guide’s weekly potential-supply screenshot is from a Traditional Chinese player report and does not establish the same China allowance or reset time.
+4. **Mail and exchanges:** check each mail’s expiry and your inventory before buying what is missing. Track one-time clears, current-cycle stars, event points and shop allowances separately to avoid counting a reward twice.
+
+The official source says “cycle reset” without specifying a weekday, hour or cycle length. Follow the current China game timer and later announcements. This guide does not classify it as a fixed weekly task or establish matching rules and names for Japan, Traditional Chinese or English versions.
 
 ## Japan preview: Kibo scout event on December 3
 

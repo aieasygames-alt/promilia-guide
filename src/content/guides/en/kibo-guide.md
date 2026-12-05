@@ -13,6 +13,8 @@ gameRegion: China capture and riding route; China/Japan rewards; Korean and Trad
 verification: editorial
 status: published
 sourceRefs:
+  - cn-kibo-variants-manman-2026-12-05
+  - cn-kibo-variants-correction-2026-12-05
   - cn-xianjiu-kibo-storage-2026-12-05
   - cn-taptap-home-jobs-2026-12-05
   - cn-community-xiaoyu-shicha-2026-11-26
@@ -54,12 +56,14 @@ claimRevisions:
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
   jp-preregister-benefits: 1
-sourceRevision: 16
-translatedFromRevision: 16
+sourceRevision: 17
+translatedFromRevision: 17
 translationStatus: published
 reviewer: "Codex (publication authorized by December 5 continuation instruction and standing authorization; editorial and translation checks, no independent gameplay or human language review)"
 reviewedAt: "2026-12-05"
 aliases:
+  - 异色 星彩 闪光
+  - Kibo variants
   - 柯瑞夏
   - セレーシャ
   - No.196
@@ -77,6 +81,8 @@ related:
 order: 13
 minutes: 15
 revisions:
+  - date: "2026-12-05"
+    note: "Added attributed China variant-identification clues, separating appearance, factors and potential while retaining probability and card-guarantee limits."
   - date: "2026-12-05"
     note: "Added China storage retention and duplicate comparisons, with verified UI observations and limits on bulk release and returns."
   - date: "2026-12-03"
@@ -100,6 +106,8 @@ revisions:
   - date: "2026-11-28"
     note: Added attributed launch material, exchange and teleport routes from Traditional Chinese posts and screenshots, with regional limits. Published under standing development and deployment authorization; no independent gameplay or language review claimed.
 readerUpdates:
+  - date: "2026-12-05"
+    note: "Added attributed China variant-identification clues, separating appearance, factors and potential while retaining probability and card-guarantee limits."
   - date: "2026-12-05"
     note: "Added China storage retention and duplicate comparisons, with verified UI observations and limits on bulk release and returns."
   - date: "2026-12-03"
@@ -125,6 +133,23 @@ readerUpdates:
 ---
 
 Use the [Kibo route index](/en/kibo/#practical-kibo-title) to choose a travel, recovery or light-mark route. The new individual guides are available in Chinese and Japanese; the regional steps below remain available in English. Official English client names for 森彩灵蝶 and 柯瑞夏 remain unconfirmed.
+
+<span id="kibo-variants"></span>
+## China Kibo variants: separate appearance, effects and training
+
+**Check the individual’s colors, moving effects and details, then compare its factors and potential separately.** A rare appearance does not establish completed training. [慢慢等-_-_’s December 1 explanation](https://www.bilibili.com/video/BV1zn1ezdEVn/) uses 森彩灵蝶 from the China launch version: around 01:08 for alternate colors, 02:00 for moving color effects and 02:31 for sparkling particles. This is a creator’s classification, not an official probability table or proof of identical effects across all species. The Chinese terms below are retained rather than presented as official English client names.
+
+| What you are checking | Clue in this China explanation | What to inspect after capture |
+| --- | --- | --- |
+| 异色 | A different fixed palette on the same species | Compare the catalog and individual details; account for lighting, outfits and video filters |
+| 星彩 | Moving color changes or flowing color effects on the model | Watch it move; a single pink or gold frame is insufficient |
+| 闪光 | Sparkling star-shaped particles around the model; the example can retain its original palette | Read the details and factor description; a glow alone does not establish 星彩 |
+| Factors / talents | Named effects and conditions in the details | Compare their actual combat or home use rather than appearance |
+| Potential | Individual potential and training screens | Read each current value, material requirement and investment separately |
+
+Features can overlap. A note such as “changed fixed palette plus star particles; detail label reads…” is easier to compare than an unexplained community abbreviation. Keep special individuals while checking them; use the [storage retention table](#kibo-storage) and the potential-supply guidance below for separate decisions.
+
+[轴心流’s identification footage](https://www.bilibili.com/video/BV1e41RzGERE/) includes field-display examples and a second part correcting a verbal mix-up. Do not infer the exact variant from a spoken ordering or one marker. A complete species-by-species icon key, all special-factor conditions, spawn rates, pity rules and the full 幻彩星结卡 description remain unverified here. No kill-count guarantee, fixed daily quota or card guarantee follows from this guide. These China terms are also not an established mapping to Japan’s 「星彩」 rewards, Korean labels or English client terminology.
 
 <span id="kibo-storage"></span>
 ## Kibo storage full: what to retain before comparing duplicates

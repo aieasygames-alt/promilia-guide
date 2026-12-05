@@ -13,6 +13,8 @@ gameRegion: 中国大陆、日本；韩语／繁中社区记录分区说明
 verification: editorial
 status: published
 sourceRefs:
+  - cn-kibo-variants-manman-2026-12-05
+  - cn-kibo-variants-correction-2026-12-05
   - cn-xianjiu-kibo-storage-2026-12-05
   - cn-taptap-home-jobs-2026-12-05
   - cn-community-xiaoyu-shicha-2026-11-26
@@ -41,9 +43,11 @@ sourceRefs:
   - kr-community-capture-budget-2026-11-27
   - kr-community-egg-card-2026-11-27
   - tc-community-weekly-materials-2026-11-28
-sourceRevision: 16
+sourceRevision: 17
 translationStatus: published
 aliases:
+  - 异色 星彩 闪光
+  - Kibo variants
   - 柯瑞夏
   - セレーシャ
   - No.196
@@ -63,6 +67,8 @@ related:
 order: 13
 minutes: 15
 revisions:
+  - date: "2026-12-05"
+    note: "补国服异色、星彩、闪光的第三方辨识线索，将外观、因子和潜能分开检查，保留概率与卡片保证的证据边界。"
   - date: "2026-12-05"
     note: "补国服奇波小屋保留与重复个体比较表，标明锁定画面的核查范围及批量放生、返还规则的未验证项。"
   - date: "2026-12-03"
@@ -117,6 +123,8 @@ reviewer: "Codex (publication authorized by December 5 continuation instruction 
 reviewedAt: "2026-12-05"
 readerUpdates:
   - date: "2026-12-05"
+    note: "补国服异色、星彩、闪光的第三方辨识线索，将外观、因子和潜能分开检查，保留概率与卡片保证的证据边界。"
+  - date: "2026-12-05"
     note: "补国服奇波小屋保留与重复个体比较表，标明锁定画面的核查范围及批量放生、返还规则的未验证项。"
   - date: "2026-12-03"
     note: "补风音花No.42分布图、摩空球No.86公测找图与追踪操作，以及柯瑞夏21:54录像分集入口和访问边界。"
@@ -141,6 +149,23 @@ readerUpdates:
 ---
 
 按个体查资料可先看[森彩灵蝶捕获与鞍具](/zh-hans/kibo/phantomfly/)、[柯瑞夏位置与周捕获机会](/zh-hans/kibo/krisha/)和[绒心布里尼地图、选蛋与孵化](/zh-hans/kibo/downybrinny/)。下文保留跨种类的捕获预算、潜能与活动规则。
+
+<span id="kibo-variants"></span>
+## 异色、星彩、闪光怎么分？先把外观与培养分开核对
+
+**先看同一只奇波的配色、动态特效和详情，再分别读因子与潜能；“颜色稀有”不能替代培养检查。** 以下是国服公测第三方的辨识参考。[慢慢等-_-_的12月1日讲解](https://www.bilibili.com/video/BV1zn1ezdEVn/)以森彩灵蝶举例，约01:08展示异色配色、02:00展示星彩流光、02:31展示闪光粒子。它是作者的分类讲解，不是官方概率表，也不证明所有种类有相同表现。
+
+| 你想确认什么 | 这条国服讲解的辨识线索 | 捕获后继续核对 |
+| --- | --- | --- |
+| 异色 | 同种奇波出现另一种固定配色 | 对照图鉴与个体详情，排除光照、装扮和画面滤镜的影响 |
+| 星彩 | 模型出现动态变色／流光 | 观察一段动态画面，别用单帧“粉色／金色”下结论 |
+| 闪光 | 身周星形闪烁粒子；示例可保留原配色 | 读详情与实际因子说明，不把“会发光”直接记成星彩 |
+| 因子／天赋 | 详情中的名称、效果和适用条件 | 按战斗、家园等实际用途比较，别用外观代替效果文本 |
+| 潜能 | 个体潜能与训练界面 | 逐项看当前等级、训练需求和投入，不从稀有外观推定满潜能 |
+
+这些观察项可能同时出现。记录时可写成“固定配色变化＋星形粒子，详情标签为……”，比只写“异闪／异彩”更容易与他人核对。遇到特殊个体先保留，整理方法见[小屋保留与重复比较](#kibo-storage)；潜能物资另看[训练补给入口](#奇波潜能训练补给在哪换从危机讨伐进商店)。
+
+[轴心流的另一条辨识录像](https://www.bilibili.com/video/BV1e41RzGERE/)另附第2分集口误更正，可见野外标记与画面示例；不能只听一句顺序说明或凭一个标记猜具体形态。本站尚未核齐各物种的完整图标对照、特殊因子全部条件、刷新概率、保底和幻彩星结卡完整说明，故不提供“杀几只必出”“每天固定几只”或特定卡片保证教程。这里的中文俗称也不自动对应日服「星彩」奖励、韩语标签或英文客户端正式名称。
 
 <span id="kibo-storage"></span>
 ## 奇波小屋满了：哪些先保留，重复个体怎么比较？
