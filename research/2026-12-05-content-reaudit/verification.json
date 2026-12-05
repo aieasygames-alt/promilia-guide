@@ -1,0 +1,28 @@
+{
+  "functionalCommit": "f006de25e498018e31fc6a45b6cc2babbd190b6b",
+  "pullRequest": "https://github.com/aieasygames-alt/promilia-guide/pull/43",
+  "local": {
+    "typeErrors": 0,
+    "typeWarnings": 0,
+    "typeHints": 1,
+    "unitTests": 77,
+    "browserTests": 178,
+    "productionHtml": 94,
+    "searchPages": 77,
+    "sitemapUrls": 90,
+    "pageContentChecks": 488,
+    "readerCopyAuditPassed": true
+  },
+  "production": {
+    "technicalChecks": 136,
+    "contentChecks": 568,
+    "pagesCompared": 94,
+    "searchAndNarrowViewportChecks": 9,
+    "passed": true
+  },
+  "limits": [
+    "4 readable fresh source targets and 1 unsuccessful Japan product-page target",
+    "No independent gameplay or native-language review",
+    "Authority data insufficient; custom content assessment is not an external ranking score"
+  ]
+}
