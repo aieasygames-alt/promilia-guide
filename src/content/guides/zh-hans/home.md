@@ -7,12 +7,13 @@ title: 蓝色星原家园进阶攻略：心得解锁、种田、订单加工与�
 description: 家园配方锁住、有种子却不种、订单材料不会做？按心得解锁、开地派遣、加工交单、行情和家园币购物梳理公测生产路线，附地区菜单对照。
 author: Promilia Guide 编辑部
 publishedAt: "2026-11-21"
-updatedAt: "2026-12-02"
+updatedAt: "2026-12-05"
 gameVersion: 公测正式版
 gameRegion: 中国大陆、日本；韩语／繁中社区记录分区说明
 verification: editorial
 status: published
 sourceRefs:
+  - jp-game8-ranch-2026-12-05
   - cn-launch-benefits-images-2026-11-21
   - cn-store-gameplay-2026-11-21
   - jp-google-play-2026-11-21
@@ -22,7 +23,7 @@ sourceRefs:
   - jp-public-launch-2026-11-26
   - kr-community-auto-seeds-2026-11-27
   - tc-community-home-yamou-2026-11-26
-sourceRevision: 8
+sourceRevision: 9
 translationStatus: published
 aliases:
   - 家园
@@ -35,6 +36,8 @@ related:
 order: 12
 minutes: 12
 revisions:
+  - date: "2026-12-05"
+    note: "补日本牧场解锁、蜂蜜／奶／蛋的奇波示例与生产／回收岗位检查。"
   - date: "2026-12-02"
     note: "Added shared planning/decision UI under the December 2 repair instruction. Codex checked arithmetic, localized copy and integration; no new gameplay test or independent human approval is claimed. Original game evidence unchanged."
   - date: "2026-11-21"
@@ -61,9 +64,11 @@ claimRevisions:
   cn-rewards-conditions: 1
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
-reviewer: "Codex（12月2日会话修复授权下的编辑与译文检查，非独立人工审校）"
-reviewedAt: "2026-12-02"
+reviewer: "Codex (publication authorized by December 5 content instruction and standing authorization; editorial and translation checks, no independent gameplay or human language review)"
+reviewedAt: "2026-12-05"
 readerUpdates:
+  - date: "2026-12-05"
+    note: "补日本牧场解锁、蜂蜜／奶／蛋的奇波示例与生产／回收岗位检查。"
   - date: "2026-12-02"
     note: "新增订单批数、原料缺口和保留库存计算，可用当前配方逐项规划生产。"
   - date: "2026-11-28"
@@ -140,6 +145,28 @@ readerUpdates:
 夜某建议先开地图节点，再接触沿途的采矿场、伐木场、元素祭坛等野外建筑；原帖将它们与家园资源产量及部分作物开放联系起来。这解释了为什么遇到新的订单材料时，除了重排家园，还值得查看是否有尚未解锁的野外设施。
 
 可以按这个顺序安排一次往返：**读订单缺口→查看材料来源→沿途开传送节点与相应设施→回家园检查可生产项目→再排种子和加工。** 这条往返顺序是本站依据原帖整理的游玩建议，不是完整点位路线；不能据此给出矿点坐标、解锁等级或固定增产倍率。奇波的工作能力可同时对照[奇波用途](/zh-hans/systems/kibo/)。
+
+<span id="japan-ranch"></span>
+## 日本版牧场：蜂蜜、奶和蛋怎么生产、为什么没回收？
+
+**牧场要分别安排放牧的生产者和负责回收的奇波。** [Game8日本牧场攻略](https://game8.jp/azurpromilia/847879)（页面更新11月28日，12月5日核对）列出解锁条件为**星識等级15及完成主线「はじめての芽吹の谷」**。这是日本向第三方资料；不反推国服任务名，也不把等级15当作单独的完整解锁条件。
+
+种田的播种、浇水、收获与牧场产物分别检查。缺蜂蜜、奶或蛋时，先打开当前食谱或订单确认缺口，再到牧场管理界面查看奇波能生产的材料。
+
+| 当前缺料 | 日本攻略中的生产奇波示例 | 安排前检查 |
+| --- | --- | --- |
+| ハチミツ（蜂蜜） | ツーモ、ツリィフ | 当前奇波的牧场产物是否为蜂蜜 |
+| ミルク（奶） | カメレウス、ガドリ | 做菜或订单的需求量与现有库存 |
+| 卵（蛋） | キャベッコ、キャバード | 食材用途与当前可用放牧栏位 |
+
+这些是来源表中的部分例子，保留日文名称供日本客户端对照；尚不提供未经核对的中文／英文官方对应名、捕获地点或固定小时产量。
+
+1. 完成等级和主线条件后检查牧场入口；仍锁定就读取当前界面的解锁提示。
+2. 按最缺的食材选择生产者并放牧，别仅凭战斗稀有度填满栏位。
+3. 另派有「世話」适性的奇波担任回收。原攻略提醒，漏派回收角色会使产物积留在牧场内。
+4. 查看库存和牧场中的产物，再决定换生产者还是查回收岗位。已产出却堆在地上，与根本没生产，需要不同处理。
+
+来源建议优先供给做菜常用材料，但没有给出适合所有账号的最赚钱物品、全地区统一产速或离线收益上限。按自己的食谱和库存调整；其他停产原因接着看下方的餐桌、食物与仓储排查。
 
 ## 国服与韩国版：种子、餐桌和岗位入口
 

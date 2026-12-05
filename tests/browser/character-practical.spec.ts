@@ -5,7 +5,7 @@ for (const locale of ['zh-hans', 'ja', 'en']) {
     await page.setViewportSize({ width: 320, height: 850 });
     await page.goto(`/${locale}/characters/`);
     const index = page.locator('[data-character-practical-index]');
-    await expect(index.locator('[data-character-guide]')).toHaveCount(2);
+    await expect(index.locator('[data-character-guide]')).toHaveCount(3);
     for (const [id, anchor] of [['xiaoyu', 'xiaoyu-build'], ['maple', 'maple-support']]) {
       const href = locale === 'en' ? `/en/systems/combat/#${anchor}` : `/${locale}/characters/${id}/`;
       await index.locator(`[data-character-guide="${id}"] a[href="${href}"]`).click();

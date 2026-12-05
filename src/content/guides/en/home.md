@@ -8,12 +8,13 @@ description: "Plan a useful home production chain: recipe unlocks, farmland, see
   orders, market previews and currency priorities, with regional menu references."
 author: Promilia Guide
 publishedAt: "2026-11-28"
-updatedAt: "2026-12-02"
+updatedAt: "2026-12-05"
 gameVersion: Launch version
 gameRegion: China and Japan official information; Traditional Chinese, China and Korean community reports attributed separately
 verification: editorial
 status: published
 sourceRefs:
+  - jp-game8-ranch-2026-12-05
   - cn-launch-benefits-images-2026-11-21
   - cn-store-gameplay-2026-11-21
   - jp-google-play-2026-11-21
@@ -30,11 +31,11 @@ claimRevisions:
   cn-rewards-conditions: 1
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
-sourceRevision: 8
-translatedFromRevision: 8
+sourceRevision: 9
+translatedFromRevision: 9
 translationStatus: published
-reviewer: "Codex (repair authorized in conversation; editorial and translation checks, no independent human review)"
-reviewedAt: "2026-12-02"
+reviewer: "Codex (publication authorized by December 5 content instruction and standing authorization; editorial and translation checks, no independent gameplay or human language review)"
+reviewedAt: "2026-12-05"
 aliases:
   - Azur Promilia farm
   - Azur Promilia home
@@ -47,6 +48,8 @@ related:
 order: 12
 minutes: 10
 revisions:
+  - date: "2026-12-05"
+    note: "Added the Japan ranch unlock, honey/milk/egg producer examples and separate collection assignments."
   - date: "2026-12-02"
     note: "Added shared planning/decision UI under the December 2 repair instruction. Codex checked arithmetic, localized copy and integration; no new gameplay test or independent human approval is claimed. Original game evidence unchanged."
   - date: "2026-11-28"
@@ -56,6 +59,8 @@ revisions:
     note: Expanded with an attributed launch-day Traditional Chinese community route. Published under
       standing authorization; no independent language review or gameplay test claimed.
 readerUpdates:
+  - date: "2026-12-05"
+    note: "Added the Japan ranch unlock, honey/milk/egg producer examples and separate collection assignments."
   - date: "2026-12-02"
     note: "Added a recipe-based order calculator for batches, ingredient shortfalls and reserved stock."
   - date: "2026-11-28"
@@ -134,6 +139,28 @@ China’s official benefit images separately list eight ordinary tickets from ho
 YaMou recommends opening map nodes and interacting with outdoor facilities such as mining sites, logging sites and elemental altars along the way. The post connects these with home resource output and some crop unlocks. If an order introduces a material you cannot produce, check for a relevant unopened outdoor facility as well as your home assignments.
 
 A useful trip can follow this sequence: **read the shortage → inspect the material source → open relevant travel nodes and facilities on the way → return to check available production → update seeds and processing**. This is an editorial route through the tasks, not a full map route. It does not supply verified coordinates, unlock levels or output multipliers. Use the [Kibo guide](/en/systems/kibo/) when matching companion capabilities to a job.
+
+<span id="japan-ranch"></span>
+## Ranch guide: produce honey, milk and eggs, then assign collection
+
+**The ranch needs both grazing producers and a separate collection assignment.** [Game8's Japan ranch guide](https://game8.jp/azurpromilia/847879), updated November 28 and checked December 5, lists **星識 level 15 plus completion of the main quest はじめての芽吹の谷** as unlock conditions. These are attributed Japan requirements, not confirmed quest names or unlock rules for another edition. If the facility is locked, check both conditions and the current client prompt.
+
+Crop sowing, watering and harvesting are separate from ranch output. Start with a recipe or order that needs honey, milk or eggs, then compare the material shown for your owned Kibo in ranch management.
+
+| Missing ingredient | Examples from the Japan producer list | Before assigning |
+| --- | --- | --- |
+| ハチミツ — honey | ツーモ, ツリィフ | Confirm the selected Kibo's ranch output |
+| ミルク — milk | カメレウス, ガドリ | Compare your recipe/order requirement with stock |
+| 卵 — eggs | キャベッコ, キャバード | Check ingredient use and available grazing slots |
+
+These are selected examples, with Japanese names retained for matching the Japan client. They do not establish official English names, capture locations, a fixed production rate or a mandatory acquisition order.
+
+1. Check the level and quest conditions, then open ranch management when available.
+2. Select a producer for an ingredient you need and assign it to graze.
+3. Separately dispatch a Kibo with **世話** aptitude for collection. The source warns that products accumulate inside the ranch without a collector.
+4. Compare stock with products left in the ranch. Existing products left uncollected call for checking collection; no visible production calls for checking the producer assignment and facility message first.
+
+The source recommends ingredients used in cooking. It does not prove one most-profitable material, a universal hourly yield or an offline earnings cap. Adjust producers to your recipes and stock, then use the food and storage checks below for other interruptions. The English ingredient glosses explain the Japanese source; this site has not tested ranch operation.
 
 ## China and Korean seed-management references
 

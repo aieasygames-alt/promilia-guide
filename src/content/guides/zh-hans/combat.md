@@ -7,12 +7,13 @@ title: "蓝色星原战斗与开荒配队：小玉奇波、灵子与装备"
 description: "小玉怎么配队、选灵子与装备？分别整理国服和日服来源，补刻印触发、替代选择、装备地下城奖励表、农园制作与继承流程。"
 author: "Promilia Guide 编辑部"
 publishedAt: "2026-11-14"
-updatedAt: "2026-12-03"
+updatedAt: "2026-12-05"
 gameVersion: "公测正式版"
 gameRegion: "中国大陆与日本向第三方攻略分别标注，繁中材料另列"
 verification: "editorial"
 status: "published"
 sourceRefs:
+  - jp-game8-metsa-followup-2026-12-05
   - cn-character-pair-official-2026-12-03
   - jp-character-pair-official-2026-12-03
   - jp-appmedia-xiaoyu-2026-12-03
@@ -28,15 +29,17 @@ sourceRefs:
   - cn-standard-character-pool-2026-11-26
   - tc-community-weekly-materials-2026-11-28
   - tc-community-map-travel-2026-11-28
-sourceRevision: 9
+sourceRevision: 10
 translationStatus: "published"
-reviewer: "Codex (publication authorized in conversation; editorial and translation checks, no independent gameplay or human language review)"
-reviewedAt: "2026-12-03"
+reviewer: "Codex (publication authorized by December 5 content instruction and standing authorization; editorial and translation checks, no independent gameplay or human language review)"
+reviewedAt: "2026-12-05"
 aliases: [ "蓝色星原", "藍色星原", "Azur Promilia", "azurpromilia", "azure promilia", "azur promillia", "アズールプロミリア" ]
 related: [ "reroll", "banner-rules", "getting-started" ]
 order: 7
 minutes: 15
 revisions:
+  - date: "2026-12-05"
+    note: "补メーツァ的种子回收、刻印与灵子触发，以及木风奇波用途比较。"
   - date: "2026-12-03"
     note: "新增小玉与枫糖独立详情入口，补日本辅助二段技能及前期奇波用途对照。"
   - date: "2026-12-02"
@@ -67,6 +70,8 @@ checklist:
   - id: performance
     text: 遇到卡顿或闪退时查看设备排查指南
 readerUpdates:
+  - date: "2026-12-05"
+    note: "补メーツァ的种子回收、刻印与灵子触发，以及木风奇波用途比较。"
   - date: "2026-12-03"
     note: "新增小玉与枫糖独立详情入口，补日本辅助二段技能及前期奇波用途对照。"
   - date: "2026-12-02"
@@ -147,6 +152,17 @@ readerUpdates:
 | 日本攻略与中文图鉴交叉 | No.171モルフォーレ／森彩灵蝶：风刻印、风伙伴EX与飞行 | 已有[地区分别标注的获取与鞍具详情](/zh-hans/kibo/phantomfly/) |
 
 日本技能用途来自上述角色攻略，[图鉴卡片](https://appmedia.jp/azurpromilia/80571718)只补编号和大区域。No.42／86的中日名称尚无官方对照表支持，大区域也不能作为精确点位。缺光印记另看[绒心布里尼／モフリーネ](/zh-hans/kibo/downybrinny/)。
+
+<span id="metsa-support"></span>
+## 日本版メーツァ支援：先回收种子，再接小玉输出
+
+[Game8的メーツァ攻略](https://game8.jp/azurpromilia/846242)（12月5日更新及核对）给出「塗山小玉・メイプル・メーツァ」的日本版队伍示例。**先让治疗、充能与风刻印真正触发，再比较装备提升。** 这是另一种第三方搭配思路，不表示应把前文主角无条件换掉；先确认自己有角色、光刻印由谁供给、当前更缺回复还是其他支援。
+
+- 普攻第三段命中后生成「蝶生の種」，拾取用于生命回复；星響技能生成「霊木の種」，拾取用于星极充能。种子生成和获得效果分开观察。
+- 蓄力可集中回收周围种子，换上小玉后也可拾取剩余种子。星極可提供回复和木／风伤害支援，再衔接主力输出。
+- 使用「新生」另查木／风刻印获得后6秒内的蓄力条件；「木漏れ日の眼差し」则围绕治疗触发选择。已有灵子先按条件使用，不据此要求补专属或重复角色。
+
+奇波方面，该文把リーフォ、ブラウディ列为木刻印候选，フログレーミ用于风刻印与回复。后者的风属性伙伴能量回复，不与霊木の種的星极充能当成同一项资源。它们是暂定前期用途比较，不是最强榜或必抓链。完整种子排查与装备可见[メーツァ详情](/zh-hans/characters/metsa/)；日文名继续按日本版材料保留，不补造国服或英文官方对照。
 
 ## 国服公测配队案例：先按已有角色组一队
 

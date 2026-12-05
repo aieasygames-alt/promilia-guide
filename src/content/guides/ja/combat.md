@@ -7,12 +7,13 @@ title: "アズプロの戦闘ガイド｜塗山小玉の編成・キボ・装備
 description: "塗山小玉の編成・刻印・代用アニマと装備入手を案内。日本向けと中国本土の資料を分け、報酬部位の確認から農園の製作・継承まで整理。"
 author: "Promilia Guide 編集部"
 publishedAt: "2026-11-14"
-updatedAt: "2026-12-03"
+updatedAt: "2026-12-05"
 gameVersion: "正式サービス版"
 gameRegion: "日本向け・中国本土の編成案を分けて掲載、繁体字版の素材例は別記"
 verification: "editorial"
 status: "published"
 sourceRefs:
+  - jp-game8-metsa-followup-2026-12-05
   - cn-character-pair-official-2026-12-03
   - jp-character-pair-official-2026-12-03
   - jp-appmedia-xiaoyu-2026-12-03
@@ -28,15 +29,17 @@ sourceRefs:
   - cn-standard-character-pool-2026-11-26
   - tc-community-weekly-materials-2026-11-28
   - tc-community-map-travel-2026-11-28
-sourceRevision: 9
+sourceRevision: 10
 translationStatus: "published"
-reviewer: "Codex (publication authorized in conversation; editorial and translation checks, no independent gameplay or human language review)"
-reviewedAt: "2026-12-03"
+reviewer: "Codex (publication authorized by December 5 content instruction and standing authorization; editorial and translation checks, no independent gameplay or human language review)"
+reviewedAt: "2026-12-05"
 aliases: [ "蓝色星原", "藍色星原", "Azur Promilia", "azurpromilia", "azure promilia", "azur promillia", "アズールプロミリア" ]
 related: [ "reroll", "banner-rules", "getting-started" ]
 order: 7
 minutes: 15
 revisions:
+  - date: "2026-12-05"
+    note: "メーツァの種の回収・アニマ発動と木・風のキボ候補を追加。"
   - date: "2026-12-03"
     note: "小玉・メイプルの個別ガイド、支援の2段目と序盤キボの役割比較を追加。"
   - date: "2026-12-02"
@@ -68,8 +71,10 @@ checklist:
     text: 必要なリソース・クールダウン・状態条件を確認する
   - id: performance
     text: コマ落ちや強制終了がある場合は動作環境ガイドを読む
-translatedFromRevision: 9
+translatedFromRevision: 10
 readerUpdates:
+  - date: "2026-12-05"
+    note: "メーツァの種の回収・アニマ発動と木・風のキボ候補を追加。"
   - date: "2026-12-03"
     note: "小玉・メイプルの個別ガイド、支援の2段目と序盤キボの役割比較を追加。"
   - date: "2026-12-02"
@@ -170,6 +175,17 @@ readerUpdates:
 | 日本攻略・中国語資料の照合 | モルフォーレNo.171：風の刻印・風パートナーEX・飛行 | [地域別の捕獲・鞍ガイド](/ja/kibo/phantomfly/)あり |
 
 役割は上のキャラ攻略、番号と大地域は[図鑑カード](https://appmedia.jp/azurpromilia/80571718)を参照。No.42・86の中国語名との対応を公式対照表とはせず、大地域を正確な捕獲地点に置き換えません。光の刻印が足りなければ[モフリーネの入手ガイド](/ja/kibo/downybrinny/)も候補です。
+
+<span id="metsa-support"></span>
+## メーツァを入れる場合：種を回収してから小玉へ交代
+
+[Game8のメーツァ攻略](https://game8.jp/azurpromilia/846242)（12月5日更新・確認）は「塗山小玉・メイプル・メーツァ」を編成例に挙げています。**装備を替える前に、回復・星極チャージ・風の刻印を使える流れにしましょう。** 前の主人公入り編成を必ず置き換えるという意味ではありません。所持キャラ、光の刻印の供給、回復の不足を見て支援枠を選びます。
+
+- 通常攻撃3段目が命中すると「蝶生の種」、星響スキルで「霊木の種」を生成。拾うことで、それぞれHP・星極チャージの回復につながります。
+- チャージ攻撃で周囲の種を回収。交代先の小玉も残った種を拾えます。星極スキルの回復と木・風属性支援を入れてから主力へつなぎましょう。
+- 「新生」は木・風の刻印獲得後6秒以内に装着者がチャージ攻撃を行う条件。「木漏れ日の眼差し」は回復を使う条件を確認します。所持アニマの発動から試し、専用や追加の凸を必須と考える必要はありません。
+
+同記事の暫定キボ候補では、リーフォ・ブラウディが木の刻印、フログレーミが風の刻印と回復を担います。フログレーミの風属性の味方へのエネルギー回復と、霊木の種の星極チャージ回復は同一の資源として数えないでください。詳しい確認と装備候補は[メーツァの個別ガイド](/ja/characters/metsa/)へ。これは日本向け第三者の候補比較で、最強順位や必須の取得順ではありません。
 
 ## 中国本土の公測編成例：手持ちから1組を選ぶ
 

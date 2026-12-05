@@ -33,7 +33,7 @@ test('Metsa has published bilingual gameplay guidance with attributed sources', 
     await page.goto(`/${locale}/characters/metsa/`);
     await expect(page.locator('[data-entity-detail]')).toHaveAttribute('data-detail-status', 'published');
     await expect(page.locator('article[data-pagefind-body]')).toBeVisible();
-    await expect(page.locator('[data-entity-guide-section]')).toHaveCount(5);
+    await expect(page.locator('[data-entity-guide-section]')).toHaveCount(7);
     await expect(page.locator('#combat-loop ol li')).toHaveCount(4);
     await expect(page.locator('#anima')).toContainText('木漏れ日の眼差し');
     await expect(page.locator('#equipment')).toContainText('慈悲の光');
