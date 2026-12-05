@@ -3028,18 +3028,18 @@
     "gameVersion": "国服PC公测配置（工具声明）",
     "gameRegion": "中国大陆",
     "status": "verified",
-    "excerpt": "牧场页按材料查询：蜜汁列木灵苞、木灵朵、小浮蝶、浮蝶；醇厚的奶列加多利、加杜、叶冠驼、焰羊羊；新鲜的蛋列苗鸡、菜鸡、柔风鹰、旋风鹰。放养奇波决定产物，牧场监工单独安排并看照料能力。",
-    "note": "直接操作牧场材料下拉并读取三个表格。上传者显示来自网络，属于第三方汇编。仅采用归因的产物候选与岗位分工，不采用基础日均、等级名额、天赋数值、捕获地点或同名变体身份作为已实测规则。未用于建立官方跨语言名称表。",
-    "evidenceFile": "research/2026-12-05-ranch-storage/README.md",
+    "excerpt": "牧场页按材料查询：蜜汁列木灵苞、木灵朵、小浮蝶、浮蝶；醇厚的奶列加多利、加杜、叶冠驼、焰羊羊；新鲜的蛋列苗鸡、菜鸡、柔风鹰、旋风鹰。放养奇波决定产物，牧场监工单独安排并看照料能力。 本批扩展读取燃火／手工／照料的建筑、候选与专用词条适用范围；牧场另逐项查询星质原液、空脉叶片、元素凝质和磨损部件。投食点推荐包含摩空球。",
+    "note": "同一第三方工具的扩展核对，非另一独立旁证。采用具名归因的建筑／岗位／词条说明及少量材料候选、区域寻找提示；未确认客户端机制。上传者为来自网络。不采用基础日均、倍率、等级名额、最优排行、工具X/Y或官方跨语言名称。原奶蛋蜜汁记录见research/2026-12-05-ranch-storage/README.md。",
+    "evidenceFile": "research/2026-12-05-taptap-content-gap/IMPLEMENTATION.md",
     "localized": {
       "ja": {
         "title": "TapTap掲載：中国本土PC公測の農園キボ派工ツール",
-        "note": "第三者の候補表と担当の区別を確認。日平均・収容枠・地域間の名称対応は未検証。"
+        "note": "同じ第三者ツールを建物別担当・専用特性・照料・食材以外4素材・摩空球まで追加確認。候補と地域の手掛かりとして帰属を明示。日平均・枠数・倍率・工具座標・公式多言語名は未確認。"
       },
       "en": {
         "title": "TapTap community tool: China PC launch home jobs and ranch products",
         "publisher": "来自网络 (From the web) / TapTap tools",
-        "note": "Material filters and separate grazing/care roles inspected. Daily estimates, capacity, locations and cross-language identities are not verified gameplay rules."
+        "note": "Same community tool, expanded to building-specific jobs, trait scope, care, four non-food materials and 摩空球. Attributed candidates and terrain hints only; no independent gameplay verification, yields, capacity, numerical effects, tool coordinates or official name mappings."
       }
     }
   },

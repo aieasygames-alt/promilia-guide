@@ -32,10 +32,10 @@ claimRevisions:
   cn-rewards-conditions: 1
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
-sourceRevision: 10
-translatedFromRevision: 10
+sourceRevision: 11
+translatedFromRevision: 11
 translationStatus: published
-reviewer: "Codex (publication authorized by December 5 continuation instruction and standing authorization; editorial and translation checks, no independent gameplay or human language review)"
+reviewer: "Codex (publication authorized by December 5 priority implementation request and standing authorization; editorial and translation checks, no independent gameplay or human language review)"
 reviewedAt: "2026-12-05"
 aliases:
   - Azur Promilia farm
@@ -47,8 +47,10 @@ related:
   - resources
   - kibo-guide
 order: 12
-minutes: 10
+minutes: 17
 revisions:
+  - date: "2026-12-05"
+    note: "Added station-based jobs, trait scope, care roles, four non-food material lookups and a manual workforce checklist."
   - date: "2026-12-05"
     note: "Added China ranch shortage candidates, separate care assignments and the limits of unverified daily estimates."
   - date: "2026-12-05"
@@ -62,6 +64,8 @@ revisions:
     note: Expanded with an attributed launch-day Traditional Chinese community route. Published under
       standing authorization; no independent language review or gameplay test claimed.
 readerUpdates:
+  - date: "2026-12-05"
+    note: "Added station-based jobs, trait scope, care roles, four non-food material lookups and a manual workforce checklist."
   - date: "2026-12-05"
     note: "Added China ranch shortage candidates, separate care assignments and the limits of unverified daily estimates."
   - date: "2026-12-05"
@@ -183,6 +187,58 @@ The tool separates **放养奇波**, the grazing Kibo that determine material ty
 If only milk is missing, compare the recipe quantity with your stock and assign an available milk producer. If stock does not rise, check production status, care, food and collection. If eggs are plentiful but honey is missing, adjust grazing toward the shortage rather than adding more egg producers. Reserve ingredients needed for processing and orders before selling a surplus.
 
 This guide does not reproduce the tool’s “基础日均” daily estimates. It does not provide enough detail about level, care, traits, home bonuses or timing methods to establish stable hourly output, weekly profit or a final setup. Check available grazing slots and actual output in your current client.
+
+<span id="china-home-jobs"></span>
+## China home assignments: choose the station before the Kibo
+
+**Identify the station you need, then compare suitable Kibo you already own.** The [TapTap home jobs tool](https://www.taptap.cn/tools/35760) separates recommendations, buildings and job scores. This section covers three categories: 燃火 (fire work), 手工 (crafting) and 照料 (care). These are attributed China PC launch recommendations, not official optimal teams or our gameplay tests. Chinese labels are retained for lookup; English descriptions are not confirmed client names.
+
+| Current need | Buildings and job listed by the tool | A few tool candidates | Check before assigning |
+| --- | --- | --- | --- |
+| Smelting or cooking is idle | 熔炉, 熔炼铺, 烹饪锅, 料理铺: 燃火 | Starting candidates 焰哞哞, 火灵仔; later candidate 炎鬃霸主 | Station unlock, missing inputs and the individual’s current assignment eligibility |
+| An order needs crafting | 工作台, 工作室, 磨坊, 纺车／纺织铺, 制革台／制革铺: 手工 | Early candidates 风灵苞, 木兜兜, 木灵苞; later 茸茸鼠, 呼姆猴 | Actual processing station, score, relevant traits and size restrictions |
+| Incubation or hunting output | 孵化桩, 投食点: 照料 | Early candidates 风灵苞, 柔风鹰, 嘟噜; 摩空球 is also listed for 投食点 | Whether you need incubation or the feeding station, and which traits apply |
+
+“Early” and “later” are the tool’s groupings, not verified unlock levels. Use an eligible individual you own before planning another capture. **风灵苞 is not established as 风音花**; do not reuse No.42’s route for it. 摩空球 has a separate [launch map and tracking reference](/en/systems/kibo/#wind-kibo-locations). Complete capture routes for the other candidates are not supplied here.
+
+### Why check the building as well as the crafting score?
+
+A score and a trait’s scope answer different questions. The tool assigns specialized traits to the following buildings and says those traits do not apply at 工作台. Treat that as its guidance and compare the full trait text and building description in your client.
+
+| Trait category in the tool | Associated building | Before switching workers |
+| --- | --- | --- |
+| 磨制先锋／磨制天性 | 磨坊 | Is the current order actually processed at the mill? |
+| 纺织 traits | 纺车, 纺织铺 | Do not transfer weaving-specific guidance to the workbench or leatherwork |
+| 制革 traits | 制革台, 制革铺 | Read the leather station and individual trait descriptions |
+
+Start with eligibility and the right work ability, then compare applicable traits and scores. Rarity alone is not a reason to discard a useful individual. The evidence does not establish output per score point, stacking formulas or a final optimal yield. Use the order workflow above to choose the chain; reduce optional jobs first if food is falling.
+
+<span id="china-care-jobs"></span>
+## Separate incubation, feeding-station care and ranch products
+
+**Choose a job for the result you need. Care suitability alone does not identify a milk or egg producer.** The same tool treats these jobs separately:
+
+| Goal | Where to check | Tool’s selection clues |
+| --- | --- | --- |
+| Work on an incubating egg | 孵化桩 | 照料 suitability and 促进孵化; read the current egg and station prompts |
+| Obtain hunting output | 投食点 | 照料 and 狩猎先锋／狩猎直觉; 摩空球 is one listed candidate |
+| Obtain milk, eggs, 蜜汁 or other ranch materials | Grazing assignments and the ranch supervisor | Choose grazers by product, then check the supervisor’s care suitability and actual collection |
+
+Do not apply an incubation trait to the feeding station or assume every care worker produces food. The tool’s minutes, interval reductions and double-output figures lack client screenshots and complete test conditions to support a numerical effect, so none is adopted here. Before clearing duplicates, record uses and lock status with the [storage checklist](/en/systems/kibo/#kibo-storage). The [manual workforce list below](#home-workforce) helps spot one individual assigned twice.
+
+<span id="china-ranch-materials"></span>
+## Beyond food: look up four ranch material shortages
+
+The tool has material filters for the four shortages below. These are short candidate lists, with region hints from that source. **Confirm the individual’s product, region access and catalog tracking in your own client.** These are not complete walking routes or verified recipe lists.
+
+| Material label in the tool | Grazing candidates to check | Source’s region hints |
+| --- | --- | --- |
+| 星质原液 | 叶冠驼, 嘟噜, 目绒兔 | 新芽山谷; 灰石遗迹 and other locations for 叶冠驼, 狼行野径 and others for 嘟噜／目绒兔 |
+| 空脉叶片 | 菇噜噜 | 新芽山谷・河间廊桥 |
+| 元素凝质 | 火灵仔, 木灵仔, 水灵仔 | Respectively 泪焰山麓, 沐风小径 and 狼行野径, among listed locations |
+| 磨损部件 | 暗夜守望者, 秋日守望者, 幽幽稻草人, 跳跳稻草人 | 弗利斯; check habitat in your catalog |
+
+Read the exact material name in your order or recipe, then check whether an owned Kibo produces it. Similar names or appearances do not establish interchangeable materials. Recipes and quantities are not verified by this table, and the tool’s daily estimates are not used to promise production or returns. If output is blocked by supervision or collection, address that job before planning another capture.
 
 ## China and Korean seed-management references
 
