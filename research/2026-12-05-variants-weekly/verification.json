@@ -16,7 +16,25 @@
     "sitemapUrls": 90,
     "manualBrowser": "320px China resource table scroll; Japanese variant contents jump and keyboard focus; no document overflow"
   },
-  "publication": "pending deployment verification",
+  "publication": {
+    "pullRequest": "https://github.com/aieasygames-alt/promilia-guide/pull/40",
+    "featureCommit": "851264ade67cc9f6dce12848f81a8cf5d942027c",
+    "prCiRun": 47500595836,
+    "prCiConclusion": "success",
+    "fullBrowserTestsPassed": 170,
+    "manifest": "matching production commit",
+    "technicalChecks": {
+      "passed": 136,
+      "total": 136
+    },
+    "contentChecks": {
+      "pages": 6,
+      "passed": 117,
+      "total": 117
+    },
+    "liveSearch": "日渡尘影 returned 2 results; resource result opened the new section",
+    "recordMaintenance": "Later record commits deploy too; current manifest and matching main Actions are authoritative."
+  },
   "ads": "disabled; account, review and advertising configuration unchanged",
   "limits": [
     "Third-party video sampling, no independent gameplay or human language review",

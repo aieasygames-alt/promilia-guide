@@ -36,3 +36,7 @@
 - 未重新读取GSC/Bing，不宣称此批造成搜索增长或这些话题代表全平台热度。
 
 验证与发布结果见同目录verification.json。构建日志与本机脚本在忽略目录`artifacts/variants-weekly-2026-12-05/`。
+
+## 发布验收
+
+[PR #40](https://github.com/aieasygames-alt/promilia-guide/pull/40)已合并，功能提交`851264ade67cc9f6dce12848f81a8cf5d942027c`。最终PR CI `47500595836`成功，170浏览器测试通过。主域名同功能SHA技术136/136、6页正文／来源／索引／广告及边界117/117通过。正式站搜索“日渡尘影”返回2项，点击福利攻略可进入新增正文。94 HTML、48攻略、77搜索页、90 Sitemap URL保持，robots.txt与ads.txt字节基线一致。后续仅记录维护提交会再次部署，最终线上版本以manifest及对应main验收为准。
