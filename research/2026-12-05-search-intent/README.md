@@ -39,3 +39,5 @@
 ## 验证与发布
 
 实际结果见[verification.json](verification.json)。发布后以`/build-info.json`及对应Actions识别运行版本。后续评估应等待本批进入平台完整数据日，分别比较查询、页面、地区与设备；不承诺点击率、排名或AdSense审核结果。
+
+已通过[PR #37](https://github.com/aieasygames-alt/promilia-guide/pull/37)发布，功能SHA `009cb1022fac9c0cc8880513affa171f2eff5fa9`。PR全量170浏览器测试成功；主域名同SHA技术136/136、11页正文／来源／目录与广告等89/89通过。后续仅记录提交以线上manifest和对应Actions为准。

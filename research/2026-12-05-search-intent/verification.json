@@ -15,5 +15,18 @@
     "No claim of post-update SEO growth or AdSense approval",
     "No source evidence for official English Kibo names or cross-region equivalence"
   ],
-  "release": "PR, hosted CI and exact-commit production verification pending at this record"
+  "release": {
+    "featureCommit": "009cb1022fac9c0cc8880513affa171f2eff5fa9",
+    "productionAtExpectedCommit": true,
+    "technicalChecks": "136/136",
+    "changedPageContentChecks": "89/89",
+    "changedPages": 11,
+    "note": "Verified on the canonical origin at this feature commit. Later documentation commits are identified by build-info.json and their Actions; this record does not claim this SHA stays the newest deployment."
+  },
+  "hostedPullRequestChecks": {
+    "pr": "https://github.com/aieasygames-alt/promilia-guide/pull/37",
+    "run": "https://github.com/aieasygames-alt/promilia-guide/actions/runs/47477660444",
+    "result": "success",
+    "browserTests": "170/170 passed"
+  }
 }
