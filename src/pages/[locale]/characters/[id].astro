@@ -8,6 +8,7 @@ import { sources } from '../../../lib/facts';
 import { preview, visibleEntitiesFor } from '../../../lib/content';
 import { isEntityDetailPublishable } from '../../../lib/entity-publication.mjs';
 import { entityImageSrcSet, entityDetailSizes } from '../../../lib/entity-images';
+import FeatureVisual from '../../../components/FeatureVisual.astro';
 
 export function getStaticPaths() {
   return ['zh-hans', 'ja'].flatMap((locale) =>
@@ -136,7 +137,7 @@ const relatedEntities = entities.filter(e => entity.relatedEntities?.includes(e.
             {detailPublished && entity.gameRegion && <p class="notice">{entity.gameRegion[locale]} · {ja ? '更新' : '更新'}：<time datetime={entity.detailReview[locale]!.reviewedAt}>{entity.detailReview[locale]!.reviewedAt}</time></p>}
             {showDetail && <section data-entity-detail data-detail-status={detailPublished ? 'published' : 'draft'}><h2>{ja ? '人物紹介とゲーム内情報' : '人物介绍与游戏信息'}</h2>{entity.detailContent![locale]!.split(/\n{2,}/).map((paragraph) => <p>{paragraph}</p>)}</section>}
             {detailSections.length > 0 && <nav aria-label={ja ? '攻略の目次' : '攻略目录'}><ul>{detailSections.map(section => <li><a href={`#${section.id}`}>{section.title}</a></li>)}</ul></nav>}
-            {detailSections.map(section => <section id={section.id} data-entity-guide-section><h2>{section.title}</h2>{section.paragraphs.map(paragraph => <p>{paragraph}</p>)}{section.steps && <ol>{section.steps.map(step => <li>{step}</li>)}</ol>}</section>)}
+            {detailSections.map(section => <section id={section.id} data-entity-guide-section><h2>{section.title}</h2>{section.paragraphs.map(paragraph => <p>{paragraph}</p>)}{section.steps && <ol>{section.steps.map(step => <li>{step}</li>)}</ol>}{entity.id === 'metsa' && section.id === 'kibo' && <FeatureVisual id="kibo-companions" locale={locale} sizes="(max-width: 650px) calc(100vw - 72px), (max-width: 1100px) calc(100vw - 112px), 739px"/>}</section>)}
             {detailReferences.length > 0 && <section id="gameplay-sources"><h2>{ja ? '性能・育成情報の出典' : '玩法与培养资料来源'}</h2><ul>{detailReferences.map(reference => <li><a href={reference.url!} target="_blank" rel="noopener noreferrer">{reference.localized?.[locale]?.title || reference.title}</a><p>{reference.localized?.[locale]?.note || reference.note}</p><small>{reference.publisher} · {ja ? '確認日' : '核对日期'}：{reference.checkedAt}</small></li>)}</ul></section>}
           </div>
 

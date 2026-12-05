@@ -122,13 +122,15 @@ export const characterArtwork = {
 
 // Only images rendered on these pages belong in their metadata and sitemap.
 export function pageVisuals(path: string): VisualId[] {
-  if (/^\/(zh-hans|ja)\/characters\/metsa\/$/.test(path)) return ['metsa-profile'];
+  if (/^\/(zh-hans|ja)\/characters\/metsa\/$/.test(path)) return ['metsa-profile', 'kibo-companions'];
   if (/^\/(zh-hans|ja|en)\/$/.test(path)) return ['home-world', 'holiday-illustration'];
   if (/^\/(zh-hans|ja|en)\/characters\/$/.test(path)) return ['character-meadow', ...characterArtwork.scenes, ...characterArtwork.profiles, ...characterArtwork.portraits];
   if (/^\/(zh-hans|ja|en)\/kibo\/$/.test(path)) return ['kibo-companions', ...(path.startsWith('/en/') ? [] : ['kibo-showcase' as const]), 'kibo-night'];
   if (/^\/(zh-hans|ja|en)\/guides\/getting-started\/$/.test(path)) return ['home-world'];
   if (/^\/(zh-hans|ja|en)\/guides\/launch\/$/.test(path)) return ['public-beta', 'japan-challenge'];
   if (/^\/(zh-hans|ja|en)\/systems\/kibo\/$/.test(path)) return ['kibo-companions', 'kibo-night'];
+  if (/^\/(zh-hans|ja|en)\/systems\/combat\/$/.test(path)) return ['xiaoyu-profile'];
+  if (/^\/(zh-hans|ja|en)\/systems\/home\/$/.test(path)) return ['kibo-night'];
   return [];
 }
 

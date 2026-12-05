@@ -2912,5 +2912,109 @@
         "note": "Japan community guide read December 5. Original names retained; not a gameplay test or evidence of equivalent regional rules."
       }
     }
+  },
+  {
+    "id": "cn-kibo-scout-2026-12-05",
+    "title": "国服官方：「奇波侦查队」即将开启",
+    "publisher": "蓝色星原：旅谣官方 / TapTap",
+    "kind": "official",
+    "url": "https://www.taptap.cn/moment/875057995979949724",
+    "publishedAt": "2026-11-30",
+    "checkedAt": "2026-12-05",
+    "gameVersion": "公测正式版",
+    "gameRegion": "中国大陆",
+    "status": "verified",
+    "note": "正文列明12月3日04:00至12月17日03:59（UTC+8）、主线「初见新芽山谷」、七日解锁及提前星结计入积分。未列全部每日目标、积分与数量。不将条款跨服套用。",
+    "evidenceFile": "research/2026-12-05-images-topics/README.md",
+    "localized": {
+      "ja": {
+        "title": "中国本土の公式：奇波侦查队の期間と先行分の計上",
+        "note": "対象版の公式本文に基づく条件。無料特典や他地域の条件とは区別します。"
+      },
+      "en": {
+        "title": "China official: Kibo scout event dates and earlier Starlink credit",
+        "publisher": "China official / TapTap",
+        "note": "Terms verified in the regional official post; purchase conditions and social giveaways remain separate."
+      }
+    },
+    "excerpt": "2026年12月3日 04:00 - 2026年12月17日 03:59（UTC+8）；完成主线任务「初见新芽山谷」；活动内容将分7天依次开放，在活动内容开放前已星结的奇波也会计入积分。"
+  },
+  {
+    "id": "cn-cabbird-outfit-2026-12-05",
+    "title": "国服官方：菜鸡·穹顶翱翔商城装扮",
+    "publisher": "蓝色星原：旅谣官方 / TapTap",
+    "kind": "official",
+    "url": "https://www.taptap.cn/moment/877247355169014816",
+    "publishedAt": null,
+    "checkedAt": "2026-12-05",
+    "gameVersion": "公测正式版",
+    "gameRegion": "中国大陆",
+    "status": "verified",
+    "note": "正文确认商城贩售中；评论抽周边与游戏内装扮分开。详情更新时间显示12/02，列表显示19小时前，正文互动期从12/4开始，未据此伪造精确首发日期或统一抽奖截止。",
+    "evidenceFile": "research/2026-12-05-images-topics/README.md",
+    "localized": {
+      "ja": {
+        "title": "中国本土の公式：菜鸡·穹顶翱翔の販売案内",
+        "note": "対象版の公式本文に基づく条件。無料特典や他地域の条件とは区別します。"
+      },
+      "en": {
+        "title": "China official: 菜鸡·穹顶翱翔 shop outfit",
+        "publisher": "China official / TapTap",
+        "note": "Terms verified in the regional official post; purchase conditions and social giveaways remain separate."
+      }
+    },
+    "excerpt": "奇波装扮：「菜鸡·穹顶翱翔」，商城贩售中！※实装效果以游戏内为准。"
+  },
+  {
+    "id": "cn-protagonist-outfit-2026-12-05",
+    "title": "国服官方：星临者装扮「绮夜誓仪」",
+    "publisher": "蓝色星原：旅谣官方 / TapTap",
+    "kind": "official",
+    "url": "https://www.taptap.cn/moment/877245423725578000",
+    "publishedAt": "2026-12-03",
+    "checkedAt": "2026-12-05",
+    "gameVersion": "公测正式版",
+    "gameRegion": "中国大陆",
+    "status": "verified",
+    "note": "正文列星虹1180或88元直购、11月26日开服后在售及星临者「装扮」查看入口。评论抽周边不等于免费装扮。",
+    "evidenceFile": "research/2026-12-05-images-topics/README.md",
+    "localized": {
+      "ja": {
+        "title": "中国本土の公式：星临者「绮夜誓仪」の購入条件",
+        "note": "対象版の公式本文に基づく条件。無料特典や他地域の条件とは区別します。"
+      },
+      "en": {
+        "title": "China official: protagonist outfit 绮夜誓仪 purchase terms",
+        "publisher": "China official / TapTap",
+        "note": "Terms verified in the regional official post; purchase conditions and social giveaways remain separate."
+      }
+    },
+    "excerpt": "星临者装扮「绮夜誓仪」现已上架。售卖价格：星虹*1180 或 88元直购；在售时间：2026年11月26日 开服后。"
+  },
+  {
+    "id": "jp-cabbird-outfit-2026-12-05",
+    "title": "日本官方：キャバード「大空の飛翔」与礼包条件",
+    "publisher": "アズールプロミリア日本公式 / X",
+    "kind": "official",
+    "url": "https://x.com/AzurPromilia_JP/status/2128806873612902749",
+    "publishedAt": "2026-12-04",
+    "checkedAt": "2026-12-05",
+    "gameVersion": "公测正式版",
+    "gameRegion": "日本",
+    "status": "verified",
+    "note": "全文确认购买「旅立ちのトランク・軽装」后累计登录第2天获得；销售起点为11月26日开服后，未给结束日。不认定普遍免费登录奖励、战斗加成或官方跨语言名表。",
+    "evidenceFile": "research/2026-12-05-images-topics/README.md",
+    "localized": {
+      "ja": {
+        "title": "日本公式：キャバード「大空の飛翔」の入手条件",
+        "note": "対象版の公式本文に基づく条件。無料特典や他地域の条件とは区別します。"
+      },
+      "en": {
+        "title": "Japan official: キャバード 大空の飛翔 pack and login terms",
+        "publisher": "Japan official / X",
+        "note": "Terms verified in the regional official post; purchase conditions and social giveaways remain separate."
+      }
+    },
+    "excerpt": "販売中のパック「旅立ちのトランク・軽装」を購入すると、累計ログイン2日目の報酬として獲得できます。パック販売期間 2026年11月26日（木）リリース後～"
   }
 ]
