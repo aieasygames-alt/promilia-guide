@@ -7,12 +7,13 @@ title: 蓝色星原日服与国际服：韩服、繁中、SEA下载和英语版�
 description: 对照蓝色星原日服、国服、繁中与韩服官方入口及应用ID。SEA独立预约，英语版目标2027年夏且可能调整；核对客户端语言、账号与下载。
 author: Promilia Guide 编辑部
 publishedAt: "2026-11-14"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-05"
 gameVersion: 公测正式版
 gameRegion: 中国大陆、日本、繁中、韩国、SEA及英语版计划（分区）
 verification: official
 status: published
 sourceRefs:
+  - cn-ios-store-reaudit-2026-12-05
   - cn-launch-announcement-2026-10-23
   - cn-official-home-2026-11-14
   - cn-app-store-2026-11-14
@@ -41,7 +42,7 @@ sourceRefs:
   - sea-official-home-2026-11-28
   - sea-official-news-2026-11-28
   - en-release-window-2026-10-13
-sourceRevision: 15
+sourceRevision: 16
 translationStatus: published
 aliases:
   - 蓝色星原
@@ -66,6 +67,8 @@ related:
 order: 2
 minutes: 8
 revisions:
+  - date: "2026-12-05"
+    note: "全站复审：修正公告时态与日期快照，同步已补路线和共享事实；保留未核实范围。"
   - date: "2026-11-14"
     note: 建立编辑草稿，游戏事实与正式名称待核验。
   - date: "2026-11-14"
@@ -125,9 +128,9 @@ claimRefs:
   - jp-service-status
 claimRevisions:
   cn-launch-date: 2
-  cn-ios-store: 3
+  cn-ios-store: 4
   cn-opening-time: 4
-  jp-release-status: 2
+  jp-release-status: 3
   tc-official-announcement: 2
   jp-official-entry: 2
   jp-platform-plan: 1
@@ -141,9 +144,11 @@ claimRevisions:
   jp-public-launch-platform-rules: 1
   cn-service-status: 1
   jp-service-status: 1
-reviewer: 项目负责人（会话发布确认）
-reviewedAt: "2026-11-28"
+reviewer: Codex（按既有开发发布授权进行内容复审）
+reviewedAt: "2026-12-05"
 readerUpdates:
+  - date: "2026-12-05"
+    note: "全站复审：修正公告时态与日期快照，同步已补路线和共享事实；保留未核实范围。"
   - date: "2026-11-28"
     note: 精简地区核对说明，保留各服入口与SEA、英语版计划的区别。
 ---

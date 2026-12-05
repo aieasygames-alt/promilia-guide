@@ -7,12 +7,13 @@ title: "Azur Promilia Global Release Date: English & SEA Status"
 description: "Azur Promilia’s English release targets summer 2027, subject to change. Check the global release date announcement, separate SEA status and regional launches."
 author: Promilia Guide
 publishedAt: "2026-11-25"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-05"
 gameVersion: Launch version
 gameRegion: Japan, China, Traditional Chinese, Korea, SEA and English release plan
 verification: official
 status: published
 sourceRefs:
+  - cn-ios-store-reaudit-2026-12-05
   - cn-official-home-2026-11-14
   - jp-pc-download-page-2026-11-24
   - jp-apple-metadata-2026-11-24
@@ -48,13 +49,13 @@ claimRefs:
 claimRevisions:
   cn-launch-date: 2
   cn-opening-time: 4
-  jp-release-status: 2
+  jp-release-status: 3
   jp-opening-time: 2
   tc-official-announcement: 2
   tc-mobile-official-entry: 2
   jp-official-entry: 2
   jp-platform-plan: 1
-  cn-ios-store: 3
+  cn-ios-store: 4
   cn-preload-status: 6
   jp-preload-status: 6
   cn-public-launch-platform-rules: 1
@@ -63,11 +64,11 @@ claimRevisions:
   jp-public-launch-requirements: 1
   cn-service-status: 1
   jp-service-status: 1
-sourceRevision: 15
-translatedFromRevision: 15
+sourceRevision: 16
+translatedFromRevision: 16
 translationStatus: published
-reviewer: Project owner (publication authorized in conversation)
-reviewedAt: "2026-11-28"
+reviewer: Codex (content review; publication authorized in conversation)
+reviewedAt: "2026-12-05"
 aliases:
   - Azur Promilia
   - azurpromilia
@@ -82,6 +83,8 @@ related:
   - resources
   - banner-rules
 revisions:
+  - date: "2026-12-05"
+    note: "Site review: clarified dated notices and snapshots, aligned existing route references and shared facts, and retained verification limits."
   - date: "2026-11-25"
     note: Published the English launch guide using the existing regional source
       checks. The project owner requested creation and production deployment in
@@ -112,6 +115,8 @@ revisions:
 order: 1
 minutes: 6
 readerUpdates:
+  - date: "2026-12-05"
+    note: "Site review: clarified dated notices and snapshots, aligned existing route references and shared facts, and retained verification limits."
   - date: "2026-11-28"
     note: Put the English release window before the regional download choices, with SEA explained separately.
   - date: "2026-11-28"

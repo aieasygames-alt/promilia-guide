@@ -206,7 +206,7 @@ test('home and article share verified regional facts and dated original citation
     await expect(page.locator('[data-claim-id="cn-opening-time"]')).toHaveAttribute('data-claim-revision', '4');
     await expect(page.locator('[data-claim-id="jp-opening-time"]')).toHaveAttribute('data-claim-verified', 'true');
     await expect(page.locator('[data-claim-id="jp-opening-time"]')).toHaveAttribute('data-claim-revision', '2');
-    await expect(page.locator('[data-claim-id="jp-release-status"]')).toHaveAttribute('data-claim-revision', '2');
+    await expect(page.locator('[data-claim-id="jp-release-status"]')).toHaveAttribute('data-claim-revision', '3');
     await expect(page.locator('[data-claim-id="jp-release-status"]')).toHaveAttribute('data-claim-verified', 'true');
     await expect(page.locator('#source-jp-launch-announcement-2026-10-23')).toContainText('2026-10-23');
     await expect(page.locator('#source-cn-launch-announcement-2026-10-23')).toContainText('2026-10-23');
@@ -255,7 +255,7 @@ test('distribution filters keep unverified and historical clients out of actiona
     await matrix.locator('[data-region-filter]').selectOption('cn');
     await matrix.locator('[data-platform-filter]').selectOption('ios');
     await expect(matrix.locator('[data-channel]:visible')).toHaveCount(1);
-    await expect(matrix.locator('[data-channel="cn-ios"]')).toHaveAttribute('data-stage', 'preload');
+    await expect(matrix.locator('[data-channel="cn-ios"]')).toHaveAttribute('data-stage', 'download');
     await expect(matrix.locator('[data-channel="cn-ios"] [data-preload-schedule] time')).toHaveAttribute('datetime', '2026-11-24T15:00:00+08:00');
     await expect(matrix.locator('[data-channel="cn-ios"] [data-preload-schedule] a')).toHaveCount(1);
     await expect(matrix.locator('[data-channel="cn-ios"] .distribution-action')).toHaveAttribute('href', /apps\.apple\.com\/cn\//);
@@ -292,7 +292,7 @@ test('distribution facts and links are available without JavaScript', async ({ b
     await expect(page.locator('[data-distribution-controls]')).toBeHidden();
     await expect(page.locator('[data-channel="cn-ios"] .distribution-action')).toHaveAttribute('href', /apps\.apple\.com/);
     await page.locator('[data-distribution-evidence] summary').click();
-    await expectEvidence(page, ["cn-launch-announcement-2026-10-23","cn-launch-faq-2026-11-24","cn-preload-open-2026-11-24","cn-download-home-followup-2026-11-24","cn-app-store-2026-11-14","cn-ios-store-followup-2026-11-24","jp-launch-announcement-2026-10-23","jp-launch-faq-2026-11-24","jp-preload-open-2026-11-24","jp-pc-download-page-2026-11-24","jp-distribution-home-2026-11-24"]);
+    await expectEvidence(page, ["cn-launch-announcement-2026-10-23","cn-launch-faq-2026-11-24","cn-preload-open-2026-11-24","cn-download-home-followup-2026-11-24","cn-app-store-2026-11-14","cn-ios-store-reaudit-2026-12-05","jp-launch-announcement-2026-10-23","jp-launch-faq-2026-11-24","jp-preload-open-2026-11-24","jp-pc-download-page-2026-11-24","jp-distribution-home-2026-11-24","jp-public-launch-2026-11-26"]);
     await expect(page.locator('[data-channel="jp-ios"] .distribution-action')).toHaveAttribute('href', 'https://azurpromilia.jp/');
     await expect(page.locator('[data-channel="jp-pc"] .distribution-action')).toHaveAttribute('href', 'https://azurpromilia.jp/PCdownload');
     await page.setViewportSize({ width: 320, height: 900 });
@@ -325,7 +325,7 @@ test('distribution selection survives reload and language switching with dedupli
   await page.goto('/zh-hans/guides/download/?region=cn&platform=ios#distribution-title');
   await expect(page.locator('[data-channel]:visible')).toHaveCount(1);
   await page.locator('[data-distribution-evidence] summary').click();
-  await expectEvidence(page, ["cn-launch-announcement-2026-10-23","cn-app-store-2026-11-14","cn-launch-faq-2026-11-24","cn-preload-open-2026-11-24","cn-ios-store-followup-2026-11-24"]);
+  await expectEvidence(page, ["cn-launch-announcement-2026-10-23","cn-app-store-2026-11-14","cn-launch-faq-2026-11-24","cn-preload-open-2026-11-24","cn-ios-store-reaudit-2026-12-05"]);
   await expect(page.locator('.distribution-card .distribution-evidence')).toHaveCount(0);
   await page.reload();
   await expect(page.locator('[data-platform-filter]')).toHaveValue('ios');
@@ -335,7 +335,7 @@ test('distribution selection survives reload and language switching with dedupli
   await page.locator('[data-region-filter]').selectOption('jp');
   await expect(page).toHaveURL(/region=jp&platform=ios/);
   await page.locator('[data-distribution-evidence] summary').click();
-  await expectEvidence(page, ["jp-launch-announcement-2026-10-23","jp-launch-faq-2026-11-24","jp-distribution-home-2026-11-24","jp-preload-open-2026-11-24"]);
+  await expectEvidence(page, ["jp-launch-announcement-2026-10-23","jp-launch-faq-2026-11-24","jp-distribution-home-2026-11-24","jp-preload-open-2026-11-24","jp-public-launch-2026-11-26"]);
   await expect(page.locator('[data-no-evidence]')).toBeHidden();
   await page.goto('/zh-hans/guides/download/?region=unknown&platform=invalid');
   await expect(page.locator('[data-region-filter]')).toHaveValue('cn');

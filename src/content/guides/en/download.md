@@ -9,13 +9,14 @@ description: Official Japan, Korea, China and Traditional Chinese PC/mobile
   installation and account steps.
 author: Promilia Guide
 publishedAt: "2026-11-25"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-05"
 gameVersion: Launch version
 gameRegion: Japan, mainland China, Traditional Chinese, Korea, SEA and English
   release, described separately
 verification: official
 status: published
 sourceRefs:
+  - cn-ios-store-reaudit-2026-12-05
   - jp-pc-download-page-2026-11-24
   - cn-cloud-launch-2026-11-26
   - cn-community-download-2026-11-27
@@ -55,11 +56,11 @@ claimRevisions:
   cn-ios-compatibility: 1
   cn-launch-date: 2
   cn-opening-time: 4
-  jp-release-status: 2
+  jp-release-status: 3
   jp-opening-time: 2
   cn-official-entry: 1
   jp-official-entry: 2
-  cn-ios-store: 3
+  cn-ios-store: 4
   cn-preload-status: 6
   jp-preload-status: 6
   jp-platform-plan: 1
@@ -74,11 +75,11 @@ claimRevisions:
   cn-launch-troubleshooting: 1
   cn-login-support-rules: 1
   cn-cloud-gaming-launch: 1
-sourceRevision: 20
-translatedFromRevision: 20
+sourceRevision: 21
+translatedFromRevision: 21
 translationStatus: published
-reviewer: Project owner (publication authorized in conversation)
-reviewedAt: "2026-11-28"
+reviewer: Codex (content review; publication authorized in conversation)
+reviewedAt: "2026-12-05"
 aliases:
   - Azur Promilia
   - azurpromilia
@@ -92,6 +93,8 @@ related:
   - getting-started
   - support
 revisions:
+  - date: "2026-12-05"
+    note: "Site review: clarified dated notices and snapshots, aligned existing route references and shared facts, and retained verification limits."
   - date: "2026-11-28"
     note: "Clarified current login checks and the ongoing China download improvements."
   - date: "2026-11-25"
@@ -129,6 +132,8 @@ revisions:
 order: 2
 minutes: 8
 readerUpdates:
+  - date: "2026-12-05"
+    note: "Site review: clarified dated notices and snapshots, aligned existing route references and shared facts, and retained verification limits."
   - date: "2026-11-28"
     note: "Clarified current login checks and the ongoing China download improvements."
   - date: "2026-11-28"
@@ -209,13 +214,17 @@ Within Japan, the FAQ confirms same-account progress on PC, Android and iOS. Wit
 
 This does not establish cross-region transfers, shared Japan–China servers or how paid currency behaves across platforms. Confirm the edition and account route before creating progress you want to keep.
 
+## Store payload sizes and recommended free space
+
+China’s App Store displayed **version 1.0.2 and 3.9GB when checked December 5**. Japan’s 1.0.0 / approximately 3.64GB metadata is a November 24 snapshot, not a current-size check. Neither is the complete resource download or installed size; see the [regional storage comparison](/en/guides/requirements/).
+
 ## Post-launch report: repeated additional-resource downloads
 
 A [mainland-China player's TapTap post](https://www.taptap.cn/moment/875190460434352579), checked November 27, describes multiple additional downloads after pre-download and launch. It is an individual account, not a confirmed universal patch size or a Japan-wide issue. Both regional FAQs already explain that the installed base client needs additional resources.
 
 If the same content downloads on every start, record the launcher and game versions, each resource name and size, whether verification completed, free space, installation directory and exact error. Check whether the same location is being used and whether the download and disk write actually finish. Follow the correct regional retry and restart sequence below. New resources for a new version differ from the same version repeatedly failing verification; report the two cases separately.
 
-The [November 27 China notice](https://www.taptap.cn/moment/875477210155189543) says download and verification improvements are still in progress; it does not announce a completed fix. Keep the version and file details before trying repeated deletion or reinstallation. If the game runs but stutters, use [requirements and frame-drop checks](/en/guides/requirements/). For unresolved download failures, prepare a report for [regional official support](/en/guides/support/).
+The [November 27 China notice](https://www.taptap.cn/moment/875477210155189543) said download and verification improvements were in progress at that time. Check the current version and later official notices for today’s fix status. Keep the version and file details before trying repeated deletion or reinstallation. If the game runs but stutters, use [requirements and frame-drop checks](/en/guides/requirements/). For unresolved download failures, prepare a report for [regional official support](/en/guides/support/).
 
 ## Download failed: choose the stage and region
 
@@ -257,9 +266,10 @@ Do not include passwords or verification codes. This fan site cannot change game
 
 No. Pre-download and service launch are separate announcements. [Japan](https://azurpromilia.jp/news/5225) and [China](https://azurpromilia.manjuu.com/home/news/detail/912762865511960576) independently announced launch on November 26; the notices were checked November 27. Check current maintenance and account messages before login. For global English availability and other regional editions, use the [release guide](/en/guides/global-release/).
 
-## China download optimization is still in progress
+<span id="china-download-optimization-is-still-in-progress"></span>
+## China download improvements: the November 27 notice
 
-The [November 27 official China notice](https://www.taptap.cn/moment/875477210155189543) acknowledges long iOS download/verification waits with large resources or unstable networks, occasional stalls and repeated login-page verification. Resource packaging, verification and interrupted-download resumption are being optimized through staged platform updates, prioritizing iOS. **This is not a completed-fix announcement.**
+The [November 27 official China notice](https://www.taptap.cn/moment/875477210155189543) described long iOS download/verification waits with large resources or unstable networks, occasional stalls and repeated login-page verification at that time. It said resource packaging, verification and interrupted-download resumption were being improved through staged platform updates, prioritizing iOS. **This historical notice establishes neither an ongoing fault today nor a completed fix. Check your current version and later official notices.**
 
 If the problem persists, send the failure stage, device, version, error and time to regional support. Avoid repeatedly deleting downloaded resources. The notice covers China; check Japan’s own notices for Japan issues. China’s [official cloud service](/en/guides/cloud-gaming/) is another option if its account and network requirements suit you.
 

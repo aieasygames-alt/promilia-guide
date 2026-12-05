@@ -7,7 +7,7 @@ title: 蓝色星原公测时间与上线状态：下载、福利和登录问题
 description: 蓝色星原国服、日服已于11月26日上线。查看各地区当前状态、PC与手机下载入口、公测福利，以及下载后无法登录的处理方法。
 author: Promilia Guide 编辑部
 publishedAt: "2026-11-14"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-05"
 gameVersion: 公测正式版
 gameRegion: 中国大陆、日本（分地区说明）
 verification: official
@@ -43,7 +43,7 @@ sourceRefs:
   - sea-official-home-2026-11-28
   - sea-official-news-2026-11-28
   - en-release-window-2026-10-13
-sourceRevision: 14
+sourceRevision: 15
 translationStatus: published
 aliases:
   - 蓝色星原
@@ -63,6 +63,8 @@ related:
 order: 1
 minutes: 4
 revisions:
+  - date: "2026-12-05"
+    note: "全站复审：修正公告时态与日期快照，同步已补路线和共享事实；保留未核实范围。"
   - date: "2026-11-14"
     note: 建立编辑草稿，游戏事实与正式名称待核验。
   - date: "2026-11-14"
@@ -118,7 +120,7 @@ claimRevisions:
   cn-launch-date: 2
   cn-official-entry: 1
   cn-opening-time: 4
-  jp-release-status: 2
+  jp-release-status: 3
   jp-official-entry: 2
   jp-preload-status: 6
   jp-opening-time: 2
@@ -129,9 +131,11 @@ claimRevisions:
   jp-public-launch-platform-rules: 1
   cn-service-status: 1
   jp-service-status: 1
-reviewer: 项目负责人（会话发布确认）
-reviewedAt: "2026-11-28"
+reviewer: Codex（按既有开发发布授权进行内容复审）
+reviewedAt: "2026-12-05"
 readerUpdates:
+  - date: "2026-12-05"
+    note: "全站复审：修正公告时态与日期快照，同步已补路线和共享事实；保留未核实范围。"
   - date: "2026-11-28"
     note: 开服状态、下载入口、福利和登录问题现在可按需查阅。
 ---

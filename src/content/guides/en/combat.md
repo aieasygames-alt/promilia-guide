@@ -30,10 +30,10 @@ sourceRefs:
   - tc-community-map-travel-2026-11-28
 claimRefs: []
 claimRevisions: {}
-sourceRevision: 10
-translatedFromRevision: 10
+sourceRevision: 11
+translatedFromRevision: 11
 translationStatus: published
-reviewer: "Codex (publication authorized by December 5 content instruction and standing authorization; editorial and translation checks, no independent gameplay or human language review)"
+reviewer: Codex (content review; publication authorized in conversation)
 reviewedAt: "2026-12-05"
 aliases:
   - Xiaoyu build
@@ -49,6 +49,8 @@ order: 7
 minutes: 15
 revisions:
   - date: "2026-12-05"
+    note: "Site review: clarified dated notices and snapshots, aligned existing route references and shared facts, and retained verification limits."
+  - date: "2026-12-05"
     note: "Added Metsa support setup for Xiaoyu teams, seed collection, Anima triggers and wood/wind Kibo choices."
   - date: "2026-12-03"
     note: "Added individual character-guide links, the Japan support skill sequence and early Kibo role comparisons."
@@ -63,6 +65,8 @@ revisions:
   - date: "2026-11-28"
     note: Added attributed launch material, exchange and teleport routes from Traditional Chinese posts and screenshots, with regional limits. Published under standing development and deployment authorization; no independent gameplay or language review claimed.
 readerUpdates:
+  - date: "2026-12-05"
+    note: "Site review: clarified dated notices and snapshots, aligned existing route references and shared facts, and retained verification limits."
   - date: "2026-12-05"
     note: "Added Metsa support setup for Xiaoyu teams, seed collection, Anima triggers and wood/wind Kibo choices."
   - date: "2026-12-03"
@@ -148,7 +152,7 @@ China’s 枫糖 and Japan’s メイプル can be cross-checked through their M
 
 | Source scope | Candidate and role | Acquisition evidence |
 | --- | --- | --- |
-| China launch build image | 风音花 No.42 and 摩空球 No.86 | Suggested Xiaoyu candidates; a complete capture route was not verified in this update |
+| China launch build image | 风音花 No.42 and 摩空球 No.86 | Suggested Xiaoyu candidates; [location references](/en/systems/kibo/#wind-kibo-locations) now include distribution maps and China launch tracking examples for No.86. A continuous Chinese route for No.42 remains unverified |
 | Japan Xiaoyu guide | フルネフィ: wind damage support | Japan catalog No.42 lists 芽吹の谷; damage support does not establish mark supply |
 | Japan メイプル guide | モーキュン: healing and EX-strength support | Japan catalog No.86 lists フリス; a wind element alone does not establish wind-mark supply |
 | Japan guide and Chinese reference comparison | No.171 モルフォーレ / 森彩灵蝶: wind marks, wind-partner EX support and flight | [Capture and saddle context](/en/systems/kibo/#phantomfly-route) separates regional requirements |

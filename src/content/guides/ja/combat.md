@@ -29,15 +29,17 @@ sourceRefs:
   - cn-standard-character-pool-2026-11-26
   - tc-community-weekly-materials-2026-11-28
   - tc-community-map-travel-2026-11-28
-sourceRevision: 10
+sourceRevision: 11
 translationStatus: "published"
-reviewer: "Codex (publication authorized by December 5 content instruction and standing authorization; editorial and translation checks, no independent gameplay or human language review)"
+reviewer: Codex（按既有开发发布授权进行内容复审）
 reviewedAt: "2026-12-05"
 aliases: [ "蓝色星原", "藍色星原", "Azur Promilia", "azurpromilia", "azure promilia", "azur promillia", "アズールプロミリア" ]
 related: [ "reroll", "banner-rules", "getting-started" ]
 order: 7
 minutes: 15
 revisions:
+  - date: "2026-12-05"
+    note: "全体再点検で告知時点と現在を区別し、日付付き記録・既存ガイドとの整合を修正。未確認事項の範囲を保持。"
   - date: "2026-12-05"
     note: "メーツァの種の回収・アニマ発動と木・風のキボ候補を追加。"
   - date: "2026-12-03"
@@ -71,8 +73,10 @@ checklist:
     text: 必要なリソース・クールダウン・状態条件を確認する
   - id: performance
     text: コマ落ちや強制終了がある場合は動作環境ガイドを読む
-translatedFromRevision: 10
+translatedFromRevision: 11
 readerUpdates:
+  - date: "2026-12-05"
+    note: "全体再点検で告知時点と現在を区別し、日付付き記録・既存ガイドとの整合を修正。未確認事項の範囲を保持。"
   - date: "2026-12-05"
     note: "メーツァの種の回収・アニマ発動と木・風のキボ候補を追加。"
   - date: "2026-12-03"
@@ -169,7 +173,7 @@ readerUpdates:
 
 | 資料 | 候補・役割 | 入手情報の範囲 |
 | --- | --- | --- |
-| 中国本土の公測配装図 | 风音花No.42・摩空球No.86 | 小玉の候補。今回、具体的な捕獲経路までは確認できていません |
+| 中国本土の公測装備画像 | 风音花No.42・摩空球No.86 | 小玉の候補。[位置資料](/ja/systems/kibo/#wind-kibo-locations)に分布図とNo.86の公測追跡例を追加済み。No.42の中国語連続ルートは未確認 |
 | 日本の小玉攻略 | フルネフィ：風属性ダメージ支援 | 図鑑No.42は芽吹の谷。風の刻印供給と同じ効果ではありません |
 | 日本のメイプル攻略 | モーキュン：回復・EX強度支援 | 図鑑No.86はフリス。風属性だから刻印も供給できる、とは扱いません |
 | 日本攻略・中国語資料の照合 | モルフォーレNo.171：風の刻印・風パートナーEX・飛行 | [地域別の捕獲・鞍ガイド](/ja/kibo/phantomfly/)あり |

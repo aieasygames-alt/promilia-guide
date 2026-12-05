@@ -29,15 +29,17 @@ sourceRefs:
   - cn-standard-character-pool-2026-11-26
   - tc-community-weekly-materials-2026-11-28
   - tc-community-map-travel-2026-11-28
-sourceRevision: 10
+sourceRevision: 11
 translationStatus: "published"
-reviewer: "Codex (publication authorized by December 5 content instruction and standing authorization; editorial and translation checks, no independent gameplay or human language review)"
+reviewer: Codex（按既有开发发布授权进行内容复审）
 reviewedAt: "2026-12-05"
 aliases: [ "蓝色星原", "藍色星原", "Azur Promilia", "azurpromilia", "azure promilia", "azur promillia", "アズールプロミリア" ]
 related: [ "reroll", "banner-rules", "getting-started" ]
 order: 7
 minutes: 15
 revisions:
+  - date: "2026-12-05"
+    note: "全站复审：修正公告时态与日期快照，同步已补路线和共享事实；保留未核实范围。"
   - date: "2026-12-05"
     note: "补メーツァ的种子回收、刻印与灵子触发，以及木风奇波用途比较。"
   - date: "2026-12-03"
@@ -70,6 +72,8 @@ checklist:
   - id: performance
     text: 遇到卡顿或闪退时查看设备排查指南
 readerUpdates:
+  - date: "2026-12-05"
+    note: "全站复审：修正公告时态与日期快照，同步已补路线和共享事实；保留未核实范围。"
   - date: "2026-12-05"
     note: "补メーツァ的种子回收、刻印与灵子触发，以及木风奇波用途比较。"
   - date: "2026-12-03"
@@ -146,7 +150,7 @@ readerUpdates:
 
 | 资料范围 | 候选与用途 | 目前能确认到哪里 |
 | --- | --- | --- |
-| 中文公测配装图 | 风音花No.42、摩空球No.86 | 作者列为小玉候选；具体捕获路线尚未核实 |
+| 中文公测配装图 | 风音花No.42、摩空球No.86 | 作者列为小玉候选；[奇波位置参考](/zh-hans/systems/kibo/#wind-kibo-locations)已有分布图及摩空球公测追踪示例，风音花中文连续路线仍待核 |
 | 日本小玉攻略 | フルネフィ：风属性伤害支援 | 与供应风刻印的效果分开判断；图鉴No.42列芽吹の谷 |
 | 日本メイプル攻略 | モーキュン：回复与EX强度支援 | 图鉴No.86列フリス；不能只因风属性就视为供应风刻印 |
 | 日本攻略与中文图鉴交叉 | No.171モルフォーレ／森彩灵蝶：风刻印、风伙伴EX与飞行 | 已有[地区分别标注的获取与鞍具详情](/zh-hans/kibo/phantomfly/) |

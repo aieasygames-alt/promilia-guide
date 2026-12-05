@@ -7,12 +7,13 @@ title: 蓝色星原PC与手机平台：Windows、PS5、Steam和进度互通
 description: 11月24日FAQ确认日本PC/Android/iOS同账号进度共享，国服官方服另含鸿蒙；区分渠道服、实际安装器、Steam/PS5与付费权益边界。
 author: Promilia Guide 编辑部
 publishedAt: "2026-11-14"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-05"
 gameVersion: 公测正式版
 gameRegion: 中国大陆、日本（分地区说明）
 verification: official
 status: published
 sourceRefs:
+  - cn-ios-store-reaudit-2026-12-05
   - cn-official-home-2026-11-14
   - cn-app-store-2026-11-14
   - jp-launch-announcement-2026-10-23
@@ -35,7 +36,7 @@ sourceRefs:
   - jp-preload-open-2026-11-24
   - jp-pc-download-page-2026-11-24
   - cn-cloud-launch-2026-11-26
-sourceRevision: 13
+sourceRevision: 14
 translationStatus: published
 aliases:
   - 蓝色星原
@@ -52,6 +53,8 @@ related:
 order: 4
 minutes: 4
 revisions:
+  - date: "2026-12-05"
+    note: "全站复审：修正公告时态与日期快照，同步已补路线和共享事实；保留未核实范围。"
   - date: "2026-11-14"
     note: 建立编辑草稿，游戏事实与正式名称待核验。
   - date: "2026-11-14"
@@ -107,10 +110,10 @@ claimRefs:
   - jp-public-launch-platform-rules
   - cn-cloud-gaming-launch
 claimRevisions:
-  cn-ios-store: 3
+  cn-ios-store: 4
   cn-ios-compatibility: 1
   cn-platform-details: 3
-  jp-release-status: 2
+  jp-release-status: 3
   cn-launch-date: 2
   cn-preload-status: 6
   cn-test-client-history: 1
@@ -126,9 +129,11 @@ claimRevisions:
   cn-public-launch-platform-rules: 1
   jp-public-launch-platform-rules: 1
   cn-cloud-gaming-launch: 1
-reviewer: 项目负责人（会话发布确认）
-reviewedAt: "2026-11-28"
+reviewer: Codex（按既有开发发布授权进行内容复审）
+reviewedAt: "2026-12-05"
 readerUpdates:
+  - date: "2026-12-05"
+    note: "全站复审：修正公告时态与日期快照，同步已补路线和共享事实；保留未核实范围。"
   - date: "2026-11-28"
     note: 精简已过时的预下载说明，集中查看支持平台与进度互通。
 ---

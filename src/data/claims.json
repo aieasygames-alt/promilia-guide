@@ -77,23 +77,25 @@
   },
   {
     "id": "cn-ios-store",
-    "revision": 3,
-    "text": "国服App Store已显示1.0.1、3.9GB，官方宣布iOS预下载开始；入口身份已核实，未实际安装。",
+    "revision": 4,
+    "text": "12月5日中国区App Store显示1.0.2、3.9GB；入口身份已核实，未实际安装。",
     "localized": {
       "zh-hans": {
-        "summary": "国服App Store已显示1.0.1、3.9GB，官方宣布iOS预下载开始；入口身份已核实，未实际安装。"
+        "summary": "12月5日中国区App Store显示1.0.2、3.9GB；入口身份已核实，未实际安装。"
       },
       "ja": {
-        "summary": "中国区App Storeは1.0.1・3.9GBを表示。公式がiOS事前DL開始を案内していますが、実際のインストールは未実施です。"
+        "summary": "12月5日確認の中国区App Storeは1.0.2・3.9GBです。入口は確認済みですが、インストールは未検証です。"
+      },
+      "en": {
+        "summary": "China’s App Store displayed version 1.0.2 and 3.9GB on December 5. The entry is verified; installation is untested."
       }
     },
     "sourceRefs": [
-      "cn-preload-open-2026-11-24",
-      "cn-ios-store-followup-2026-11-24"
+      "cn-ios-store-reaudit-2026-12-05"
     ],
     "type": "official",
     "gameRegion": "中国大陆",
-    "gameVersion": "2026-11-24 预下载开始公告后",
+    "gameVersion": "2026-12-05中国区商店快照",
     "verification": "verified",
     "affectedPages": [
       "download",
@@ -104,7 +106,7 @@
     "value": {
       "date": "2026-11-26",
       "url": "https://apps.apple.com/cn/app/id6754017631",
-      "availability": "preload",
+      "availability": "download",
       "platforms": [
         "iOS",
         "iPadOS"
@@ -223,24 +225,30 @@
   },
   {
     "id": "jp-release-status",
-    "revision": 2,
-    "text": "日本官方独立公告：2026年11月26日正式发行，具体开服小时仍待核验。",
+    "revision": 3,
+    "text": "日本10月23日公告列2026年11月26日发行；后续FAQ另核11:00日本时间，11月26日公告确认正式服务开始。",
     "localized": {
       "zh-hans": {
-        "summary": "日本此前公告的正式发行日期为2026年11月26日。",
-        "detail": "依据日本官方X原帖，非套用国服日期；该帖没有列出具体开服小时，也不证明已开放下载或登录。"
+        "summary": "日本官方已公告2026年11月26日正式服务开始。",
+        "detail": "10月23日原公告只有日期；11:00日本时间由后续FAQ独立核对。历史开服公告不能证明当前维护或个人登录状态。"
       },
       "ja": {
-        "summary": "日本の当初の告知日程は2026年11月26日（木）です。",
-        "detail": "日本向け公式Xの原文を確認済みです。この投稿には具体的な開始時刻の記載はなく、ダウンロードやログインの開始を示すものでもありません。"
+        "summary": "日本公式は2026年11月26日の正式サービス開始を発表しています。",
+        "detail": "10月23日告知は日付のみ。日本時間11:00は後続のFAQで別途確認しています。過去の開始告知は現在の稼働や個別ログインの保証ではありません。"
+      },
+      "en": {
+        "summary": "Japan officially announced service began November 26, 2026.",
+        "detail": "The October 23 post gave only the date. The later FAQ independently supplied 11:00 JST. A launch notice does not establish current availability for every account."
       }
     },
     "sourceRefs": [
-      "jp-launch-announcement-2026-10-23"
+      "jp-launch-announcement-2026-10-23",
+      "jp-launch-faq-2026-11-24",
+      "jp-public-launch-2026-11-26"
     ],
     "type": "official",
     "gameRegion": "日本",
-    "gameVersion": "公测前",
+    "gameVersion": "2026-11-26正式服务公告",
     "verification": "verified",
     "affectedPages": [
       "launch",

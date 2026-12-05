@@ -36,9 +36,9 @@ sourceRefs:
   - tc-thanks-mail-2026-11-27
   - jp-thanks-mail-2026-11-27
   - jp-redeem-azpr1126-2026-11-26
-sourceRevision: 18
+sourceRevision: 19
 translationStatus: published
-translatedFromRevision: 18
+translatedFromRevision: 19
 aliases:
   - リソース計画
   - 序盤攻略
@@ -59,6 +59,8 @@ related:
 order: 8
 minutes: 18
 revisions:
+  - date: "2026-12-05"
+    note: "全体再点検で告知時点と現在を区別し、日付付き記録・既存ガイドとの整合を修正。未確認事項の範囲を保持。"
   - date: "2026-12-05"
     note: "中国本土版ショップ3項目の価格・当期上限とタマゴ2回分360通貨の計算を追加。全商品・固定更新時刻は未確認。"
   - date: "2026-12-05"
@@ -125,9 +127,11 @@ claimRevisions:
   jp-preregister-benefits: 1
   cn-test-recharge-return: 1
   cn-preregister-mail-benefits: 1
-reviewer: "Codex (publication authorized by December 5 evidence request and standing authorization; editorial and translation checks, no independent gameplay or human language review)"
+reviewer: Codex（按既有开发发布授权进行内容复审）
 reviewedAt: "2026-12-05"
 readerUpdates:
+  - date: "2026-12-05"
+    note: "全体再点検で告知時点と現在を区別し、日付付き記録・既存ガイドとの整合を修正。未確認事項の範囲を保持。"
   - date: "2026-12-05"
     note: "中国本土版ショップ3項目の価格・当期上限とタマゴ2回分360通貨の計算を追加。全商品・固定更新時刻は未確認。"
   - date: "2026-12-05"
@@ -142,12 +146,13 @@ readerUpdates:
     note: 特典の受取説明を簡潔にし、現在のガチャに合わせてチケットの用途を整理しました。
 ---
 
-## 日本予告：12月3日開始の「キボ偵察隊」
+<span id="日本予告12月3日開始のキボ偵察隊"></span>
+## 日本「キボ偵察隊」：12月3日～17日の日程と前提
 
 [11月30日の公式予告](https://x.com/AzurPromilia_JP/status/2127342167895237117)では「キボ偵察隊」が案内されています。以下はその告知に基づく案内です。現在の対象と受取状態はゲーム内で確認してください。原文の開催期間は**2026年12月3日5:00～12月17日4:59**で、別途のタイムゾーン表記はありません。日本版のイベント画面で確認してください。
 
 - 解放条件は第一章「はじめての芽吹の谷」の「先へ進む」クリアです。
-- 開始後、指定されたキボとスターリンクしてポイントを集め、目標に達したら報酬を受け取ります。内容は7日間に分けて順次解放・更新されます。
+- 参加時は当日の指定キボを確認し、スターリンクしてポイントを集め、目標に達したら報酬を受け取ります。内容は7日間に分けて順次解放・更新されます。
 - 予告では「曙光のタマゴ」「大粒の源脈の実」「完熟の星満の果実」などの報酬を挙げています。全対象、必要ポイント、数量は未掲載です。
 
 [引き換えコード](/ja/guides/redeem-codes/)、感謝メール、Webの巣穴探索とは別イベントです。現在の対象と受取条件はゲーム内で確認しましょう。

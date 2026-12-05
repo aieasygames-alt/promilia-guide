@@ -38,7 +38,7 @@ related:
   - getting-started
 author: Promilia Guide
 publishedAt: "2026-11-26"
-updatedAt: "2026-12-02"
+updatedAt: "2026-12-05"
 gameVersion: Launch version
 gameRegion: Japan and mainland China, described separately
 verification: editorial
@@ -52,13 +52,15 @@ claimRevisions:
   cn-opening-time: 4
   jp-opening-time: 2
   jp-account-deletion-terms: 1
-sourceRevision: 5
-translatedFromRevision: 5
+sourceRevision: 6
+translatedFromRevision: 6
 translationStatus: published
-reviewer: Project owner (publication authorized in conversation)
-reviewedAt: "2026-12-02"
+reviewer: Codex (content review; publication authorized in conversation)
+reviewedAt: "2026-12-05"
 minutes: 10
 revisions:
+  - date: "2026-12-05"
+    note: "Site review: clarified dated notices and snapshots, aligned existing route references and shared facts, and retained verification limits."
   - date: "2026-12-02"
     note: "Added an old/new device account comparison and support handoff; refreshed farming, Kibo and daily-feature troubleshooting and the offline record. Published under the user’s content-update and deployment authorization; no independent language review, account-recovery operation or gameplay test is claimed."
   - date: "2026-11-28"
@@ -78,6 +80,8 @@ revisions:
       authorized by the project owner’s current request and standing deployment
       instruction. No independent language review or gameplay test claimed.
 readerUpdates:
+  - date: "2026-12-05"
+    note: "Site review: clarified dated notices and snapshots, aligned existing route references and shared facts, and retained verification limits."
   - date: "2026-12-02"
     note: "Added an old/new device account comparison and support handoff; refreshed farming, Kibo and daily-feature troubleshooting and the offline record."
   - date: "2026-11-28"
@@ -203,8 +207,9 @@ Do not treat deletion as a generic repair step. Japan's account terms state that
 
 Use the site's [correction route](/en/#corrections) with the affected guide URL, region, passage and original evidence. For game login or reward problems, continue through regional official support. The [English FAQ](/en/faq/) can help identify the appropriate guide first.
 
-## China download optimization is still in progress
+<span id="china-download-optimization-is-still-in-progress"></span>
+## China download improvements: the November 27 notice
 
-The [November 27 official China notice](https://www.taptap.cn/moment/875477210155189543) acknowledges long iOS download/verification waits with large resources or unstable networks, occasional stalls and repeated login-page verification. Resource packaging, verification and interrupted-download resumption are being optimized through staged platform updates, prioritizing iOS. **This is not a completed-fix announcement.**
+The [November 27 official China notice](https://www.taptap.cn/moment/875477210155189543) described long iOS download/verification waits with large resources or unstable networks, occasional stalls and repeated login-page verification at that time. It said resource packaging, verification and interrupted-download resumption were being improved through staged platform updates, prioritizing iOS. **This historical notice establishes neither an ongoing fault today nor a completed fix. Check your current version and later official notices.**
 
 If the problem persists, send the failure stage, device, version, error and time to regional support. Avoid repeatedly deleting downloaded resources. The notice covers China; check Japan’s own notices for Japan issues. China’s [official cloud service](/en/guides/cloud-gaming/) is another option if its account and network requirements suit you.
