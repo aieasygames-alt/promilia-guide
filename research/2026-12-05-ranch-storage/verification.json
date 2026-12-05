@@ -2,13 +2,45 @@
   "checkedAt": "2026-12-05",
   "scope": "Three-language home revisions 9→10 and kibo-guide revisions 15→16; 6 existing pages",
   "local": {
-    "typecheck": {"errors": 0, "warnings": 0, "existingHints": 1},
-    "unitTests": {"passed": 77, "failed": 0},
-    "affectedBrowserTests": {"passed": 32, "failed": 0, "projects": ["desktop", "mobile"]},
-    "strictProductionBuild": {"passed": true, "htmlPages": 94, "guides": 48, "searchPages": 77, "sitemapUrls": 90},
-    "copyAudit": {"passed": true, "pages": 86, "articles": 48},
-    "visualReview": "320px Chinese storage and Japanese China-ranch tables: mobile TOC reaches new storage section; tables stay in their horizontal scroll containers, no page overflow. Not field CWV."
+    "typecheck": {
+      "errors": 0,
+      "warnings": 0,
+      "existingHints": 1
+    },
+    "unitTests": {
+      "passed": 77,
+      "failed": 0
+    },
+    "affectedBrowserTests": {
+      "passed": 40,
+      "failed": 0,
+      "projects": [
+        "desktop",
+        "mobile"
+      ]
+    },
+    "strictProductionBuild": {
+      "passed": true,
+      "htmlPages": 94,
+      "guides": 48,
+      "searchPages": 77,
+      "sitemapUrls": 90
+    },
+    "copyAudit": {
+      "passed": true,
+      "pages": 86,
+      "articles": 48
+    },
+    "visualReview": "320px Chinese storage and Japanese China-ranch tables: mobile TOC reaches new storage section; tables stay in their horizontal scroll containers, no page overflow. Not field CWV.",
+    "updateFeedRegression": "Replaced stale Metsa-first assertion with current release title, descending dates and working topic links; 8 hub tests pass after repair."
   },
-  "publication": {"status": "local-verified-pending-publication"},
-  "limits": ["Community compilation, not an official name map or site gameplay test", "Daily yield and income not adopted", "Bulk release, returned materials, reversibility and full lock/favourite rules not verified", "No new GSC/Bing read or AdSense changes"]
+  "publication": {
+    "status": "local-verified-pending-publication"
+  },
+  "limits": [
+    "Community compilation, not an official name map or site gameplay test",
+    "Daily yield and income not adopted",
+    "Bulk release, returned materials, reversibility and full lock/favourite rules not verified",
+    "No new GSC/Bing read or AdSense changes"
+  ]
 }
