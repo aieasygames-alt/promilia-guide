@@ -3016,5 +3016,57 @@
       }
     },
     "excerpt": "販売中のパック「旅立ちのトランク・軽装」を購入すると、累計ログイン2日目の報酬として獲得できます。パック販売期間 2026年11月26日（木）リリース後～"
+  },
+  {
+    "id": "cn-taptap-home-jobs-2026-12-05",
+    "title": "TapTap收录：家园奇波派工指南（国服PC公测）",
+    "publisher": "来自网络 / TapTap工具",
+    "kind": "community",
+    "url": "https://www.taptap.cn/tools/35760",
+    "publishedAt": null,
+    "checkedAt": "2026-12-05",
+    "gameVersion": "国服PC公测配置（工具声明）",
+    "gameRegion": "中国大陆",
+    "status": "verified",
+    "excerpt": "牧场页按材料查询：蜜汁列木灵苞、木灵朵、小浮蝶、浮蝶；醇厚的奶列加多利、加杜、叶冠驼、焰羊羊；新鲜的蛋列苗鸡、菜鸡、柔风鹰、旋风鹰。放养奇波决定产物，牧场监工单独安排并看照料能力。",
+    "note": "直接操作牧场材料下拉并读取三个表格。上传者显示来自网络，属于第三方汇编。仅采用归因的产物候选与岗位分工，不采用基础日均、等级名额、天赋数值、捕获地点或同名变体身份作为已实测规则。未用于建立官方跨语言名称表。",
+    "evidenceFile": "research/2026-12-05-ranch-storage/README.md",
+    "localized": {
+      "ja": {
+        "title": "TapTap掲載：中国本土PC公測の農園キボ派工ツール",
+        "note": "第三者の候補表と担当の区別を確認。日平均・収容枠・地域間の名称対応は未検証。"
+      },
+      "en": {
+        "title": "TapTap community tool: China PC launch home jobs and ranch products",
+        "publisher": "来自网络 (From the web) / TapTap tools",
+        "note": "Material filters and separate grazing/care roles inspected. Daily estimates, capacity, locations and cross-language identities are not verified gameplay rules."
+      }
+    }
+  },
+  {
+    "id": "cn-xianjiu-kibo-storage-2026-12-05",
+    "title": "羡鸠丶：蓝色星原奇波放生保姆攻略",
+    "publisher": "羡鸠丶 / Bilibili",
+    "kind": "community",
+    "url": "https://www.bilibili.com/video/BV1HG1ezwEjp/",
+    "publishedAt": "2026-12-01",
+    "checkedAt": "2026-12-05",
+    "gameVersion": "国服公测录像",
+    "gameRegion": "中国大陆",
+    "status": "verified",
+    "excerpt": "相关片段可见奇波小屋、锁定标记、出战中／家园中状态，以及照料岗位评分与天赋说明。作者按用途分小屋并提醒保留个体上锁。",
+    "note": "在浏览器播放器中检查相关画面与字幕，非全程连续观看或独立游戏实测。只用于整理建议与界面可见项；未验证完整批量选择、返还材料或数量、恢复机制、锁定／收藏全部规则。作者的个人分组不作系统容量或强制分类，不采纳未验证的特殊个体刷新及无法野外捕获断言。未转载画面。",
+    "evidenceFile": "research/2026-12-05-ranch-storage/README.md",
+    "localized": {
+      "ja": {
+        "title": "羡鸠丶：中国本土版のキボ小屋整理・放生動画",
+        "note": "関連画面のロック・状態・作業評価のみ確認。一括処分、返還、取り消し、全保護仕様は未検証。"
+      },
+      "en": {
+        "title": "羡鸠丶: China Kibo storage and release guide",
+        "publisher": "羡鸠丶 / Bilibili",
+        "note": "Relevant footage inspected for storage, locks, assignment labels and care details. Bulk selection, returned items, reversibility and full protection rules remain unverified."
+      }
+    }
   }
 ]

@@ -13,6 +13,7 @@ gameRegion: 中国大陆、日本；韩语／繁中社区记录分区说明
 verification: editorial
 status: published
 sourceRefs:
+  - cn-taptap-home-jobs-2026-12-05
   - jp-game8-ranch-2026-12-05
   - cn-launch-benefits-images-2026-11-21
   - cn-store-gameplay-2026-11-21
@@ -23,7 +24,7 @@ sourceRefs:
   - jp-public-launch-2026-11-26
   - kr-community-auto-seeds-2026-11-27
   - tc-community-home-yamou-2026-11-26
-sourceRevision: 9
+sourceRevision: 10
 translationStatus: published
 aliases:
   - 家园
@@ -36,6 +37,8 @@ related:
 order: 12
 minutes: 12
 revisions:
+  - date: "2026-12-05"
+    note: "补国服蜜汁、奶和蛋的候选表，区分放养产物与照料岗位，并说明日均数字的证据限制。"
   - date: "2026-12-05"
     note: "补日本牧场解锁、蜂蜜／奶／蛋的奇波示例与生产／回收岗位检查。"
   - date: "2026-12-02"
@@ -64,9 +67,11 @@ claimRevisions:
   cn-rewards-conditions: 1
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
-reviewer: "Codex (publication authorized by December 5 content instruction and standing authorization; editorial and translation checks, no independent gameplay or human language review)"
+reviewer: "Codex (publication authorized by December 5 continuation instruction and standing authorization; editorial and translation checks, no independent gameplay or human language review)"
 reviewedAt: "2026-12-05"
 readerUpdates:
+  - date: "2026-12-05"
+    note: "补国服蜜汁、奶和蛋的候选表，区分放养产物与照料岗位，并说明日均数字的证据限制。"
   - date: "2026-12-05"
     note: "补日本牧场解锁、蜂蜜／奶／蛋的奇波示例与生产／回收岗位检查。"
   - date: "2026-12-02"
@@ -167,6 +172,23 @@ readerUpdates:
 4. 查看库存和牧场中的产物，再决定换生产者还是查回收岗位。已产出却堆在地上，与根本没生产，需要不同处理。
 
 来源建议优先供给做菜常用材料，但没有给出适合所有账号的最赚钱物品、全地区统一产速或离线收益上限。按自己的食谱和库存调整；其他停产原因接着看下方的餐桌、食物与仓储排查。
+
+<span id="china-ranch-shortages"></span>
+## 国服牧场缺蜜汁、奶和蛋，先放哪些奇波？
+
+**先按订单或食谱的缺口挑产物，再安排照料；已有的合适个体可以先用。** TapTap收录的[《家园奇波派工指南》](https://www.taptap.cn/tools/35760)标明采用国服PC公测配置，支持按牧场材料查询。上传者标为“来自网络”，属于第三方整理；下表摘取其中的候选，不是官方推荐或本站产量实测，也不与上面的日文名直接配对。
+
+| 当前缺口（工具原名） | 可先核对的放养候选 | 安排前检查 |
+| --- | --- | --- |
+| 蜜汁 | 木灵苞、木灵朵、小浮蝶、浮蝶 | 当前个体的牧场产物是否包含蜜汁；不要只凭花或蝶的外观选 |
+| 醇厚的奶 | 加多利、加杜、叶冠驼、焰羊羊 | 用现有个体对照材料说明，不必为一个缺口先凑齐整套名单 |
+| 新鲜的蛋 | 苗鸡、菜鸡、柔风鹰、旋风鹰 | 工具将部分同名条目分列编号；以自己的图鉴和个体说明确认 |
+
+工具把**放养奇波**与单独安排的**牧场监工（照料）**分开：前者决定材料种类，后者要看照料能力。选照料个体时，再读岗位评分和相关天赋；工作适性高，不代表该奇波就会生产你缺的奶或蛋。整理多余个体前，可先看[奇波小屋保留表](/zh-hans/systems/kibo/#kibo-storage)。
+
+只缺奶时，先核对食谱需要多少、库存还差多少，把可用的产奶个体安排进去；若库存没有增加，再查看生产状态、照料、食物和收取情况。已有蛋但缺蜜汁时，应按缺口调整放养，而不是继续增加产蛋个体。保留加工和交单需要的原料后，再考虑出售多余材料。
+
+这里不采用工具的“基础日均”数字：页面没有给出足够的等级、照料、天赋、家园加成及计时测试过程，无法据此比较稳定时产、周收益或“毕业配置”。放养名额、实际产量和当前菜单仍以自己的客户端显示为准。
 
 ## 国服与韩国版：种子、餐桌和岗位入口
 

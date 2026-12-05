@@ -7,12 +7,14 @@ title: "Azur Promilia Kibo Guide: Butterfly Capture, Saddle & Training"
 description: "Follow an attributed China launch route to capture 森彩灵蝶, craft its saddle and equip it for riding. Also covers capture-card spending, potential training and regional rewards."
 author: Promilia Guide
 publishedAt: "2026-11-28"
-updatedAt: "2026-12-03"
+updatedAt: "2026-12-05"
 gameVersion: Launch version
 gameRegion: China capture and riding route; China/Japan rewards; Korean and Traditional Chinese reports attributed separately
 verification: editorial
 status: published
 sourceRefs:
+  - cn-xianjiu-kibo-storage-2026-12-05
+  - cn-taptap-home-jobs-2026-12-05
   - cn-community-xiaoyu-shicha-2026-11-26
   - jp-appmedia-kibo-maps-2026-12-03
   - cn-yumo-moqiu-location-2026-11-27
@@ -52,11 +54,11 @@ claimRevisions:
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
   jp-preregister-benefits: 1
-sourceRevision: 15
-translatedFromRevision: 15
+sourceRevision: 16
+translatedFromRevision: 16
 translationStatus: published
-reviewer: "Codex (publication authorized in conversation; editorial and translation checks, no independent gameplay or human language review)"
-reviewedAt: "2026-12-03"
+reviewer: "Codex (publication authorized by December 5 continuation instruction and standing authorization; editorial and translation checks, no independent gameplay or human language review)"
+reviewedAt: "2026-12-05"
 aliases:
   - 柯瑞夏
   - セレーシャ
@@ -75,6 +77,8 @@ related:
 order: 13
 minutes: 15
 revisions:
+  - date: "2026-12-05"
+    note: "Added China storage retention and duplicate comparisons, with verified UI observations and limits on bulk release and returns."
   - date: "2026-12-03"
     note: "Added No.42/86 distribution maps, China launch tracking footage for 摩空球 and the 21:54 柯瑞夏 recording with its access limit."
   - date: "2026-12-03"
@@ -96,6 +100,8 @@ revisions:
   - date: "2026-11-28"
     note: Added attributed launch material, exchange and teleport routes from Traditional Chinese posts and screenshots, with regional limits. Published under standing development and deployment authorization; no independent gameplay or language review claimed.
 readerUpdates:
+  - date: "2026-12-05"
+    note: "Added China storage retention and duplicate comparisons, with verified UI observations and limits on bulk release and returns."
   - date: "2026-12-03"
     note: "Added No.42/86 distribution maps, China launch tracking footage for 摩空球 and the 21:54 柯瑞夏 recording with its access limit."
   - date: "2026-12-03"
@@ -119,6 +125,23 @@ readerUpdates:
 ---
 
 Use the [Kibo route index](/en/kibo/#practical-kibo-title) to choose a travel, recovery or light-mark route. The new individual guides are available in Chinese and Japanese; the regional steps below remain available in English. Official English client names for 森彩灵蝶 and 柯瑞夏 remain unconfirmed.
+
+<span id="kibo-storage"></span>
+## Kibo storage full: what to retain before comparing duplicates
+
+**Retain active companions, special-source collectibles and unexamined individuals before reviewing ordinary duplicates.** [羡鸠丶’s December 1 release guide](https://www.bilibili.com/video/BV1HG1ezwEjp/) shows the China client’s **奇波小屋** storage, lock markers, **出战中** (in battle) and **家园中** (at home) labels, and a care job’s rating and trait description. The author’s house groups are a personal organization example, not mandatory categories or a demonstrated capacity limit. The footage does not establish the menu sequence in other regional clients.
+
+| Individual’s purpose or state | Retention decision | What to compare |
+| --- | --- | --- |
+| Active in combat, riding or puzzles | Retain and check its lock state | Current team, wheel and usable abilities; overall rating alone is insufficient |
+| Home worker or ranch producer | Check assignments and shortages, then retain a replacement where needed | Job rating and relevant traits; grazing products and care assignments are separate |
+| Event reward, special marker or a form you collect | Keep separately and check the original name and source | Claim conditions and your collection goal; appearance does not establish performance |
+| Ordinary duplicate | Place in a comparison group and read individual details | Skills, traits, jobs, existing training and whether another individual covers its role |
+| Unclear quest use or return rules | Defer release | Current quest, interaction prompts and release confirmation details |
+
+You can separate active, production, collection and unexamined Kibo into purpose-named houses to make manual checks easier. Check each retained individual’s lock marker: moving it to another house does not establish that it is locked. Do not assume a bulk-selection option excludes every important companion. For China production candidates, see the [honey, milk and egg table](/en/systems/home/#china-ranch-shortages).
+
+The inspected portions support the UI observations above. The complete bulk-selection flow, returned materials and quantities, reversibility, and all lock/favourite rules remain unverified. Do not use those observations as a reason to clear all low-rated Kibo or duplicates in one action. If the selected individuals or return explanation are unclear, leave the confirmation screen and retain them until you can check.
 
 <span id="downybrinny-route"></span>
 
@@ -276,4 +299,4 @@ For production, check the [farm guide](/en/systems/home/) for seeds, assignment 
 
 ## Should you keep duplicates or spend the rare card now?
 
-Read the companion’s capabilities and the current disposal or conversion prompt before making an irreversible choice. Keeping a duplicate temporarily is reasonable when you have not yet compared its jobs and traits. No verified universal “discard all duplicates” rule or optimal rare-card route is supported here. Match the next purchase or capture to a goal you can actually identify in your current edition.
+Before spending a rare capture card, identify the role you need and use the [capture budget section](#before-spending-another-kibo-capture-card) above. For duplicates already in storage, use the [retention table](#kibo-storage).
