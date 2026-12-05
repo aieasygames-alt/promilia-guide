@@ -50,7 +50,7 @@ const category = entityCategory(entity);
   <header class="entity-card-heading">
     <div>
       <h2>{entity.names[locale]}</h2>
-      <p class="entity-romanized">{entity.identifierKind === 'asset' && (ja ? '画像識別子：' : '资源标识：')}{entity.romanized}</p>
+      <p class="entity-romanized">{entity.identifierKind === 'asset' ? (ja ? '画像識別子：' : '资源标识：') : entity.identifierKind === 'promotional' ? (ja ? '公式紹介画像の表記：' : '官方宣传图拼写：') : ''}{entity.romanized}</p>
     </div>
     <span class="entity-mark" aria-hidden="true"><Icon name={entity.kind === 'character' ? 'person' : 'leaf'} size={24}/></span>
   </header>

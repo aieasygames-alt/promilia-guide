@@ -3146,5 +3146,84 @@
         "note": "Field examples and the part-two verbal correction inspected; not a complete icon key or evidence of probabilities and guarantees."
       }
     }
+  },
+  {
+    "checkedAt": "2026-12-05",
+    "status": "verified",
+    "evidenceFile": "research/2026-12-05-evidence-followup/README.md",
+    "id": "cn-prismatic-card-mefisto-2026-12-05",
+    "title": "梅菲Mefisto：幻彩的星结卡背包说明与商店实机",
+    "publisher": "梅菲Mefisto / Bilibili",
+    "kind": "community",
+    "url": "https://www.bilibili.com/video/BV1UNk6zJEQV/",
+    "publishedAt": "2026-12-03",
+    "gameVersion": "公测正式版 / 第三方实机记录",
+    "gameRegion": "中国大陆",
+    "excerpt": "约00:21「幻彩的星结卡」：和奇波进行星结的凭证，使用后星结必定成功，且会令该奇波变为星彩奇波或异色奇波。来源栏：家园-闪亮奇珍。",
+    "note": "浏览器内核对背包完整效果文本及后续商店片段，非全程连续观看或独立实测。仅支持道具所写的星结成功与变为星彩或异色，不支持指定其一、各占50%、必出闪光、满潜能、任意目标可用或绕过幻域兽周次数。限购、价格与币种未形成完整可靠记录，不采用固定数值；未转载画面。",
+    "localized": {
+      "ja": {
+        "title": "梅菲Mefisto：中国本土版「幻彩的星结卡」の実機説明",
+        "note": "所持品の効果文と入手元を確認。全対象への使用、週枠の免除、形態選択・確率・闪光・最大潜能は保証しません。価格・上限・補充周期は未採用。"
+      },
+      "en": {
+        "title": "梅菲Mefisto: China 幻彩的星结卡 inventory tooltip",
+        "publisher": "梅菲Mefisto / Bilibili",
+        "note": "Tooltip effects and source inspected. No universal eligibility, weekly-allowance exemption, variant choice, probability, 闪光 or maximum-potential guarantee is established. Prices and restocking are not adopted."
+      }
+    }
+  },
+  {
+    "checkedAt": "2026-12-05",
+    "status": "verified",
+    "evidenceFile": "research/2026-12-05-evidence-followup/README.md",
+    "id": "cn-cycle-shop-weilai-2026-12-05",
+    "title": "未来可惜r：日渡尘影兑换条目与幻域兽规则实机",
+    "publisher": "未来可惜r / Bilibili",
+    "kind": "community",
+    "url": "https://www.bilibili.com/video/BV1761yzXENu/",
+    "publishedAt": "2026-11-29",
+    "gameVersion": "公测正式版 / 第三方实机记录",
+    "gameRegion": "中国大陆",
+    "excerpt": "前一分钟商店段：恒光之蛋·自选180，本期限购2/2；尤尼*4000为12，本期限购50/50；纯澈的星脉结晶12，本期限购75/75。约01:10起地图说明：幻域兽每周共享星结次数，如果本周已星结任意幻域兽，则无法再星结；野外的幻域兽不会出现异色、闪光、星彩个体。",
+    "note": "直接核相关实机片段、商品详情和地图说明，未认证整段无剪辑。仅采用可靠可读的三项价格及当期剩余/上限，其他商品未全收录；本期限购不等于每周或每月。约32天08小时倒计时无可靠录制绝对时刻和时区，不用于推算固定重置。地图目标为另一只幻域兽，说明对象为类别；不推出所有其他途径无特殊形态，不与卡片文本合成绕过周枠的承诺。未转载画面。",
+    "localized": {
+      "ja": {
+        "title": "未来可惜r：中国本土の日渡尘影交換所と幻域獣の実機説明",
+        "note": "3商品の価格・当期残数/上限、幻域獣の共通週枠と野外の特殊個体制限を確認。固定の更新時刻・周期長・全商品は未確認。「本期限购」を週・月上限とは扱いません。"
+      },
+      "en": {
+        "title": "未来可惜r: China cycle shop entries and phantom-beast tooltip",
+        "publisher": "未来可惜r / Bilibili",
+        "note": "Three prices and period allowances, shared weekly Starlink and wild-variant restrictions inspected. Full inventory and reset timing remain unverified. A current-period label does not establish a weekly or monthly limit."
+      }
+    }
+  },
+  {
+    "checkedAt": "2026-12-05",
+    "status": "verified",
+    "evidenceFile": "research/2026-12-05-evidence-followup/README.md",
+    "id": "jp-krisha-official-2026-12-02",
+    "title": "日本官方キボ図鑑：セレーシャ与宣传图KRISHA拼写",
+    "publisher": "アズールプロミリア公式 / X",
+    "kind": "official",
+    "url": "https://x.com/AzurPromilia_JP/status/2128074262275825732",
+    "publishedAt": "2026-12-02",
+    "gameVersion": "公测期间官方宣传 / 图片带开发中提示",
+    "gameRegion": "日本",
+    "excerpt": "【キボ図鑑】✦ セレーシャ ✦ ■ 種族：幻生類・精鬼族 ■ 属性：木・光。「黄金」と「豊穣」を象徴する神秘的なキボだ。第一张官方图片印有KRISHA / セレーシャ。",
+    "note": "直接读取认证官方原帖及第一张原图 https://pbs.twimg.com/media/HYhwQp_aYAAUrWp?format=jpg&name=large 。确认日本官方宣传中的日文名和罗马字拼写；不是官方中日英对照表，也不是英文客户端截图。跨服柯瑞夏对应仍由编号、属性、外观与特性交叉支持。图片有开发中画面提示，仅采用名称和形象；未采用第二图技能数值或转载图片。",
+    "localized": {
+      "ja": {
+        "title": "日本公式キボ図鑑：セレーシャ／KRISHA",
+        "publisher": "アズールプロミリア公式 / X",
+        "note": "本文と1枚目の公式画像でセレーシャ／KRISHAを確認。英語クライアント名・公式多言語対照表ではありません。開発中画像は名前と姿の確認に限って採用。"
+      },
+      "en": {
+        "title": "Japanese official Kibo catalog: セレーシャ / KRISHA",
+        "publisher": "Azur Promilia Japanese official / X",
+        "note": "Post and first promotional image verify the Japanese name and KRISHA spelling. This is not an English client screenshot or official multilingual glossary. Development image used only for naming and appearance."
+      }
+    }
   }
 ]

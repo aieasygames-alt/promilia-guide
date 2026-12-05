@@ -99,7 +99,7 @@ const allKibo = visibleEntitiesFor('kibo', locale).filter((e) => e.id !== entity
         {entity.classification && <span class="pill">{entity.classification[locale]}</span>}
       </div>
       <h1 data-pagefind-meta="title">{entity.names[locale]}</h1>
-      <p class="entity-romanized" data-pagefind-meta="description">{entity.identifierKind === 'asset' && (ja ? '画像識別子：' : '资源标识：')}{entity.romanized}</p>
+      <p class="entity-romanized" data-pagefind-meta="description">{entity.identifierKind === 'asset' ? (ja ? '画像識別子：' : '资源标识：') : entity.identifierKind === 'promotional' ? (ja ? '公式紹介画像の表記：' : '官方宣传图拼写：') : ''}{entity.romanized}</p>
       {entity.gameRegion && <p>{entity.gameRegion[locale]}</p>}
       {detailPublished && <p>{ja ? 'ガイド更新：' : '攻略更新：'}<time datetime={entity.detailReview[locale]!.reviewedAt}>{entity.detailReview[locale]!.reviewedAt}</time></p>}
       {detailSections.length > 0 && <nav class="prose" aria-label={ja ? '攻略の目次' : '攻略目录'}><ul>{detailSections.map(section => <li><a href={`#${section.id}`}>{section.title}</a></li>)}</ul></nav>}
@@ -138,7 +138,7 @@ const allKibo = visibleEntitiesFor('kibo', locale).filter((e) => e.id !== entity
           <dl class="entity-facts">
             {entity.classification && <div><dt>{ja ? '分類' : '分类'}</dt><dd><b>{entity.classification[locale]}</b></dd></div>}
             {entity.feature && <div><dt>{ja ? '特徴・機能' : '特性与机能'}</dt><dd>{entity.feature[locale]}</dd></div>}
-            <div><dt>{entity.identifierKind === 'asset' ? (ja ? '公式画像の識別子（英語正式名は未確認）' : '官网资源标识（英文客户端名未核实）') : (ja ? '英語表記' : '英文标识')}</dt><dd>{entity.romanized}</dd></div>
+            <div><dt>{entity.identifierKind === 'asset' ? (ja ? '公式画像の識別子（英語正式名は未確認）' : '官网资源标识（英文客户端名未核实）') : entity.identifierKind === 'promotional' ? (ja ? '公式紹介画像の表記（英語クライアント名は未確認）' : '官方宣传图拼写（英文客户端名未核实）') : (ja ? '英語表記' : '英文标识')}</dt><dd>{entity.romanized}</dd></div>
             <div><dt>{ja ? '検索表記' : '别名索引'}</dt><dd>{entity.aliases[locale]}</dd></div>
           </dl>
 

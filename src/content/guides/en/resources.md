@@ -11,6 +11,7 @@ claimRefs:
   - cn-kibo-web-rewards
   - cn-preregister-mail-benefits
 sourceRefs:
+  - cn-cycle-shop-weilai-2026-12-05
   - cn-ridu-rules-2026-12-05
   - cn-kibo-scout-2026-12-05
   - cn-cabbird-outfit-2026-12-05
@@ -49,13 +50,15 @@ claimRevisions:
   jp-kibo-web-rewards: 1
   cn-kibo-web-rewards: 1
   cn-preregister-mail-benefits: 1
-sourceRevision: 17
-translatedFromRevision: 17
+sourceRevision: 18
+translatedFromRevision: 18
 translationStatus: published
-reviewer: "Codex (publication authorized by December 5 update instruction and standing authorization; editorial and translation checks, no independent gameplay or human language review)"
+reviewer: "Codex (publication authorized by December 5 evidence request and standing authorization; editorial and translation checks, no independent gameplay or human language review)"
 reviewedAt: "2026-12-05"
 minutes: 8
 revisions:
+  - date: "2026-12-05"
+    note: "Added three China shop prices and period allowances, including a 360-currency budget for two egg selections; full inventory and fixed reset times remain unverified."
   - date: "2026-12-05"
     note: "Added China permanent and rotating challenge rewards, team requirements, effects and a second-week resource check; fixed reset times remain unverified."
   - date: "2026-12-05"
@@ -84,6 +87,8 @@ revisions:
       instruction. No independent language review or gameplay test claimed.
 readerUpdates:
   - date: "2026-12-05"
+    note: "Added three China shop prices and period allowances, including a 360-currency budget for two egg selections; full inventory and fixed reset times remain unverified."
+  - date: "2026-12-05"
     note: "Added China permanent and rotating challenge rewards, team requirements, effects and a second-week resource check; fixed reset times remain unverified."
   - date: "2026-12-05"
     note: "Added China scout-event dates, prerequisite and earlier-capture credit; separated regional outfit purchases from free gifts."
@@ -110,6 +115,21 @@ readerUpdates:
 Rotations also change the enemies and environmental effects. Permanent stages have different 「星沙砺痕」 combat bonuses per stage. 汐变圜影 has a 「圜影遗响」 environmental effect across its stages that changes with the cycle; its team setup also lets you choose suitable bonuses for different teams. Read the current enemies, effects and star conditions before investing in a team. Continue with the [combat and team checks](/en/systems/combat/).
 
 Star rewards include materials and shop currency exchangeable for eggs and other rewards in this mode’s shop. The official image gives 「恒光之蛋·自选」 as an example. Availability does not establish a weekly exchange: the announcement does not list every price, purchase limit, restock cycle or total reward amount. Read the current item details before spending.
+
+<span id="china-cycle-shop"></span>
+### China shop: three verified prices and current-period limits
+
+The first minute of [未来可惜r’s November 29 China recording](https://www.bilibili.com/video/BV1761yzXENu/) shows 「资源兑换→日渡尘影」 with these readable entries. These are the recorded items and allowances; compare them with your current client. Omitted items are not necessarily absent from the shop.
+
+| Original China item label | Currency cost per purchase | 「本期限购」 remaining / limit |
+| --- | --- | --- |
+| 恒光之蛋·自选 | 180 | 2/2 |
+| 尤尼×4000 | 12 | 50/50 |
+| 纯澈的星脉结晶 | 12 | 75/75 |
+
+If both egg selections remain available in your client, budget **180×2 = 360 currency**. This does not establish an income of 360 per cycle or two free eggs each week. The item details describe selecting one type of 恒光 Kibo egg and explicitly list some eggs that cannot hatch 闪光 individuals. Open the details for the egg you want before purchasing.
+
+The label means a current-period allowance, without specifying a week or month. A visible countdown of roughly 32 days 8 hours lacks a reliable recording timestamp and time zone, so it cannot establish a reset weekday, hour or cycle length. Only these three entries are verified here; the full inventory, allowances after restocking and total cycle income remain unconfirmed. These are not verified English client labels or prices for other regions.
 
 ### Second-week resource check: use each item’s own timer
 

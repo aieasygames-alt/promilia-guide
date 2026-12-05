@@ -20,7 +20,7 @@ export type Entity = {
   image: string;
   imageWidth?: number;
   imageHeight?: number;
-  identifierKind?: 'asset';
+  identifierKind?: 'asset' | 'promotional';
   gameRegion?: Localized;
   imageAlt: Localized;
   imageSource: 'official' | 'third-party';
@@ -1048,11 +1048,11 @@ export const entities: readonly Entity[] = [
       "zh-hans": "柯瑞夏",
       "ja": "セレーシャ"
     },
-    "romanized": "krisha",
-    "identifierKind": "asset",
+    "romanized": "KRISHA",
+    "identifierKind": "promotional",
     "aliases": {
-      "zh-hans": "セレーシャ · No.196 · 官网资源标识 krisha",
-      "ja": "柯瑞夏（第三者資料の対応） · No.196 · krisha"
+      "zh-hans": "セレーシャ · KRISHA（日本官方宣传图） · No.196",
+      "ja": "柯瑞夏（資料照合による対応） · KRISHA（日本公式紹介画像） · No.196"
     },
     "summary": {
       "zh-hans": "国服公测资料中的No.196；第三方编号、属性、外形与特性比对支持日文セレーシャ对应。主线前置与周捕获机会需按地区核对。",
@@ -1070,15 +1070,15 @@ export const entities: readonly Entity[] = [
       "ja": "柯瑞夏の中国本土公式紹介画像"
     },
     "imageSource": "official",
-    "revision": 2,
+    "revision": 3,
     "catalogStatus": "verified",
     "gameRegion": {
       "zh-hans": "中国大陆与日本正式服资料分区说明",
       "ja": "中国本土・日本向けの資料を区別して掲載"
     },
     "detailContent": {
-      "zh-hans": "柯瑞夏的名称与图片来自国服官网。获取路线依据公测后的中文视频、玩家解锁讨论及日本向AppMedia个体攻略，以下分地区说明。本站未独立进游戏复现。",
-      "ja": "中国本土公式は「柯瑞夏」の名前と画像を公開しています。日本向けAppMedia攻略の「セレーシャ」とは、No.196・木と光・姿・2特性の一致から対応を整理しました。公式の多言語表ではなく、当サイトの実機検証でもありません。"
+      "zh-hans": "柯瑞夏的名称与图片来自国服官网，日本官方图鉴帖另已核到「セレーシャ / KRISHA」。跨服身份由编号、属性、外观与特性交叉核对；获取路线按地区列明第三方正式服资料。本站未独立进游戏复现。",
+      "ja": "中国本土公式の「柯瑞夏」と日本公式の「セレーシャ / KRISHA」を確認しています。両地域の対応はNo.196・木と光・姿・2特性の照合に基づき、公式多言語表ではありません。経路は地域別の第三者資料によるもので、当サイトの実機検証ではありません。"
     },
     "detailTitle": {
       "zh-hans": "柯瑞夏（セレーシャ）在哪抓｜主线、位置、周次数与用途",
@@ -1095,7 +1095,9 @@ export const entities: readonly Entity[] = [
       "cn-xiyou-krisha-capture-2026-12-01",
       "jp-appmedia-celestia-2026-12-01",
       "jp-appmedia-phantom-2026-12-01",
-      "cn-yingkong-krisha-fullpart-2026-11-27"
+      "cn-yingkong-krisha-fullpart-2026-11-27",
+      "cn-cycle-shop-weilai-2026-12-05",
+      "jp-krisha-official-2026-12-02"
     ],
     "detailSections": {
       "zh-hans": [
@@ -1130,6 +1132,7 @@ export const entities: readonly Entity[] = [
           "title": "先选目标：与阿玛尔蒂亚共用周捕获机会",
           "paragraphs": [
             "中文公测短片与日本幻域兽总览都说明，柯瑞夏／セレーシャ与阿玛尔蒂亚／アマルテイア共用每周一次捕获机会。先看当前界面的剩余次数，再决定本周选谁；反复讨伐不能据此视为增加捕获机会。",
+            "未来可惜r 11月29日实机录像约01:10起的地图说明还直接写明：幻域兽每周共享星结次数，本周已星结任意幻域兽便无法再星结；野外的幻域兽不会出现异色、闪光、星彩个体。画面目标是另一只幻域兽，说明对象是该类别。不要把普通野外刷特殊形态的办法直接套到柯瑞夏；这条野外限制也不等于所有其他获取途径都不可能有特殊形态。卡片的效果与目标使用资格须分别核对。",
             "本页不将第三方文章中不一致的蛋名与交换周期整理成替代获取路线，也不保证异色结果。"
           ]
         },
@@ -1152,10 +1155,10 @@ export const entities: readonly Entity[] = [
         },
         {
           "id": "names",
-          "title": "中日对应为第三方交叉核对，英文正式名未知",
+          "title": "日本官方セレーシャ／KRISHA与跨服名称核对",
           "paragraphs": [
             "中文公测视频和小助手数据库与AppMedia一致的项目包括No.196、木／光、白色长耳和红饰结外形，以及「黄金永恒／黄金の永遠」与「光合叶片／光合成の葉」的触发条件和数值。由此收录柯瑞夏↔セレーシャ的第三方对应。",
-            "这不是官方多语言对照表，不证明各服所有技能和捕获规则相同。krisha仅为国服官网图片资源标识，不作为英文客户端正式名称；旧BWIKI测试资料未用于证明本页正式服路线。"
+            "日本官方12月2日图鉴原帖正文写「セレーシャ」，第一张宣传图印有「KRISHA / セレーシャ」。因此KRISHA已有官方宣传图拼写证据，不再仅是官网资源标识。它仍不能代替英文客户端截图，也不是官方中日英对照表。图片有开发中提示，仅用于名称与形象；旧BWIKI测试资料未用于证明正式服路线。"
           ]
         }
       ],
@@ -1191,6 +1194,7 @@ export const entities: readonly Entity[] = [
           "title": "週の捕獲枠：アマルテイアと共通",
           "paragraphs": [
             "中国公測の短編と日本向け幻域獣総覧は、セレーシャとアマルテイアの捕獲枠を週1体の共通枠としています。画面の残り枠を確認して選びましょう。再討伐できることから追加捕獲枠があるとは判断できません。",
+            "未来可惜r氏の11月29日の中国本土版動画の約01:10以降には、幻域獣は週の星結枠を共有し、今週いずれかを星結済みなら再度はできないとのマップ説明があります。同じ説明には「野外的幻域兽不会出现异色、闪光、星彩个体」とあります。映っている対象は別の幻域獣ですが、説明はカテゴリ全体についてのものです。通常の野外個体の厳選方法をそのまま当てはめず、カード効果と対象への使用資格は別々に確認してください。この野外の制限だけで、他の入手経路すべての特殊個体を否定することもできません。",
             "出典でタマゴ名と交換周期が一致しないため、交換・孵化を代替経路として案内していません。異色の保証もありません。"
           ]
         },
@@ -1213,10 +1217,10 @@ export const entities: readonly Entity[] = [
         },
         {
           "id": "names",
-          "title": "名前対応は第三者資料の照合、英語正式名は未確認",
+          "title": "日本公式のセレーシャ／KRISHAと地域間の名前照合",
           "paragraphs": [
             "中国公測動画・小助手データベースとAppMediaでは、No.196、木・光、長い白い耳と赤い結び飾り、黄金永恒／黄金の永遠と光合叶片／光合成の葉の条件・数値が一致します。この照合から柯瑞夏との対応を記載しています。",
-            "公式多言語対照表ではなく、全スキルや捕獲条件の地域間一致を証明しません。krishaは中国本土公式画像の識別子で、英語クライアント正式名は未確認です。旧BWIKIのテスト資料は正式版経路の根拠にしていません。"
+            "日本公式の12月2日の図鑑投稿は本文に「セレーシャ」、1枚目の紹介画像に「KRISHA / セレーシャ」と記載しています。KRISHAは画像識別子にとどまらない公式紹介画像の表記ですが、英語クライアント名や公式中日英対照表の確認ではありません。開発中の注意書きがある画像は名前と姿の照合に限り、旧BWIKIのテスト資料も正式版経路の証明にはしていません。"
           ]
         }
       ]
@@ -1224,9 +1228,9 @@ export const entities: readonly Entity[] = [
     "detailReview": {
       "zh-hans": {
         "status": "published",
-        "revision": 2,
-        "reviewer": "Codex（按用户第三方补证要求及既有上线授权核对编辑与译文；非独立游戏实测或母语审校）",
-        "reviewedAt": "2026-12-03",
+        "revision": 3,
+        "reviewer": "Codex (publication authorized by December 5 evidence request and standing authorization; editorial and translation checks, no independent gameplay or human language review)",
+        "reviewedAt": "2026-12-05",
         "sourceChecks": {
           "cn-kibo-showcase-2026-11-27": "2026-11-27",
           "cn-wanzi-krisha-launch-2026-11-27": "2026-12-02",
@@ -1235,14 +1239,16 @@ export const entities: readonly Entity[] = [
           "cn-xiyou-krisha-capture-2026-12-01": "2026-12-02",
           "jp-appmedia-celestia-2026-12-01": "2026-12-02",
           "jp-appmedia-phantom-2026-12-01": "2026-12-01",
-          "cn-yingkong-krisha-fullpart-2026-11-27": "2026-12-03"
+          "cn-yingkong-krisha-fullpart-2026-11-27": "2026-12-03",
+          "cn-cycle-shop-weilai-2026-12-05": "2026-12-05",
+          "jp-krisha-official-2026-12-02": "2026-12-05"
         }
       },
       "ja": {
         "status": "published",
-        "revision": 2,
-        "reviewer": "Codex（按用户第三方补证要求及既有上线授权核对编辑与译文；非独立游戏实测或母语审校）",
-        "reviewedAt": "2026-12-03",
+        "revision": 3,
+        "reviewer": "Codex (publication authorized by December 5 evidence request and standing authorization; editorial and translation checks, no independent gameplay or human language review)",
+        "reviewedAt": "2026-12-05",
         "sourceChecks": {
           "cn-kibo-showcase-2026-11-27": "2026-11-27",
           "cn-wanzi-krisha-launch-2026-11-27": "2026-12-02",
@@ -1251,9 +1257,11 @@ export const entities: readonly Entity[] = [
           "cn-xiyou-krisha-capture-2026-12-01": "2026-12-02",
           "jp-appmedia-celestia-2026-12-01": "2026-12-02",
           "jp-appmedia-phantom-2026-12-01": "2026-12-01",
-          "cn-yingkong-krisha-fullpart-2026-11-27": "2026-12-03"
+          "cn-yingkong-krisha-fullpart-2026-11-27": "2026-12-03",
+          "cn-cycle-shop-weilai-2026-12-05": "2026-12-05",
+          "jp-krisha-official-2026-12-02": "2026-12-05"
         },
-        "translatedFromRevision": 2
+        "translatedFromRevision": 3
       }
     }
   },

@@ -13,6 +13,7 @@ gameRegion: 中国大陆、日本、繁中（分地区说明）
 verification: official
 status: published
 sourceRefs:
+  - cn-cycle-shop-weilai-2026-12-05
   - cn-ridu-rules-2026-12-05
   - cn-kibo-scout-2026-12-05
   - cn-cabbird-outfit-2026-12-05
@@ -35,7 +36,7 @@ sourceRefs:
   - tc-thanks-mail-2026-11-27
   - jp-thanks-mail-2026-11-27
   - jp-redeem-azpr1126-2026-11-26
-sourceRevision: 17
+sourceRevision: 18
 translationStatus: published
 aliases:
   - 开荒资源
@@ -57,6 +58,8 @@ related:
 order: 8
 minutes: 18
 revisions:
+  - date: "2026-12-05"
+    note: "补国服日渡尘影商店三项实机价格与本期限购、自选蛋360代币预算；完整商店及固定重置时刻仍待核。"
   - date: "2026-12-05"
     note: "补国服日渡尘影常驻与周期奖励、单双队伍和加成规则，以及按独立计时器检查第二周资源的方法；固定重置时间仍待核实。"
   - date: "2026-12-05"
@@ -119,9 +122,11 @@ claimRevisions:
   jp-preregister-benefits: 1
   cn-test-recharge-return: 1
   cn-preregister-mail-benefits: 1
-reviewer: "Codex (publication authorized by December 5 update instruction and standing authorization; editorial and translation checks, no independent gameplay or human language review)"
+reviewer: "Codex (publication authorized by December 5 evidence request and standing authorization; editorial and translation checks, no independent gameplay or human language review)"
 reviewedAt: "2026-12-05"
 readerUpdates:
+  - date: "2026-12-05"
+    note: "补国服日渡尘影商店三项实机价格与本期限购、自选蛋360代币预算；完整商店及固定重置时刻仍待核。"
   - date: "2026-12-05"
     note: "补国服日渡尘影常驻与周期奖励、单双队伍和加成规则，以及按独立计时器检查第二周资源的方法；固定重置时间仍待核实。"
   - date: "2026-12-05"
@@ -148,6 +153,21 @@ readerUpdates:
 轮替重置还会改变敌人和环境加成。常驻关卡有各关不同的「星沙砺痕」战斗加成，汐变圜影有覆盖该模式全部关卡的「圜影遗响」环境加成，并随周期改变；编队时还能为不同队伍选适合的加成。先读本期敌人、加成和得星条件，再决定培养哪支队伍，操作参考见[配队与战斗排查](/zh-hans/systems/combat/)。
 
 集星奖励除材料外还含商店货币，可在日渡尘影商店兑换奇蛋等奖励；官方长图举例包括「恒光之蛋·自选」。**能兑换不等于每周能换一次**：公告没有给全商品价格、限购、补货周期和本期奖励总量，兑换前请读当前商品说明。
+
+<span id="china-cycle-shop"></span>
+### 日渡尘影商店：已核到的三项价格与本期限购
+
+[未来可惜r 11月29日的国服实机录像](https://www.bilibili.com/video/BV1761yzXENu/)前一分钟的「资源兑换→日渡尘影」画面可读到以下条目。这是该次录像中的商品与额度，使用前请对照当前客户端；没有列在表中的商品不代表不存在。
+
+| 商品原名 | 单次代币价格 | 画面「本期限购」剩余／上限 |
+| --- | --- | --- |
+| 恒光之蛋·自选 | 180 | 2/2 |
+| 尤尼×4000 | 12 | 50/50 |
+| 纯澈的星脉结晶 | 12 | 75/75 |
+
+如当前仍有两份自选蛋额度，预留预算是 **180×2＝360代币**；这不是每期可赚360或每周赠送两蛋。蛋详情写可选择一种恒光奇波蛋，并逐项注明部分蛋不能孵出闪光奇波，购买前请展开说明核对自己要选的蛋。
+
+画面写的是**本期限购**，不能改称每周或每月限购。录到的剩余时间约为32天08小时，但缺可靠录制绝对时刻及配套时区，不能反推固定重置星期、小时或周期长度。此表仅补齐三项，不是完整商店规则；其他商品、刷新后额度与当期总收入仍待核实。
 
 ### 第二周资源检查：按各自计时器，不统一按周一重置
 

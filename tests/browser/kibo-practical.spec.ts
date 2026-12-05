@@ -20,7 +20,7 @@ for (const locale of ['zh-hans', 'ja', 'en']) {
         if (id === 'krisha') {
           await expect(page.locator('#video')).toContainText('04:49');
           await expect(page.locator('#video')).toContainText('05:46');
-          await expect(page.locator('#names')).toContainText('krisha');
+          await expect(page.locator('#names')).toContainText('KRISHA');
         }
         if (id === 'phantomfly') await expect(page.locator('#saddle ol li')).toHaveCount(3);
         if (id === 'downybrinny') await expect(page.locator('#check-before-spending')).toBeVisible();
