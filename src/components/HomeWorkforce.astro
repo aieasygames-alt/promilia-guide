@@ -1,0 +1,126 @@
+---
+import type { Locale } from '../lib/content';
+import { workforceCopy } from '../data/home-workforce';
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const c = workforceCopy[locale];
+---
+<section id="home-workforce" class="workforce" data-workforce data-copy={JSON.stringify(c)} aria-labelledby="workforce-title">
+  <p class="kicker">PROMILIA FIELD NOTES</p>
+  <h2 id="workforce-title">{c.title}</h2><p>{c.intro}</p>
+  <form hidden novalidate>
+    <label class="capacity">{c.capacity}<input name="capacity" type="number" min="0" max="1000000" step="1" inputmode="numeric" required autocomplete="off"/></label>
+    <p id="workforce-hint" class="hint">{c.hint}</p>
+    <div data-jobs></div>
+    <div class="actions"><button class="button secondary" type="button" data-add>{c.add}</button><button class="button" type="submit">{c.calculate}</button><button class="button secondary" type="reset">{c.reset}</button></div>
+    <p role="status" aria-live="polite">{c.blank}</p>
+    <div data-workforce-results hidden></div>
+  </form>
+  <template>
+    <fieldset>
+      <legend>{c.row}</legend>
+      <div class="fields">
+        <label>{c.station}<input name="station" type="text" maxlength="100" required autocomplete="off"/></label>
+        <label>{c.needed}<input name="needed" type="number" min="0" max="1000000" step="1" inputmode="numeric" required autocomplete="off"/></label>
+        <label>{c.assigned}<textarea name="assigned" rows="2" maxlength="5000" aria-describedby="workforce-hint" autocomplete="off"></textarea></label>
+        <label>{c.candidates}<textarea name="candidates" rows="2" maxlength="2000" autocomplete="off"></textarea></label>
+      </div>
+      <button type="button" data-remove>{c.remove}</button>
+    </fieldset>
+  </template>
+  <noscript><p>{c.fallback}</p></noscript><p class="hint">{c.privacy}</p>
+</section>
+<script>
+  import type { workforceCopy } from '../data/home-workforce';
+  type Copy = typeof workforceCopy[keyof typeof workforceCopy];
+  document.querySelectorAll<HTMLElement>('[data-workforce]').forEach(section => {
+    const c: Copy = JSON.parse(section.dataset.copy!);
+    const form = section.querySelector<HTMLFormElement>('form')!;
+    const jobs = section.querySelector<HTMLElement>('[data-jobs]')!;
+    const template = section.querySelector<HTMLTemplateElement>('template')!;
+    const results = section.querySelector<HTMLElement>('[data-workforce-results]')!;
+    const status = section.querySelector<HTMLElement>('[role="status"]')!;
+    let sequence = 0;
+    const clear = () => { results.hidden = true; results.replaceChildren(); status.textContent = c.blank; };
+    const add = () => {
+      const row = template.content.firstElementChild!.cloneNode(true) as HTMLFieldSetElement;
+      sequence += 1;
+      row.querySelector('legend')!.textContent = `${c.row} ${sequence}`;
+      row.querySelector('[data-remove]')!.addEventListener('click', () => {
+        row.remove(); clear();
+        if (!jobs.children.length) add();
+        (jobs.querySelector('input') as HTMLInputElement)?.focus();
+      });
+      jobs.append(row);
+      clear();
+      return row;
+    };
+    section.querySelector('[data-add]')!.addEventListener('click', () => add().querySelector('input')!.focus());
+    form.addEventListener('input', clear);
+    form.addEventListener('reset', () => { jobs.replaceChildren(); sequence = 0; add(); clear(); });
+    const number = (input: HTMLInputElement) => input.value.trim() === '' ? NaN : input.valueAsNumber;
+    const normalize = (s: string) => s.normalize('NFKC').trim().toLocaleLowerCase('en');
+    form.addEventListener('submit', event => {
+      event.preventDefault(); clear();
+      const capacity = number(form.querySelector<HTMLInputElement>('[name="capacity"]')!);
+      const rows = [...jobs.querySelectorAll('fieldset')].map(row => ({
+        station: row.querySelector<HTMLInputElement>('[name="station"]')!.value.trim(),
+        needed: number(row.querySelector<HTMLInputElement>('[name="needed"]')!),
+        labels: row.querySelector<HTMLTextAreaElement>('[name="assigned"]')!.value.split(/[,，、\n]+/u).map(s => s.trim()).filter(Boolean),
+        candidates: row.querySelector<HTMLTextAreaElement>('[name="candidates"]')!.value.trim(),
+      }));
+      const valid = (n: number) => Number.isSafeInteger(n) && n >= 0 && n <= 1000000;
+      if (!valid(capacity) || !rows.length || rows.some(row => !row.station || !valid(row.needed))) {
+        status.textContent = c.invalid;
+        form.querySelector<HTMLElement>(':invalid')?.focus();
+        return;
+      }
+      const seen = new Map<string, { label: string; count: number }>();
+      rows.forEach(row => row.labels.forEach(label => {
+        const key = normalize(label); const previous = seen.get(key);
+        seen.set(key, { label: previous?.label ?? label, count: (previous?.count ?? 0) + 1 });
+      }));
+      const total = rows.reduce((sum, row) => sum + row.needed, 0);
+      const line = (label: string, value: string | number, parent: HTMLElement = results) => {
+        const p = document.createElement('p'); const strong = document.createElement('strong');
+        strong.textContent = `${label}: `; p.append(strong, String(value)); parent.append(p);
+      };
+      line(c.total, total); line(c.unique, seen.size);
+      line(c.overPlan, Math.max(0, total - capacity)); line(c.overAssigned, Math.max(0, seen.size - capacity));
+      const duplicates = [...seen.values()].filter(item => item.count > 1).map(item => item.label);
+      line(c.conflict, duplicates.length ? duplicates.join(', ') : c.none);
+      const list = document.createElement('ul');
+      rows.forEach(row => {
+        const li = document.createElement('li'); const title = document.createElement('h3'); title.textContent = row.station; li.append(title);
+        const count = new Set(row.labels.map(normalize)).size;
+        line(c.gap, Math.max(0, row.needed - count), li);
+        line(c.extra, Math.max(0, count - row.needed), li);
+        if (row.candidates) line(c.pending, row.candidates, li);
+        list.append(li);
+      });
+      results.append(list); results.hidden = false; status.textContent = c.done;
+    });
+    add(); form.hidden = false;
+  });
+</script>
+<style>
+  .workforce { margin: 2rem 0; padding: clamp(1rem, 3vw, 2rem); background: var(--paper, #faf9f4); border: 1px solid var(--line); border-top: 3px solid var(--green); border-radius: var(--radius); line-height: 1.85; scroll-margin-top: 7rem; }
+  .kicker { font-size: .72rem; letter-spacing: .16em; color: var(--green); }
+  h2 { font-size: 1.45rem; margin: .5rem 0 .8rem; line-height: 1.5; }
+  .hint, [role="status"] { color: var(--muted); font-size: .88rem; margin: .8rem 0; }
+  .capacity { display: block; max-width: 29rem; margin: 1.2rem 0; }
+  fieldset { min-width: 0; border: 1px solid var(--line); padding: 1rem; margin: 1.2rem 0; }
+  legend { padding: 0 .5rem; color: var(--green); font-weight: 600; }
+  .fields { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 1rem; }
+  label { font-size: .9rem; min-width: 0; }
+  input, textarea { display: block; width: 100%; min-width: 0; margin: .35rem 0 0; padding: .6rem .75rem; border: 1px solid var(--line); border-radius: 5px; background: white; color: var(--ink); font: inherit; }
+  textarea { resize: vertical; }
+  .actions { display: flex; flex-wrap: wrap; gap: .7rem; }
+  [data-remove] { background: none; border: 0; padding: .6rem 0; margin-top: .5rem; color: var(--muted); text-decoration: underline; cursor: pointer; font: inherit; }
+  [data-workforce-results] { border-top: 2px solid var(--green); margin-top: 1rem; padding-top: .8rem; overflow-wrap: anywhere; }
+  [data-workforce-results] :global(ul) { padding-left: 1.3rem; }
+  [data-workforce-results] :global(li) { padding-top: .6rem; }
+  [data-workforce-results] :global(h3) { font-size: 1rem; }
+  [hidden] { display: none !important; }
+  @media (max-width: 550px) { .fields { grid-template-columns: 1fr; } .actions .button { width: 100%; justify-content: center; } fieldset { padding: .75rem; } }
+</style>

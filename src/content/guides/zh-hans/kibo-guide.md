@@ -46,7 +46,7 @@ sourceRefs:
   - kr-community-capture-budget-2026-11-27
   - kr-community-egg-card-2026-11-27
   - tc-community-weekly-materials-2026-11-28
-sourceRevision: 18
+sourceRevision: 19
 translationStatus: published
 aliases:
   - 异色 星彩 闪光
@@ -70,6 +70,8 @@ related:
 order: 13
 minutes: 15
 revisions:
+  - date: "2026-12-05"
+    note: "补摩空球的第三方投食点照料候选用途，并衔接家园派工和缺岗清单。"
   - date: "2026-12-05"
     note: "补幻彩的星结卡实机说明、幻域兽野外特殊形态限制，以及日本官方セレーシャ／KRISHA宣传图；英文客户端名、概率与保底继续待核。"
   - date: "2026-12-05"
@@ -124,9 +126,11 @@ claimRevisions:
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
   jp-preregister-benefits: 1
-reviewer: "Codex (publication authorized by December 5 evidence request and standing authorization; editorial and translation checks, no independent gameplay or human language review)"
+reviewer: "Codex (publication authorized by December 5 priority implementation request and standing authorization; editorial and translation checks, no independent gameplay or human language review)"
 reviewedAt: "2026-12-05"
 readerUpdates:
+  - date: "2026-12-05"
+    note: "补摩空球的第三方投食点照料候选用途，并衔接家园派工和缺岗清单。"
   - date: "2026-12-05"
     note: "补幻彩的星结卡实机说明、幻域兽野外特殊形态限制，以及日本官方セレーシャ／KRISHA宣传图；英文客户端名、概率与保底继续待核。"
   - date: "2026-12-05"
@@ -269,6 +273,12 @@ readerUpdates:
 4. 到场后按当前星结提示决定是否投卡。上述短片主要支持找位置和追踪操作，不证明固定刷新时间、必定成功或统一卡片消耗。
 
 分布图上的“100%”标记不在这里解释为捕获成功率，也不将图片像素换算成游戏数字坐标。风音花的中文连续带跑与捕获实录仍未核到；检索到的“岚音花”视频明确属于旧二测，不能据此改写正式服名称或获取路线。
+
+### 摩空球抓到后可以留作什么用途？
+
+[TapTap家园派工工具](https://www.taptap.cn/tools/35760)把摩空球列为国服「投食点」的照料候选。这提供了战斗之外的保留理由：先看自己是否缺这个岗位，再核对当前个体的照料适性与相关天赋。它不代表摩空球能生产所有牧场材料，也不证明每只个体都是最优工人。
+
+安排前可看[孵化、投食点与牧场的区别](/zh-hans/systems/home/#china-care-jobs)，再用[自填缺岗清单](/zh-hans/systems/home/#home-workforce)记录这只个体，避免同时排去两个工位。工具还提供弗利斯的地形标记，可作找图线索；其X/Y未核坐标基准，不补成游戏精确数字坐标，也不替代上面的公测追踪录像。
 
 <span id="phantomfly-route"></span>
 

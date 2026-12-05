@@ -46,7 +46,7 @@ sourceRefs:
   - kr-community-capture-budget-2026-11-27
   - kr-community-egg-card-2026-11-27
   - tc-community-weekly-materials-2026-11-28
-sourceRevision: 18
+sourceRevision: 19
 translationStatus: published
 aliases:
   - 异色 星彩 闪光
@@ -70,6 +70,8 @@ related:
 order: 13
 minutes: 15
 revisions:
+  - date: "2026-12-05"
+    note: "中国本土の摩空球に第三者の投食点候補と農園の派工・不足枠リストへの導線を追加。"
   - date: "2026-12-05"
     note: "中国本土版カードの説明と野外幻域獣の制限、日本公式セレーシャ／KRISHA表記を追記。英語クライアント名・確率・天井は未確認。"
   - date: "2026-12-05"
@@ -126,10 +128,12 @@ claimRevisions:
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
   jp-preregister-benefits: 1
-translatedFromRevision: 18
-reviewer: "Codex (publication authorized by December 5 evidence request and standing authorization; editorial and translation checks, no independent gameplay or human language review)"
+translatedFromRevision: 19
+reviewer: "Codex (publication authorized by December 5 priority implementation request and standing authorization; editorial and translation checks, no independent gameplay or human language review)"
 reviewedAt: "2026-12-05"
 readerUpdates:
+  - date: "2026-12-05"
+    note: "中国本土の摩空球に第三者の投食点候補と農園の派工・不足枠リストへの導線を追加。"
   - date: "2026-12-05"
     note: "中国本土版カードの説明と野外幻域獣の制限、日本公式セレーシャ／KRISHA表記を追記。英語クライアント名・確率・天井は未確認。"
   - date: "2026-12-05"
@@ -274,6 +278,12 @@ readerUpdates:
 4. 到着後は自分の捕獲表示に従って判断します。短編は場所と追跡操作の参考で、固定リポップ、確定捕獲、カード消費枚数の証明ではありません。
 
 分布図の「100%」は捕獲成功率として案内せず、画像上の位置からゲーム内座標も作りません。风音花の中国公測の連続ルート・捕獲実録は未確認です。「岚音花」の検索で見つかった動画は旧二次テストのため、正式版の名前や経路を変更する根拠にしていません。
+
+### 摩空球を農園用に残すなら何を確認する？
+
+[TapTapの派工ツール](https://www.taptap.cn/tools/35760)は、中国本土版の摩空球を「投食点」の照料候補に挙げています。戦闘以外の保留理由になりますが、まずその担当が必要かを確認し、現在の個体の照料適性と特性を読みます。全個体が最適、または牧場の全素材を生産できるという意味ではありません。
+
+[孵化・投食点・牧場の役割比較](/ja/systems/home/#china-care-jobs)を読み、[手入力の不足枠リスト](/ja/systems/home/#home-workforce)に個体を記録すると二重配置の点検ができます。ツールには弗利斯の地形マーカーもありますが、X/Yの座標基準は未確認です。ゲーム内の精密座標に置き換えず、上記の公測追跡動画とも分けて扱います。
 
 <span id="phantomfly-route"></span>
 

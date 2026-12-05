@@ -21,6 +21,8 @@ import { sources, claims } from '../../../lib/facts';
 import { effectiveSourceRefs, publicationIssues } from '../../../lib/editorial.mjs';
 import RelatedQuestions from '../../../components/RelatedQuestions.astro';
 import PlanningTools from '../../../components/PlanningTools.astro';
+import HomeWorkforce from '../../../components/HomeWorkforce.astro';
+import { workforceCopy } from '../../../data/home-workforce';
 import { planningCopy } from '../../../data/planning-tools';
 export async function getStaticPaths() {
   return (await visibleGuides()).map((entry) => ({ params: { locale: entry.data.locale, section: entry.data.section, slug: entry.data.slug }, props: { entry } }));
@@ -55,6 +57,7 @@ const toc = [
   ...(data.contentId === 'global-release' ? [{ id: 'regional-gateway-title', text: en ? 'Official regional entries' : locale === 'ja' ? '地域別の公式入口' : '各地区官方入口' }] : []),
   ...(planningKind ? [{ id: 'practical-planner', text: planningCopy[locale][planningKind].title }] : []),
   ...headings.filter((heading) => heading.depth === 2).map((heading) => ({ id: heading.slug, text: heading.text })),
+  ...(data.contentId === 'home' ? [{ id: 'home-workforce', text: workforceCopy[locale].title }] : []),
   ...(hasDistribution ? [{ id: 'distribution-title', text: locale === 'ja' ? '地域・端末の早見表' : '地区与设备速查' }] : []),
   { id: 'sources', text: c.sources },
 ];
@@ -77,6 +80,7 @@ const schema = [
       {en && data.contentId === 'redeem-codes' && <EnglishCodeStatus/>}
       {planningKind && <PlanningTools locale={locale} kind={planningKind}/>}
       <div class="prose"><Content/></div>
+      {data.contentId === 'home' && <HomeWorkforce locale={locale}/>}
       {additionalVisuals.length > 0 && <section data-pagefind-ignore aria-label={en ? 'Related artwork' : locale === 'ja' ? '関連ビジュアル' : '相关画面'}>{additionalVisuals.map(id => <FeatureVisual id={id} locale={locale} sizes="(max-width: 650px) calc(100vw - 40px), (max-width: 1100px) calc(100vw - 80px), 780px"/>)}</section>}
       {hasDistribution && <DistributionMatrix locale={referenceLocale}/>}
       <RelatedQuestions locale={locale} contentId={data.contentId}/>

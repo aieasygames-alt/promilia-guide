@@ -59,10 +59,10 @@ claimRevisions:
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
   jp-preregister-benefits: 1
-sourceRevision: 18
-translatedFromRevision: 18
+sourceRevision: 19
+translatedFromRevision: 19
 translationStatus: published
-reviewer: "Codex (publication authorized by December 5 evidence request and standing authorization; editorial and translation checks, no independent gameplay or human language review)"
+reviewer: "Codex (publication authorized by December 5 priority implementation request and standing authorization; editorial and translation checks, no independent gameplay or human language review)"
 reviewedAt: "2026-12-05"
 aliases:
   - 异色 星彩 闪光
@@ -84,6 +84,8 @@ related:
 order: 13
 minutes: 15
 revisions:
+  - date: "2026-12-05"
+    note: "Added the attributed feeding-station care use for 摩空球 and links to home jobs and workforce planning."
   - date: "2026-12-05"
     note: "Added China card tooltip effects, wild phantom-beast restrictions and the Japanese official セレーシャ / KRISHA promotional spelling; English client name, rates and pity remain unverified."
   - date: "2026-12-05"
@@ -111,6 +113,8 @@ revisions:
   - date: "2026-11-28"
     note: Added attributed launch material, exchange and teleport routes from Traditional Chinese posts and screenshots, with regional limits. Published under standing development and deployment authorization; no independent gameplay or language review claimed.
 readerUpdates:
+  - date: "2026-12-05"
+    note: "Added the attributed feeding-station care use for 摩空球 and links to home jobs and workforce planning."
   - date: "2026-12-05"
     note: "Added China card tooltip effects, wild phantom-beast restrictions and the Japanese official セレーシャ / KRISHA promotional spelling; English client name, rates and pity remain unverified."
   - date: "2026-12-05"
@@ -255,6 +259,12 @@ Another source is [映空Evileve’s November 27 recording, part 2, labelled 抓
 4. On arrival, check your current capture prompt before spending cards. These short clips support locating and tracking, without establishing a fixed respawn schedule, guaranteed capture or card count.
 
 The maps’ “100%” labels are not treated as capture probabilities, and image positions are not converted into invented game coordinates. A continuous China launch route and capture recording for 风音花 remain unverified. The 岚音花 video found in search is explicitly from an older second test, so it does not establish a launch name change or acquisition route.
+
+### A home use to check before releasing 摩空球
+
+The [TapTap home jobs tool](https://www.taptap.cn/tools/35760) lists 摩空球 as a China-edition care candidate for **投食点**, the feeding station. That gives a possible use beyond combat: check whether you need that job, then read the individual’s care suitability and traits. It does not establish that every individual is optimal or that this species produces all ranch materials.
+
+Compare [incubation, feeding-station and ranch roles](/en/systems/home/#china-care-jobs), then record the individual in the [manual workforce list](/en/systems/home/#home-workforce) to avoid assigning it twice. The tool also has 弗利斯 terrain markers; its X/Y reference system remains unverified and is not presented as precise game coordinates or a substitute for the launch tracking footage above.
 
 <span id="phantomfly-route"></span>
 
