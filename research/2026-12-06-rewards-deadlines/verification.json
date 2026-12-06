@@ -16,10 +16,27 @@
     "pagefindPages": 77,
     "sitemapURLs": 90,
     "strictBuild": true,
-    "copyAudit": true
+    "copyAudit": true,
+    "prFullBrowserTests": 178
   },
   "publication": {
-    "status": "pending"
+    "status": "verified",
+    "pullRequest": "https://github.com/aieasygames-alt/promilia-guide/pull/44",
+    "featureCommit": "804e458eed3010006c0384b456c049393ce7a658",
+    "prCI": "https://github.com/aieasygames-alt/promilia-guide/actions/runs/47590366178",
+    "productionTechnical": {
+      "passed": 136,
+      "total": 136
+    },
+    "productionContent": {
+      "passed": 86,
+      "total": 86
+    },
+    "productionSearchNarrowNoJS": {
+      "passed": 12,
+      "total": 12
+    },
+    "recordsCommitNote": "Later record-only commits redeploy. Latest production identity is build-info.json and the corresponding main Actions run; feature-SHA evidence above remains a historical verification."
   },
   "limits": [
     "No new GSC/Bing export this round",
