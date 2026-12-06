@@ -10,7 +10,19 @@
 - 9个英语页图片／正文／来源／语言目标、三语目录与搜索、320／768px字标与术语表、更新入口、FAQ和无JS全部纳入浏览器回归。
 - 最后补齐两条既有来源的英文标题／范围说明，未改原文、URL或checkedAt；图片说明改为常规图注，下载时间说明独立成行。其后81单元、24相关浏览器回归、严格构建与文案审计再次通过；正式产物实际搜索、320／768px和无JS15/15通过，已查看柯瑞夏英文、日文术语表和英文下载截图。
 
-完整日志和代表性截图位于本机忽略目录`artifacts/localization-completion-2026-12-06/`。功能提交、CI、托管预览与同SHA生产验收在发布后补充。
+完整日志和代表性截图位于本机忽略目录`artifacts/localization-completion-2026-12-06/`。
+
+## 发布与线上验收
+
+[PR #47](https://github.com/aieasygames-alt/promilia-guide/pull/47)已合并。源分支完整head为`458e7a5f8013dd0bb6da6c5c982cacbe261bec07`，功能发布SHA为**`975bd1f765ed8d8b9c6fb5c3d7530dc6865b9b49`**。
+
+- 同head的push与pull_request质量检查均通过，包含206项浏览器回归；Cloudflare预览成功，同提交托管预览122/122技术检查通过并保持noindex。
+- [功能提交main CI](https://github.com/aieasygames-alt/promilia-guide/actions/runs/47604945667)的verify与production均成功。
+- 主域名manifest在以下内容验收前后均指向该功能SHA：技术／索引／安全头／永久重定向136/136；113页正文与语言／详情章节／广告状态1,140/1,140；实际英文搜索、320／768px、筛选与无JS15/15。
+- 全站正文与本地正式构建一致。原始HTTP中6页邮箱文本经Cloudflare保护替换，验证脚本先按其公开前端规则解码，再比较正文；没有将托管层邮箱混淆当成正文变更或跳过联系内容。
+- 线上搜索实点Metsa、Krisha、Downybrinny，均到达英文独立详情；已查看线上英文柯瑞夏320px截图。英文更新页有25项现行稿件记录（16篇指南与9篇详情），不宣称完整游戏更新日志。
+
+本记录提交也会触发后续部署，其自身SHA无法写入本文件；最新生产身份以`/build-info.json`及同提交main Actions为准，交付前继续核对记录提交的部署结果。
 
 ## 保留边界
 
