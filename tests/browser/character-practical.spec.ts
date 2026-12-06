@@ -7,12 +7,13 @@ for (const locale of ['zh-hans', 'ja', 'en']) {
     const index = page.locator('[data-character-practical-index]');
     await expect(index.locator('[data-character-guide]')).toHaveCount(4);
     for (const [id, anchor] of [['xiaoyu', 'xiaoyu-build'], ['maple', 'maple-support']]) {
-      const href = locale === 'en' ? `/en/systems/combat/#${anchor}` : `/${locale}/characters/${id}/`;
+      const href = `/${locale}/characters/${id}/`;
       await index.locator(`[data-character-guide="${id}"] a[href="${href}"]`).click();
       if (locale === 'en') {
         await expect(page.locator('html')).toHaveAttribute('lang', 'en');
-        await expect(page.locator(`#${anchor}`)).toBeAttached();
-        await expect(page.locator('a[href="/ja/characters/maple/"]')).toBeVisible();
+        await expect(page.locator('#rotation')).toBeVisible();
+        await page.locator('.language-selector summary').click();
+        await expect(page.locator(`.language-selector a[href="/ja/characters/${id}/"]`)).toBeVisible();
       } else {
         await expect(page.locator('[data-entity-detail]')).toHaveAttribute('data-detail-status', 'published');
         await expect(page.locator('#rotation')).toContainText(id === 'maple' ? 'ニャンニャンラッシュ' : '縁結び');

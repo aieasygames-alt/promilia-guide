@@ -4,13 +4,13 @@ const platformNames = { pc: ['pc', 'windows'], android: ['android'], ios: ['ios'
 const supportsPlatform = (claim, platform) => claim?.value.platforms?.some((name) => platformNames[platform]?.includes(name.toLowerCase())) || false;
 
 /** Derive every actionable field from currently verified evidence.
- * @param {{ channels: import('zod').infer<typeof import('./editorial-schema.mjs').distributionSchema>[], claims: import('zod').infer<typeof import('./editorial-schema.mjs').claimSchema>[], sources: import('zod').infer<typeof import('./editorial-schema.mjs').sourceSchema>[], locale: 'zh-hans' | 'ja' }} options
+ * @param {{ channels: import('zod').infer<typeof import('./editorial-schema.mjs').distributionSchema>[], claims: import('zod').infer<typeof import('./editorial-schema.mjs').claimSchema>[], sources: import('zod').infer<typeof import('./editorial-schema.mjs').sourceSchema>[], locale: 'zh-hans' | 'ja' | 'en' }} options
  */
 export function distributionRows({ channels, claims, sources, locale }) {
   const ja = locale === 'ja';
   const claimById = (id) => claims.find((claim) => claim.id === id);
   const verified = (id, region) => verifiedRegionalClaim(claims, sources, id, region);
-  const stages = ja ? { reservation: '事前登録', preload: '事前ダウンロード', download: 'ダウンロード' } : { reservation: '预约', preload: '预下载', download: '客户端下载' };
+  const stages = locale === 'en' ? { reservation: 'Preregistration', preload: 'Preload', download: 'Download' } : ja ? { reservation: '事前登録', preload: '事前ダウンロード', download: 'ダウンロード' } : { reservation: '预约', preload: '预下载', download: '客户端下载' };
   return channels.map((channel) => {
     const entry = verified(channel.entryClaim, channel.region);
     const schedule = verified(channel.scheduleClaim, channel.region);
@@ -24,12 +24,12 @@ export function distributionRows({ channels, claims, sources, locale }) {
     const evidence = sources.filter((source) => evidenceIds.includes(source.id) && source.status === 'verified' && source.url && ['official', 'official-store'].includes(source.kind));
     return {
       ...channel,
-      regionLabel: channel.region === 'cn' ? (ja ? '中国本土' : '中国大陆') : (ja ? '日本' : '日本地区'),
+      regionLabel: channel.region === 'cn' ? (locale === 'en' ? 'Mainland China' : ja ? '中国本土' : '中国大陆') : (locale === 'en' ? 'Japan' : ja ? '日本' : '日本地区'),
       platformLabel: channel.platform === 'ios' ? 'iPhone / iPad' : channel.platform === 'pc' ? 'PC' : 'Android',
       stage: actionable ? stage : null,
-      stageLabel: actionable ? stages[stage] : (ja ? '配布先を確認中' : '入口待核验'),
+      stageLabel: actionable ? stages[stage] : (locale === 'en' ? 'Entry not verified' : ja ? '配布先を確認中' : '入口待核验'),
       entryUrl: actionable ? entry.value.url : null,
-      entrySummary: claimById(channel.entryClaim)?.localized[locale]?.summary || (ja ? '確認中です。' : '待核验。'),
+      entrySummary: claimById(channel.entryClaim)?.localized[locale]?.summary || (locale === 'en' ? 'Not verified.' : ja ? '確認中です。' : '待核验。'),
       date: schedule?.value.date || null,
       launch: scheduleValue(opening) || scheduleValue(schedule),
       preload: scheduleValue(preload),
@@ -59,7 +59,7 @@ export function validateDistribution(channels, claims, entries = []) {
   }
   if (new Set(channels.map((channel) => channel.id)).size !== channels.length) errors.push('Duplicate distribution IDs');
   const required = [...new Set(channels.flatMap((channel) => [channel.entryClaim, channel.scheduleClaim, channel.preloadClaim, channel.openingClaim, channel.compatibilityClaim].filter(Boolean)))];
-  for (const { data, path } of entries.filter(({ data }) => data.locale !== 'en' && ['download', 'platforms'].includes(data.contentId))) {
+  for (const { data, path } of entries.filter(({ data }) => ['download', 'platforms'].includes(data.contentId))) {
     for (const id of required) if (!data.claimRefs?.includes(id)) errors.push(`${path}: distribution component requires claimRefs ${id}`);
   }
   return errors;

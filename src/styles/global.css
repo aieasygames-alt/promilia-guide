@@ -765,3 +765,7 @@ a:hover {
 .language-selector summary:focus-visible { outline: 2px solid var(--green); outline-offset: 3px; }
 html[lang="en"] .prose { overflow-wrap: anywhere; }
 html[lang="en"] .prose table { overflow-wrap: normal; }
+
+.brand-local-name { display:block; font:600 19px var(--serif); color:var(--green); line-height:1.4; max-width:190px; overflow-wrap:anywhere; }
+.brand-local-name[hidden] { display:none; }
+@media(max-width:380px){.brand-local-name{font-size:15px;max-width:145px}}

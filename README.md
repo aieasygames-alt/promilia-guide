@@ -4,7 +4,7 @@
 
 正式 origin：`https://promiliaguide.com`。当前语言：简体中文 `/zh-hans/`、日语 `/ja/`、英语 `/en/`。根路径提供语言选择，不按 IP 自动跳转。
 
-截至2026-12-06，三语言各16篇，共48篇攻略／系统文章；中日文各有4篇角色与5篇奇波实用详情，英文提供指南内摘要与标注语言的详情链接。三语覆盖与架构差异见[多语言审计](research/2026-12-06-multilingual-audit/README.md)。最新数量、证据边界和部署结果以[当前状态](plans/CURRENT-STATUS.md)为准。广告仍关闭。
+截至2026-12-06，三语言各16篇，共48篇攻略／系统文章；三语各有4篇角色与5篇奇波独立实用详情，另有17项三语术语表及英文修订入口。基线差异见[多语言审计](research/2026-12-06-multilingual-audit/README.md)，本批补齐范围见[多语言改进](research/2026-12-06-localization-completion/README.md)。最新数量、证据边界和部署结果以[当前状态](plans/CURRENT-STATUS.md)为准。广告仍关闭。
 
 前期范围已确认：**不开发 CMS、站内账号和评论**。内容通过本地 Markdown/JSON 与 Git 维护；编辑工作台用于只读检查和预览。
 
@@ -31,14 +31,14 @@ npm run preview
 
 ## 当前交付范围
 
-- 三语首页、攻略正文与目录、来源与修订、相关文章、FAQ、图鉴入口、隐私和404；中日另有独立栏目与关于/编辑规范/反馈/更新页，英文相应说明集中在首页。
+- 三语首页、攻略正文与目录、来源与修订、相关文章、FAQ、图鉴入口、术语、更新、隐私和404；中日另有独立栏目与关于/编辑规范/反馈页，英文相应说明集中在首页。
 - 手机导航、键盘 `/` 搜索快捷键、同篇文章语言切换和缺译文说明。
 - 三语图鉴入口和FAQ、攻略/系统任务导航和逐篇相关问题；更新页区分本站修订与官方公告。
 - Pagefind 三语索引、简繁/日文/英文搜索别名、当前语言搜索与空结果提示。
 - 本地准备清单：保存、重置、刷新恢复、跨语言共享任务 ID、跨标签页同步、存储不可用时降级。
 - 来源、事实、术语和翻译修订号的数据层；构建时检查引用、路由与语言关系。
 - 共享事实摘要与首页发行状态；文章固定引用事实修订号，事实更新后阻止旧稿发布。
-- 下载/平台页的双语地区与设备速查：分别核对预约、预下载、正式下载；未知项无推测链接，关闭 JavaScript 仍可阅读。
+- 下载/平台页的三语地区与设备速查：分别核对预约、预下载、正式下载；未知项无推测链接，关闭 JavaScript 仍可阅读。
 - 编辑预览工作台 `/editorial/`、状态报告、来源/事实/主题的双语影响查询与本地 JSON 导出。
 - canonical、hreflang、JSON-LD、robots、Sitemap、Pages 安全响应头。
 - 首发五个核心主题的双语就绪检查、专用生产构建检查；编辑预览可查看和导出逐篇发布阻碍。
@@ -72,8 +72,9 @@ src/data/claims.json           结论、证据性质和影响主题
 src/data/claim-revisions.json  随待审文章进入预览的共享事实修订
 src/data/distribution.json     地区/设备与事实依赖（不另存下载地址）
 src/data/release-plan.json     首发核心主题、必要事实与语言要求
-src/data/terms.json            稳定术语 ID 与别名
-src/data/entities.ts           角色与奇波稳定 ID、双语名称、简介和来源
+src/data/terms.json            三语术语、名称证据状态与来源
+src/data/entities.ts           角色与奇波稳定 ID、中日名称、简介和来源
+src/data/english-entities.json  英文实用详情、来源快照与译文修订
 src/lib/publication.mjs        发布门槛、路由、hreflang 规则
 src/lib/editorial-schema.mjs   构建、CLI、Astro 共用的内容与证据 schema
 src/lib/editorial.mjs          依赖发布校验、影响追踪与共享发行状态

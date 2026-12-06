@@ -19,8 +19,11 @@ test('regional gateway leads to the chosen device and preserves it through langu
   await expect(page.locator('[data-region-filter]')).toHaveValue('cn');
   await expect(page.locator('[data-platform-filter]')).toHaveValue('ios');
   await page.locator('.language-selector summary').click();
-  // English uses prose installation sections rather than the bilingual filter widget.
-  await expect(page.locator('.language-selector a[lang="en"]')).toHaveAttribute('href', '/en/guides/download/');
+  // English keeps the same selected region and device.
+  await expect(page.locator('.language-selector a[lang="en"]')).toHaveAttribute('href', /\/en\/guides\/download\/\?region=cn&platform=ios#distribution-title$/);
+  await page.locator('.language-selector a[lang="en"]').click();
+  await expect(page.locator('[data-region-filter]')).toHaveValue('cn');
+  await expect(page.locator('[data-platform-filter]')).toHaveValue('ios');
 });
 
 test('regional official entries and sources work without JavaScript in every language', async ({ browser, baseURL }) => {

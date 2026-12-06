@@ -1,0 +1,594 @@
+[
+  {
+    "id": "anais",
+    "name": "Anais (アニス / 艾妮丝)",
+    "title": "Anais guide: healing, charged attacks and support equipment",
+    "description": "Use Japan-sourced healing and charged-attack triggers, distinguish the second duplicate upgrade, and choose equipment around your available team.",
+    "scope": "Mechanics and equipment: Japan-oriented launch guides. China evidence confirms the official name and November 26 standard-pool listing only.",
+    "intro": "Consider Anais when your team needs healing, light marks or charged-attack support. AppMedia describes a four-star support character; China’s standard-pool disclosure independently lists 艾妮丝. A listing does not guarantee a pull or establish matching Japan banner conditions.",
+    "sections": [
+      {
+        "id": "role",
+        "title": "Choose a role before investing",
+        "paragraphs": [
+          "AppMedia’s Japan example is アニス + キャスベル + 蘭香子. Compare your own attacker’s use of charged attacks and your need for healing or marks before copying the team. An existing healer may already cover the immediate gap. This is an attributed example without a controlled damage comparison."
+        ]
+      },
+      {
+        "id": "rotation",
+        "title": "Separate immediate healing from sustained healing",
+        "paragraphs": [
+          "星響 provides immediate team healing, a light mark and attack support. The source says switching the active character does not interrupt that activation. 星極 provides sustained healing and 星極 charge recovery; check its energy requirement separately.",
+          "The charged-attack support attached to 星極 requires consuming light or earth marks. Matching a character’s element alone does not establish that the effect activated. Check marks, the skill activation and the resulting effect in that order."
+        ]
+      },
+      {
+        "id": "charged-attacks",
+        "title": "The second charged attack and the second duplicate upgrade",
+        "paragraphs": [
+          "The basic branch is described as continuing to hold attack after the third normal attack. The branch directly after 星響 is separately listed under the second duplicate upgrade. If a video uses that shortcut, check its upgrade state as well as its button presses; an unupgraded character cannot assume the same entry condition."
+        ]
+      },
+      {
+        "id": "equipment",
+        "title": "Match equipment and anima to effects you can trigger",
+        "paragraphs": [
+          "The Japan guide lists 旅路の錬磨 for midgame and 慈悲の光 for later progression. The former’s four-piece effect starts from 星響; the latter supports healing and the attack of healed teammates. Use an available working combination before chasing a completed set. Complete recipes and material totals remain unverified.",
+          "For an anima you already own, compare the mark-consumption condition of ごちそうまであと少し with the healing support of 水境の霊. 森の舞踏会 requires 星閃, which is a different action from 星響. Original Japanese labels help you find the referenced item; these are not confirmed English client names."
+        ]
+      },
+      {
+        "id": "kibo",
+        "title": "Choose Kibo for the missing support",
+        "paragraphs": [
+          "The source includes セレーシャ among healing and buff candidates. Read the separate Krisha guide for regional prerequisites and the shared weekly capture slot before planning an acquisition. Existing Kibo that meet the healing or mark requirement can be compared first. Full raising costs and an independently tested best team are outside the evidence."
+        ]
+      }
+    ],
+    "sourceLocale": "ja",
+    "status": "published",
+    "revision": 2,
+    "translatedFromRevision": 2,
+    "reviewer": "Codex: source-bounded English editorial and translation check; no independent native-language or gameplay review",
+    "reviewedAt": "2026-12-06",
+    "sourceChecks": {
+      "cn-standard-character-pool-2026-12-06": "2026-12-06",
+      "cn-home-character-roster-2026-12-06": "2026-12-06",
+      "jp-appmedia-anais-2026-12-06": "2026-12-06",
+      "jp-anais-profile-2026-12-06": "2026-12-06"
+    }
+  },
+  {
+    "id": "maple",
+    "name": "Maple (メイプル / 枫糖)",
+    "title": "Maple guide: light marks, skill sequence and team support",
+    "description": "Prepare Maple’s state before the Japan skill sequence, check duplicate-dependent effects and compare support equipment and available Kibo.",
+    "scope": "Japan skill descriptions and China team examples are attributed separately; regional website lettering is not an English client confirmation.",
+    "intro": "Maple can prepare light marks and team support during a short appearance. Begin with the state required for the two-part 星響 sequence, then hand over to your attacker. Regional official pages use Maple alongside メイプル and 枫糖; a complete official multilingual table has not been obtained.",
+    "sections": [
+      {
+        "id": "role",
+        "title": "Light marks and short support windows",
+        "paragraphs": [
+          "The Japan guide describes light/wood support. Its 塗山小玉 + 主人公 + メイプル example uses Maple for light marks and team buffs, with the protagonist supplying wind marks. China’s official page also labels 枫糖 as Maple with light/wood and an amplification role. That comparison supports identification, without transferring Japan skill values to China."
+        ]
+      },
+      {
+        "id": "rotation",
+        "title": "Prepare the state, then use 星響 → 星極 → 星響",
+        "paragraphs": [
+          "Charged attacks, dodge counters, just parries and 星極 are listed as ways to gain ニャンニャンラッシュ. Using 星響 during the state permits a second activation within ten seconds. A single button press does not provide both parts of its support.",
+          "The first 星響 provides light marks and team attack support; the second adds light marks and damage support. 星極 supplies two light marks, one wood mark and a circle that supports the active character’s EX strength while inside. Watch the actual energy, cooldown and circle rather than treating the sequence as an always-available fixed timer.",
+          "Passing ニャンニャンラッシュ to the next character is listed under the first duplicate upgrade. Check your own unlocked effect before including it in the rotation; full upgrades are not assumed."
+        ]
+      },
+      {
+        "id": "equipment",
+        "title": "Trigger the support before comparing numbers",
+        "paragraphs": [
+          "未来のスター supports team attack when 星響 is used. For alternatives you already own, check whether you can meet their mark-gain, 星極 or 星閃 conditions. Similar-looking skill labels are not interchangeable.",
+          "The Japan guide lists 破陣の勇志: two pieces give 120 EX strength; four pieces give 20% team EX damage for 30 seconds after the wearer uses 星極. Without that activation, the four-piece effect has not been established. These figures belong to the cited Japan guide and its revision."
+        ]
+      },
+      {
+        "id": "kibo",
+        "title": "Fill the remaining team gap",
+        "paragraphs": [
+          "モフリーネ is a light-mark option, while フログレーミ is listed for wind marks and healing. If light is already sufficient, compare the other missing function. The Downybrinny guide explains the Japan selection-egg route.",
+          "A China build image instead lists 音霸蛙 No.73 for 枫糖. Keep that author’s suggestion separate; similar uses alone do not prove a name correspondence."
+        ]
+      },
+      {
+        "id": "missing",
+        "title": "If you do not have Maple",
+        "paragraphs": [
+          "China author 檬涩味 suggests the protagonist as an early substitute, with another support added. This does not reproduce every buff, and the protagonist occupies one slot. For Japan, inspect your own sources of light/wind marks and survival support before following Xiaoyu’s sequence. Full upgrade materials, stage costs and duplicate value comparisons remain unverified."
+        ]
+      }
+    ],
+    "sourceLocale": "ja",
+    "status": "published",
+    "revision": 1,
+    "translatedFromRevision": 1,
+    "reviewer": "Codex: source-bounded English editorial and translation check; no independent native-language or gameplay review",
+    "reviewedAt": "2026-12-06",
+    "sourceChecks": {
+      "cn-character-pair-official-2026-12-03": "2026-12-03",
+      "jp-character-pair-official-2026-12-03": "2026-12-03",
+      "jp-appmedia-maple-2026-12-03": "2026-12-03",
+      "jp-appmedia-xiaoyu-2026-12-03": "2026-12-03",
+      "cn-community-xiaoyu-shicha-2026-11-26": "2026-11-28",
+      "cn-community-launch-teams-meng-2026-11-26": "2026-11-28"
+    }
+  },
+  {
+    "id": "metsa",
+    "name": "Metsa (メーツァ)",
+    "title": "Metsa guide: collect seeds, heal and support wood or wind teams",
+    "description": "Separate Metsa’s healing seeds from charge seeds, troubleshoot collection and choose Japan-sourced Kibo, anima and equipment.",
+    "scope": "Japan-oriented Game8 launch guides checked on November 28 and December 5; official profile details are separate from third-party mechanics.",
+    "intro": "Metsa is introduced by the Japan official profile as an Evergarden gardener associated with ローズランサ. Game8 describes a wood/wind support character whose seeds restore HP or 星極 charge when collected. The following is an attributed practical guide, without independent gameplay or damage testing.",
+    "sections": [
+      {
+        "id": "combat-loop",
+        "title": "Make seeds, collect them, then switch",
+        "paragraphs": [
+          "The third normal attack creates 蝶生の種 for team HP recovery. 星響 creates 霊木の種 for 星極 charge recovery. Creating a seed is only the first step: collect it to obtain its effect. A charged attack can draw in nearby seeds and enemies.",
+          "The fourth normal attack applies the defense-reducing 茨 effect. When it is safe, use 星響, reach the third or fourth normal attack, gather seeds with a charged attack, and use 星極 for healing and wood/wind support before switching to the attacker. Prioritize collection or dodging when positioning makes the full sequence unsafe."
+        ]
+      },
+      {
+        "id": "seed-checks",
+        "title": "If HP or charge does not increase",
+        "paragraphs": [
+          "Game8’s December 5 update places the seeds where the third normal attack or 星響 hits. Check whether the action hit, which kind of seed remains and whether it was collected. HP recovery, 星極 charge recovery and an anima trigger are separate checks.",
+          "The next active character can also collect remaining seeds. If using 新生, its condition additionally requires the wearer to make a charged attack within six seconds of gaining a wood or wind mark. Picking up a seed alone does not establish every support effect."
+        ]
+      },
+      {
+        "id": "kibo",
+        "title": "Compare wood/wind marks and healing",
+        "paragraphs": [
+          "Game8 lists リーフォ, ブラウディ and フログレーミ as provisional early options. リーフォ is described with wood marks and critical-rate support; ブラウディ with wood marks, binding and attack support for wood allies. Compare the current special-skill descriptions of Kibo you own.",
+          "フログレーミ is listed for HP recovery, energy recovery for wind allies and wind marks. That energy recovery is distinct from the charge restored by 霊木の種. When using Xiaoyu, check the whole team’s wind and light supply. These are Japan candidates, without a guaranteed acquisition order or best-Kibo ranking."
+        ]
+      },
+      {
+        "id": "team",
+        "title": "Why pair Metsa with Xiaoyu?",
+        "paragraphs": [
+          "Game8’s example is 塗山小玉 + メイプル + メーツァ: Metsa supports wind damage and can make use of wind marks. You do not need to own the complete example to start building.",
+          "For an alternative attacker, check wood/wind damage, sufficient healing and whether you can collect seeds after switching. Being a useful healer does not imply equal damage support for every element."
+        ]
+      },
+      {
+        "id": "anima",
+        "title": "Choose an anima whose condition fits collection",
+        "paragraphs": [
+          "Game8’s first candidate is 新生: after gaining a wood or wind mark, the wearer uses a charged attack within six seconds to trigger team attack support. It fits the 星響-to-charged-attack collection pattern.",
+          "木漏れ日の眼差し is an alternative described as raising the attack of a healed character. Start with an owned support anima whose condition you can meet. Use the current client description for your upgrade stage rather than copying an unverified value."
+        ]
+      },
+      {
+        "id": "equipment",
+        "title": "Midgame and later equipment candidates",
+        "paragraphs": [
+          "Game8 lists 旅路の錬磨 for midgame, with a four-piece support effect triggered by 星響. The later 慈悲の光 is described with a two-piece healing bonus and a four-piece attack benefit for healed teammates.",
+          "Use available pieces that meet your healing and activation needs before spending heavily. These are the source’s progression suggestions, without a complete cost table or a verified optimum under all conditions."
+        ]
+      },
+      {
+        "id": "profile-and-obtaining",
+        "title": "Profile and acquisition limits",
+        "paragraphs": [
+          "Game8 names 伊藤静 as the voice actor and describes acquisition through the permanent gacha pool. These are attributed third-party details here. Check the active banner’s actual pool, probability and guarantees in your regional client. Permanent-pool wording does not make every banner identical.",
+          "The official gardener profile does not establish farming efficiency or crop suitability. Current work abilities and mechanics must be checked separately."
+        ]
+      }
+    ],
+    "sourceLocale": "ja",
+    "status": "published",
+    "revision": 4,
+    "translatedFromRevision": 4,
+    "reviewer": "Codex: source-bounded English editorial and translation check; no independent native-language or gameplay review",
+    "reviewedAt": "2026-12-06",
+    "sourceChecks": {
+      "jp-metsa-profile-2026-11-23": "2026-11-23",
+      "jp-game8-metsa-build-2026-11-28": "2026-11-28",
+      "jp-metsa-official-art-2026-11-28": "2026-11-28",
+      "jp-game8-metsa-followup-2026-12-05": "2026-12-05"
+    }
+  },
+  {
+    "id": "xiaoyu",
+    "name": "Tushan Xiaoyu (塗山小玉 / 涂山小玉)",
+    "title": "Xiaoyu guide: wind and light marks, teams and EX attacks",
+    "description": "Build Xiaoyu’s mark sequence with Japan mechanics and separately attributed China team examples; compare anima triggers, Kibo and equipment.",
+    "scope": "Japan AppMedia mechanics checked December 3; China public-launch team posts are separately attributed.",
+    "intro": "Start by preparing wind and light marks for Xiaoyu’s EX attacks. Choose your three characters, Kibo, anima and equipment around the functions you already have. Tushan Xiaoyu appears on the China official website; it has not been confirmed as an English client name.",
+    "sections": [
+      {
+        "id": "team",
+        "title": "Pick three characters from your available roster",
+        "paragraphs": [
+          "AppMedia’s December 3 Japan example is 塗山小玉 + 主人公 + メイプル. Maple supplies light marks and the protagonist supplies wind marks for Xiaoyu’s EX sequence. Check that your own skills can supply the required marks.",
+          "China author 时差氏 suggests 小玉 + 枫糖 plus one of 星临者, 米砂, 兰香子 or 卡塔露. 檬涩味 suggests the protagonist if Maple is missing. Keep those China suggestions separate, count the protagonist once, and do not assume identical Japan effects."
+        ]
+      },
+      {
+        "id": "rotation",
+        "title": "Build 縁結び and spend the matching marks",
+        "paragraphs": [
+          "AppMedia describes gaining the ten-second 縁結び state at 100 points, built through charged or special charged attacks, dodge counters and just parries. 星極 can also gain or refresh it.",
+          "Special and enhanced special charged attacks consume wind marks for added EX damage; 星響 uses light marks. 星極 can consume up to three of each. Normal damage and EX damage have different support conditions.",
+          "Prepare marks with supports and Kibo, then switch to Xiaoyu. Confirm 縁結び and follow the final normal attack, 星響 or 星極 with a hold to enter the relevant charged branch. Switch back after the enhanced special attack activates; switching at an arbitrary point does not prove the same action will continue."
+        ]
+      },
+      {
+        "id": "kibo",
+        "title": "Choose the mark or healing function you lack",
+        "paragraphs": [
+          "Japan sources list モルフォーレ for wind marks and wind-partner EX support, モフリーネ for light marks, and フログレーミ for wind marks and healing. Compare the current gap before choosing.",
+          "A China build image lists 风音花 No.42, 摩空球 No.86, 森彩灵蝶 No.171 and 风翼狮鹫 No.186 in its author’s acquisition-difficulty order. It is not a complete raising route. The No.171 correspondence with モルフォーレ comes from third-party number, element and appearance matching."
+        ]
+      },
+      {
+        "id": "anima",
+        "title": "Check activation conditions before rarity",
+        "paragraphs": [
+          "Japan candidates include 花ノ舞, 儚き紙に心寄せ, 待ちきれなくて and キッチンの秘密. 儚き紙に心寄せ uses normal, charged, 星響 and 星極 actions; 待ちきれなくて requires mark consumption.",
+          "First check whether your actual rotation triggers an owned item, then compare EX strength. Do not combine these values with China images for 花之舞 or 折纸寄情, or assume a dedicated anima or duplicate character is required."
+        ]
+      },
+      {
+        "id": "equipment",
+        "title": "Finish an effect you can activate",
+        "paragraphs": [
+          "AppMedia lists 大空の調べ: two pieces give 120 EX strength; four pieces give 8% EX damage for 15 seconds after the wearer consumes a mark, up to three stacks. Compare purple pieces of the same set while gold pieces are missing.",
+          "Look for the needed slot in current equipment-dungeon rewards. For owned gold equipment, inspect the weapon-workshop crafting options unlocked at 星識 20 and the combat guide’s inheritance explanation. Older China post values of 110 and 7% are a separate record; fixed drops and a full material table remain unverified."
+        ]
+      },
+      {
+        "id": "scope",
+        "title": "Names and review scope",
+        "paragraphs": [
+          "The regional official names are 塗山小玉 in Japan and 涂山小玉 in mainland China. The illustration comes from the China official showcase. The mechanics here are from Japan-oriented third-party guides, with China suggestions identified separately.",
+          "This guide does not claim independent gameplay testing, a complete raising-cost table or an equal-condition damage comparison."
+        ]
+      }
+    ],
+    "sourceLocale": "ja",
+    "status": "published",
+    "revision": 1,
+    "translatedFromRevision": 1,
+    "reviewer": "Codex: source-bounded English editorial and translation check; no independent native-language or gameplay review",
+    "reviewedAt": "2026-12-06",
+    "sourceChecks": {
+      "cn-character-pair-official-2026-12-03": "2026-12-03",
+      "jp-character-pair-official-2026-12-03": "2026-12-03",
+      "jp-appmedia-xiaoyu-2026-12-03": "2026-12-03",
+      "jp-appmedia-maple-2026-12-03": "2026-12-03",
+      "jp-appmedia-equipment-2026-12-01": "2026-12-01",
+      "cn-community-xiaoyu-shicha-2026-11-26": "2026-11-28",
+      "cn-community-launch-teams-meng-2026-11-26": "2026-11-28"
+    }
+  },
+  {
+    "id": "downybrinny",
+    "name": "Downybrinny (モフリーネ)",
+    "title": "Downybrinny guide: rare markers, selection eggs and light marks",
+    "description": "Find Japan rare-Kibo map markers or follow the selection-egg exchange and hatching steps, while checking limits before spending.",
+    "scope": "Japan-oriented AppMedia guide updated November 30 and checked December 1. China acquisition conditions remain unverified.",
+    "intro": "The official Japan site introduces モフリーネ with the lettering DOWNYBRINNY. AppMedia provides the acquisition and use information below. The official ecology description is separate from third-party gameplay guidance, and the lettering does not confirm an English client name.",
+    "sections": [
+      {
+        "id": "map",
+        "title": "Use the current rare-Kibo marker",
+        "paragraphs": [
+          "AppMedia describes a rare Kibo that appears randomly among candidate locations, including the Harvest Valley logging area, the area near イオーク大風車 and the Melt Lake mining area. A candidate is not a guaranteed current spawn.",
+          "Open the adventure map and enable 珍種のキボ. Select a current marker, travel there, and confirm the target name and capture prompt. If no marker is present, do not treat a candidate point as a fixed spawn. The source was still investigating weekdays, so this guide does not assert a Monday/Thursday schedule."
+        ]
+      },
+      {
+        "id": "egg",
+        "title": "Exchange a selection egg, choose it, then hatch",
+        "paragraphs": [
+          "The article lists 星識 level 30 and 180 晦冥の星砂 for the exchange. Open ショップ → 資源交換 → 天道の余塵 → 恒光のタマゴ・選択. Before spending, check the target, currency, price and remaining limit in your current screen. Sources differ on the limit period; a fixed two-per-month rule is not established.",
+          "After the exchange, use the selection item in the bag and choose 恒光のモフリーネのタマゴ. Hatch the selected egg at the farm’s 孵化ポスト. Buying a selection item, choosing an egg and completing incubation are separate steps. No unverified incubation duration is supplied."
+        ]
+      },
+      {
+        "id": "role",
+        "title": "A light-mark option for your team",
+        "paragraphs": [
+          "AppMedia describes もふもふ爆弾 as several light bombs followed by an area attack, with two light marks. Compare the effect and cost with Kibo you own when light marks are missing. It does not substitute for wind-mark supply, and is not required in every team.",
+          "A complete farm suitability table, independent raised-stat comparison and best-team damage ranking are outside this guide."
+        ]
+      },
+      {
+        "id": "check-before-spending",
+        "title": "If the target or egg is missing",
+        "paragraphs": [
+          "For the map, check the rare-Kibo filter and current markers. The official statement that very few individuals exist is lore, without evidence of a server population or refresh timer.",
+          "For the shop, check level 30 and the correct exchange category. If an exchanged item has not become a companion, inspect the bag selection and farm hatching state. Before a large investment, confirm that your team needs light marks; combat support and farm work are separate uses."
+        ]
+      }
+    ],
+    "sourceLocale": "ja",
+    "status": "published",
+    "revision": 3,
+    "translatedFromRevision": 3,
+    "reviewer": "Codex: source-bounded English editorial and translation check; no independent native-language or gameplay review",
+    "reviewedAt": "2026-12-06",
+    "sourceChecks": {
+      "jp-official-kibo-2026-11-14": "2026-11-14",
+      "jp-appmedia-downybrinny-2026-12-01": "2026-12-01"
+    }
+  },
+  {
+    "id": "cabbird",
+    "name": "Cabbird (キャバード / 菜鸡)",
+    "title": "Cabbird guide: eggs, ranch care, jobs and regional acquisition",
+    "description": "Separate No.13 from No.13A, inspect Japan evolution information, and distinguish ranch producers from care workers.",
+    "scope": "Japan acquisition, evolution and work suitability are separate from China TapTap distribution and product suggestions.",
+    "intro": "Cabbird is listed as a possible egg producer, with Japan references also describing fieldwork, care and wood marks. Confirm the individual’s number and actual abilities: China’s 菜鸡 No.13 and No.13A are separate tool entries. Tool coordinates, estimated daily production and Japan evolution rules are not interchangeable.",
+    "sections": [
+      {
+        "id": "identity",
+        "title": "Check No.13 and the suffix first",
+        "paragraphs": [
+          "The Japan official lettering is CABBIRD / キャバード. Third-party Japan entries distinguish the mature No.13 from its earlier stage キャベッコ No.12. Check the stage rather than confusing the two names.",
+          "China’s TapTap tool lists 菜鸡 No.13 and No.13A separately, with the location of 13A still unconfirmed. A shared name does not prove matching work suitability. Inspect the number, suffix and your individual’s abilities."
+        ]
+      },
+      {
+        "id": "acquisition",
+        "title": "Distribution maps and Japan evolution",
+        "paragraphs": [
+          "AppMedia provides distribution images for 芽吹の谷 and フリス, and says キャベッコ evolves at level 40. If you own that earlier stage, inspect the current Japan evolution screen. If eggs are urgent, also compare producers you already have.",
+          "The China tool maps ordinary No.13 in 新芽山谷 and 弗利斯. Use its points as search clues: X/Y values are not verified client coordinates, and point counts do not prove fixed spawns or guaranteed captures. A continuous China route, refresh rule and China evolution level remain independently unverified."
+        ]
+      },
+      {
+        "id": "ranch-eggs",
+        "title": "Separate the producer from the care worker",
+        "paragraphs": [
+          "The China TapTap table lists 菜鸡 as a candidate for 新鲜的蛋; Japan AppMedia also lists キャバード for 新鮮な卵, alongside beaks and feathers. The list does not promise an egg on every production cycle.",
+          "The grazing individual determines the product; the care worker is a separate assignment. Check the ranch’s current product display, choose a confirmed producer, then inspect the care slot. If eggs do not appear, check grazing state, collection destination, food and staffing. Care suitability alone does not establish that assigning the care slot produces eggs."
+        ]
+      },
+      {
+        "id": "jobs",
+        "title": "Choose fieldwork or care from your actual shortage",
+        "paragraphs": [
+          "The Japan third-party entry gives ordinary No.13 fieldwork and care ratings of 15–30 each. This is a range, not a fixed 30 for every individual, and does not establish China No.13A values.",
+          "For a sowing shortage compare fieldwork; for feeding or ranch care compare care. Use the individual’s rating and traits. Two suitability categories do not prove it can occupy two job slots simultaneously."
+        ]
+      },
+      {
+        "id": "combat",
+        "title": "Wood marks are a separate combat use",
+        "paragraphs": [
+          "The Japan skill 葉ばたき乱舞 is described as supplying a wood mark. That is a combat selection reason, separate from ranch employment. Product lists do not establish a damage ranking. Fixed daily output, a complete raising-cost table and a ranking of every Kibo remain outside this guide."
+        ]
+      }
+    ],
+    "sourceLocale": "ja",
+    "status": "published",
+    "revision": 4,
+    "translatedFromRevision": 4,
+    "reviewer": "Codex: source-bounded English editorial and translation check; no independent native-language or gameplay review",
+    "reviewedAt": "2026-12-06",
+    "sourceChecks": {
+      "jp-cabbird-profile-2026-12-06": "2026-12-06",
+      "jp-appmedia-cabbird-2026-12-06": "2026-12-06",
+      "cn-taptap-catalog-jobs-2026-12-06": "2026-12-06",
+      "cn-official-character-kibo-2026-11-14": "2026-11-14"
+    }
+  },
+  {
+    "id": "phantomfly",
+    "name": "森彩灵蝶 / モルフォーレ (phantomfly identifier)",
+    "title": "森彩灵蝶 / モルフォーレ guide: capture, saddle and flight",
+    "description": "Follow separately sourced Japan and China capture routes, check FURY, craft a saddle and troubleshoot regional flight permission.",
+    "scope": "Japan launch guides and China public-launch posts are kept separate. phantomfly is a China official asset identifier, not a verified English client name.",
+    "intro": "The Japan guide places モルフォーレ at a boss marker northeast of 芽吹の谷 after the main quest 迫り来る影. Capture, saddle crafting and local flight permission are separate checks. The China route for 森彩灵蝶 is retained below with its own evidence limits.",
+    "sections": [
+      {
+        "id": "japan-route",
+        "title": "Japan: main quest, FURY, saddle and permission",
+        "paragraphs": [
+          "AppMedia’s December 2 individual guide says the boss appears at 霧幻の幽境 in northeast 芽吹の谷 after defeating it in 迫り来る影. Use the newly added boss marker.",
+          "Wait until FURY ends, reduce the last HP bar and throw a ステラカード when a capture rate appears. Capture is unavailable during the enraged state; card or HP adjustments do not guarantee success.",
+          "The Japan saddle recipe is 軟らかい木 ×10 and 繊維 ×20 at the farm workbench’s 冒険 category. Set it as a mount. If flight is unavailable, check that region’s exploration progress and flight permission. Do not use this Japanese quest or recipe to fill the missing China evidence.",
+          "The guide describes 幻惑の風 as wind marks and wind-partner EX support. Its riding trait 疾走本能 adds 5% speed every ten seconds up to three stacks, removed on dismount. No all-mount speed comparison has been performed here."
+        ]
+      },
+      {
+        "id": "capture",
+        "title": "China: the 雾叶密林 boss landmark",
+        "paragraphs": [
+          "The first image in the cited China post circles an eastern/northeastern boss marker. It does not give numeric coordinates or the precise unlock quest. Follow your client’s local quests and map progression if the area is unavailable.",
+          "The author describes three HP bars and recommends reducing HP before using the purple 珍贵的星结卡. This does not establish a fixed HP threshold, card count or guaranteed result. Match the image with the in-game species entry before spending. If cards are missing, inspect 家园 → 家园中枢 → 闪亮奇珍 for current prices and limits."
+        ]
+      },
+      {
+        "id": "saddle",
+        "title": "China: craft and equip after capture",
+        "paragraphs": [
+          "The post’s second image says capture alone is insufficient for flight. Open the home workbench, select 冒险 and inspect 森彩灵蝶鞍具 for unlock conditions and missing materials. The image does not establish all ingredient quantities.",
+          "The author’s PC configuration uses a held T key to open the wheel and equip the saddle. Follow your own bindings if changed; this is not a mobile control instruction. Check the current location’s restrictions after equipping."
+        ]
+      },
+      {
+        "id": "troubleshooting",
+        "title": "If you captured it but cannot fly",
+        "paragraphs": [
+          "Check saddle crafting first, then recipe unlocks and materials, wheel equipment, key settings and the location prompt. Japan flight permission is explained in the Japan section.",
+          "The China post alone does not establish flight stamina, availability in every region or speed rankings. An unlimited-flight claim is not treated as a confirmed game rule."
+        ]
+      },
+      {
+        "id": "names",
+        "title": "Name correspondence and remaining gaps",
+        "paragraphs": [
+          "The 森彩灵蝶 ↔ モルフォーレ match uses third-party No.171, wind/light elements and appearance. A complete official multilingual table has not been obtained. phantomfly comes from the China official image identifier.",
+          "The exact China unlock quest, numeric client coordinates and complete China recipe remain unverified. Japan requirements do not fill those gaps."
+        ]
+      }
+    ],
+    "sourceLocale": "ja",
+    "status": "published",
+    "revision": 2,
+    "translatedFromRevision": 2,
+    "reviewer": "Codex: source-bounded English editorial and translation check; no independent native-language or gameplay review",
+    "reviewedAt": "2026-12-06",
+    "sourceChecks": {
+      "jp-appmedia-kibo-selection-2026-12-03": "2026-12-03",
+      "cn-kibo-showcase-2026-11-27": "2026-11-27",
+      "jp-appmedia-morphore-route-2026-12-03": "2026-12-03",
+      "cn-community-butterfly-shicha-2026-11-27": "2026-12-02"
+    }
+  },
+  {
+    "id": "krisha",
+    "name": "Krisha (セレーシャ / 柯瑞夏)",
+    "title": "Krisha guide: regional unlock routes, weekly capture and healing",
+    "description": "Compare separately attributed China and Japan routes, shared weekly capture eligibility, video checkpoints and the status of Krisha’s regional names.",
+    "scope": "China and Japan third-party launch evidence, with official Japan promotional lettering. No English client name or complete official multilingual table has been confirmed.",
+    "intro": "China’s official name is 柯瑞夏; Japan officially introduces セレーシャ / KRISHA. Their correspondence is supported by No.196, wood/light, appearance and two matching traits, rather than an official multilingual table. The routes below are attributed sources, without independent client testing.",
+    "sections": [
+      {
+        "id": "china-route",
+        "title": "China: local main quests and southern 丰饶谷地",
+        "paragraphs": [
+          "丸子’s November 27 public-launch episode 92 shows No.196 and its habitat marker. Players in a November 30 unlock discussion refer to completing the local main story. Capturing アマルテイア alone does not establish this unlock.",
+          "Check local quest progress in 弗利斯, then open 星临图志 → No.196 柯瑞夏 → 栖息地 and compare with episode 92’s southern 丰饶谷地 marker. Confirm the target name, challenge entrance and remaining weekly slot before fighting and following your own card prompt.",
+          "The exact Chinese unlock quest and numeric coordinates remain unverified. A Japanese quest name or a roughly similar Chinese video chapter title does not establish them."
+        ]
+      },
+      {
+        "id": "japan-route",
+        "title": "Japan: after 暗雲の嵐の中で",
+        "paragraphs": [
+          "AppMedia’s individual guide says to complete the main quest 暗雲の嵐の中で, then visit the 幻域獣 challenge at ハーベストバレー南部 in フリス. Lower HP and follow the current ステラカード prompt. Compare the quest and target names in your client; no fixed successful HP or card count is established."
+        ]
+      },
+      {
+        "id": "weekly",
+        "title": "A shared weekly capture opportunity",
+        "paragraphs": [
+          "China launch shorts and the Japan 幻域獣 overview describe one shared weekly capture between セレーシャ and アマルテイア. Inspect your screen’s remaining eligibility before choosing. Being able to fight again does not establish another capture slot.",
+          "From about 01:10 in 未来可惜r’s November 29 China video, the map explanation says the category shares a weekly 星结 slot and that a used slot cannot be used again that week. It also says 野外的幻域兽不会出现异色、闪光、星彩个体. The filmed target is another member of the category, so the evidence supports the category description, not a full Krisha capture demonstration.",
+          "Separate card effects from eligibility to use a card on this target. The wild-category restriction does not rule out every special form through every other acquisition method. Sources disagree on egg names and exchange periods, so exchange/hatching is not presented as an alternative route."
+        ]
+      },
+      {
+        "id": "video",
+        "title": "China video checkpoints: card use and the result",
+        "paragraphs": [
+          "三颗西柚树’s December 1 video runs 05:52, with aiming and card selection around 04:49 and a NEW 柯瑞夏 acquisition screen at 05:46. The sources below link to the original video. These checked moments do not verify the full edit continuity or the complete main-story unlock.",
+          "映空Evileve’s November 27 second episode, 抓捕全流程, runs 21:54. The opening battle was accessible, but a login restriction appeared after roughly one minute. The ending and uninterrupted continuity remain unchecked. Neither success footage nor a title establishes guaranteed cards, a fixed card count or a complete unlock-to-capture record."
+        ]
+      },
+      {
+        "id": "role",
+        "title": "Sustained healing and survival support",
+        "paragraphs": [
+          "AppMedia describes 豊穣領域 as creating an area with ongoing team HP recovery plus attack and defense support. Compare conditions with an owned Kibo when healing or survival is missing; this is not a universal requirement or a highest-healing ranking.",
+          "Reviving a defeated partner and gaining attack/defense with time on field are traits also used for regional identification. Full multipliers, levels, area, cooldowns and comparative farm suitability remain independently unverified."
+        ]
+      },
+      {
+        "id": "names",
+        "title": "What KRISHA establishes",
+        "paragraphs": [
+          "China videos/database and AppMedia match No.196, wood/light, long white ears, red ornaments and the conditions/values of 黄金永恒 / 黄金の永遠 and 光合叶片 / 光合成の葉. This is an attributed regional correspondence.",
+          "The Japan official December 2 post names セレーシャ; its first introduction image reads KRISHA / セレーシャ. KRISHA therefore has official promotional-lettering evidence beyond an asset filename. It still does not establish an English client name or an official Chinese/Japanese/English table. Development-disclaimer images are used for name and appearance only; old BWIKI test material does not prove a launch route."
+        ]
+      }
+    ],
+    "sourceLocale": "ja",
+    "status": "published",
+    "revision": 3,
+    "translatedFromRevision": 3,
+    "reviewer": "Codex: source-bounded English editorial and translation check; no independent native-language or gameplay review",
+    "reviewedAt": "2026-12-06",
+    "sourceChecks": {
+      "cn-kibo-showcase-2026-11-27": "2026-11-27",
+      "cn-wanzi-krisha-launch-2026-11-27": "2026-12-02",
+      "cn-taptap-krisha-unlock-2026-11-30": "2026-12-02",
+      "cn-gamefun-krisha-2026-12-02": "2026-12-02",
+      "cn-xiyou-krisha-capture-2026-12-01": "2026-12-02",
+      "jp-appmedia-celestia-2026-12-01": "2026-12-02",
+      "jp-appmedia-phantom-2026-12-01": "2026-12-01",
+      "cn-yingkong-krisha-fullpart-2026-11-27": "2026-12-03",
+      "cn-cycle-shop-weilai-2026-12-05": "2026-12-05",
+      "jp-krisha-official-2026-12-02": "2026-12-05"
+    }
+  },
+  {
+    "id": "mokoon",
+    "name": "摩空球 / モーキュン (mokoon identifier)",
+    "title": "摩空球 / モーキュン guide: location clues, care work and healing",
+    "description": "Use attributed China map/video clues and Japan No.86 data, separate care jobs from ranch products, and check healing versus wind-mark supply.",
+    "scope": "China location videos and TapTap work suggestions are separate from Japan distribution, ratings and combat descriptions.",
+    "intro": "Consider this Kibo when care work or healing support is missing. The 摩空球 ↔ モーキュン correspondence uses third-party number, appearance and regional comparisons. mokoon is an identifier; a full official multilingual table and English client name remain unverified.",
+    "sections": [
+      {
+        "id": "china-route",
+        "title": "China: match the map, name and tracking prompt",
+        "paragraphs": [
+          "苏子岩’s November 29 public-launch video runs 57 seconds: the map is visible around 00:27, gliding around 00:33 and the 摩空球 name and tracking entry around 00:47. Compare the river east of 花环苗境 and the area west of the long bridge with the footage.",
+          "雨墨会黑’s November 27 clip runs 18 seconds, showing the 弗利斯 overview around 00:06 and a zoomed marker around 00:11. These are location and tracking clues, without a continuous battle/capture success, fixed spawn, numeric client coordinates or required card count.",
+          "Match the river, bridge and orientation, then confirm the nearby target name and appearance before deciding to use a card. If missing, inspect filters, region and progression rather than inferring a fixed refresh schedule."
+        ]
+      },
+      {
+        "id": "japan-route",
+        "title": "Japan No.86: distribution and no mount use",
+        "paragraphs": [
+          "AppMedia lists モーキュン as No.86, wind and mature, with a フリス distribution image and a non-mount label. Floating appearance does not establish riding or flight.",
+          "Use the Japan distribution image for that regional version. Neither China official showcase grouping nor a map marker alone proves a complete China acquisition route."
+        ]
+      },
+      {
+        "id": "care",
+        "title": "Care assignments depend on your individual",
+        "paragraphs": [
+          "TapTap lists 摩空球 among China feeding-point care candidates. Japan AppMedia gives a care range of 50–70. Keep the recommendation and regional range separate; every individual is not fixed at 70.",
+          "When a feeding-care slot is missing, compare owned individuals’ care ratings, special traits and current assignments. An entry in a catalog alone does not justify replacing all existing workers."
+        ]
+      },
+      {
+        "id": "ranch-products",
+        "title": "A care worker is not every food producer",
+        "paragraphs": [
+          "The Japan ranch products are 鋭いくちばし and まだらの風切り羽. Those original labels are retained without inventing China or English client translations.",
+          "If eggs, milk or honey are missing, choose a grazing producer from the current product display. Being a care candidate does not establish production of those ingredients. Quantity, cycle and cross-region product equivalence remain unverified."
+        ]
+      },
+      {
+        "id": "combat",
+        "title": "Healing and EX support are separate from marks",
+        "paragraphs": [
+          "Japan’s モーキュンの速達 is described with team healing and EX-strength support, while a trait supports wind damage. A wind element alone does not prove that the special skill supplies a wind mark. For Xiaoyu, decide whether you need marks, healing or buffs.",
+          "This guide covers basic information and ordinary combat. Complete rankings, identical China values, Kibo Fight skills and an independent damage comparison remain unverified."
+        ]
+      }
+    ],
+    "sourceLocale": "ja",
+    "status": "published",
+    "revision": 2,
+    "translatedFromRevision": 2,
+    "reviewer": "Codex: source-bounded English editorial and translation check; no independent native-language or gameplay review",
+    "reviewedAt": "2026-12-06",
+    "sourceChecks": {
+      "jp-appmedia-mokyun-2026-12-06": "2026-12-06",
+      "cn-taptap-home-jobs-2026-12-05": "2026-12-05",
+      "cn-suziyan-moqiu-track-2026-11-29": "2026-12-03",
+      "cn-kibo-showcase-2026-12-06": "2026-12-06",
+      "cn-yumo-moqiu-location-2026-11-27": "2026-12-03"
+    }
+  }
+]

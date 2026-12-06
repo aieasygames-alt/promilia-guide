@@ -1,7 +1,7 @@
 ---
 import { entities } from '../data/entities';
 import { sources } from '../lib/facts';
-import { isEntityDetailPublishable } from '../lib/entity-publication.mjs';
+import { isEntityDetailPublishable, englishEntity } from '../lib/entity-publication.mjs';
 import type { Locale } from '../lib/content';
 interface Props { locale: Locale }
 const { locale } = Astro.props;
@@ -27,7 +27,7 @@ const c = {
   },
   en: {
     title: 'Find a Kibo by acquisition route and purpose',
-    intro: 'Start with Kibo for which we have source-dated practical routes. English links open the regional systems guide; Chinese and Japanese detail pages are labelled by language. Official English client names remain unconfirmed for 森彩灵蝶 and 柯瑞夏.',
+    intro: 'Start with Kibo for which we have source-dated practical routes. English links open individual acquisition and use guides; Chinese and Japanese editions are also available. Official English client names remain unconfirmed for 森彩灵蝶 and 柯瑞夏.',
     read: 'Read the route in English', scope: 'Source region',
     foot: 'New references cover eggs, cultivation and care for キャバード, plus care for モーキュン. Check individual abilities and station conditions; this is not a complete production-suitability table.',
     home: 'Farm jobs, dispatch and food',
@@ -81,7 +81,7 @@ const rows = [
   },
 ].filter(row => {
   const entity = entities.find(entity => entity.id === row.id)!;
-  return (locale === 'en' ? ['zh-hans', 'ja'] : [locale]).every(language => isEntityDetailPublishable(entity, language, sources));
+  return isEntityDetailPublishable(entity, locale, sources);
 });
 ---
 <section class="practical-kibo" aria-labelledby="practical-kibo-title" data-kibo-practical-index data-pagefind-body>
@@ -99,8 +99,8 @@ const rows = [
       <p>{row.route[locale]}</p>
       <p class="scope">{extraLabels.acquired}：{row.acquisition[locale]}</p>
       <p class="scope">{c.scope}：{row.scope[locale]}</p>
-      <p class="scope">{extraLabels.checked}：<time datetime={entities.find(e => e.id === row.id)!.detailReview[locale === 'en' ? 'zh-hans' : locale]!.reviewedAt}>{entities.find(e => e.id === row.id)!.detailReview[locale === 'en' ? 'zh-hans' : locale]!.reviewedAt}</time></p>
-      <a href={locale === 'en' ? `/en/systems/kibo/#${row.id}-route` : `/${locale}/kibo/${row.id}/`}>{c.read} →</a>
+      <p class="scope">{extraLabels.checked}：<time datetime={(locale === 'en' ? englishEntity(row.id)!.reviewedAt : entities.find(e => e.id === row.id)!.detailReview[locale]!.reviewedAt)}>{(locale === 'en' ? englishEntity(row.id)!.reviewedAt : entities.find(e => e.id === row.id)!.detailReview[locale]!.reviewedAt)}</time></p>
+      <a href={`/${locale}/kibo/${row.id}/`}>{c.read} →</a>
       {locale === 'en' && <p class="languages"><a href={`/zh-hans/kibo/${row.id}/`} lang="zh-Hans">简体中文详情</a> · <a href={`/ja/kibo/${row.id}/`} lang="ja">日本語の詳細</a></p>}
     </article>)}
   </div>

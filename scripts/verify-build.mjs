@@ -116,7 +116,7 @@ const { sources, claims } = await readEditorialData();
 const context = { entries, sources, claims };
 const advertisingCandidates = new Set([
   ...entries.filter(({ data }) => isPublishable(data, context)).map(({ data }) => articlePath(data)),
-  ...entities.flatMap(entity => ['zh-hans', 'ja'].filter(locale => isEntityDetailPublishable(entity, locale, sources)).map(locale => `/${locale}/${entity.kind === 'character' ? 'characters' : 'kibo'}/${entity.id}/`)),
+  ...entities.flatMap(entity => ['zh-hans', 'ja', 'en'].filter(locale => isEntityDetailPublishable(entity, locale, sources)).map(locale => `/${locale}/${entity.kind === 'character' ? 'characters' : 'kibo'}/${entity.id}/`)),
 ]);
 const advertisingPages = [];
 for (const [path, { $, file }] of pages) {
@@ -199,10 +199,11 @@ for (const locale of ['zh-hans', 'ja', 'en']) {
   if (sitemapPaths.has(path)) fail(`Search page must not enter sitemap ${path}`);
   if (!isPreview && !robotsAllows(robots, path)) fail(`Production robots must allow crawlers to read the search page's noindex ${path}`);
 }
-for (const entity of entities) for (const locale of ['zh-hans', 'ja']) {
+for (const entity of entities) for (const locale of ['zh-hans', 'ja', 'en']) {
   const path = `/${locale}/${entity.kind === 'character' ? 'characters' : 'kibo'}/${entity.id}/`;
   const page = pages.get(path);
-  if (!isPreview && !isEntityCatalogPublishable(entity, locale, sources) && page) fail(`Production contains pending entity ${path}`);
+  if (!isPreview && locale !== 'en' && !isEntityCatalogPublishable(entity, locale, sources) && page) fail(`Production contains pending entity ${path}`);
+  if (locale === 'en' && isEntityDetailPublishable(entity, locale, sources) && !page) fail(`Missing published English entity ${path}`);
   if (!isPreview && !isEntityDetailPublishable(entity, locale, sources) && page) fail(`Production contains thin unreviewed entity detail ${path}`);
   if (page && !isEntityDetailPublishable(entity, locale, sources)) {
     if (!page.$('meta[name=robots]').attr('content')?.includes('noindex')) fail(`Unreviewed entity must be noindex ${path}`);

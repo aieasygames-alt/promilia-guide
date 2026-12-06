@@ -2,11 +2,11 @@
 import Base from '../../../layouts/Base.astro';
 import Icon from '../../../components/Icon.astro';
 import { entities, type Entity } from '../../../data/entities';
-import { referenceLocales as locales, origin, languageTag } from '../../../lib/publication.mjs';
+import { origin, languageTag } from '../../../lib/publication.mjs';
 import { t } from '../../../lib/i18n';
 import { sources } from '../../../lib/facts';
 import { preview, visibleEntitiesFor } from '../../../lib/content';
-import { isEntityDetailPublishable } from '../../../lib/entity-publication.mjs';
+import { isEntityDetailPublishable, entityDetailLocales } from '../../../lib/entity-publication.mjs';
 import { entityImageSrcSet, entityDetailSizes } from '../../../lib/entity-images';
 import FeatureVisual from '../../../components/FeatureVisual.astro';
 
@@ -44,9 +44,9 @@ const description = (detailPublished && entity.detailDescription?.[locale]) || (
 const detailSections = showDetail ? entity.detailSections?.[locale] || [] : [];
 const detailReferences = showDetail ? (entity.detailSourceRefs || []).map(id => sources.find(source => source.id === id)!) : [];
 
-const alternates = locales
+const alternates = entityDetailLocales(entity, sources)
   .map((l) => ({ lang: languageTag[l], href: `${origin}/${l}/characters/${entity.id}/` }))
-  .concat([{ lang: 'x-default', href: `${origin}/zh-hans/characters/${entity.id}/` }]);
+  .concat([{ lang: 'x-default', href: `${origin}/${entityDetailLocales(entity, sources)[0] || 'zh-hans'}/characters/${entity.id}/` }]);
 
 const canonical = `${origin}/${locale}/characters/${entity.id}/`;
 

@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 
-test('guide language switching reaches the corresponding topic and labels a missing detail translation', async ({ page }) => {
+test('guide language switching reaches the corresponding topic and reaches a published individual English guide', async ({ page }) => {
   await page.goto('/ja/systems/kibo/');
   await page.locator('.language-selector summary').click();
   await page.locator('.language-selector a[lang="en"]').click();
@@ -13,8 +13,10 @@ test('guide language switching reaches the corresponding topic and labels a miss
   await expect(page.locator('html')).toHaveAttribute('lang', 'ja');
   await page.locator('.language-selector summary').click();
   const fallback = page.locator('.language-selector a[lang="en"]');
-  await expect(fallback).toHaveAttribute('href', '/en/');
-  await expect(fallback.locator('small')).toHaveText('ホーム');
+  await expect(fallback).toHaveAttribute('href', '/en/kibo/downybrinny/');
+  await expect(fallback.locator('small')).toHaveCount(0);
+  await fallback.click();
+  await expect(page.locator('[data-entity-guide-section]')).toHaveCount(4);
 });
 
 test('localized FAQ links to scoped evidence and retains readable narrow-screen content', async ({ page }) => {

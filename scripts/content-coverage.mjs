@@ -41,6 +41,7 @@ const result = {
     }];
   }).concat([['en', {
     scope: englishPlan.title,
+    publishedPracticalEntityDetails: entities.filter(entity => isEntityDetailPublishable(entity, 'en', sources)).length,
     launchCatalogs: launchCatalogCoverage,
     publishedGuides: entries.filter(({ data }) => data.locale === 'en' && isPublishable(data, { entries, sources, claims })).length,
     missingTopics: englishPlan.topics.map(topic => topic.contentId).filter(id => !entries.some(({ data }) => data.locale === 'en' && data.contentId === id)),

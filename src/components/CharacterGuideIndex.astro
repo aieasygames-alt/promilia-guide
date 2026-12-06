@@ -8,7 +8,7 @@ const { locale } = Astro.props;
 const c = {
   'zh-hans': { title:'配队与治疗：按当前队伍查攻略', intro:'先看缺少刻印、治疗还是重击支援，再选择已有队友、奇波和装备。国服配队与日本技能说明分别标注。', read:'查看配队与使用', note:'已有辅助时，先核对回复、刻印与触发条件，再决定如何投入装备材料。' },
   ja: { title:'編成と回復：今のチームから使い方を探す', intro:'刻印・回復・重撃支援の不足を確認し、手持ちのキャラ・キボ・装備を選びます。日本向け技能と中国本土の編成例は区別しています。', read:'編成・使い方を読む', note:'支援役を持っている場合は、回復・刻印・発動条件を確認してから装備素材の使い道を決めましょう。' },
-  en: { title:'Team support and healing choices', intro:'Start with missing marks, healing or charged-attack support, then compare available teammates, Kibo and equipment. Japan mechanics and China team examples stay separate; regional names are retained.', read:'Read the English team guide', note:'Detailed character guides are available in Chinese and Japanese. These references are attributed suggestions, without a controlled damage comparison.' },
+  en: { title:'Team support and healing choices', intro:'Start with missing marks, healing or charged-attack support, then compare available teammates, Kibo and equipment. Japan mechanics and China team examples stay separate; regional names are retained.', read:'Read the character guide in English', note:'Individual English guides include regional skill conditions and equipment suggestions. These references are attributed suggestions, without a controlled damage comparison.' },
 }[locale];
 const rows = [
  { id:'xiaoyu', anchor:'xiaoyu-build', name:{ 'zh-hans':'涂山小玉', ja:'塗山小玉', en:'Xiaoyu (塗山小玉 / 涂山小玉)' }, text:{ 'zh-hans':'三人队与替代、縁結び操作、风／光印记、灵子触发和装备获取入口。', ja:'3人編成と代役、縁結び、風・光の刻印、アニマの発動条件と装備の入手先。', en:'Three-person teams, alternatives, wind/light marks, anima triggers and equipment acquisition.' } },
@@ -17,14 +17,14 @@ const rows = [
  { id:'anais', anchor:'anais-support', name:{ 'zh-hans':'艾妮丝／アニス', ja:'アニス／艾妮丝', en:'アニス / 艾妮丝 (Anais on the official websites)' }, text:{ 'zh-hans':'日本版即时与持续治疗、光地刻印、重击二段与2凸条件；按现有装备选择支援。', ja:'即時・継続回復、光・地の刻印、重撃派生と2凸条件、手持ち装備の選び方。', en:'Japan guide: immediate and sustained healing, light/earth marks, charged-attack branches and the second duplicate upgrade.' } },
 ].filter(row => {
  const entity = entities.find(entity => entity.id === row.id)!;
- return (locale === 'en' ? ['zh-hans','ja'] : [locale]).every(language => isEntityDetailPublishable(entity, language, sources));
+ return isEntityDetailPublishable(entity, locale, sources);
 });
 ---
 {rows.length > 0 && <section class="character-guides" aria-labelledby="character-guides-title" data-character-practical-index data-pagefind-body>
   <h2 id="character-guides-title">{c.title}</h2><p>{c.intro}</p>
   <div class="guide-grid">{rows.map(row => <article data-character-guide={row.id}>
     <h3>{row.name[locale]}</h3><p>{row.text[locale]}</p>
-    <a href={locale === 'en' ? `/en/systems/combat/#${row.anchor}` : `/${locale}/characters/${row.id}/`}>{c.read} →</a>
+    <a href={`/${locale}/characters/${row.id}/`}>{c.read} →</a>
     {locale === 'en' && <p class="languages"><a href={`/zh-hans/characters/${row.id}/`} lang="zh-Hans">简体中文详情</a> · <a href={`/ja/characters/${row.id}/`} lang="ja">日本語の詳細</a></p>}
   </article>)}</div><p>{c.note}</p>
 </section>}

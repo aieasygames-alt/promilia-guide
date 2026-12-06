@@ -7,11 +7,12 @@ for (const locale of ['zh-hans', 'ja', 'en']) {
     const index = page.locator('[data-kibo-practical-index]');
     await expect(index.locator('[data-kibo-guide]')).toHaveCount(5);
     for (const id of ['phantomfly', 'krisha', 'downybrinny']) {
-      const href = locale === 'en' ? `/en/systems/kibo/#${id}-route` : `/${locale}/kibo/${id}/`;
+      const href = `/${locale}/kibo/${id}/`;
       await expect(page.locator(`[data-kibo-introduction="${id}"] a[href="${href}"]`)).toBeVisible();
       await index.locator(`[data-kibo-guide="${id}"] a[href="${href}"]`).click();
       if (locale === 'en') {
-        await expect(page.locator(`#${id}-route`)).toBeAttached();
+        await expect(page.locator('[data-entity-detail]')).toHaveAttribute('data-detail-status', 'published');
+        await expect(page.locator('#gameplay-sources a').first()).toBeVisible();
         await expect(page.locator('html')).toHaveAttribute('lang', 'en');
       } else {
         await expect(page.locator('[data-entity-detail]')).toHaveAttribute('data-detail-status', 'published');
