@@ -7,12 +7,16 @@ title: "蓝色星原奇波攻略：森彩灵蝶捕获、鞍具与潜能培养"
 description: "森彩灵蝶在哪抓、抓到为什么不能飞？按公测作者原图整理雾叶密林捕获、珍贵的星结卡、工作台鞍具和轮盘装备步骤，附潜能补给与活动领取。"
 author: Promilia Guide 编辑部
 publishedAt: "2026-11-21"
-updatedAt: "2026-12-05"
+updatedAt: "2026-12-06"
 gameVersion: 公测正式版
 gameRegion: 中国大陆、日本；韩语／繁中社区记录分区说明
 verification: editorial
 status: published
 sourceRefs:
+  - jp-appmedia-mokyun-2026-12-06
+  - jp-appmedia-cabbird-2026-12-06
+  - cn-taptap-catalog-jobs-2026-12-06
+  - jp-cabbird-profile-2026-12-06
   - cn-prismatic-card-mefisto-2026-12-05
   - cn-cycle-shop-weilai-2026-12-05
   - jp-krisha-official-2026-12-02
@@ -46,7 +50,7 @@ sourceRefs:
   - kr-community-capture-budget-2026-11-27
   - kr-community-egg-card-2026-11-27
   - tc-community-weekly-materials-2026-11-28
-sourceRevision: 19
+sourceRevision: 20
 translationStatus: published
 aliases:
   - 异色 星彩 闪光
@@ -70,6 +74,8 @@ related:
 order: 13
 minutes: 15
 revisions:
+  - date: "2026-12-06"
+    note: "新增摩空球与菜鸡独立获取用途详情，补编号后缀、产蛋和照料边界。"
   - date: "2026-12-05"
     note: "补摩空球的第三方投食点照料候选用途，并衔接家园派工和缺岗清单。"
   - date: "2026-12-05"
@@ -126,9 +132,11 @@ claimRevisions:
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
   jp-preregister-benefits: 1
-reviewer: "Codex (publication authorized by December 5 priority implementation request and standing authorization; editorial and translation checks, no independent gameplay or human language review)"
-reviewedAt: "2026-12-05"
+reviewer: "Codex (December 6 authorized implementation; editorial and translation checks, no independent gameplay or human language review)"
+reviewedAt: "2026-12-06"
 readerUpdates:
+  - date: "2026-12-06"
+    note: "新增摩空球与菜鸡独立获取用途详情，补编号后缀、产蛋和照料边界。"
   - date: "2026-12-05"
     note: "补摩空球的第三方投食点照料候选用途，并衔接家园派工和缺岗清单。"
   - date: "2026-12-05"
@@ -158,6 +166,20 @@ readerUpdates:
   - date: "2026-11-28"
     note: 重整捕获卡消耗、孵化参考与活动奇波领取条件。
 ---
+
+<span id="mokoon-route"></span>
+## 摩空球：找位置，也看投食与回复用途
+
+[摩空球位置与用途详情](/zh-hans/kibo/mokoon/)把国服公测录像、日本No.86モーキュン图鉴和TapTap派工建议分开。国服短片可按00:27地图、00:33滑翔、00:47名称与追踪入口比对附近地形；它没有证明连续战斗投卡成功、固定刷新或必捕。
+
+需要投食点照料时，先比较现有个体的工作评分和天赋。日本资料的特殊技能提供回复与EX支援，不能只凭风属性当作风刻印来源；照料能力也不代表可以生产奶、蛋或蜜汁。
+
+<span id="cabbird-route"></span>
+## 菜鸡：缺蛋与缺工位，要做不同安排
+
+[菜鸡获取、产蛋与耕作照料详情](/zh-hans/kibo/cabbird/)区分普通No.13与No.13A。国服第三方工具的普通No.13有新芽山谷、弗利斯分布图，13A的具体地点仍待核对；工具X/Y不作为客户端坐标。
+
+日本AppMedia的キャバードNo.13列产蛋、耕作与照料，并给出前体キャベッコLv.40进化条件；这些条件保留日本范围。缺蛋时安排放养生产者，缺照料时检查岗位，不能把两件事合并成“派进去就产蛋”。
 
 按个体查资料可先看[森彩灵蝶捕获与鞍具](/zh-hans/kibo/phantomfly/)、[柯瑞夏位置与周捕获机会](/zh-hans/kibo/krisha/)和[绒心布里尼地图、选蛋与孵化](/zh-hans/kibo/downybrinny/)。下文保留跨种类的捕获预算、潜能与活动规则。
 

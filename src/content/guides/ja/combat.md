@@ -7,12 +7,15 @@ title: "アズプロの戦闘ガイド｜塗山小玉の編成・キボ・装備
 description: "塗山小玉の編成・刻印・代用アニマと装備入手を案内。日本向けと中国本土の資料を分け、報酬部位の確認から農園の製作・継承まで整理。"
 author: "Promilia Guide 編集部"
 publishedAt: "2026-11-14"
-updatedAt: "2026-12-05"
+updatedAt: "2026-12-06"
 gameVersion: "正式サービス版"
 gameRegion: "日本向け・中国本土の編成案を分けて掲載、繁体字版の素材例は別記"
 verification: "editorial"
 status: "published"
 sourceRefs:
+  - jp-appmedia-anais-2026-12-06
+  - cn-home-character-roster-2026-12-06
+  - jp-anais-profile-2026-12-06
   - jp-game8-metsa-followup-2026-12-05
   - cn-character-pair-official-2026-12-03
   - jp-character-pair-official-2026-12-03
@@ -29,15 +32,17 @@ sourceRefs:
   - cn-standard-character-pool-2026-11-26
   - tc-community-weekly-materials-2026-11-28
   - tc-community-map-travel-2026-11-28
-sourceRevision: 11
+sourceRevision: 12
 translationStatus: "published"
-reviewer: Codex（按既有开发发布授权进行内容复审）
-reviewedAt: "2026-12-05"
+reviewer: "Codex (December 6 authorized implementation; editorial and translation checks, no independent gameplay or human language review)"
+reviewedAt: "2026-12-06"
 aliases: [ "蓝色星原", "藍色星原", "Azur Promilia", "azurpromilia", "azure promilia", "azur promillia", "アズールプロミリア" ]
 related: [ "reroll", "banner-rules", "getting-started" ]
 order: 7
 minutes: 15
 revisions:
+  - date: "2026-12-06"
+    note: "アニスの回復・重撃支援を追加。基本の3段後派生と2凸の星響後派生を区別。"
   - date: "2026-12-05"
     note: "全体再点検で告知時点と現在を区別し、日付付き記録・既存ガイドとの整合を修正。未確認事項の範囲を保持。"
   - date: "2026-12-05"
@@ -73,8 +78,10 @@ checklist:
     text: 必要なリソース・クールダウン・状態条件を確認する
   - id: performance
     text: コマ落ちや強制終了がある場合は動作環境ガイドを読む
-translatedFromRevision: 11
+translatedFromRevision: 12
 readerUpdates:
+  - date: "2026-12-06"
+    note: "アニスの回復・重撃支援を追加。基本の3段後派生と2凸の星響後派生を区別。"
   - date: "2026-12-05"
     note: "全体再点検で告知時点と現在を区別し、日付付き記録・既存ガイドとの整合を修正。未確認事項の範囲を保持。"
   - date: "2026-12-05"
@@ -94,6 +101,13 @@ readerUpdates:
   - date: "2026-11-28"
     note: スキルが発動しない・当たらない場合の案内に改め、操作チェックをまとめました。
 ---
+
+<span id="anais-support"></span>
+## アニス：回復と重撃支援をどうつなぐ？
+
+全体回復や重撃支援が必要なら[アニスの編成・操作ガイド](/ja/characters/anais/)へ。[AppMedia](https://appmedia.jp/azurpromilia/80593510)は星響の即時回復・光の刻印・攻撃支援、星極の継続回復・チャージ供給・光または地の刻印消費による重撃支援を区別しています。編成例はアニス＋キャスベル＋蘭香子ですが、手持ちと不足する役割から選びましょう。
+
+重撃2段目は、基本の「通常攻撃3段目の後に長押し継続」と、2凸の「星響後に派生」を分けて確認します。動画と同じ操作で出ない時は調律の状態も確認してください。中期の旅路の錬磨は星響、上級候補の慈悲の光は回復が条件。中国本土の同一数値やダメージ順位を示す資料ではありません。
 
 <span id="xiaoyu-build"></span>
 ## 日本版の小玉：刻印を補う3人と手持ちのアニマ

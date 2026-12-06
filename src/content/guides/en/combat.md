@@ -7,12 +7,15 @@ title: "Azur Promilia Combat Guide: Xiaoyu Build, Teams & Kibo"
 description: "Xiaoyu team and anima alternatives, mark triggers and an equipment acquisition-to-inheritance route. Japan and China sources are separated with original client names."
 author: Promilia Guide
 publishedAt: "2026-11-28"
-updatedAt: "2026-12-05"
+updatedAt: "2026-12-06"
 gameVersion: Launch version
 gameRegion: "Japan and China build sources separated; Traditional Chinese material routes separately attributed"
 verification: editorial
 status: published
 sourceRefs:
+  - jp-appmedia-anais-2026-12-06
+  - cn-home-character-roster-2026-12-06
+  - jp-anais-profile-2026-12-06
   - jp-game8-metsa-followup-2026-12-05
   - cn-character-pair-official-2026-12-03
   - jp-character-pair-official-2026-12-03
@@ -30,11 +33,11 @@ sourceRefs:
   - tc-community-map-travel-2026-11-28
 claimRefs: []
 claimRevisions: {}
-sourceRevision: 11
-translatedFromRevision: 11
+sourceRevision: 12
+translatedFromRevision: 12
 translationStatus: published
-reviewer: Codex (content review; publication authorized in conversation)
-reviewedAt: "2026-12-05"
+reviewer: "Codex (publication authorized December 6; editorial and translation checks, no independent gameplay or human language review)"
+reviewedAt: "2026-12-06"
 aliases:
   - Xiaoyu build
   - 涂山小玉
@@ -48,6 +51,8 @@ related:
 order: 7
 minutes: 15
 revisions:
+  - date: "2026-12-06"
+    note: "Added Anais healing and charged-attack support; separated the base third-hit branch from the second duplicate upgrade."
   - date: "2026-12-05"
     note: "Site review: clarified dated notices and snapshots, aligned existing route references and shared facts, and retained verification limits."
   - date: "2026-12-05"
@@ -65,6 +70,8 @@ revisions:
   - date: "2026-11-28"
     note: Added attributed launch material, exchange and teleport routes from Traditional Chinese posts and screenshots, with regional limits. Published under standing development and deployment authorization; no independent gameplay or language review claimed.
 readerUpdates:
+  - date: "2026-12-06"
+    note: "Added Anais healing and charged-attack support; separated the base third-hit branch from the second duplicate upgrade."
   - date: "2026-12-05"
     note: "Site review: clarified dated notices and snapshots, aligned existing route references and shared facts, and retained verification limits."
   - date: "2026-12-05"
@@ -93,6 +100,15 @@ checklist:
   - id: performance
     text: Use device troubleshooting for stutters or crashes
 ---
+
+<span id="anais-support"></span>
+## アニス / 艾妮丝: healing and charged-attack support
+
+[AppMedia’s Japan guide](https://appmedia.jp/azurpromilia/80593510) distinguishes immediate team healing, a light mark and attack support through 星響 from sustained healing, charge supply and charged-attack support through 星極. The latter support requires consuming a light or earth mark. Its example team is アニス + キャスベル + 蘭香子; compare owned teammates and missing roles before investing.
+
+For the second charged-attack form, the base route is to keep holding attack after the third normal hit. A branch immediately after 星響 is listed under the **second duplicate upgrade**, so do not assume that route is available on an unupgraded character. Midgame 旅路の錬磨 uses a 星響 trigger; the advanced 慈悲の光 set uses healing. These are Japan-oriented references, without a controlled damage comparison or proof of identical China parameters. Anais is lettering on the regional official websites, not a verified English client term.
+
+Read the individual guide in [Chinese](/zh-hans/characters/anais/) or [Japanese](/ja/characters/anais/).
 
 <span id="xiaoyu-build"></span>
 ## Japan Xiaoyu build: supply marks before replacing equipment

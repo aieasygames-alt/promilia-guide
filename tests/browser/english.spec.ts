@@ -39,7 +39,8 @@ test('English reward and code paths expose tools without unverified code actions
 test('official regional character names switch across three languages and 404 offers English recovery', async ({ page, request }) => {
   for (const locale of ['zh-hans', 'ja', 'en']) {
     await page.goto(`/${locale}/characters/`);
-    await expect(page.locator('[data-launch-roster] .name-list li')).toHaveCount(12);
+    await expect(page.locator('[data-launch-roster] .name-list[lang="ja"] li')).toHaveCount(12);
+    await expect(page.locator('[data-china-character-names] li')).toHaveCount(12);
     await expect(page.locator('[data-launch-roster]')).toContainText('源千代');
     await page.locator('.language-selector summary').click();
     await expect(page.locator('.language-selector a[lang="en"]')).toHaveAttribute('href', '/en/characters/');

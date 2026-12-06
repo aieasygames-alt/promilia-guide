@@ -7,12 +7,16 @@ title: "Azur Promilia Kibo Guide: Butterfly Capture, Saddle & Training"
 description: "Follow an attributed China launch route to capture 森彩灵蝶, craft its saddle and equip it for riding. Also covers capture-card spending, potential training and regional rewards."
 author: Promilia Guide
 publishedAt: "2026-11-28"
-updatedAt: "2026-12-05"
+updatedAt: "2026-12-06"
 gameVersion: Launch version
 gameRegion: China capture and riding route; China/Japan rewards; Korean and Traditional Chinese reports attributed separately
 verification: editorial
 status: published
 sourceRefs:
+  - jp-appmedia-mokyun-2026-12-06
+  - jp-appmedia-cabbird-2026-12-06
+  - cn-taptap-catalog-jobs-2026-12-06
+  - jp-cabbird-profile-2026-12-06
   - cn-prismatic-card-mefisto-2026-12-05
   - cn-cycle-shop-weilai-2026-12-05
   - jp-krisha-official-2026-12-02
@@ -59,11 +63,11 @@ claimRevisions:
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
   jp-preregister-benefits: 1
-sourceRevision: 19
-translatedFromRevision: 19
+sourceRevision: 20
+translatedFromRevision: 20
 translationStatus: published
-reviewer: "Codex (publication authorized by December 5 priority implementation request and standing authorization; editorial and translation checks, no independent gameplay or human language review)"
-reviewedAt: "2026-12-05"
+reviewer: "Codex (publication authorized December 6; editorial and translation checks, no independent gameplay or human language review)"
+reviewedAt: "2026-12-06"
 aliases:
   - 异色 星彩 闪光
   - Kibo variants
@@ -84,6 +88,8 @@ related:
 order: 13
 minutes: 15
 revisions:
+  - date: "2026-12-06"
+    note: "Added regional Mokoon and Cabbird acquisition/use summaries with individual guides, suffix checks, eggs and care."
   - date: "2026-12-05"
     note: "Added the attributed feeding-station care use for 摩空球 and links to home jobs and workforce planning."
   - date: "2026-12-05"
@@ -113,6 +119,8 @@ revisions:
   - date: "2026-11-28"
     note: Added attributed launch material, exchange and teleport routes from Traditional Chinese posts and screenshots, with regional limits. Published under standing development and deployment authorization; no independent gameplay or language review claimed.
 readerUpdates:
+  - date: "2026-12-06"
+    note: "Added regional Mokoon and Cabbird acquisition/use summaries with individual guides, suffix checks, eggs and care."
   - date: "2026-12-05"
     note: "Added the attributed feeding-station care use for 摩空球 and links to home jobs and workforce planning."
   - date: "2026-12-05"
@@ -142,6 +150,24 @@ readerUpdates:
   - date: "2026-11-28"
     note: Added English guidance with original regional names, source attribution and practical next steps.
 ---
+
+<span id="mokoon-route"></span>
+## 摩空球 / モーキュン: location, feeding care and healing
+
+The China launch references show a **00:27 map → 00:33 glide → 00:47 name and tracking** sequence near the river east of 花环苗境 and west of a long bridge. Use the [original tracking video](https://www.bilibili.com/video/BV1p81yz8EAm/) to compare terrain. This short reference does not establish a complete battle-to-card capture, fixed spawns, card cost or guaranteed success.
+
+[AppMedia’s Japan No.86 guide](https://appmedia.jp/azurpromilia/80624866) lists フリス, no mounting, care suitability and a healing/EX-support special skill. Wind element alone does not establish wind-mark supply. TapTap lists 摩空球 as a China feeding-station care candidate; check an owned individual’s score and traits. Care is separate from producing eggs, milk or honey. The China/Japan identity comparison is based on third-party number, appearance and habitat references, not an official full multilingual table or English client name.
+
+See the individual guide in [Chinese](/zh-hans/kibo/mokoon/) or [Japanese](/ja/kibo/mokoon/).
+
+<span id="cabbird-route"></span>
+## 菜鸡 / キャバード: eggs, cultivation and care
+
+[Japan’s official キャバード page](https://azurpromilia.jp/kibo/cabbird) uses the lettering **CABBIRD**. [AppMedia’s No.13 guide](https://appmedia.jp/azurpromilia/80624626) lists eggs, cultivation and care, distribution maps for 芽吹の谷 / フリス, and evolution from キャベッコ at Lv.40. These are Japan-oriented third-party requirements; CABBIRD website lettering is not confirmation of an English client name.
+
+The [China home-job tool on TapTap](https://www.taptap.cn/tools/35760) separates ordinary 菜鸡 No.13 from No.13A. It provides distribution maps for ordinary No.13 and leaves 13A’s precise habitat unconfirmed. Match the number or suffix before comparing jobs; do not treat tool X/Y as client coordinates. To address an egg shortage, choose a grazing producer, then check the care assignment separately. A care job alone does not establish egg production, a fixed individual score or a daily yield.
+
+The individual guide is available in [Chinese](/zh-hans/kibo/cabbird/) and [Japanese](/ja/kibo/cabbird/).
 
 Use the [Kibo route index](/en/kibo/#practical-kibo-title) to choose a travel, recovery or light-mark route. The new individual guides are available in Chinese and Japanese; the regional steps below remain available in English. Official English client names for 森彩灵蝶 and 柯瑞夏 remain unconfirmed.
 

@@ -7,12 +7,16 @@ title: "キボ攻略：森彩灵蝶の捕獲・鞍と潜能訓練の入手先"
 description: "中国本土の投稿から森彩灵蝶の捕獲、作業台での鞍製作、ホイールへの装備を案内。日本の特典条件や潜能訓練用アイテムの交換先もまとめています。"
 author: Promilia Guide 編集部
 publishedAt: "2026-11-21"
-updatedAt: "2026-12-05"
+updatedAt: "2026-12-06"
 gameVersion: 正式サービス版
 gameRegion: 日本・中国本土、韓国・繁体字版の投稿は別記
 verification: editorial
 status: published
 sourceRefs:
+  - jp-appmedia-mokyun-2026-12-06
+  - jp-appmedia-cabbird-2026-12-06
+  - cn-taptap-catalog-jobs-2026-12-06
+  - jp-cabbird-profile-2026-12-06
   - cn-prismatic-card-mefisto-2026-12-05
   - cn-cycle-shop-weilai-2026-12-05
   - jp-krisha-official-2026-12-02
@@ -46,7 +50,7 @@ sourceRefs:
   - kr-community-capture-budget-2026-11-27
   - kr-community-egg-card-2026-11-27
   - tc-community-weekly-materials-2026-11-28
-sourceRevision: 19
+sourceRevision: 20
 translationStatus: published
 aliases:
   - 异色 星彩 闪光
@@ -70,6 +74,8 @@ related:
 order: 13
 minutes: 15
 revisions:
+  - date: "2026-12-06"
+    note: "モーキュン・キャバードの個別ガイドを追加。番号の後綴り、卵と世話を区別。"
   - date: "2026-12-05"
     note: "中国本土の摩空球に第三者の投食点候補と農園の派工・不足枠リストへの導線を追加。"
   - date: "2026-12-05"
@@ -128,10 +134,12 @@ claimRevisions:
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
   jp-preregister-benefits: 1
-translatedFromRevision: 19
-reviewer: "Codex (publication authorized by December 5 priority implementation request and standing authorization; editorial and translation checks, no independent gameplay or human language review)"
-reviewedAt: "2026-12-05"
+translatedFromRevision: 20
+reviewer: "Codex (December 6 authorized implementation; editorial and translation checks, no independent gameplay or human language review)"
+reviewedAt: "2026-12-06"
 readerUpdates:
+  - date: "2026-12-06"
+    note: "モーキュン・キャバードの個別ガイドを追加。番号の後綴り、卵と世話を区別。"
   - date: "2026-12-05"
     note: "中国本土の摩空球に第三者の投食点候補と農園の派工・不足枠リストへの導線を追加。"
   - date: "2026-12-05"
@@ -161,6 +169,20 @@ readerUpdates:
   - date: "2026-11-28"
     note: 捕獲カードの消費、卵の参考情報、特典キボの受取条件を整理しました。
 ---
+
+<span id="mokoon-route"></span>
+## モーキュン：位置・給餌・回復を用途別に確認
+
+[モーキュンの個別ガイド](/ja/kibo/mokoon/)では、中国本土の公測動画、日本のNo.86資料、TapTapの派工候補を区別しています。中国本土動画の00:27地図、00:33滑空、00:47の名前と追跡から地形を照合できますが、連続した捕獲成功や固定出現の保証ではありません。
+
+給餌の世話担当が必要なら手持ちの作業評価と特性を比較します。日本資料の特殊スキルは回復・EX支援であり、風属性だけで風の刻印を得られるとは判断できません。世話適性と卵・乳・蜜の生産も別です。
+
+<span id="cabbird-route"></span>
+## キャバード：卵の生産と作業枠を分けて考える
+
+[キャバードの入手・卵・作業ガイド](/ja/kibo/cabbird/)は、通常No.13と中国本土のNo.13Aを区別します。中国本土ツールは通常No.13の新芽山谷・弗利斯分布図を掲載し、13Aの具体的な場所は未確認。工具のX/Yはクライアント座標として扱いません。
+
+日本のAppMediaはNo.13の卵・畑仕事・世話、前体キャベッコのLv.40進化を掲載しています。日本の条件を中国本土へ転用せず、卵不足は生産者の放養、作業不足は担当能力として別々に確認しましょう。
 
 個体別の手順は[森彩灵蝶の捕獲と鞍（中国本土版）](/ja/kibo/phantomfly/)、[セレーシャの解放・場所と週捕獲枠](/ja/kibo/krisha/)、[モフリーネの地図検索と孵化](/ja/kibo/downybrinny/)から読めます。このページには捕獲予算・潜能・イベント受取の共通確認を残しています。
 

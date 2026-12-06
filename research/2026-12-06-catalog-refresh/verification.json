@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-06",
+  "scope": "Mokoon, Cabbird and Anais Chinese/Japanese practical details; regional roster checks and three-language discovery",
+  "local": {
+    "typecheck": {
+      "errors": 0,
+      "warnings": 0,
+      "existingHints": 1
+    },
+    "unitTests": 77,
+    "productionNewBrowserTests": 12,
+    "contentChecks": 198,
+    "contentPages": 21,
+    "searchNarrowImagesFilterNoJSChecks": 36,
+    "productionHTML": 100,
+    "guides": 48,
+    "practicalDetailPages": 18,
+    "pagefindPages": 83,
+    "sitemapURLs": 96,
+    "strictBuild": true,
+    "copyAudit": true,
+    "fullBrowserTests": 190
+  },
+  "publication": {
+    "status": "pending"
+  },
+  "limits": [
+    "No new GSC/Bing collection or ranking measurement",
+    "No independent client gameplay or native-language human review",
+    "Mokoon complete capture, fixed respawn and card costs unverified",
+    "Cabbird China evolution level and 13A location unverified",
+    "Wind Kibo continuous China launch route unverified",
+    "Krisha exact Chinese quest, client coordinates, full uncut footage, full official multilingual table and English client name unverified",
+    "AdSense application untouched; ads disabled"
+  ]
+}

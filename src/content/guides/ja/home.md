@@ -7,12 +7,15 @@ title: アズールプロミリア農園攻略｜レシピ解放・栽培・注�
 description: レシピが開かない、種があるのに育たない、注文を作れないときに。繁体字版の開拓ルートを参考に、解放条件・畑・加工・相場・通貨の使い方を整理。
 author: Promilia Guide 編集部
 publishedAt: "2026-11-21"
-updatedAt: "2026-12-05"
+updatedAt: "2026-12-06"
 gameVersion: 正式サービス版
 gameRegion: 日本・中国本土、韓国・繁体字版の投稿は別記
 verification: editorial
 status: published
 sourceRefs:
+  - jp-appmedia-mokyun-2026-12-06
+  - jp-appmedia-cabbird-2026-12-06
+  - cn-taptap-catalog-jobs-2026-12-06
   - cn-taptap-home-jobs-2026-12-05
   - jp-game8-ranch-2026-12-05
   - cn-launch-benefits-images-2026-11-21
@@ -24,7 +27,7 @@ sourceRefs:
   - jp-public-launch-2026-11-26
   - kr-community-auto-seeds-2026-11-27
   - tc-community-home-yamou-2026-11-26
-sourceRevision: 11
+sourceRevision: 12
 translationStatus: published
 aliases:
   - 家园
@@ -37,6 +40,8 @@ related:
 order: 12
 minutes: 17
 revisions:
+  - date: "2026-12-06"
+    note: "キャバードの卵・畑仕事・世話とモーキュンの給餌担当へ接続。放養と世話を区別。"
   - date: "2026-12-05"
     note: "建物別の派工、専用特性の範囲、照料の役割、食材以外の4素材と手入力の不足枠リストを追加。"
   - date: "2026-12-05"
@@ -69,10 +74,12 @@ claimRevisions:
   cn-rewards-conditions: 1
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
-translatedFromRevision: 11
-reviewer: "Codex (publication authorized by December 5 priority implementation request and standing authorization; editorial and translation checks, no independent gameplay or human language review)"
-reviewedAt: "2026-12-05"
+translatedFromRevision: 12
+reviewer: "Codex (December 6 authorized implementation; editorial and translation checks, no independent gameplay or human language review)"
+reviewedAt: "2026-12-06"
 readerUpdates:
+  - date: "2026-12-06"
+    note: "キャバードの卵・畑仕事・世話とモーキュンの給餌担当へ接続。放養と世話を区別。"
   - date: "2026-12-05"
     note: "建物別の派工、専用特性の範囲、照料の役割、食材以外の4素材と手入力の不足枠リストを追加。"
   - date: "2026-12-05"
@@ -86,6 +93,7 @@ readerUpdates:
   - date: "2026-11-28"
     note: 種・配置・食料・保管から生産の問題を探せるよう整理。食料不足の見直し方もまとめました。
 ---
+
 
 ## まずは必要な生産ラインを一つ動かす
 
@@ -192,6 +200,8 @@ readerUpdates:
 乳だけが足りないなら、まずレシピの必要数と在庫の差を調べ、手持ちの生産可能な個体から配置します。在庫が増えなければ、生産状態・照料・食料・回収を確認します。卵が十分で蜜汁が足りないときは、卵の生産役をさらに増やすより、不足素材に合わせて放養を調整してください。加工と注文に使う原料を残してから売却を考えます。
 
 ツールの「基础日均」は転記していません。レベル、照料、天賦、農園の補正、計測手順が十分に示されておらず、安定した時間当たり生産量・週収入・最終構成を比較できないためです。放養枠と実際の生産量は現在のクライアント表示で確認してください。
+
+手持ちのキャバードは[No.13／中国本土13A、卵・畑仕事・世話](/ja/kibo/cabbird/)を、給餌担当は[モーキュンの位置と用途](/ja/kibo/mokoon/)を参照できます。地域の条件と個体の能力を分け、名前だけで配置を決めないようにしましょう。
 
 <span id="china-home-jobs"></span>
 ## 中国本土版の派工：建物を決めてから個体を選ぶ
