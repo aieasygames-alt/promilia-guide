@@ -1044,7 +1044,7 @@
     "kind": "official",
     "url": "https://azurpromilia.manjuu.com/home/news/detail/912104344520888320",
     "publishedAt": "2026-11-24",
-    "checkedAt": "2026-11-24",
+    "checkedAt": "2026-12-06",
     "gameVersion": "公测正式服当期观测公告",
     "gameRegion": "中国大陆",
     "status": "verified",
@@ -1070,7 +1070,7 @@
     "kind": "official",
     "url": "https://azurpromilia.manjuu.com/home/news/detail/912105412612984832",
     "publishedAt": "2026-11-24",
-    "checkedAt": "2026-11-24",
+    "checkedAt": "2026-12-06",
     "gameVersion": "公测正式服当期观测公告",
     "gameRegion": "中国大陆",
     "status": "verified",
@@ -1350,7 +1350,7 @@
     "kind": "official",
     "url": "https://azurpromilia.jp/news/5225",
     "publishedAt": "2026-11-26",
-    "checkedAt": "2026-11-27",
+    "checkedAt": "2026-12-06",
     "gameVersion": "2026-11-26公测后 / 11月27日核查",
     "gameRegion": "日本",
     "status": "verified",
@@ -2436,7 +2436,7 @@
     "kind": "official",
     "url": "https://x.com/AzurPromilia_JP/status/2127342167895237117",
     "publishedAt": "2026-11-30",
-    "checkedAt": "2026-12-01",
+    "checkedAt": "2026-12-06",
     "gameVersion": "日本正式版／12月3日活动预告",
     "gameRegion": "日本",
     "status": "verified",
@@ -2920,7 +2920,7 @@
     "kind": "official",
     "url": "https://www.taptap.cn/moment/875057995979949724",
     "publishedAt": "2026-11-30",
-    "checkedAt": "2026-12-05",
+    "checkedAt": "2026-12-06",
     "gameVersion": "公测正式版",
     "gameRegion": "中国大陆",
     "status": "verified",
@@ -3250,6 +3250,58 @@
         "title": "China App Store: version 1.0.2 and 3.9GB snapshot, December 5",
         "note": "Product-page display only; no installation, full-resource download or gameplay test.",
         "publisher": "Apple / Manjuu"
+      }
+    }
+  },
+  {
+    "id": "cn-travel-pass-2026-12-06",
+    "title": "国服官方：「普罗米利亚游记」现已开启",
+    "publisher": "蓝色星原：旅谣官方 / TapTap",
+    "kind": "official",
+    "url": "https://www.taptap.cn/moment/875057394860689873",
+    "publishedAt": "2026-11-30",
+    "checkedAt": "2026-12-06",
+    "gameVersion": "公测正式版",
+    "gameRegion": "中国大陆",
+    "status": "verified",
+    "excerpt": "2026年11月26日开服后 - 2027年1月5日03:59（UTC+8）；日常每天04:00、周常每周一04:00服务器时间更新；本期任务点数不计入本周点数上限；每期等级达到上限后不再增加。",
+    "note": "浏览器直接读取官方正文。基础版默认解锁，豪华版或游记拾遗为额外购买。未给周上限数字、全奖励、价格、补领机制及结束后宽限期；不将此刷新用于其他玩法或地区。",
+    "evidenceFile": "research/2026-12-06-rewards-deadlines/README.md",
+    "localized": {
+      "ja": {
+        "title": "中国本土公式：普罗米利亚游记の期間と任務更新",
+        "note": "中国本土の游记規則。週ポイント上限値・全報酬・価格・受取猶予は未記載。日本版への転用はしません。"
+      },
+      "en": {
+        "title": "China official: travel-pass dates, task resets and period-task points",
+        "publisher": "China official / TapTap",
+        "note": "Regional rules only. Numeric weekly cap, full rewards, prices and a claim grace period are not specified; English client naming is unverified."
+      }
+    }
+  },
+  {
+    "id": "cn-kibo-community-2026-12-06",
+    "title": "国服官方：奇波星结大作战社区原创征集",
+    "publisher": "蓝色星原：旅谣官方 / TapTap",
+    "kind": "official",
+    "url": "https://www.taptap.cn/moment/877597893060460688",
+    "publishedAt": "2026-12-03",
+    "checkedAt": "2026-12-06",
+    "gameVersion": "公测正式版社区活动",
+    "gameRegion": "国服官方TapTap社区",
+    "status": "verified",
+    "excerpt": "2026年12月3日17:00 - 2027年1月4日23:59；#奇波星结大作战；原创图文20字以上；随机5位京东卡100元各1份、10位小玉立牌各1份；1月10日原帖公布。",
+    "note": "原帖未单列时区；一ID一次获奖，相同活动跨社区仅参加一次。游戏内侦查队积分和网页巢穴奖励与此独立。完整资格、寄送及领奖规则以原帖为准；未代用户投稿或提交个人信息。",
+    "evidenceFile": "research/2026-12-06-rewards-deadlines/README.md",
+    "localized": {
+      "ja": {
+        "title": "中国本土公式：奇波星结大作战のコミュニティ企画",
+        "note": "投稿抽選であり、ゲーム内偵察隊のポイント報酬とは別です。元投稿に時区の別記はありません。"
+      },
+      "en": {
+        "title": "China official: 奇波星结大作战 community submission campaign",
+        "publisher": "China official / TapTap",
+        "note": "Original-content prize draw, separate from in-game scout rewards. The original post does not separately label the timezone; full eligibility and prize terms remain in that post."
       }
     }
   }

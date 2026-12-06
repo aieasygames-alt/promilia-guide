@@ -3,14 +3,18 @@ contentId: resources
 locale: en
 slug: resources
 section: guides
-title: "Azur Promilia Rewards: Kibo Scout Events, Gifts & Skin Conditions"
-description: "Check regional Kibo scout dates and prerequisites, China’s earlier-capture credit, 10-pull thank-you mail and Japan’s paid-pack skin login conditions."
+title: "Azur Promilia Rewards: December Deadlines & Regional Claims"
+description: "Check December 17 banner and scout deadlines, China travel-pass task resets and points rules, regional gifts, web rewards and the separate community campaign."
 claimRefs:
   - jp-preregister-benefits
   - jp-kibo-web-rewards
   - cn-kibo-web-rewards
   - cn-preregister-mail-benefits
 sourceRefs:
+  - cn-travel-pass-2026-12-06
+  - cn-kibo-community-2026-12-06
+  - cn-character-banner-2026-11-24
+  - cn-anima-banner-2026-11-24
   - cn-cycle-shop-weilai-2026-12-05
   - cn-ridu-rules-2026-12-05
   - cn-kibo-scout-2026-12-05
@@ -40,7 +44,7 @@ related:
   - banner-rules
 author: Promilia Guide
 publishedAt: "2026-11-26"
-updatedAt: "2026-12-05"
+updatedAt: "2026-12-06"
 gameVersion: Launch version
 gameRegion: Japan, mainland China and Traditional Chinese editions, described separately
 verification: editorial
@@ -50,13 +54,15 @@ claimRevisions:
   jp-kibo-web-rewards: 1
   cn-kibo-web-rewards: 1
   cn-preregister-mail-benefits: 1
-sourceRevision: 19
-translatedFromRevision: 19
+sourceRevision: 20
+translatedFromRevision: 20
 translationStatus: published
 reviewer: Codex (content review; publication authorized in conversation)
-reviewedAt: "2026-12-05"
-minutes: 8
+reviewedAt: "2026-12-06"
+minutes: 12
 revisions:
+  - date: "2026-12-06"
+    note: "Added regional December deadlines, China travel-pass daily/weekly resets and period-task points, and the separate community campaign."
   - date: "2026-12-05"
     note: "Site review: clarified dated notices and snapshots, aligned existing route references and shared facts, and retained verification limits."
   - date: "2026-12-05"
@@ -88,6 +94,8 @@ revisions:
       authorized by the project owner’s current request and standing deployment
       instruction. No independent language review or gameplay test claimed.
 readerUpdates:
+  - date: "2026-12-06"
+    note: "Added regional December deadlines, China travel-pass daily/weekly resets and period-task points, and the separate community campaign."
   - date: "2026-12-05"
     note: "Site review: clarified dated notices and snapshots, aligned existing route references and shared facts, and retained verification limits."
   - date: "2026-12-05"
@@ -104,6 +112,45 @@ readerUpdates:
     note: Shortened reward-claim advice while preserving regional conditions and
       deadlines.
 ---
+
+<span id="december-deadlines"></span>
+## December deadlines: check the region and claim destination
+
+**The first limited banners and Kibo scout events end on December 17. Japan’s Xiaoyu story event and China’s travel pass have separate deadlines.** These are announced schedules. Check the relevant regional client for current availability, objectives and unclaimed rewards.
+
+| Regional activity | Announced end | Check before the deadline |
+| --- | --- | --- |
+| China: 涂山小玉 / 花之舞 limited banners | December 17, 2026, 03:59 UTC+8 | Character and anima counters, tickets and your budget separately; see [banner rules](/en/guides/banner-rules/) |
+| China: 奇波侦查队 | December 17, 2026, 03:59 UTC+8 | Unlocked targets, points and unclaimed reward tiers |
+| Japan: 塗山小玉 / 花ノ舞 limited banners | December 17, 2026, 04:59 JST | Separate same-category carryover; read Japan’s details for its base rates |
+| Japan: キボ偵察隊 | Original post: December 17, 2026, 04:59; no separate timezone label | Regional event-screen time, story prerequisite and claim status |
+| Japan: 花逢ひの縁契りて story event | January 5, 2027, 04:59 JST | Endings, objective rewards, 流光の欠片 and the exchange shop’s own timer |
+| China: 普罗米利亚游记 travel pass | January 5, 2027, 03:59 UTC+8 | Weekly points, pass level and unlocked rewards |
+
+Banner dates come from the [China character notice](https://azurpromilia.manjuu.com/home/news/detail/912104344520888320), [China anima notice](https://azurpromilia.manjuu.com/home/news/detail/912105412612984832) and [Japan launch notice](https://azurpromilia.jp/news/5225). The two regions’ first-banner deadlines are the same instant; Japan’s scout post still retains its original time without an added timezone. Banner expiry and story-event expiry are separate. A story deadline also does not establish a shop’s closing time.
+
+Check unlocked free objectives and unclaimed attachments approaching expiry before deciding banner spending within your budget. Mail, web-nest rewards and [redeem codes](/en/guides/redeem-codes/) each have their own eligibility and deadlines, covered in their respective sections. These regional names are retained from the sources, not presented as verified English client names.
+
+<span id="china-travel-pass"></span>
+## China 普罗米利亚游记: task resets and the weekly points cap
+
+The [China official November 30 notice](https://www.taptap.cn/moment/875057394860689873) sets this period from **the November 26, 2026 launch until January 5, 2027, 03:59 UTC+8**. Complete pass tasks to earn points and raise the pass level, then claim unlocked rewards. The basic version unlocks by default each period. The deluxe version and 游记拾遗 are additional purchase options; their paid rewards should not be counted as free rewards for everyone. “Travel pass” is a descriptive label here, not a verified English client title.
+
+| Task or progress | Announced rule | How to use it |
+| --- | --- | --- |
+| Daily tasks | Update at 04:00 server time every day | Check today’s completion and available claims before the update |
+| Weekly tasks | Update at 04:00 server time every Monday | Check remaining tasks and weekly points |
+| Current-period tasks | Their points do not count toward the weekly points cap | Identify the task category before assuming the weekly cap stops every kind of contribution |
+| Pass level | Stops increasing once that period’s level cap is reached | Check whether the pass is already at its maximum before diagnosing missing progress |
+
+These are **China travel-pass resets**. They do not establish resets for 日渡尘影, shops, realm Kibo or Japan’s tasks. The post does not give the numeric weekly cap, every level’s rewards, purchase prices, catch-up rules or a post-event claim grace period. Do not turn 04:00 into an additional claim deadline. Use the current pass screen; unresolved issues can be documented with task category, weekly points, level and claim status for [regional support](/en/guides/support/).
+
+<span id="china-kibo-community"></span>
+## China’s 奇波星结大作战 community campaign is separate from the scout event
+
+The [China official December 3 TapTap post](https://www.taptap.cn/moment/877597893060460688) asks for posts showing Starlinked Kibo, or original Kibo-related image-and-text content of at least 20 characters, with **#奇波星结大作战**. Its stated period is **December 3, 2026, 17:00–January 4, 2027, 23:59**, without a separate timezone label. Read the original post’s full terms before participating. This site does not collect entries or shipping details.
+
+The draw offers one RMB100 JD gift card each to five winners and one Xiaoyu acrylic stand each to ten winners. The post schedules results for January 10 in the original thread, limits each ID to one win and participation in the same campaign across communities to once. Meeting the entry conditions does not guarantee a prize or grant in-game scout points or Kibo. For a useful capture record, include the game version, catalog number, map view and action sequence; these help others check [Kibo information](/en/systems/kibo/) more effectively than a result screen alone.
 
 <span id="china-cycle-rewards"></span>
 ## China 日渡尘影: permanent rewards and rotating rewards
