@@ -58,4 +58,4 @@
 
 ## 验证和发布
 
-本地与上线实际结果写入本目录的verification.json及RELEASE.md；未完成前不声明发布。
+已通过[PR #45](https://github.com/aieasygames-alt/promilia-guide/pull/45)上线，功能提交`877a7332957ef3e0e017259f6c84d41e524e8f25`。本地77单元、190桌面／手机浏览器、类型检查、严格构建与文案审计通过；主域名同SHA技术136/136、21页内容198/198、搜索／窄屏／图片／筛选／无JS36/36通过。详见[发布记录](RELEASE.md)及[机器可读摘要](verification.json)。后续记录提交的最新部署以build-info.json与对应Actions为准。

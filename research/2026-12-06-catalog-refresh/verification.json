@@ -19,10 +19,31 @@
     "sitemapURLs": 96,
     "strictBuild": true,
     "copyAudit": true,
-    "fullBrowserTests": 190
+    "fullBrowserTests": 190,
+    "prFullBrowserTests": 190
   },
   "publication": {
-    "status": "pending"
+    "status": "verified",
+    "pullRequest": "https://github.com/aieasygames-alt/promilia-guide/pull/45",
+    "sourceHead": "9673f8609ac64a68a26239524c14073cf4c4c585",
+    "featureCommit": "877a7332957ef3e0e017259f6c84d41e524e8f25",
+    "prCI": "https://github.com/aieasygames-alt/promilia-guide/actions/runs/47597565209",
+    "productionTechnical": {
+      "passed": 136,
+      "total": 136
+    },
+    "productionContent": {
+      "passed": 198,
+      "total": 198,
+      "pages": 21
+    },
+    "productionSearchNarrowImagesFilterNoJS": {
+      "passed": 36,
+      "total": 36
+    },
+    "recordsCommitNote": "A later record-only commit redeploys. The latest identity is build-info.json and its matching main Actions run; the feature-SHA results remain measured historical evidence.",
+    "mainCI": "https://github.com/aieasygames-alt/promilia-guide/actions/runs/47597999914",
+    "mainCIStatus": "success"
   },
   "limits": [
     "No new GSC/Bing collection or ranking measurement",
