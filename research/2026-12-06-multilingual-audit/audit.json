@@ -1,0 +1,5806 @@
+{
+  "date": "2026-12-06",
+  "scope": "Production HTML structure and source metadata; semantic findings are in COVERAGE.md. This is not a native-language human review or an external-source recrawl.",
+  "pages": 100,
+  "guides": 48,
+  "checks": 1989,
+  "failures": [],
+  "locales": {
+    "zh-Hans": 38,
+    "ja": 38,
+    "en": 24
+  },
+  "inventory": [
+    {
+      "route": "/404.html",
+      "lang": "en",
+      "title": "Page not found / 页面未找到 / ページが見つかりません | Promilia Guide",
+      "h1": "Page not found",
+      "canonical": "https://promiliaguide.com/404/",
+      "noindex": true,
+      "alternates": [],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/",
+          "fallback": "Home"
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/",
+          "fallback": "Home"
+        },
+        {
+          "lang": "en",
+          "href": "/en/",
+          "fallback": "Home"
+        }
+      ],
+      "crossLanguageLinks": [
+        {
+          "href": "/zh-hans/",
+          "lang": "zh-Hans",
+          "text": "返回简体首页继续星原之旅 →"
+        },
+        {
+          "href": "/ja/",
+          "lang": "ja",
+          "text": "日本語ホームへ旅の続きを探す →"
+        }
+      ],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/en/characters/",
+      "lang": "en",
+      "title": "Azur Promilia Characters: China Launch Roster & Japan Names | Promilia Guide",
+      "h1": "Azur Promilia characters",
+      "canonical": "https://promiliaguide.com/en/characters/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/characters/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/characters/"
+        },
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/characters/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/characters/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/characters/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/characters/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/characters/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [
+        {
+          "href": "/zh-hans/characters/xiaoyu/",
+          "lang": "zh-Hans",
+          "text": "简体中文详情"
+        },
+        {
+          "href": "/ja/characters/xiaoyu/",
+          "lang": "ja",
+          "text": "日本語の詳細"
+        },
+        {
+          "href": "/zh-hans/characters/maple/",
+          "lang": "zh-Hans",
+          "text": "简体中文详情"
+        },
+        {
+          "href": "/ja/characters/maple/",
+          "lang": "ja",
+          "text": "日本語の詳細"
+        },
+        {
+          "href": "/zh-hans/characters/metsa/",
+          "lang": "zh-Hans",
+          "text": "简体中文详情"
+        },
+        {
+          "href": "/ja/characters/metsa/",
+          "lang": "ja",
+          "text": "日本語の詳細"
+        },
+        {
+          "href": "/zh-hans/characters/anais/",
+          "lang": "zh-Hans",
+          "text": "简体中文详情"
+        },
+        {
+          "href": "/ja/characters/anais/",
+          "lang": "ja",
+          "text": "日本語の詳細"
+        },
+        {
+          "href": "/ja/characters/",
+          "lang": "ja",
+          "text": "日本語"
+        },
+        {
+          "href": "/zh-hans/characters/",
+          "lang": "zh-Hans",
+          "text": "简体中文"
+        }
+      ],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/en/faq/",
+      "lang": "en",
+      "title": "Azur Promilia FAQ: Regions, Rewards, Farming & Kibo | Promilia Guide",
+      "h1": "Azur Promilia FAQ",
+      "canonical": "https://promiliaguide.com/en/faq/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/faq/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/faq/"
+        },
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/faq/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/faq/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/faq/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/faq/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/faq/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 33,
+      "details": 0
+    },
+    {
+      "route": "/en/guides/banner-rules/",
+      "lang": "en",
+      "title": "Azur Promilia Pity & Banners: 90 / 80 Guarantees, Rates & Tickets | Promilia Guide",
+      "h1": "Azur Promilia Pity & Banners: 90 / 80 Guarantees, Rates & Tickets",
+      "canonical": "https://promiliaguide.com/en/guides/banner-rules/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/guides/banner-rules/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/guides/banner-rules/"
+        },
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/guides/banner-rules/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/guides/banner-rules/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/guides/banner-rules/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/guides/banner-rules/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/guides/banner-rules/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/en/guides/cloud-gaming/",
+      "lang": "en",
+      "title": "Azur Promilia Cloud Gaming: Mac, Free Time & Mobile | Promilia Guide",
+      "h1": "Azur Promilia Cloud Gaming: Mac, Free Time & Mobile",
+      "canonical": "https://promiliaguide.com/en/guides/cloud-gaming/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/guides/cloud-gaming/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/guides/cloud-gaming/"
+        },
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/guides/cloud-gaming/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/guides/cloud-gaming/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/guides/cloud-gaming/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/guides/cloud-gaming/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/guides/cloud-gaming/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/en/guides/download/",
+      "lang": "en",
+      "title": "Azur Promilia Download: Japan, Korea, China & SEA Status | Promilia Guide",
+      "h1": "Azur Promilia Download: Japan, Korea, China & SEA Status",
+      "canonical": "https://promiliaguide.com/en/guides/download/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/guides/download/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/guides/download/"
+        },
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/guides/download/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/guides/download/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/guides/download/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/guides/download/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/guides/download/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/en/guides/getting-started/",
+      "lang": "en",
+      "title": "Azur Promilia Beginner Guide: First Steps, Rewards & Dailies | Promilia Guide",
+      "h1": "Azur Promilia Beginner Guide: First Steps, Rewards & Dailies",
+      "canonical": "https://promiliaguide.com/en/guides/getting-started/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/guides/getting-started/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/guides/getting-started/"
+        },
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/guides/getting-started/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/guides/getting-started/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/guides/getting-started/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/guides/getting-started/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/guides/getting-started/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [
+        {
+          "href": "/zh-hans/systems/home/",
+          "text": "Chinese farming guide"
+        },
+        {
+          "href": "/ja/systems/home/",
+          "text": "Japanese farming guide"
+        }
+      ],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/en/guides/global-release/",
+      "lang": "en",
+      "title": "Azur Promilia Global Release Date: English & SEA Status | Promilia Guide",
+      "h1": "Azur Promilia Global Release Date: English & SEA Status",
+      "canonical": "https://promiliaguide.com/en/guides/global-release/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/guides/global-release/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/guides/global-release/"
+        },
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/guides/global-release/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/guides/global-release/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/guides/global-release/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/guides/global-release/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/guides/global-release/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/en/guides/launch/",
+      "lang": "en",
+      "title": "Azur Promilia Launch Checklist: Start, Rewards & Login Help | Promilia Guide",
+      "h1": "Azur Promilia Launch Checklist: Start, Rewards & Login Help",
+      "canonical": "https://promiliaguide.com/en/guides/launch/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/guides/launch/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/guides/launch/"
+        },
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/guides/launch/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/guides/launch/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/guides/launch/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/guides/launch/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/guides/launch/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/en/guides/platforms/",
+      "lang": "en",
+      "title": "Azur Promilia Platforms: Cross-Save, Steam, PS5 & Mac | Promilia Guide",
+      "h1": "Azur Promilia Platforms: Cross-Save, Steam, PS5 & Mac",
+      "canonical": "https://promiliaguide.com/en/guides/platforms/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/guides/platforms/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/guides/platforms/"
+        },
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/guides/platforms/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/guides/platforms/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/guides/platforms/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/guides/platforms/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/guides/platforms/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/en/guides/recharge-return/",
+      "lang": "en",
+      "title": "Azur Promilia China Test Returns: Rates & Claim Rules | Promilia Guide",
+      "h1": "Azur Promilia China Test Returns: Rates & Claim Rules",
+      "canonical": "https://promiliaguide.com/en/guides/recharge-return/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/guides/recharge-return/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/guides/recharge-return/"
+        },
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/guides/recharge-return/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/guides/recharge-return/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/guides/recharge-return/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/guides/recharge-return/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/guides/recharge-return/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/en/guides/redeem-codes/",
+      "lang": "en",
+      "title": "Azur Promilia Codes: AZPR1126, Japan Menu & Deadline | Promilia Guide",
+      "h1": "Azur Promilia Codes: AZPR1126, Japan Menu & Deadline",
+      "canonical": "https://promiliaguide.com/en/guides/redeem-codes/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/guides/redeem-codes/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/guides/redeem-codes/"
+        },
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/guides/redeem-codes/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/guides/redeem-codes/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/guides/redeem-codes/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/guides/redeem-codes/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/guides/redeem-codes/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/en/guides/requirements/",
+      "lang": "en",
+      "title": "Azur Promilia System Requirements & Size: PC, Android, iOS | Promilia Guide",
+      "h1": "Azur Promilia System Requirements & Size: PC, Android, iOS",
+      "canonical": "https://promiliaguide.com/en/guides/requirements/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/guides/requirements/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/guides/requirements/"
+        },
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/guides/requirements/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/guides/requirements/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/guides/requirements/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/guides/requirements/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/guides/requirements/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/en/guides/reroll/",
+      "lang": "en",
+      "title": "Azur Promilia Reroll & Five-Star Selector Guide | Promilia Guide",
+      "h1": "Azur Promilia Reroll & Five-Star Selector Guide",
+      "canonical": "https://promiliaguide.com/en/guides/reroll/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/guides/reroll/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/guides/reroll/"
+        },
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/guides/reroll/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/guides/reroll/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/guides/reroll/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/guides/reroll/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/guides/reroll/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/en/guides/resources/",
+      "lang": "en",
+      "title": "Azur Promilia Rewards: December Deadlines & Regional Claims | Promilia Guide",
+      "h1": "Azur Promilia Rewards: December Deadlines & Regional Claims",
+      "canonical": "https://promiliaguide.com/en/guides/resources/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/guides/resources/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/guides/resources/"
+        },
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/guides/resources/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/guides/resources/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/guides/resources/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/guides/resources/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/guides/resources/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/en/guides/support/",
+      "lang": "en",
+      "title": "Azur Promilia Support: Login, Errors & Missing Rewards | Promilia Guide",
+      "h1": "Azur Promilia Support: Login, Errors & Missing Rewards",
+      "canonical": "https://promiliaguide.com/en/guides/support/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/guides/support/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/guides/support/"
+        },
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/guides/support/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/guides/support/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/guides/support/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/guides/support/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/guides/support/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/en/",
+      "lang": "en",
+      "title": "Azur Promilia Guide: Teams, Kibo, Farming & Downloads | Promilia Guide",
+      "h1": "Azur Promilia GuideA new world.A clearer way in.",
+      "canonical": "https://promiliaguide.com/en/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/"
+        },
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [
+        {
+          "href": "/zh-hans/",
+          "lang": "zh-Hans",
+          "text": "简体中文"
+        },
+        {
+          "href": "/ja/",
+          "lang": "ja",
+          "text": "日本語"
+        }
+      ],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/en/kibo/",
+      "lang": "en",
+      "title": "Azur Promilia Kibo: 24 Official Names & Launch Artwork | Promilia Guide",
+      "h1": "Azur Promilia Kibo names & artwork",
+      "canonical": "https://promiliaguide.com/en/kibo/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/kibo/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/kibo/"
+        },
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/kibo/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/kibo/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/kibo/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/kibo/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/kibo/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [
+        {
+          "href": "/zh-hans/kibo/phantomfly/",
+          "lang": "zh-Hans",
+          "text": "简体中文详情"
+        },
+        {
+          "href": "/ja/kibo/phantomfly/",
+          "lang": "ja",
+          "text": "日本語の詳細"
+        },
+        {
+          "href": "/zh-hans/kibo/krisha/",
+          "lang": "zh-Hans",
+          "text": "简体中文详情"
+        },
+        {
+          "href": "/ja/kibo/krisha/",
+          "lang": "ja",
+          "text": "日本語の詳細"
+        },
+        {
+          "href": "/zh-hans/kibo/downybrinny/",
+          "lang": "zh-Hans",
+          "text": "简体中文详情"
+        },
+        {
+          "href": "/ja/kibo/downybrinny/",
+          "lang": "ja",
+          "text": "日本語の詳細"
+        },
+        {
+          "href": "/zh-hans/kibo/mokoon/",
+          "lang": "zh-Hans",
+          "text": "简体中文详情"
+        },
+        {
+          "href": "/ja/kibo/mokoon/",
+          "lang": "ja",
+          "text": "日本語の詳細"
+        },
+        {
+          "href": "/zh-hans/kibo/cabbird/",
+          "lang": "zh-Hans",
+          "text": "简体中文详情"
+        },
+        {
+          "href": "/ja/kibo/cabbird/",
+          "lang": "ja",
+          "text": "日本語の詳細"
+        },
+        {
+          "href": "/ja/kibo/",
+          "lang": "ja",
+          "text": "日本語"
+        },
+        {
+          "href": "/zh-hans/kibo/",
+          "lang": "zh-Hans",
+          "text": "简体中文"
+        }
+      ],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/en/privacy/",
+      "lang": "en",
+      "title": "Privacy policy | Promilia Guide",
+      "h1": "Privacy policy",
+      "canonical": "https://promiliaguide.com/en/privacy/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/privacy/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/privacy/"
+        },
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/privacy/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/privacy/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/privacy/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/privacy/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/privacy/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/en/search/",
+      "lang": "en",
+      "title": "Search English Azur Promilia Guides | Promilia Guide",
+      "h1": "Search English guides",
+      "canonical": "https://promiliaguide.com/en/search/",
+      "noindex": true,
+      "alternates": [],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/",
+          "fallback": "Home"
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/",
+          "fallback": "Home"
+        },
+        {
+          "lang": "en",
+          "href": "/en/",
+          "fallback": "Home"
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/en/systems/combat/",
+      "lang": "en",
+      "title": "Azur Promilia Combat Guide: Xiaoyu Build, Teams & Kibo | Promilia Guide",
+      "h1": "Azur Promilia Combat Guide: Xiaoyu Build, Teams & Kibo",
+      "canonical": "https://promiliaguide.com/en/systems/combat/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/systems/combat/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/systems/combat/"
+        },
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/systems/combat/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/systems/combat/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/systems/combat/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/systems/combat/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/systems/combat/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [
+        {
+          "href": "/zh-hans/characters/anais/",
+          "text": "Chinese"
+        },
+        {
+          "href": "/ja/characters/anais/",
+          "text": "Japanese"
+        },
+        {
+          "href": "/ja/kibo/downybrinny/",
+          "lang": "ja",
+          "text": "モフリーネ acquisition guide (Japanese)"
+        },
+        {
+          "href": "/zh-hans/characters/xiaoyu/",
+          "text": "Chinese"
+        },
+        {
+          "href": "/ja/characters/xiaoyu/",
+          "text": "Japanese"
+        },
+        {
+          "href": "/zh-hans/characters/maple/",
+          "text": "Chinese"
+        },
+        {
+          "href": "/ja/characters/maple/",
+          "text": "Japanese"
+        },
+        {
+          "href": "/ja/characters/metsa/",
+          "text": "Japanese Metsa detail"
+        }
+      ],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/en/systems/home/",
+      "lang": "en",
+      "title": "Azur Promilia Farm Guide: Recipes, Orders & Production | Promilia Guide",
+      "h1": "Azur Promilia Farm Guide: Recipes, Orders & Production",
+      "canonical": "https://promiliaguide.com/en/systems/home/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/systems/home/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/systems/home/"
+        },
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/systems/home/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/systems/home/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/systems/home/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/systems/home/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/systems/home/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [
+        {
+          "href": "/zh-hans/kibo/cabbird/",
+          "text": "Chinese"
+        },
+        {
+          "href": "/ja/kibo/cabbird/",
+          "text": "Japanese"
+        },
+        {
+          "href": "/zh-hans/kibo/mokoon/",
+          "text": "Chinese"
+        },
+        {
+          "href": "/ja/kibo/mokoon/",
+          "text": "Japanese"
+        }
+      ],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/en/systems/kibo/",
+      "lang": "en",
+      "title": "Azur Promilia Kibo Guide: Butterfly Capture, Saddle & Training | Promilia Guide",
+      "h1": "Azur Promilia Kibo Guide: Butterfly Capture, Saddle & Training",
+      "canonical": "https://promiliaguide.com/en/systems/kibo/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/systems/kibo/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/systems/kibo/"
+        },
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/systems/kibo/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/systems/kibo/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/systems/kibo/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/systems/kibo/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/systems/kibo/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [
+        {
+          "href": "/zh-hans/kibo/mokoon/",
+          "text": "Chinese"
+        },
+        {
+          "href": "/ja/kibo/mokoon/",
+          "text": "Japanese"
+        },
+        {
+          "href": "/zh-hans/kibo/cabbird/",
+          "text": "Chinese"
+        },
+        {
+          "href": "/ja/kibo/cabbird/",
+          "text": "Japanese"
+        },
+        {
+          "href": "/ja/kibo/downybrinny/",
+          "lang": "ja",
+          "text": "モフリーネ detail (Japanese)"
+        },
+        {
+          "href": "/zh-hans/kibo/phantomfly/",
+          "text": "Chinese"
+        },
+        {
+          "href": "/ja/kibo/phantomfly/",
+          "text": "Japanese"
+        }
+      ],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/",
+      "lang": "en",
+      "title": "Choose language / 选择语言 / 言語を選択 | Promilia Guide",
+      "h1": "Every journeybegins with a little guidance.",
+      "canonical": "https://promiliaguide.com/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/"
+        },
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [
+        {
+          "href": "/zh-hans/",
+          "lang": "zh-Hans",
+          "text": "01 / ZH-HANS简体中文星原旅伴"
+        },
+        {
+          "href": "/ja/",
+          "lang": "ja",
+          "text": "02 / JA日本語Promilia Guide"
+        }
+      ],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/ja/about/",
+      "lang": "ja",
+      "title": "このサイトについて | Promilia Guide",
+      "h1": "このサイトについて",
+      "canonical": "https://promiliaguide.com/ja/about/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/about/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/about/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/about/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/about/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/about/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/",
+          "fallback": "ホーム"
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/ja/characters/anais/",
+      "lang": "ja",
+      "title": "アニスの使い方：回復・重撃支援・編成と装備 | Promilia Guide",
+      "h1": "アニス",
+      "canonical": "https://promiliaguide.com/ja/characters/anais/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/characters/anais/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/characters/anais/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/characters/anais/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/characters/anais/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/characters/anais/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/",
+          "fallback": "ホーム"
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/ja/characters/",
+      "lang": "ja",
+      "title": "アズールプロミリアのキャラ一覧｜公式紹介・中国本土ガチャ告知 | Promilia Guide",
+      "h1": "キャラクター",
+      "canonical": "https://promiliaguide.com/ja/characters/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/characters/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/characters/"
+        },
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/characters/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/characters/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/characters/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/characters/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/characters/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/ja/characters/maple/",
+      "lang": "ja",
+      "title": "メイプルの使い方・編成・アニマと装備 | Promilia Guide",
+      "h1": "メイプル",
+      "canonical": "https://promiliaguide.com/ja/characters/maple/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/characters/maple/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/characters/maple/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/characters/maple/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/characters/maple/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/characters/maple/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/",
+          "fallback": "ホーム"
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/ja/characters/metsa/",
+      "lang": "ja",
+      "title": "メーツァの使い方・おすすめアニマと装備｜アズールプロミリア | Promilia Guide",
+      "h1": "メーツァ",
+      "canonical": "https://promiliaguide.com/ja/characters/metsa/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/characters/metsa/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/characters/metsa/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/characters/metsa/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/characters/metsa/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/characters/metsa/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/",
+          "fallback": "ホーム"
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/ja/characters/xiaoyu/",
+      "lang": "ja",
+      "title": "塗山小玉の使い方・編成・アニマと装備 | Promilia Guide",
+      "h1": "塗山小玉",
+      "canonical": "https://promiliaguide.com/ja/characters/xiaoyu/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/characters/xiaoyu/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/characters/xiaoyu/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/characters/xiaoyu/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/characters/xiaoyu/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/characters/xiaoyu/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/",
+          "fallback": "ホーム"
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/ja/contact/",
+      "lang": "ja",
+      "title": "修正・お問い合わせ | Promilia Guide",
+      "h1": "修正・お問い合わせ",
+      "canonical": "https://promiliaguide.com/ja/contact/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/contact/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/contact/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/contact/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/contact/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/contact/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/",
+          "fallback": "ホーム"
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/ja/database/",
+      "lang": "ja",
+      "title": "アズールプロミリア図鑑：キャラ・キボ・地域・システム | Promilia Guide",
+      "h1": "アズールプロミリア図鑑：キャラ・キボ・地域・システム",
+      "canonical": "https://promiliaguide.com/ja/database/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/database/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/database/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/database/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/database/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/database/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/",
+          "fallback": "ホーム"
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/ja/editorial-policy/",
+      "lang": "ja",
+      "title": "編集方針 | Promilia Guide",
+      "h1": "編集方針",
+      "canonical": "https://promiliaguide.com/ja/editorial-policy/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/editorial-policy/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/editorial-policy/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/editorial-policy/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/editorial-policy/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/editorial-policy/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/",
+          "fallback": "ホーム"
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/ja/faq/",
+      "lang": "ja",
+      "title": "アズールプロミリア よくある質問：開始・報酬・攻略 | Promilia Guide",
+      "h1": "アズールプロミリア よくある質問：開始・報酬・攻略",
+      "canonical": "https://promiliaguide.com/ja/faq/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/faq/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/faq/"
+        },
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/faq/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/faq/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/faq/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/faq/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/faq/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 33,
+      "details": 0
+    },
+    {
+      "route": "/ja/guides/banner-rules/",
+      "lang": "ja",
+      "title": "アズプロのガチャ天井：限定90・80回、初心者30回と引き継ぎ | Promilia Guide",
+      "h1": "アズプロのガチャ天井：限定90・80回、初心者30回と引き継ぎ",
+      "canonical": "https://promiliaguide.com/ja/guides/banner-rules/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/guides/banner-rules/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/guides/banner-rules/"
+        },
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/guides/banner-rules/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/guides/banner-rules/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/guides/banner-rules/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/guides/banner-rules/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/guides/banner-rules/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/ja/guides/cloud-gaming/",
+      "lang": "ja",
+      "title": "アズールプロミリアはMacで遊べる？日本版の対応とクラウド版 | Promilia Guide",
+      "h1": "アズールプロミリアはMacで遊べる？日本版の対応とクラウド版",
+      "canonical": "https://promiliaguide.com/ja/guides/cloud-gaming/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/guides/cloud-gaming/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/guides/cloud-gaming/"
+        },
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/guides/cloud-gaming/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/guides/cloud-gaming/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/guides/cloud-gaming/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/guides/cloud-gaming/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/guides/cloud-gaming/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/ja/guides/download/",
+      "lang": "ja",
+      "title": "アズールプロミリアのダウンロード｜PC・スマホの公式配布先と手順 | Promilia Guide",
+      "h1": "アズールプロミリアのダウンロード｜PC・スマホの公式配布先と手順",
+      "canonical": "https://promiliaguide.com/ja/guides/download/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/guides/download/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/guides/download/"
+        },
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/guides/download/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/guides/download/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/guides/download/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/guides/download/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/guides/download/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/ja/guides/getting-started/",
+      "lang": "ja",
+      "title": "アズールプロミリア初心者攻略｜序盤・特典・デイリー | Promilia Guide",
+      "h1": "アズールプロミリア初心者攻略｜序盤・特典・デイリー",
+      "canonical": "https://promiliaguide.com/ja/guides/getting-started/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/guides/getting-started/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/guides/getting-started/"
+        },
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/guides/getting-started/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/guides/getting-started/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/guides/getting-started/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/guides/getting-started/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/guides/getting-started/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/ja/guides/global-release/",
+      "lang": "ja",
+      "title": "アズールプロミリアの海外版｜韓国・繁体字・SEAと英語版の予定 | Promilia Guide",
+      "h1": "アズールプロミリアの海外版｜韓国・繁体字・SEAと英語版の予定",
+      "canonical": "https://promiliaguide.com/ja/guides/global-release/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/guides/global-release/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/guides/global-release/"
+        },
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/guides/global-release/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/guides/global-release/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/guides/global-release/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/guides/global-release/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/guides/global-release/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/ja/guides/",
+      "lang": "ja",
+      "title": "アズールプロミリア初心者攻略｜ダウンロード・容量・特典 | Promilia Guide",
+      "h1": "初心者ガイド",
+      "canonical": "https://promiliaguide.com/ja/guides/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/guides/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/guides/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/guides/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/guides/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/guides/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/",
+          "fallback": "ホーム"
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/ja/guides/launch/",
+      "lang": "ja",
+      "title": "アズールプロミリア配信日・開始時間｜ダウンロードと特典 | Promilia Guide",
+      "h1": "アズールプロミリア配信日・開始時間｜ダウンロードと特典",
+      "canonical": "https://promiliaguide.com/ja/guides/launch/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/guides/launch/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/guides/launch/"
+        },
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/guides/launch/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/guides/launch/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/guides/launch/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/guides/launch/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/guides/launch/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/ja/guides/platforms/",
+      "lang": "ja",
+      "title": "アズールプロミリアのPC版・対応機種｜PS5・Steam・データ共有 | Promilia Guide",
+      "h1": "アズールプロミリアのPC版・対応機種｜PS5・Steam・データ共有",
+      "canonical": "https://promiliaguide.com/ja/guides/platforms/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/guides/platforms/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/guides/platforms/"
+        },
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/guides/platforms/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/guides/platforms/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/guides/platforms/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/guides/platforms/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/guides/platforms/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/ja/guides/recharge-return/",
+      "lang": "ja",
+      "title": "アズールプロミリア中国本土テスト課金返還：割合・受取条件 | Promilia Guide",
+      "h1": "アズールプロミリア中国本土テスト課金返還：割合・受取条件",
+      "canonical": "https://promiliaguide.com/ja/guides/recharge-return/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/guides/recharge-return/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/guides/recharge-return/"
+        },
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/guides/recharge-return/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/guides/recharge-return/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/guides/recharge-return/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/guides/recharge-return/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/guides/recharge-return/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/ja/guides/redeem-codes/",
+      "lang": "ja",
+      "title": "アズールプロミリアのシリアルコード｜AZPR1126の入力方法・期限 | Promilia Guide",
+      "h1": "アズールプロミリアのシリアルコード｜AZPR1126の入力方法・期限",
+      "canonical": "https://promiliaguide.com/ja/guides/redeem-codes/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/guides/redeem-codes/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/guides/redeem-codes/"
+        },
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/guides/redeem-codes/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/guides/redeem-codes/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/guides/redeem-codes/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/guides/redeem-codes/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/guides/redeem-codes/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/ja/guides/requirements/",
+      "lang": "ja",
+      "title": "アズールプロミリアの容量・推奨スペック｜スマホ・PC対応 | Promilia Guide",
+      "h1": "アズールプロミリアの容量・推奨スペック｜スマホ・PC対応",
+      "canonical": "https://promiliaguide.com/ja/guides/requirements/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/guides/requirements/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/guides/requirements/"
+        },
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/guides/requirements/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/guides/requirements/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/guides/requirements/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/guides/requirements/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/guides/requirements/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/ja/guides/reroll/",
+      "lang": "ja",
+      "title": "アズプロのリセマラ判断｜初心者ガチャ・特典と中国本土の選択例 | Promilia Guide",
+      "h1": "アズプロのリセマラ判断｜初心者ガチャ・特典と中国本土の選択例",
+      "canonical": "https://promiliaguide.com/ja/guides/reroll/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/guides/reroll/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/guides/reroll/"
+        },
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/guides/reroll/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/guides/reroll/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/guides/reroll/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/guides/reroll/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/guides/reroll/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/ja/guides/resources/",
+      "lang": "ja",
+      "title": "アズプロの特典と12月の期限：キボ偵察隊・地域別報酬 | Promilia Guide",
+      "h1": "アズプロの特典と12月の期限：キボ偵察隊・地域別報酬",
+      "canonical": "https://promiliaguide.com/ja/guides/resources/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/guides/resources/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/guides/resources/"
+        },
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/guides/resources/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/guides/resources/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/guides/resources/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/guides/resources/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/guides/resources/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/ja/guides/support/",
+      "lang": "ja",
+      "title": "アズールプロミリアの問い合わせ先｜ログイン・不具合・アカウント | Promilia Guide",
+      "h1": "アズールプロミリアの問い合わせ先｜ログイン・不具合・アカウント",
+      "canonical": "https://promiliaguide.com/ja/guides/support/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/guides/support/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/guides/support/"
+        },
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/guides/support/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/guides/support/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/guides/support/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/guides/support/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/guides/support/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/ja/",
+      "lang": "ja",
+      "title": "アズールプロミリア攻略｜ダウンロード・容量・特典 | Promilia Guide",
+      "h1": "アズールプロミリア攻略星原への一歩に、確かな道しるべを。✧",
+      "canonical": "https://promiliaguide.com/ja/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/"
+        },
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/ja/kibo/cabbird/",
+      "lang": "ja",
+      "title": "キャバードの入手と使い道：卵・畑仕事・世話 | Promilia Guide",
+      "h1": "キャバード",
+      "canonical": "https://promiliaguide.com/ja/kibo/cabbird/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/kibo/cabbird/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/kibo/cabbird/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/kibo/cabbird/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/kibo/cabbird/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/kibo/cabbird/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/",
+          "fallback": "ホーム"
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/ja/kibo/downybrinny/",
+      "lang": "ja",
+      "title": "モフリーネの入手方法と使い道｜出現場所・タマゴ・孵化 | Promilia Guide",
+      "h1": "モフリーネ",
+      "canonical": "https://promiliaguide.com/ja/kibo/downybrinny/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/kibo/downybrinny/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/kibo/downybrinny/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/kibo/downybrinny/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/kibo/downybrinny/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/kibo/downybrinny/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/",
+          "fallback": "ホーム"
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/ja/kibo/",
+      "lang": "ja",
+      "title": "アズールプロミリアのキボ一覧｜中国本土公式の24名・紹介画像 | Promilia Guide",
+      "h1": "キボ",
+      "canonical": "https://promiliaguide.com/ja/kibo/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/kibo/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/kibo/"
+        },
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/kibo/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/kibo/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/kibo/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/kibo/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/kibo/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/ja/kibo/krisha/",
+      "lang": "ja",
+      "title": "セレーシャの入手・使い道｜解放任務・場所・週の捕獲枠 | Promilia Guide",
+      "h1": "セレーシャ",
+      "canonical": "https://promiliaguide.com/ja/kibo/krisha/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/kibo/krisha/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/kibo/krisha/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/kibo/krisha/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/kibo/krisha/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/kibo/krisha/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/",
+          "fallback": "ホーム"
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/ja/kibo/mokoon/",
+      "lang": "ja",
+      "title": "モーキュンの入手と使い道：位置動画・世話・回復支援 | Promilia Guide",
+      "h1": "モーキュン",
+      "canonical": "https://promiliaguide.com/ja/kibo/mokoon/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/kibo/mokoon/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/kibo/mokoon/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/kibo/mokoon/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/kibo/mokoon/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/kibo/mokoon/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/",
+          "fallback": "ホーム"
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/ja/kibo/phantomfly/",
+      "lang": "ja",
+      "title": "モルフォーレの入手・鞍と飛行条件｜森彩灵蝶の地域別ガイド | Promilia Guide",
+      "h1": "モルフォーレ",
+      "canonical": "https://promiliaguide.com/ja/kibo/phantomfly/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/kibo/phantomfly/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/kibo/phantomfly/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/kibo/phantomfly/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/kibo/phantomfly/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/kibo/phantomfly/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/",
+          "fallback": "ホーム"
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/ja/privacy/",
+      "lang": "ja",
+      "title": "プライバシーポリシー | Promilia Guide",
+      "h1": "プライバシーポリシー",
+      "canonical": "https://promiliaguide.com/ja/privacy/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/privacy/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/privacy/"
+        },
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/privacy/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/privacy/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/privacy/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/privacy/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/privacy/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/ja/search/",
+      "lang": "ja",
+      "title": "サイト内検索 | Promilia Guide",
+      "h1": "サイト内検索",
+      "canonical": "https://promiliaguide.com/ja/search/",
+      "noindex": true,
+      "alternates": [],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/search/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/search/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/",
+          "fallback": "ホーム"
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/ja/systems/combat/",
+      "lang": "ja",
+      "title": "アズプロの戦闘ガイド｜塗山小玉の編成・キボ・装備 | Promilia Guide",
+      "h1": "アズプロの戦闘ガイド｜塗山小玉の編成・キボ・装備",
+      "canonical": "https://promiliaguide.com/ja/systems/combat/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/systems/combat/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/systems/combat/"
+        },
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/systems/combat/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/systems/combat/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/systems/combat/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/systems/combat/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/systems/combat/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/ja/systems/home/",
+      "lang": "ja",
+      "title": "アズールプロミリア農園攻略｜レシピ解放・栽培・注文と加工 | Promilia Guide",
+      "h1": "アズールプロミリア農園攻略｜レシピ解放・栽培・注文と加工",
+      "canonical": "https://promiliaguide.com/ja/systems/home/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/systems/home/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/systems/home/"
+        },
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/systems/home/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/systems/home/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/systems/home/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/systems/home/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/systems/home/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/ja/systems/",
+      "lang": "ja",
+      "title": "アズールプロミリアのシステム｜戦闘・キボ・農園 | Promilia Guide",
+      "h1": "システム",
+      "canonical": "https://promiliaguide.com/ja/systems/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/systems/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/systems/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/systems/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/systems/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/systems/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/",
+          "fallback": "ホーム"
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/ja/systems/kibo/",
+      "lang": "ja",
+      "title": "キボ攻略：森彩灵蝶の捕獲・鞍と潜能訓練の入手先 | Promilia Guide",
+      "h1": "キボ攻略：森彩灵蝶の捕獲・鞍と潜能訓練の入手先",
+      "canonical": "https://promiliaguide.com/ja/systems/kibo/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/systems/kibo/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/systems/kibo/"
+        },
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/systems/kibo/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/systems/kibo/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/systems/kibo/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/systems/kibo/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/systems/kibo/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/ja/updates/",
+      "lang": "ja",
+      "title": "アズールプロミリア攻略の更新情報｜地域・出典と変更履歴 | Promilia Guide",
+      "h1": "更新情報",
+      "canonical": "https://promiliaguide.com/ja/updates/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/updates/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/updates/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/updates/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/updates/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/updates/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/",
+          "fallback": "ホーム"
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/zh-hans/about/",
+      "lang": "zh-Hans",
+      "title": "关于本站 | Promilia Guide",
+      "h1": "关于本站",
+      "canonical": "https://promiliaguide.com/zh-hans/about/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/about/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/about/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/about/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/about/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/about/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/",
+          "fallback": "首页"
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/zh-hans/characters/anais/",
+      "lang": "zh-Hans",
+      "title": "艾妮丝／アニス攻略：治疗、重击支援、配队与装备 | Promilia Guide",
+      "h1": "艾妮丝",
+      "canonical": "https://promiliaguide.com/zh-hans/characters/anais/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/characters/anais/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/characters/anais/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/characters/anais/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/characters/anais/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/characters/anais/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/",
+          "fallback": "首页"
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/zh-hans/characters/",
+      "lang": "zh-Hans",
+      "title": "蓝色星原角色一览｜官方介绍与国服公测卡池 | Promilia Guide",
+      "h1": "角色",
+      "canonical": "https://promiliaguide.com/zh-hans/characters/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/characters/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/characters/"
+        },
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/characters/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/characters/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/characters/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/characters/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/characters/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/zh-hans/characters/maple/",
+      "lang": "zh-Hans",
+      "title": "枫糖攻略：配队、技能触发与装备选择 | Promilia Guide",
+      "h1": "枫糖",
+      "canonical": "https://promiliaguide.com/zh-hans/characters/maple/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/characters/maple/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/characters/maple/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/characters/maple/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/characters/maple/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/characters/maple/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/",
+          "fallback": "首页"
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/zh-hans/characters/metsa/",
+      "lang": "zh-Hans",
+      "title": "メーツァ（Metsa）技能循环、配队与装备｜日服公测攻略 | Promilia Guide",
+      "h1": "メーツァ",
+      "canonical": "https://promiliaguide.com/zh-hans/characters/metsa/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/characters/metsa/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/characters/metsa/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/characters/metsa/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/characters/metsa/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/characters/metsa/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/",
+          "fallback": "首页"
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/zh-hans/characters/xiaoyu/",
+      "lang": "zh-Hans",
+      "title": "涂山小玉攻略：配队、技能触发与装备选择 | Promilia Guide",
+      "h1": "涂山小玉",
+      "canonical": "https://promiliaguide.com/zh-hans/characters/xiaoyu/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/characters/xiaoyu/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/characters/xiaoyu/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/characters/xiaoyu/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/characters/xiaoyu/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/characters/xiaoyu/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/",
+          "fallback": "首页"
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/zh-hans/contact/",
+      "lang": "zh-Hans",
+      "title": "纠错与反馈 | Promilia Guide",
+      "h1": "纠错与反馈",
+      "canonical": "https://promiliaguide.com/zh-hans/contact/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/contact/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/contact/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/contact/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/contact/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/contact/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/",
+          "fallback": "首页"
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/zh-hans/database/",
+      "lang": "zh-Hans",
+      "title": "蓝色星原图鉴：角色、奇波、地区与系统索引 | Promilia Guide",
+      "h1": "蓝色星原图鉴：角色、奇波、地区与系统索引",
+      "canonical": "https://promiliaguide.com/zh-hans/database/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/database/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/database/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/database/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/database/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/database/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/",
+          "fallback": "首页"
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/zh-hans/editorial-policy/",
+      "lang": "zh-Hans",
+      "title": "编辑规范 | Promilia Guide",
+      "h1": "编辑规范",
+      "canonical": "https://promiliaguide.com/zh-hans/editorial-policy/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/editorial-policy/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/editorial-policy/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/editorial-policy/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/editorial-policy/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/editorial-policy/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/",
+          "fallback": "首页"
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/zh-hans/faq/",
+      "lang": "zh-Hans",
+      "title": "蓝色星原常见问题：开服、福利、图鉴与玩法答疑 | Promilia Guide",
+      "h1": "蓝色星原常见问题：开服、福利、图鉴与玩法答疑",
+      "canonical": "https://promiliaguide.com/zh-hans/faq/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/faq/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/faq/"
+        },
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/faq/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/faq/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/faq/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/faq/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/faq/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 33,
+      "details": 0
+    },
+    {
+      "route": "/zh-hans/guides/banner-rules/",
+      "lang": "zh-Hans",
+      "title": "蓝色星原抽卡保底与常驻自选：90／80／30次、50次自选 | Promilia Guide",
+      "h1": "蓝色星原抽卡保底与常驻自选：90／80／30次、50次自选",
+      "canonical": "https://promiliaguide.com/zh-hans/guides/banner-rules/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/guides/banner-rules/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/guides/banner-rules/"
+        },
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/guides/banner-rules/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/guides/banner-rules/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/guides/banner-rules/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/guides/banner-rules/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/guides/banner-rules/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/zh-hans/guides/cloud-gaming/",
+      "lang": "zh-Hans",
+      "title": "云·蓝色星原怎么玩：Mac网页、免费时长与手机配置 | Promilia Guide",
+      "h1": "云·蓝色星原怎么玩：Mac网页、免费时长与手机配置",
+      "canonical": "https://promiliaguide.com/zh-hans/guides/cloud-gaming/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/guides/cloud-gaming/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/guides/cloud-gaming/"
+        },
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/guides/cloud-gaming/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/guides/cloud-gaming/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/guides/cloud-gaming/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/guides/cloud-gaming/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/guides/cloud-gaming/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/zh-hans/guides/download/",
+      "lang": "zh-Hans",
+      "title": "蓝色星原官方下载：国服、日服、繁中与韩国PC手机入口 | Promilia Guide",
+      "h1": "蓝色星原官方下载：国服、日服、繁中与韩国PC手机入口",
+      "canonical": "https://promiliaguide.com/zh-hans/guides/download/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/guides/download/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/guides/download/"
+        },
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/guides/download/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/guides/download/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/guides/download/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/guides/download/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/guides/download/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/zh-hans/guides/getting-started/",
+      "lang": "zh-Hans",
+      "title": "蓝色星原新手攻略：主线、福利、首次抽卡与每日任务 | Promilia Guide",
+      "h1": "蓝色星原新手攻略：主线、福利、首次抽卡与每日任务",
+      "canonical": "https://promiliaguide.com/zh-hans/guides/getting-started/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/guides/getting-started/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/guides/getting-started/"
+        },
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/guides/getting-started/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/guides/getting-started/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/guides/getting-started/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/guides/getting-started/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/guides/getting-started/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/zh-hans/guides/global-release/",
+      "lang": "zh-Hans",
+      "title": "蓝色星原日服与国际服：韩服、繁中、SEA下载和英语版时间 | Promilia Guide",
+      "h1": "蓝色星原日服与国际服：韩服、繁中、SEA下载和英语版时间",
+      "canonical": "https://promiliaguide.com/zh-hans/guides/global-release/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/guides/global-release/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/guides/global-release/"
+        },
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/guides/global-release/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/guides/global-release/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/guides/global-release/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/guides/global-release/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/guides/global-release/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/zh-hans/guides/",
+      "lang": "zh-Hans",
+      "title": "蓝色星原开荒攻略｜下载、配置、公测福利与首抽 | Promilia Guide",
+      "h1": "开荒攻略",
+      "canonical": "https://promiliaguide.com/zh-hans/guides/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/guides/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/guides/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/guides/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/guides/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/guides/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/",
+          "fallback": "首页"
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/zh-hans/guides/launch/",
+      "lang": "zh-Hans",
+      "title": "蓝色星原公测时间与上线状态：下载、福利和登录问题 | Promilia Guide",
+      "h1": "蓝色星原公测时间与上线状态：下载、福利和登录问题",
+      "canonical": "https://promiliaguide.com/zh-hans/guides/launch/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/guides/launch/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/guides/launch/"
+        },
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/guides/launch/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/guides/launch/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/guides/launch/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/guides/launch/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/guides/launch/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/zh-hans/guides/platforms/",
+      "lang": "zh-Hans",
+      "title": "蓝色星原PC与手机平台：Windows、PS5、Steam和进度互通 | Promilia Guide",
+      "h1": "蓝色星原PC与手机平台：Windows、PS5、Steam和进度互通",
+      "canonical": "https://promiliaguide.com/zh-hans/guides/platforms/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/guides/platforms/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/guides/platforms/"
+        },
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/guides/platforms/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/guides/platforms/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/guides/platforms/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/guides/platforms/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/guides/platforms/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/zh-hans/guides/recharge-return/",
+      "lang": "zh-Hans",
+      "title": "蓝色星原测试充值返还：比例、查询入口、凭证与领取期限 | Promilia Guide",
+      "h1": "蓝色星原测试充值返还：比例、查询入口、凭证与领取期限",
+      "canonical": "https://promiliaguide.com/zh-hans/guides/recharge-return/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/guides/recharge-return/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/guides/recharge-return/"
+        },
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/guides/recharge-return/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/guides/recharge-return/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/guides/recharge-return/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/guides/recharge-return/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/guides/recharge-return/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/zh-hans/guides/redeem-codes/",
+      "lang": "zh-Hans",
+      "title": "蓝色星原兑换码：日服AZPR1126、输入方法与期限 | Promilia Guide",
+      "h1": "蓝色星原兑换码：日服AZPR1126、输入方法与期限",
+      "canonical": "https://promiliaguide.com/zh-hans/guides/redeem-codes/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/guides/redeem-codes/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/guides/redeem-codes/"
+        },
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/guides/redeem-codes/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/guides/redeem-codes/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/guides/redeem-codes/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/guides/redeem-codes/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/guides/redeem-codes/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/zh-hans/guides/requirements/",
+      "lang": "zh-Hans",
+      "title": "蓝色星原容量与配置要求：手机、iPad和PC确认表 | Promilia Guide",
+      "h1": "蓝色星原容量与配置要求：手机、iPad和PC确认表",
+      "canonical": "https://promiliaguide.com/zh-hans/guides/requirements/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/guides/requirements/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/guides/requirements/"
+        },
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/guides/requirements/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/guides/requirements/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/guides/requirements/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/guides/requirements/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/guides/requirements/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/zh-hans/guides/reroll/",
+      "lang": "zh-Hans",
+      "title": "蓝色星原首抽与自选建议：已有角色怎么选、刷初始值得吗 | Promilia Guide",
+      "h1": "蓝色星原首抽与自选建议：已有角色怎么选、刷初始值得吗",
+      "canonical": "https://promiliaguide.com/zh-hans/guides/reroll/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/guides/reroll/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/guides/reroll/"
+        },
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/guides/reroll/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/guides/reroll/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/guides/reroll/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/guides/reroll/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/guides/reroll/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/zh-hans/guides/resources/",
+      "lang": "zh-Hans",
+      "title": "蓝色星原公测福利：12月活动期限、奇波侦查队与游记 | Promilia Guide",
+      "h1": "蓝色星原公测福利：12月活动期限、奇波侦查队与游记",
+      "canonical": "https://promiliaguide.com/zh-hans/guides/resources/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/guides/resources/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/guides/resources/"
+        },
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/guides/resources/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/guides/resources/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/guides/resources/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/guides/resources/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/guides/resources/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/zh-hans/guides/support/",
+      "lang": "zh-Hans",
+      "title": "蓝色星原客服怎么联系：登录、渠道账号与问题反馈 | Promilia Guide",
+      "h1": "蓝色星原客服怎么联系：登录、渠道账号与问题反馈",
+      "canonical": "https://promiliaguide.com/zh-hans/guides/support/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/guides/support/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/guides/support/"
+        },
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/guides/support/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/guides/support/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/guides/support/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/guides/support/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/guides/support/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/zh-hans/",
+      "lang": "zh-Hans",
+      "title": "蓝色星原：旅谣攻略｜下载、开荒与福利 | Promilia Guide",
+      "h1": "蓝色星原：旅谣攻略向星原出发，每一步都有方向。✧",
+      "canonical": "https://promiliaguide.com/zh-hans/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/"
+        },
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/zh-hans/kibo/cabbird/",
+      "lang": "zh-Hans",
+      "title": "菜鸡／キャバード攻略：产蛋、耕作照料与获取方式 | Promilia Guide",
+      "h1": "菜鸡",
+      "canonical": "https://promiliaguide.com/zh-hans/kibo/cabbird/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/kibo/cabbird/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/kibo/cabbird/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/kibo/cabbird/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/kibo/cabbird/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/kibo/cabbird/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/",
+          "fallback": "首页"
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/zh-hans/kibo/downybrinny/",
+      "lang": "zh-Hans",
+      "title": "绒心布里尼（モフリーネ）获取与用途｜地图、选蛋和孵化 | Promilia Guide",
+      "h1": "绒心布里尼",
+      "canonical": "https://promiliaguide.com/zh-hans/kibo/downybrinny/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/kibo/downybrinny/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/kibo/downybrinny/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/kibo/downybrinny/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/kibo/downybrinny/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/kibo/downybrinny/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/",
+          "fallback": "首页"
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/zh-hans/kibo/",
+      "lang": "zh-Hans",
+      "title": "蓝色星原奇波图鉴｜24个官网名称与18份官方图像 | Promilia Guide",
+      "h1": "奇波",
+      "canonical": "https://promiliaguide.com/zh-hans/kibo/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/kibo/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/kibo/"
+        },
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/kibo/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/kibo/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/kibo/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/kibo/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/kibo/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/zh-hans/kibo/krisha/",
+      "lang": "zh-Hans",
+      "title": "柯瑞夏（セレーシャ）在哪抓｜主线、位置、周次数与用途 | Promilia Guide",
+      "h1": "柯瑞夏",
+      "canonical": "https://promiliaguide.com/zh-hans/kibo/krisha/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/kibo/krisha/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/kibo/krisha/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/kibo/krisha/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/kibo/krisha/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/kibo/krisha/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/",
+          "fallback": "首页"
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/zh-hans/kibo/mokoon/",
+      "lang": "zh-Hans",
+      "title": "摩空球／モーキュン攻略：位置追踪、投食照料与回复支援 | Promilia Guide",
+      "h1": "摩空球",
+      "canonical": "https://promiliaguide.com/zh-hans/kibo/mokoon/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/kibo/mokoon/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/kibo/mokoon/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/kibo/mokoon/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/kibo/mokoon/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/kibo/mokoon/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/",
+          "fallback": "首页"
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/zh-hans/kibo/phantomfly/",
+      "lang": "zh-Hans",
+      "title": "森彩灵蝶攻略：捕获、鞍具与日服モルフォーレ对照 | Promilia Guide",
+      "h1": "森彩灵蝶",
+      "canonical": "https://promiliaguide.com/zh-hans/kibo/phantomfly/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/kibo/phantomfly/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/kibo/phantomfly/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/kibo/phantomfly/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/kibo/phantomfly/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/kibo/phantomfly/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/",
+          "fallback": "首页"
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/zh-hans/privacy/",
+      "lang": "zh-Hans",
+      "title": "隐私政策 | Promilia Guide",
+      "h1": "隐私政策",
+      "canonical": "https://promiliaguide.com/zh-hans/privacy/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/privacy/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/privacy/"
+        },
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/privacy/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/privacy/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/privacy/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/privacy/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/privacy/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/zh-hans/search/",
+      "lang": "zh-Hans",
+      "title": "站内搜索 | Promilia Guide",
+      "h1": "站内搜索",
+      "canonical": "https://promiliaguide.com/zh-hans/search/",
+      "noindex": true,
+      "alternates": [],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/search/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/search/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/",
+          "fallback": "首页"
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/zh-hans/systems/combat/",
+      "lang": "zh-Hans",
+      "title": "蓝色星原战斗与开荒配队：小玉奇波、灵子与装备 | Promilia Guide",
+      "h1": "蓝色星原战斗与开荒配队：小玉奇波、灵子与装备",
+      "canonical": "https://promiliaguide.com/zh-hans/systems/combat/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/systems/combat/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/systems/combat/"
+        },
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/systems/combat/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/systems/combat/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/systems/combat/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/systems/combat/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/systems/combat/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/zh-hans/systems/home/",
+      "lang": "zh-Hans",
+      "title": "蓝色星原家园进阶攻略：心得解锁、种田、订单加工与家园币 | Promilia Guide",
+      "h1": "蓝色星原家园进阶攻略：心得解锁、种田、订单加工与家园币",
+      "canonical": "https://promiliaguide.com/zh-hans/systems/home/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/systems/home/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/systems/home/"
+        },
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/systems/home/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/systems/home/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/systems/home/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/systems/home/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/systems/home/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/zh-hans/systems/",
+      "lang": "zh-Hans",
+      "title": "蓝色星原系统指南｜战斗、奇波与家园 | Promilia Guide",
+      "h1": "系统",
+      "canonical": "https://promiliaguide.com/zh-hans/systems/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/systems/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/systems/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/systems/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/systems/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/systems/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/",
+          "fallback": "首页"
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/zh-hans/systems/kibo/",
+      "lang": "zh-Hans",
+      "title": "蓝色星原奇波攻略：森彩灵蝶捕获、鞍具与潜能培养 | Promilia Guide",
+      "h1": "蓝色星原奇波攻略：森彩灵蝶捕获、鞍具与潜能培养",
+      "canonical": "https://promiliaguide.com/zh-hans/systems/kibo/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "en",
+          "href": "https://promiliaguide.com/en/systems/kibo/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/systems/kibo/"
+        },
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/systems/kibo/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/systems/kibo/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/systems/kibo/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/systems/kibo/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/systems/kibo/",
+          "fallback": ""
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    },
+    {
+      "route": "/zh-hans/updates/",
+      "lang": "zh-Hans",
+      "title": "蓝色星原攻略更新｜地区公告、来源与修订记录 | Promilia Guide",
+      "h1": "更新",
+      "canonical": "https://promiliaguide.com/zh-hans/updates/",
+      "noindex": false,
+      "alternates": [
+        {
+          "lang": "zh-Hans",
+          "href": "https://promiliaguide.com/zh-hans/updates/"
+        },
+        {
+          "lang": "ja",
+          "href": "https://promiliaguide.com/ja/updates/"
+        },
+        {
+          "lang": "x-default",
+          "href": "https://promiliaguide.com/zh-hans/updates/"
+        }
+      ],
+      "options": [
+        {
+          "lang": "zh-Hans",
+          "href": "/zh-hans/updates/",
+          "fallback": ""
+        },
+        {
+          "lang": "ja",
+          "href": "/ja/updates/",
+          "fallback": ""
+        },
+        {
+          "lang": "en",
+          "href": "/en/",
+          "fallback": "首页"
+        }
+      ],
+      "crossLanguageLinks": [],
+      "faq": 0,
+      "details": 0
+    }
+  ],
+  "guideInventory": [
+    {
+      "locale": "zh-hans",
+      "contentId": "banner-rules",
+      "revision": 10,
+      "translatedFromRevision": null,
+      "status": "published",
+      "headings": [
+        "## 抽卡保底多少次？",
+        "## 国服券种、保底与概率表",
+        "## 国服概率递增：70／60是门槛，90／80是保证",
+        "## 十连保证四星角色吗？",
+        "## 当期卡池、对象与结束时间",
+        "## 国服常驻自选：50次、250次、450次分别是什么？",
+        "## 免费福利怎么计算抽数？"
+      ],
+      "sourceRefs": 11,
+      "claimRefs": 3
+    },
+    {
+      "locale": "zh-hans",
+      "contentId": "cloud-gaming",
+      "revision": 2,
+      "translatedFromRevision": null,
+      "status": "published",
+      "headings": [
+        "## 云·蓝色星原在哪里玩？Mac可以玩吗？",
+        "## 电脑网页与手机云客户端怎样选？",
+        "## 免费时长：首次600分钟、每日15分钟、上限600分钟",
+        "## 哪些商品附赠畅玩卡？",
+        "## 容量不足时，用云游戏前先检查什么？",
+        "## 云游戏常见问题",
+        "### Mac可以直接安装Windows版吗？",
+        "### 云游戏永久免费吗？每天都送10小时吗？",
+        "### 手机能直接开网页玩吗？",
+        "### 看到“正式上线”就代表一定不用排队、一定能登录吗？"
+      ],
+      "sourceRefs": 1,
+      "claimRefs": 1
+    },
+    {
+      "locale": "zh-hans",
+      "contentId": "combat",
+      "revision": 12,
+      "translatedFromRevision": null,
+      "status": "published",
+      "headings": [
+        "## 艾妮丝／アニス：治疗与重击支援怎么接",
+        "## 日服小玉：先看印记供给，再选已有装备",
+        "### 装备获取闭环：查部位奖励，取得后再制作／继承",
+        "## 涂山小玉怎么配队？枫糖加一位现有辅助起步",
+        "### 小玉带什么奇波和灵子？先用已有选项",
+        "### 小玉装备怎么对照？先看长空协奏四件与触发条件",
+        "## 枫糖／メイプル：先让辅助技能完整触发",
+        "### 前期奇波候选：推荐顺序与技能缺口分别看",
+        "## 日本版メーツァ支援：先回收种子，再接小玉输出",
+        "## 国服公测配队案例：先按已有角色组一队",
+        "## 选好队伍后，怎么决定先补输出还是生存？",
+        "## 星赐材料去哪找？先查道具来源，再安排周本",
+        "## 跑首领前，先看地图有没有传送按钮",
+        "## 技能按了没反应，先检查哪里？",
+        "## 卡关时，先找最影响推进的问题",
+        "## 元素与角色定位去哪里看？",
+        "## 排查后仍然异常"
+      ],
+      "sourceRefs": 19,
+      "claimRefs": 0
+    },
+    {
+      "locale": "zh-hans",
+      "contentId": "download",
+      "revision": 21,
+      "translatedFromRevision": null,
+      "status": "published",
+      "headings": [
+        "## 蓝色星原PC和手机怎么下载？",
+        "## 韩服、繁中与SEA：先确认版本",
+        "## 安装前需要准备什么？",
+        "## 按地区与设备找到正确客户端",
+        "## 国服本体与追加资源的操作顺序",
+        "## 日本PC与手机的操作顺序",
+        "## 商店大小为什么不等于完整空间？",
+        "## 公测后反复下载资源：先区分追加更新与循环失败",
+        "## 国服下载失败、校验错误怎么处理？",
+        "## 日服下载失败、启动慢或闪退怎么办？",
+        "### 安全软件报警，官方建议是什么？",
+        "### 要把预下载的全部数据删掉重下吗？",
+        "## Mac与容量不足：新增官方云游戏方式",
+        "## 进不去游戏时，怎样联系日本官方客服？",
+        "## 常见问题",
+        "### 鸿蒙端在速查表里选Android就行吗？",
+        "### 繁中版能使用这里的账号或客户端吗？",
+        "## 启动器、完整客户端和增量更新怎样区分？",
+        "## 国服11月27日下载优化公告说明"
+      ],
+      "sourceRefs": 43,
+      "claimRefs": 24
+    },
+    {
+      "locale": "zh-hans",
+      "contentId": "getting-started",
+      "revision": 23,
+      "translatedFromRevision": null,
+      "status": "published",
+      "headings": [
+        "## 日服日常的解锁与领取",
+        "## 新手先做什么？",
+        "## 创角前：用对账号，保留活动奖励",
+        "## 进入游戏后：主线、邮箱、抽卡",
+        "## 每日和周常在哪里？",
+        "## 换周前先看次数，再看限购",
+        "## 回村交接任务，怎么少跑路？",
+        "## 每天时间少，优先做哪些？",
+        "## 登录或领奖卡住了怎么办？"
+      ],
+      "sourceRefs": 30,
+      "claimRefs": 23
+    },
+    {
+      "locale": "zh-hans",
+      "contentId": "global-release",
+      "revision": 16,
+      "translatedFromRevision": null,
+      "status": "published",
+      "headings": [
+        "## 现在能玩哪些版本？SEA与英语版计划分别看",
+        "## 地区、运营与官方入口对照",
+        "## SEA支持英语吗？与Global有何区别？",
+        "## 日服能用中文或英文吗？",
+        "## 应用ID怎么识别？",
+        "## 中日开服小时、空间与进度共享",
+        "## 选好版本后继续",
+        "## 地区常见问题",
+        "### 台湾玩家还只能预约吗？",
+        "### 美国或欧洲能按11月26日直接玩吗？"
+      ],
+      "sourceRefs": 29,
+      "claimRefs": 17
+    },
+    {
+      "locale": "zh-hans",
+      "contentId": "home",
+      "revision": 12,
+      "translatedFromRevision": null,
+      "status": "published",
+      "headings": [
+        "## 先跑通一条产线，再扩大派遣",
+        "## 第一次整理家园：工作台、心得、开地、种子",
+        "### 1. 配方上锁时，先查心得",
+        "### 2. 有设施还要检查是否开地",
+        "### 3. 布局先照顾需要亲自走过去的设施",
+        "## 订单怎么做：从成品倒推到原料",
+        "## 家园币先花哪里？先看周限购，再看永久限购",
+        "## 出门探索时，顺路解锁野外生产设施",
+        "## 日本版牧场：蜂蜜、奶和蛋怎么生产、为什么没回收？",
+        "## 国服牧场缺蜜汁、奶和蛋，先放哪些奇波？",
+        "## 国服家园怎么派工：先看建筑，再选个体",
+        "### 手工评分高，为什么仍要看词条和建筑？",
+        "## 照料派哪里：孵化、投食点和牧场分开看",
+        "## 奶蛋之外：按缺少材料反查牧场候选",
+        "## 国服与韩国版：种子、餐桌和岗位入口",
+        "### 国服菜单参考",
+        "### 韩国版种子管理路径",
+        "## 派满反而缺粮，怎么恢复生产？",
+        "## 日本版寮与生产设施分开考虑"
+      ],
+      "sourceRefs": 14,
+      "claimRefs": 3
+    },
+    {
+      "locale": "zh-hans",
+      "contentId": "kibo-guide",
+      "revision": 20,
+      "translatedFromRevision": null,
+      "status": "published",
+      "headings": [
+        "## 摩空球：找位置，也看投食与回复用途",
+        "## 菜鸡：缺蛋与缺工位，要做不同安排",
+        "## 异色、星彩、闪光怎么分？先把外观与培养分开核对",
+        "### 幻彩的星结卡：已核到哪些保证？",
+        "## 奇波小屋满了：哪些先保留，重复个体怎么比较？",
+        "## 绒心布里尼与幻域兽从哪里找？",
+        "### 柯瑞夏在哪？先完成弗利斯主线，再找丰饶谷地南侧",
+        "### 柯瑞夏与日文「セレーシャ」是同一只吗？",
+        "### 国服幻域兽：周星结次数与野外特殊形态",
+        "### 日服「セレーシャ」的前置、位置与捕获",
+        "## 风音花与摩空球：先对编号，再找地图标记",
+        "### 摩空球怎么找：看公测带跑，再用图鉴追踪",
+        "### 摩空球抓到后可以留作什么用途？",
+        "## 森彩灵蝶在哪抓？抓到后怎么飞？",
+        "### 抓到森彩灵蝶，为什么还不能飞？",
+        "### 日本No.171モルフォーレ：另查主线、FURY与飞行许可",
+        "## 捕获卡消耗太快，什么时候先停手？",
+        "## 奇波潜能训练补给在哪换？从危机讨伐进商店",
+        "## 奇波先按来源领取，不把活动当野外捕获",
+        "## 已核实的活动来源",
+        "## 日本两种星彩奇波，没收到时查哪里？",
+        "## 选哪只奇波：先看你需要的用途"
+      ],
+      "sourceRefs": 37,
+      "claimRefs": 6
+    },
+    {
+      "locale": "zh-hans",
+      "contentId": "launch",
+      "revision": 15,
+      "translatedFromRevision": null,
+      "status": "published",
+      "headings": [
+        "## 蓝色星原已经公测了吗？",
+        "## 各地区上线状态",
+        "## PC和手机下载入口",
+        "## 开始游戏后，先领哪些奖励？",
+        "## 下载好了却进不去怎么办？",
+        "## 开服时间常见问题",
+        "### 日服11:00是北京时间几点？",
+        "### 预下载和公测是同一天吗？",
+        "### PC和手机能接着玩同一个角色吗？"
+      ],
+      "sourceRefs": 30,
+      "claimRefs": 14
+    },
+    {
+      "locale": "zh-hans",
+      "contentId": "platforms",
+      "revision": 14,
+      "translatedFromRevision": null,
+      "status": "published",
+      "headings": [
+        "## 支持哪些平台，进度能否互通？",
+        "## Mac与容量不足：新增官方云游戏方式",
+        "## 日本PC版如何取得？",
+        "## 国服官方服与渠道服怎样区分？",
+        "## 换端前逐项确认",
+        "## PC、Steam与PS5常见问题",
+        "### PC版就是Steam版吗？",
+        "### PS5、PS4等主机能玩吗？",
+        "### 「アズプロ PC」是另一个游戏吗？",
+        "### 日本是否也支持鸿蒙？"
+      ],
+      "sourceRefs": 23,
+      "claimRefs": 19
+    },
+    {
+      "locale": "zh-hans",
+      "contentId": "recharge-return",
+      "revision": 3,
+      "translatedFromRevision": null,
+      "status": "published",
+      "headings": [
+        "## 测试充值返还怎么领？用原账号，邮箱开放后领取",
+        "## 先确认账号和客户端，再查金额",
+        "## 返还比例分三段，不按总额套一个倍率",
+        "### 1000、2000、3000、5000、6000元分别怎么算？",
+        "## 飞信订约与游记：金额返还之外还要查凭证",
+        "## 两个365天：收取资格与邮件领取分开看",
+        "## 去哪查测试金额？返还没到账怎么排查？",
+        "## 常见问题",
+        "### 这是把测试充值原路退回现金吗？",
+        "### 重开后能把测试返还移过去吗？",
+        "### 返还星虹能直接算成多少限定抽？"
+      ],
+      "sourceRefs": 2,
+      "claimRefs": 2
+    },
+    {
+      "locale": "zh-hans",
+      "contentId": "redeem-codes",
+      "revision": 8,
+      "translatedFromRevision": null,
+      "status": "published",
+      "headings": [
+        "## 日服AZPR1126在哪里输入？",
+        "## 日服代码输入步骤",
+        "## 兑换码、感谢礼和巢穴奖励分开",
+        "## 不能兑换或未到账怎么查？",
+        "## 常见问题",
+        "### 国服能用同一个码吗？",
+        "### 感谢礼10张需要输入吗？",
+        "### 可以领到什么奖励？"
+      ],
+      "sourceRefs": 5,
+      "claimRefs": 2
+    },
+    {
+      "locale": "zh-hans",
+      "contentId": "requirements",
+      "revision": 18,
+      "translatedFromRevision": null,
+      "status": "published",
+      "headings": [
+        "## 手机要留多少空间？PC要留多少？",
+        "## 韩国Nexon版：建议160GB，PC安装约85GB",
+        "## 下载前先核对这四项",
+        "## 日本版手机与PC配置",
+        "## 国服配置与鸿蒙端",
+        "## Mac与容量不足：新增官方云游戏方式",
+        "## 国服空间不足或闪退怎么办？",
+        "## 3.9GB、约3.64GB与55GB为什么不同？",
+        "## 如何检查自己的设备",
+        "## 空间足够但读条慢、闪退，先核对什么？",
+        "## 容量、iPad与跨端常见问题",
+        "### 日本版iPad能玩吗？",
+        "### 55GB是内存还是存储？",
+        "### PC与手机能共享进度吗？",
+        "### 空间够了，下载后为什么仍进不去？",
+        "## 公测后掉帧与低占用反馈：怎样定位问题？"
+      ],
+      "sourceRefs": 25,
+      "claimRefs": 16
+    },
+    {
+      "locale": "zh-hans",
+      "contentId": "reroll",
+      "revision": 10,
+      "translatedFromRevision": null,
+      "status": "published",
+      "headings": [
+        "## 国服常驻五星自选选谁？先看你已有谁",
+        "## 材料有限，选完后先培养谁？",
+        "## 要不要刷初始？先看原账号会失去什么",
+        "## 新手与限定池，怎样影响开局选择？",
+        "## 网页奖励和测试返还会跟着新账号走吗？",
+        "## 日服删除账号前要知道什么？",
+        "## 刷初始常见问题",
+        "### 游客登录或清缓存能重来吗？",
+        "### 预约奖励和兑换码能反复领取吗？",
+        "### 繁中版能照用国服或日服的重置方法吗？"
+      ],
+      "sourceRefs": 13,
+      "claimRefs": 8
+    },
+    {
+      "locale": "zh-hans",
+      "contentId": "resources",
+      "revision": 20,
+      "translatedFromRevision": null,
+      "status": "published",
+      "headings": [
+        "## 12月活动期限：先看所在地区，再排领取顺序",
+        "## 国服「普罗米利亚游记」：任务刷新与每周点数上限",
+        "## 「奇波星结大作战」是社区征集，和侦查队分别参加",
+        "## 国服「日渡尘影」：常驻奖励与周期奖励怎么安排？",
+        "### 日渡尘影商店：已核到的三项价格与本期限购",
+        "### 第二周资源检查：按各自计时器，不统一按周一重置",
+        "## 国服「奇波侦查队」：期限、前置与提前星结",
+        "## 近期装扮公告：商城购买与免费福利分开",
+        "## 日服「キボ偵察隊」：12月3日至17日日程与前置",
+        "## 11月27日感谢礼：三地分开领取，不需要兑换码",
+        "## 日服首期活动与首次登录奖励",
+        "## 先判断你要领哪一种福利",
+        "## 先看地区和领取条件",
+        "## 国服：哪些奖励需要完成什么",
+        "## 国服预约奖励已解锁：先开邮箱，测试返还另算",
+        "## 国服福利有哪些获取条件？",
+        "## 限时、月度与长期资源分开算",
+        "## 日本预约特典：开服后从邮件领取，先与巢穴奖励分开",
+        "### 日本预约页面展示了哪些档位？",
+        "### 邮件没收到，先按奖励来源排查",
+        "## 国服：巢穴探索网页奖励怎么领",
+        "## 邀请助力：两种计数不要混淆",
+        "## 日本：巢穴探索活动的时间与绑定",
+        "## 日本：从探索背包到游戏内邮件",
+        "## 领到后怎样分配：先分券种，再看90／80次保证",
+        "## 奖励没有到账时"
+      ],
+      "sourceRefs": 25,
+      "claimRefs": 9
+    },
+    {
+      "locale": "zh-hans",
+      "contentId": "support",
+      "revision": 6,
+      "translatedFromRevision": null,
+      "status": "published",
+      "headings": [
+        "## 先选地区和问题，再找客服入口",
+        "## 进不去游戏：先区分四个阶段",
+        "## 换设备后角色不见：先对照原来的登录环境",
+        "## 描述一次具体失败，比写“玩不了”更有用",
+        "### 反馈前可整理的说明模板",
+        "## 玩法卡点也要把“未解锁”和“异常”分开",
+        "## 日本咨询语言、回复与未收到回信",
+        "## 国服11月27日下载优化公告说明"
+      ],
+      "sourceRefs": 5,
+      "claimRefs": 5
+    },
+    {
+      "locale": "ja",
+      "contentId": "banner-rules",
+      "revision": 10,
+      "translatedFromRevision": 10,
+      "status": "published",
+      "headings": [
+        "## 日本版ガチャ：限定キャラ90回、アニマ80回、初心者30回",
+        "## 日本の初回限定ガチャと終了時刻",
+        "## 始源の観測：8枚で10回、最大30回",
+        "## 初回ログイン報酬と「40回以上」を混同しない",
+        "## 中国本土：限定キャラと霊子の天井比較",
+        "## 中国本土の10回保証は星4キャラ確定ではない",
+        "## 中国本土の恒常星5選択：累計50・250・450回",
+        "## 期限と残ったチケットを確認する"
+      ],
+      "sourceRefs": 11,
+      "claimRefs": 3
+    },
+    {
+      "locale": "ja",
+      "contentId": "cloud-gaming",
+      "revision": 2,
+      "translatedFromRevision": 2,
+      "status": "published",
+      "headings": [
+        "## 日本版アズールプロミリアはMacに対応している？",
+        "## Macのブラウザを案内する中国本土クラウド版",
+        "## 対応する端末と利用方法",
+        "## 無料時間は初回600分・毎日15分、累積上限600分",
+        "## 指定商品の購入に付く「畅玩卡」",
+        "## 容量不足でクラウドを検討する時の確認順",
+        "## よくある質問",
+        "### 日本版をMacで遊べるようになったのですか？",
+        "### 毎日10時間が無料で補充されますか？",
+        "### スマートフォンでもブラウザ版を使えますか？",
+        "### 提供開始なら必ずすぐログインできますか？"
+      ],
+      "sourceRefs": 2,
+      "claimRefs": 1
+    },
+    {
+      "locale": "ja",
+      "contentId": "combat",
+      "revision": 12,
+      "translatedFromRevision": 12,
+      "status": "published",
+      "headings": [
+        "## アニス：回復と重撃支援をどうつなぐ？",
+        "## 日本版の小玉：刻印を補う3人と手持ちのアニマ",
+        "### 装備を集める：部位の報酬確認から製作・継承まで",
+        "## 塗山小玉の編成例：枫糖と手持ちの補助役から",
+        "### 小玉のキボとアニマは何を選ぶ？",
+        "### 装備は長空协奏4部位と発動条件を確認",
+        "## スキルが発動しないときは？",
+        "## 勝てないときは何から見直す？",
+        "## メイプルの支援は状態と2段目まで確認",
+        "### キボは風属性と風の刻印を区別して選ぶ",
+        "## メーツァを入れる場合：種を回収してから小玉へ交代",
+        "## 中国本土の公測編成例：手持ちから1組を選ぶ",
+        "## 育成する前に、火力不足か生存の問題かを分ける",
+        "## 育成素材の入手先は、アイテム詳細からたどる",
+        "## ボスへ向かう前に、マップの転送ボタンを確認",
+        "## 元素や役割はどこで確認できる？",
+        "## 条件を満たしても動かない場合"
+      ],
+      "sourceRefs": 19,
+      "claimRefs": 0
+    },
+    {
+      "locale": "ja",
+      "contentId": "download",
+      "revision": 21,
+      "translatedFromRevision": 21,
+      "status": "published",
+      "headings": [
+        "## 日本版をPC・スマホにダウンロードするには",
+        "## 韓国・繁体字・SEA版の入口",
+        "## インストール前の準備",
+        "## 地域・端末別の公式クライアント",
+        "## 日本PC・スマホのインストール手順",
+        "## 中国本土の本体・更新データ",
+        "## ストアのサイズと推奨空き容量は別",
+        "## 配信後に追加データを何度も取得する場合",
+        "## 中国本土版のダウンロード失敗への対処",
+        "## ダウンロード失敗・起動が遅い・強制終了の確認順",
+        "### セキュリティソフトの警告は、保護を無効にすればよい？",
+        "### 事前DLしたデータを全部削除して入れ直す必要はある？",
+        "## Mac・容量不足と中国本土のクラウド版",
+        "## 日本の公式サポートに問い合わせるには",
+        "## ダウンロードのよくある質問",
+        "### 鴻蒙版は早見表のAndroidを選べばよいですか？",
+        "### 繁体字版でも同じクライアントやアカウントを使えますか？",
+        "## 追加データの数字・ファイル取得が気になる場合",
+        "## 中国本土の11月27日DL改善告知について"
+      ],
+      "sourceRefs": 43,
+      "claimRefs": 24
+    },
+    {
+      "locale": "ja",
+      "contentId": "getting-started",
+      "revision": 23,
+      "translatedFromRevision": 23,
+      "status": "published",
+      "headings": [
+        "## 日本版「活躍」の解放と報酬の受け取り",
+        "## 始めたばかりなら何をする？",
+        "## キャラ作成前に、イベント参加IDを確認",
+        "## ログイン後はメインストーリー、メール、観測の順に",
+        "## デイリーやウィークリーが見つからない",
+        "## 週の更新前に、回数と購入制限を確認",
+        "## 村へ戻るときは、委託マークを確認",
+        "## 遊べる時間が少ない日は？",
+        "## ログインや受取で困ったら"
+      ],
+      "sourceRefs": 30,
+      "claimRefs": 23
+    },
+    {
+      "locale": "ja",
+      "contentId": "global-release",
+      "revision": 16,
+      "translatedFromRevision": 16,
+      "status": "published",
+      "headings": [
+        "## 配信中の版とSEA・英語版の予定",
+        "## 地域と公式入口",
+        "## SEA版の言語と英語版の違い",
+        "## 日本版は中国語・英語に対応する？",
+        "## アプリの識別情報",
+        "## 日本・中国本土の開始時刻と端末間共有",
+        "## 選んだ後に読む案内",
+        "## よくある質問",
+        "### 繁体字版はまだ事前登録だけ？",
+        "### 英語版の開始日は確定？"
+      ],
+      "sourceRefs": 29,
+      "claimRefs": 17
+    },
+    {
+      "locale": "ja",
+      "contentId": "home",
+      "revision": 12,
+      "translatedFromRevision": 12,
+      "status": "published",
+      "headings": [
+        "## まずは必要な生産ラインを一つ動かす",
+        "## 初回の整理：レシピ、解放条件、畑、種",
+        "### ロック中なら材料集めより先に解放条件を見る",
+        "### 種と担当がそろっていても、畑が使えるか確認",
+        "### 手動で使う施設を近くに置く",
+        "## 注文は完成品から原料へ逆算する",
+        "## 農園の通貨は週限と常設の購入枠を比べる",
+        "## 探索のついでに野外施設を解放する",
+        "## 牧場の解放とハチミツ・ミルク・卵の生産",
+        "## 中国本土版：蜜汁・乳・卵が足りないときの候補",
+        "## 中国本土版の派工：建物を決めてから個体を選ぶ",
+        "### 手工の評価が高くても建物と特性を確認する理由",
+        "## 照料は孵化・投食点・牧場で目的を分ける",
+        "## 食材以外の牧場素材：不足品から候補を探す",
+        "## 中国本土・韓国版の種と食料メニュー",
+        "### 中国本土の画面参考",
+        "### 韓国版の種の管理画面",
+        "## 全枠に置くと食料不足になる場合",
+        "## 日本版の寮は生産施設とは分けて選ぶ"
+      ],
+      "sourceRefs": 14,
+      "claimRefs": 3
+    },
+    {
+      "locale": "ja",
+      "contentId": "kibo-guide",
+      "revision": 20,
+      "translatedFromRevision": 20,
+      "status": "published",
+      "headings": [
+        "## モーキュン：位置・給餌・回復を用途別に確認",
+        "## キャバード：卵の生産と作業枠を分けて考える",
+        "## 中国本土版の「异色・星彩・闪光」：外見と育成を別々に確認",
+        "### 中国本土版「幻彩的星结卡」の説明で確認できる効果",
+        "## 小屋がいっぱいのとき：残す個体と重複の比べ方",
+        "## モフリーネと幻域獣を探す",
+        "### セレーシャ：主線の解放から捕獲まで",
+        "### 中国語の「柯瑞夏」はセレーシャ？図鑑番号と特性で照合",
+        "### 中国本土版：幻域獣の週枠と野外の特殊個体",
+        "### 中国本土版：弗利斯の主線と「丰饶谷地」南側を確認",
+        "## フルネフィとモーキュン：番号を確認して分布図へ",
+        "### 中国公測の摩空球：地形と追跡ボタンを確認",
+        "### 摩空球を農園用に残すなら何を確認する？",
+        "## 森彩灵蝶の捕獲と騎乗：中国本土の投稿例",
+        "### 捕まえたのに飛べないときは？",
+        "### 日本版モルフォーレ：主線・捕獲・鞍を順に確認",
+        "## 捕獲でカードを消費し続ける前に",
+        "## キボの潜能訓練用アイテムはどこで交換する？",
+        "## キボは入手元ごとに確認：事前登録と巣穴は別",
+        "## 確認できた特典経路",
+        "## クロディーメとキラミィが届かないとき",
+        "## どのキボを使う？目的から選ぶ"
+      ],
+      "sourceRefs": 37,
+      "claimRefs": 6
+    },
+    {
+      "locale": "ja",
+      "contentId": "launch",
+      "revision": 15,
+      "translatedFromRevision": 15,
+      "status": "published",
+      "headings": [
+        "## アズールプロミリアは配信開始済み？",
+        "## 地域別の配信状況",
+        "## 日本版のダウンロード方法",
+        "## ログインしたら受け取りたい特典",
+        "## ダウンロード後に入れないとき",
+        "## 配信日のよくある質問",
+        "### 日本時間11時は中国本土で何時？",
+        "### 事前ダウンロードはいつ始まりましたか？",
+        "### PCとスマホで同じキャラを使えますか？"
+      ],
+      "sourceRefs": 30,
+      "claimRefs": 14
+    },
+    {
+      "locale": "ja",
+      "contentId": "platforms",
+      "revision": 14,
+      "translatedFromRevision": 14,
+      "status": "published",
+      "headings": [
+        "## 対応機種とデータ共有は？",
+        "## Mac・容量不足と中国本土のクラウド版",
+        "## 日本PC版の入手経路",
+        "## 中国本土の公式サーバーとチャネル版",
+        "## 別端末へ移る前の確認順",
+        "## PC・Steam・PS5のよくある質問",
+        "### PC版はSteam版ですか？",
+        "### PS5やPS4などの家庭用ゲーム機で遊べますか？",
+        "### 「アズプロ PC」は別のゲーム？",
+        "### 日本版は鴻蒙に対応していますか？"
+      ],
+      "sourceRefs": 23,
+      "claimRefs": 19
+    },
+    {
+      "locale": "ja",
+      "contentId": "recharge-return",
+      "revision": 3,
+      "translatedFromRevision": 3,
+      "status": "published",
+      "headings": [
+        "## 中国本土テストの課金返還：元のアカウントでメール受取",
+        "## アカウント・配布元別の受取条件",
+        "## 200%・150%・125%は金額の区間ごとに計算",
+        "### 1000・2000・3000・5000・6000元の計算例",
+        "## 飞信订约・游记は星虹と証票を分けて確認",
+        "## 2種類の365日と、証票の使用期限",
+        "## テスト金額の照会先・届かない場合の順序",
+        "## よくある質問",
+        "### 支払った現金が元の決済方法へ戻りますか？",
+        "### 別アカウントでやり直して受け取れますか？",
+        "### 返還分は限定ガチャ何回分ですか？"
+      ],
+      "sourceRefs": 2,
+      "claimRefs": 2
+    },
+    {
+      "locale": "ja",
+      "contentId": "redeem-codes",
+      "revision": 8,
+      "translatedFromRevision": 8,
+      "status": "published",
+      "headings": [
+        "## 日本版シリアルコード（交換コード）AZPR1126",
+        "## シリアルコードはどこで入力する？",
+        "## 古い記事のシリアルコードを使う前に",
+        "## メール配布とコードは別",
+        "## 入力できない・報酬が未着の場合",
+        "## よくある質問",
+        "### 中国本土でも使える？",
+        "### 感謝ギフトの10枚にもコードが必要？",
+        "### 何がもらえますか？"
+      ],
+      "sourceRefs": 5,
+      "claimRefs": 2
+    },
+    {
+      "locale": "ja",
+      "contentId": "requirements",
+      "revision": 18,
+      "translatedFromRevision": 18,
+      "status": "published",
+      "headings": [
+        "## スマホは55GB以上、PCは120GB以上の空き容量を推奨",
+        "## 韓国Nexon版：推奨160GB・PCインストール約85GB",
+        "## ダウンロード前の4項目",
+        "## 日本版の最低・推奨スペック",
+        "## 中国本土の要件と鴻蒙版",
+        "## Mac・容量不足と中国本土のクラウド版",
+        "## 中国本土の容量不足・強制終了は保存先と発生段階から",
+        "## ストアの約3.64GB・3.9GBと55GBの違い",
+        "## 端末の仕様と空き容量を調べる",
+        "## 空き容量があるのに遅い・強制終了する場合",
+        "## 容量・iPad・データ共有のよくある質問",
+        "### 日本版はiPadに対応していますか？",
+        "### 55GBはメモリーですか？",
+        "### PCとスマホでデータを共有できますか？",
+        "### 容量を確保してダウンロードしたのに入れません。",
+        "## 配信後のフレーム低下・低使用率の個別報告"
+      ],
+      "sourceRefs": 25,
+      "claimRefs": 16
+    },
+    {
+      "locale": "ja",
+      "contentId": "reroll",
+      "revision": 10,
+      "translatedFromRevision": 10,
+      "status": "published",
+      "headings": [
+        "## リセマラする前に、元のアカウントを確認",
+        "## 初心者ガチャと限定ガチャの違い",
+        "## 巣穴探索の報酬は別のキャラへ移せる？",
+        "## アカウント削除は取り消せますか？",
+        "## 中国本土の恒常星5選択は誰を選ぶ？",
+        "## 育成素材が少ないときの進め方",
+        "## リセマラのよくある質問",
+        "### ゲストログインやキャッシュ削除でやり直せる？",
+        "### 事前登録特典やコードは何度でも使える？",
+        "### 繁体字版にも同じ手順を使える？"
+      ],
+      "sourceRefs": 13,
+      "claimRefs": 8
+    },
+    {
+      "locale": "ja",
+      "contentId": "resources",
+      "revision": 20,
+      "translatedFromRevision": 20,
+      "status": "published",
+      "headings": [
+        "## 12月の期限：利用する地域と受取先を先に確認",
+        "## 中国本土「普罗米利亚游记」：任務更新と週ポイント上限",
+        "## 中国本土「奇波星结大作战」：偵察隊とは別のコミュニティ企画",
+        "## 日本「キボ偵察隊」：12月3日～17日の日程と前提",
+        "## 中国本土版「日渡尘影」：常設と周期報酬の違い",
+        "### 中国本土版ショップ：確認できた3商品の価格と当期上限",
+        "### 2週目の資源確認：項目ごとの残り時間を見る",
+        "## 中国本土「奇波侦查队」：期間と先行スターリンク",
+        "## 最近のスキン告知：購入条件と無料特典を確認",
+        "## 11月27日の感謝ギフト：メール配布とコードを区別",
+        "## 正式サービス開始後：初回特典と「花逢ひの縁契りて」",
+        "## 事前登録特典の受け取り方：配信後のゲーム内メールを確認",
+        "### 事前登録ページに表示された人数別の報酬",
+        "### 特典メールが届かないときの確認順",
+        "## 日本：「集まれ！キボの巣穴探索」の期限と配布先",
+        "## 日本：探索バッグからゲーム内メールまで",
+        "## 受け取りたい特典の種類から確認",
+        "## 地域と受取条件から確認する",
+        "## 中国本土の予約報酬：メール解放後、課金返還とは別枠",
+        "## 中国本土：特典と必要な条件",
+        "## 特典プレビューで読める段階",
+        "## 期間限定・月次交換・恒常を分ける",
+        "## 中国本土：巣穴探索のWeb報酬を受け取る手順",
+        "## フレンド協力のカウントを分ける",
+        "## 受取後の配分：券種と地域を先に分ける",
+        "## 報酬が届かないとき"
+      ],
+      "sourceRefs": 25,
+      "claimRefs": 9
+    },
+    {
+      "locale": "ja",
+      "contentId": "support",
+      "revision": 6,
+      "translatedFromRevision": 6,
+      "status": "published",
+      "headings": [
+        "## 利用地域と問題を確かめてから窓口へ",
+        "## ゲームに入れない時は四つの段階に分ける",
+        "## 端末を変えたらキャラクターが見つからない時",
+        "## 問い合わせには何を書けばいい？",
+        "### 問い合わせ前の日本語テンプレート",
+        "## システムのロックと不具合も区別する",
+        "## 日本の受付言語・返信・返事が見つからない時",
+        "## 中国本土の11月27日DL改善告知について"
+      ],
+      "sourceRefs": 5,
+      "claimRefs": 5
+    },
+    {
+      "locale": "en",
+      "contentId": "banner-rules",
+      "revision": 10,
+      "translatedFromRevision": 10,
+      "status": "published",
+      "headings": [
+        "## Azur Promilia pity: 90 for characters, 80 for anima",
+        "## Japan: current banners and end time",
+        "## Japan beginner banner: eight tickets for ten observations",
+        "## Mainland China: tickets and published probabilities",
+        "## China: when the probability increases",
+        "## Does a ten-pull guarantee a four-star character?",
+        "## First-banner names, carryover and expiry",
+        "## China standard five-star selector: 50, 250 and 450 pulls",
+        "## How many free limited pulls do launch rewards provide?"
+      ],
+      "sourceRefs": 7,
+      "claimRefs": 2
+    },
+    {
+      "locale": "en",
+      "contentId": "cloud-gaming",
+      "revision": 2,
+      "translatedFromRevision": 2,
+      "status": "published",
+      "headings": [
+        "## Can you play Azur Promilia on Mac or in a browser?",
+        "## Supported cloud devices and recommended browsers",
+        "## Is Azur Promilia cloud gaming free?",
+        "## Which purchases include a cloud play card?",
+        "## Before using cloud gaming for a storage problem",
+        "## Cloud gaming FAQ",
+        "### Is there now a native Mac version?",
+        "### Do I get ten free hours every day?",
+        "### Can I use the browser version on my phone?",
+        "### Does the launch announcement guarantee an immediate login?"
+      ],
+      "sourceRefs": 1,
+      "claimRefs": 1
+    },
+    {
+      "locale": "en",
+      "contentId": "combat",
+      "revision": 12,
+      "translatedFromRevision": 12,
+      "status": "published",
+      "headings": [
+        "## アニス / 艾妮丝: healing and charged-attack support",
+        "## Japan Xiaoyu build: supply marks before replacing equipment",
+        "### Equipment route: check the reward slot, obtain it, then craft or inherit",
+        "## Xiaoyu build: start with 枫糖 and one available support",
+        "### Which Kibo and anima does the Xiaoyu guide recommend?",
+        "### Equipment: match the four-piece set and its trigger",
+        "## メイプル support: check the state and second skill stage",
+        "### Early Kibo: separate wind damage support from wind marks",
+        "## Metsa support for a Xiaoyu team: collect seeds before swapping",
+        "## Build one usable team, then solve the fight’s main problem",
+        "## China starter team examples",
+        "## Find the exact upgrade material before choosing a weekly boss",
+        "## Check the boss marker for a teleport button",
+        "## Why does a skill not activate?",
+        "## Damage or survival: what should you improve first?",
+        "## Where are elemental reactions and multipliers listed?"
+      ],
+      "sourceRefs": 18,
+      "claimRefs": 0
+    },
+    {
+      "locale": "en",
+      "contentId": "download",
+      "revision": 21,
+      "translatedFromRevision": 21,
+      "status": "published",
+      "headings": [
+        "## Where is the official Azur Promilia download?",
+        "## Korea, Traditional Chinese and SEA official entries",
+        "## Before you install",
+        "## How to download the Japan version on PC",
+        "## How to download on Android or iPhone",
+        "## China client: accounts and old test versions",
+        "## Can I use the same account on PC and mobile?",
+        "## Store payload sizes and recommended free space",
+        "## Post-launch report: repeated additional-resource downloads",
+        "## Download failed: choose the stage and region",
+        "## Mac and low storage: the China cloud alternative",
+        "## What to send to official support",
+        "## Does pre-download mean the game is live?",
+        "## China download improvements: the November 27 notice"
+      ],
+      "sourceRefs": 13,
+      "claimRefs": 22
+    },
+    {
+      "locale": "en",
+      "contentId": "getting-started",
+      "revision": 23,
+      "translatedFromRevision": 23,
+      "status": "published",
+      "headings": [
+        "## Japan daily unlock and reward collection",
+        "## What should you do first in Azur Promilia?",
+        "## Before creating a character: keep the right account",
+        "## Your first session: story, mail and banners",
+        "## Where are daily and weekly tasks?",
+        "## Before the weekly refresh, check limits and shop stock",
+        "## Use the commission marker to return to the village",
+        "## What if you have little time to play?",
+        "## Login or rewards not working?"
+      ],
+      "sourceRefs": 12,
+      "claimRefs": 12
+    },
+    {
+      "locale": "en",
+      "contentId": "global-release",
+      "revision": 16,
+      "translatedFromRevision": 16,
+      "status": "published",
+      "headings": [
+        "## Which Azur Promilia versions are available?",
+        "## Release dates, publishers and official entries",
+        "## SEA release date and English-language support",
+        "## How to identify each regional app",
+        "## Japan and China opening times and cross-device progress",
+        "## After choosing an edition",
+        "## Release-date questions",
+        "### Does November 26 mean a US or European English launch?",
+        "### Is SEA the same as global?",
+        "### Is the Traditional Chinese site still only a preorder?"
+      ],
+      "sourceRefs": 15,
+      "claimRefs": 17
+    },
+    {
+      "locale": "en",
+      "contentId": "home",
+      "revision": 12,
+      "translatedFromRevision": 12,
+      "status": "published",
+      "headings": [
+        "## Build one useful production chain first",
+        "## First home setup: recipes, knowledge, fields and seeds",
+        "### Check knowledge before gathering for a locked recipe",
+        "### Prepare the field before adding workers",
+        "### Put frequently used manual stations within easy reach",
+        "## Work backward from an order to its ingredients",
+        "## Home currency: compare weekly limits with permanent purchases",
+        "## Link exploration to the material you need",
+        "## Ranch guide: produce honey, milk and eggs, then assign collection",
+        "## China ranch shortages: candidates for honey, milk and eggs",
+        "## China home assignments: choose the station before the Kibo",
+        "### Why check the building as well as the crafting score?",
+        "## Separate incubation, feeding-station care and ranch products",
+        "## Beyond food: look up four ranch material shortages",
+        "## China and Korean seed-management references",
+        "### China farm menus",
+        "### Korean seed-management path",
+        "## Why does a full workforce run short of food?",
+        "## Japan housing is separate from production unlocks"
+      ],
+      "sourceRefs": 13,
+      "claimRefs": 3
+    },
+    {
+      "locale": "en",
+      "contentId": "kibo-guide",
+      "revision": 20,
+      "translatedFromRevision": 20,
+      "status": "published",
+      "headings": [
+        "## 摩空球 / モーキュン: location, feeding care and healing",
+        "## 菜鸡 / キャバード: eggs, cultivation and care",
+        "## China Kibo variants: separate appearance, effects and training",
+        "### China 幻彩的星结卡: what the item text guarantees",
+        "## Kibo storage full: what to retain before comparing duplicates",
+        "## Finding モフリーネ and Japan phantom beasts",
+        "### セレーシャ: story prerequisite, location and capture",
+        "### Matching China's 柯瑞夏 with Japan's セレーシャ",
+        "### China phantom beasts: weekly allowance and wild variants",
+        "### China launch route: local story, habitat marker and weekly allowance",
+        "## Find No.42 and No.86 using attributed maps",
+        "### 摩空球 in the China launch: terrain and tracking",
+        "### A home use to check before releasing 摩空球",
+        "## Capture and ride 森彩灵蝶: a China launch route",
+        "### Why can’t you fly after catching the butterfly?",
+        "### Japan’s No.171 モルフォーレ: story, FURY and flight permission",
+        "## Before spending another Kibo capture card",
+        "## Where can you exchange for Kibo potential-training supplies?",
+        "## Wild capture: when repeated attempts cost too much",
+        "## Egg cards and the Korean 별빛 report",
+        "## Official event Kibo: China and Japan names",
+        "## What can Kibo do after you obtain them?",
+        "## Should you keep duplicates or spend the rare card now?"
+      ],
+      "sourceRefs": 36,
+      "claimRefs": 6
+    },
+    {
+      "locale": "en",
+      "contentId": "launch",
+      "revision": 15,
+      "translatedFromRevision": 15,
+      "status": "published",
+      "headings": [
+        "## Azur Promilia is live in Japan and mainland China",
+        "## Opening times and current login status",
+        "## Before creating your first character",
+        "## Already preloaded? What happens next?",
+        "## First-session rewards: mail, codes and web events",
+        "## Before your first pulls and upgrades",
+        "## If your first session is blocked"
+      ],
+      "sourceRefs": 12,
+      "claimRefs": 8
+    },
+    {
+      "locale": "en",
+      "contentId": "platforms",
+      "revision": 14,
+      "translatedFromRevision": 14,
+      "status": "published",
+      "headings": [
+        "## Does Azur Promilia have PC and mobile cross-save?",
+        "## Platform support by edition",
+        "## How to move from phone to PC without starting over",
+        "## Official Windows launcher and installation",
+        "## Is Azur Promilia on Steam or PS5?",
+        "## Can you play on a Mac?",
+        "## Which version should you install next?"
+      ],
+      "sourceRefs": 4,
+      "claimRefs": 5
+    },
+    {
+      "locale": "en",
+      "contentId": "recharge-return",
+      "revision": 3,
+      "translatedFromRevision": 3,
+      "status": "published",
+      "headings": [
+        "## China test-spending returns: who can claim?",
+        "## How the 200% / 150% / 125% tiers work",
+        "## Which purchases count?",
+        "## Same account, channel and iOS rules",
+        "## What do the returned vouchers do?",
+        "## Two separate 365-day conditions",
+        "## Where to query a missing return"
+      ],
+      "sourceRefs": 2,
+      "claimRefs": 2
+    },
+    {
+      "locale": "en",
+      "contentId": "redeem-codes",
+      "revision": 8,
+      "translatedFromRevision": 8,
+      "status": "published",
+      "headings": [
+        "## Japan code AZPR1126: official menu and deadline",
+        "## How to enter the Japan code",
+        "## Codes and thank-you mail are separate",
+        "## If the code fails or the reward is missing",
+        "## Code questions",
+        "### Does AZPR1126 work in every region?",
+        "### Does the ten-ticket thank-you gift need this code?",
+        "### What rewards does AZPR1126 give?",
+        "### What should I record before contacting support?"
+      ],
+      "sourceRefs": 3,
+      "claimRefs": 2
+    },
+    {
+      "locale": "en",
+      "contentId": "requirements",
+      "revision": 18,
+      "translatedFromRevision": 18,
+      "status": "published",
+      "headings": [
+        "## How much storage does Azur Promilia need?",
+        "## Download size versus installed size",
+        "## Korea Nexon edition: 160GB recommended, about 85GB installed on PC",
+        "## Four checks before you download",
+        "## Azur Promilia PC system requirements",
+        "## Android minimum and recommended requirements",
+        "## iPhone, iOS and iPad requirements",
+        "## HarmonyOS requirements: China only",
+        "## Mac and low storage: the China cloud alternative",
+        "## Why is the App Store size much smaller than 55GB?",
+        "## How to check your device before downloading",
+        "## Enough space, but the game will not load?",
+        "## Requirements questions",
+        "### Is 55GB the download size?",
+        "### Is an SSD required on PC?",
+        "### Can PC and mobile share progress?",
+        "## Frame drops and low GPU usage: what to check"
+      ],
+      "sourceRefs": 8,
+      "claimRefs": 13
+    },
+    {
+      "locale": "en",
+      "contentId": "reroll",
+      "revision": 10,
+      "translatedFromRevision": 10,
+      "status": "published",
+      "headings": [
+        "## Should you reroll in Azur Promilia?",
+        "## China standard selector: 50, 250 and 450",
+        "## Who should you choose with your existing characters?",
+        "## Beginner guarantee: 24 tickets for 30 observations",
+        "## What can you lose by restarting?",
+        "## When is a start good enough to keep?"
+      ],
+      "sourceRefs": 13,
+      "claimRefs": 8
+    },
+    {
+      "locale": "en",
+      "contentId": "resources",
+      "revision": 20,
+      "translatedFromRevision": 20,
+      "status": "published",
+      "headings": [
+        "## December deadlines: check the region and claim destination",
+        "## China 普罗米利亚游记: task resets and the weekly points cap",
+        "## China’s 奇波星结大作战 community campaign is separate from the scout event",
+        "## China 日渡尘影: permanent rewards and rotating rewards",
+        "### China shop: three verified prices and current-period limits",
+        "### Second-week resource check: use each item’s own timer",
+        "## Japan Kibo scout event: December 3–17 schedule and prerequisite",
+        "## Mainland China: 奇波侦查队 dates, prerequisite and earlier captures",
+        "## Recent outfit notices: purchase terms and free gifts",
+        "## November 27 thank-you gifts: claim by region",
+        "## Post-launch Japan event: five endings and reward targets",
+        "## How do you claim Azur Promilia launch rewards?",
+        "## Japan preregistration gifts: start with the official mail notice",
+        "## Japan Kibo nest event: account, first character and deadline",
+        "## Which reward are you missing?",
+        "## Mainland China: a separate set of benefits",
+        "## If your reward mail has not arrived",
+        "## Launch reward questions",
+        "### Are 星彩・クロディーメ and 星彩・キラミィ the same reward?",
+        "### Can I recreate a character to receive all rewards again?",
+        "### Can I count these benefits as a monthly income?"
+      ],
+      "sourceRefs": 20,
+      "claimRefs": 4
+    },
+    {
+      "locale": "en",
+      "contentId": "support",
+      "revision": 6,
+      "translatedFromRevision": 6,
+      "status": "published",
+      "headings": [
+        "## Where should you contact Azur Promilia support?",
+        "## Identify the affected stage before reporting",
+        "## Missing character after switching devices",
+        "## Japan: language, email replies and missing responses",
+        "## What to record before contacting support",
+        "## Mainland China: official versus channel support",
+        "## Restart the right program",
+        "## Missing rewards and locked features",
+        "## Support questions",
+        "### Can this site contact the publisher for me?",
+        "### Should I delete my account to fix login or rewards?",
+        "### What if the issue is an error in this guide?",
+        "## China download improvements: the November 27 notice"
+      ],
+      "sourceRefs": 6,
+      "claimRefs": 8
+    }
+  ]
+}

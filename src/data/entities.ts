@@ -869,12 +869,12 @@ export const entities: readonly Entity[] = [
       "ja": "キャバードの公式キボビジュアル"
     },
     "imageSource": "official",
-    "revision": 3,
+    "revision": 4,
     "catalogStatus": "verified",
     "detailReview": {
       "zh-hans": {
         "status": "published",
-        "revision": 3,
+        "revision": 4,
         "reviewer": "Codex (editorial and translation checks under December 6 implementation authorization; no independent gameplay or human language review)",
         "reviewedAt": "2026-12-06",
         "sourceChecks": {
@@ -886,7 +886,7 @@ export const entities: readonly Entity[] = [
       },
       "ja": {
         "status": "published",
-        "revision": 3,
+        "revision": 4,
         "reviewer": "Codex (editorial and translation checks under December 6 implementation authorization; no independent gameplay or human language review)",
         "reviewedAt": "2026-12-06",
         "sourceChecks": {
@@ -895,12 +895,12 @@ export const entities: readonly Entity[] = [
           "cn-taptap-catalog-jobs-2026-12-06": "2026-12-06",
           "cn-official-character-kibo-2026-11-14": "2026-11-14"
         },
-        "translatedFromRevision": 3
+        "translatedFromRevision": 4
       }
     },
     "detailContent": {
       "zh-hans": "菜鸡／キャバード可作为产蛋候选，并有耕作、照料和木刻印的日本版资料。国服工具中的普通No.13与No.13A分开处理；本页不把工具坐标、基础日均或日本进化条件写成国服保证。",
-      "ja": "キャバードは卵の生産候補で、日本向け資料には畑仕事・世話・木の刻印が記載されています。中国本土の菜鸡No.13とNo.13Aは区別し、工具座標・日平均・日本の進化条件を中国本土版へそのまま適用しません。"
+      "ja": "キャバードは卵の生産候補で、日本向け資料には畑仕事・世話・木の刻印が記載されています。中国本土の菜鸡No.13とNo.13Aは区別し、ツールの座標・推定日産量・日本の進化条件を中国本土版へそのまま適用しません。"
     },
     "relatedEntities": [
       "mokoon",
@@ -917,7 +917,7 @@ export const entities: readonly Entity[] = [
     },
     "detailDescription": {
       "zh-hans": "核对菜鸡普通No.13与13A，区分牧场放养、照料和耕作；日本获取与40级进化另列，附国服第三方分布入口。",
-      "ja": "No.13の入手、卵の生産、畑仕事・世話、Lv.40進化を出典付きで整理。中国本土の13A・工具分布は別に扱います。"
+      "ja": "No.13の入手、卵の生産、畑仕事・世話、Lv.40進化を出典付きで整理。中国本土の13Aとツール上の分布情報は別に扱います。"
     },
     "gameRegion": {
       "zh-hans": "日本获取／进化／工种与国服工具的产蛋、分布分别注明",
@@ -977,14 +977,14 @@ export const entities: readonly Entity[] = [
           "title": "最初に番号を確認：通常No.13と13Aを区別",
           "paragraphs": [
             "日本公式表記はキャバード／CABBIRDです。日本の第三者図鑑では成体No.13、進化前キャベッコNo.12を別々に掲載しています。進化前の名前と成体を取り違えないようにします。",
-            "TapTapの中国本土ツールは菜鸡No.13とNo.13Aを別に掲載し、13Aの具体的な場所を未確認としています。同名でも同じ作業適性と決めず、番号・後綴りと個体の能力を確認します。"
+            "TapTapの中国本土ツールは菜鸡No.13とNo.13Aを別に掲載し、13Aの具体的な場所を未確認としています。同名でも同じ作業適性と決めず、番号・末尾記号と個体の能力を確認します。"
           ]
         },
         {
           "id": "acquisition",
           "title": "入手：分布図と日本の進化条件を確認",
           "paragraphs": [
-            "AppMediaは芽吹の谷・フリスの分布図と、キャベッコをLv.40まで育てる進化条件を掲載しています。前体を持っている場合は現在のクライアントの進化表示を確認し、卵が急ぎなら手持ちの放養候補も比べましょう。",
+            "AppMediaは芽吹の谷・フリスの分布図と、キャベッコをLv.40まで育てる進化条件を掲載しています。進化前のキャベッコを持っている場合は現在のクライアントの進化表示を確認し、卵が急ぎなら手持ちの放養候補も比べましょう。",
             "中国本土ツールの通常No.13には新芽山谷・弗利斯の分布図があります。探す手掛かりにとどめ、X/Yをクライアント座標、点の数を固定出現や捕獲保証として扱いません。中国本土の連続ルート・更新周期・進化レベルは独立検証していません。"
           ]
         },
@@ -1014,7 +1014,7 @@ export const entities: readonly Entity[] = [
           "title": "戦闘は木の刻印を補う候補",
           "paragraphs": [
             "日本資料の「葉ばたき乱舞」は木の刻印を付与します。戦闘での選択理由であり、農園担当の根拠とは別です。牧場の産物からダメージ順位も判断できません。",
-            "より高い作業評価や別の刻印が必要なら、手持ち個体と編成の不足を比較します。全キボの順位、固定日平均、完全な素材費用は扱っていません。"
+            "より高い作業評価や別の刻印が必要なら、手持ち個体と編成の不足を比較します。全キボの順位、一定の日産量、完全な素材費用は扱っていません。"
           ]
         }
       ]
@@ -1963,7 +1963,7 @@ export const entities: readonly Entity[] = [
       "ja": "摩空球の中国本土公式紹介画像"
     },
     "imageSource": "official",
-    "revision": 1,
+    "revision": 2,
     "catalogStatus": "verified",
     "relatedEntities": [
       "cabbird",
@@ -2074,7 +2074,7 @@ export const entities: readonly Entity[] = [
           "title": "世話と産物は別：食材を何でも作るわけではない",
           "paragraphs": [
             "日本資料の牧場産物は「鋭いくちばし」「まだらの風切り羽」です。日本語の原表記を残し、中国本土・英語クライアントの正式訳は推定しません。",
-            "卵・乳・蜜が足りないなら、現在の産物表から放養する生産者を選びます。世話候補であることは、それらすべてを生産する根拠ではありません。産量・周期・全地域の産物対応は未確認です。"
+            "卵・乳・蜜が足りないなら、現在の産物表から放養する生産者を選びます。世話候補であることは、それらすべてを生産する根拠ではありません。生産量・生産周期・地域ごとの産物の対応は未確認です。"
           ]
         },
         {
@@ -2090,7 +2090,7 @@ export const entities: readonly Entity[] = [
     "detailReview": {
       "zh-hans": {
         "status": "published",
-        "revision": 1,
+        "revision": 2,
         "reviewer": "Codex (editorial and translation checks under December 6 implementation authorization; no independent gameplay or human language review)",
         "reviewedAt": "2026-12-06",
         "sourceChecks": {
@@ -2103,7 +2103,7 @@ export const entities: readonly Entity[] = [
       },
       "ja": {
         "status": "published",
-        "revision": 1,
+        "revision": 2,
         "reviewer": "Codex (editorial and translation checks under December 6 implementation authorization; no independent gameplay or human language review)",
         "reviewedAt": "2026-12-06",
         "sourceChecks": {
@@ -2113,7 +2113,7 @@ export const entities: readonly Entity[] = [
           "cn-kibo-showcase-2026-12-06": "2026-12-06",
           "cn-yumo-moqiu-location-2026-11-27": "2026-12-03"
         },
-        "translatedFromRevision": 1
+        "translatedFromRevision": 2
       }
     }
   }
