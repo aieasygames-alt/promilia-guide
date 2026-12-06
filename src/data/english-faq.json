@@ -64,6 +64,16 @@
         "answer": {
           "en": "No shared schedule is established. PlayPark SEA currently offers separate preregistration; its FAQ lists five interface languages, including English, and three voice languages. The official English account separately targets summer 2027, subject to change. Neither confirms an English or Chinese text option in Japan’s client."
         }
+      },
+      {
+        "id": "region-language",
+        "contentId": "global-release",
+        "question": {
+          "en": "Does changing this site’s language change my game region?"
+        },
+        "answer": {
+          "en": "No. The language selector changes the guide text. The game edition, publisher, client and account determine the service you use. SEA’s announced English interface and the future English release do not establish English or Chinese text in Japan’s client."
+        }
       }
     ]
   },
@@ -170,6 +180,16 @@
         "answer": {
           "en": "Japan independently confirms 90 observations for the featured limited character and 80 for the featured limited anima, carrying within each category. China’s disclosures confirm its own 90/80 and publish base rates of 0.800%/1.200%. Do not apply China’s probability curve to Japan or mix banner histories."
         }
+      },
+      {
+        "id": "pull-budget",
+        "contentId": "banner-rules",
+        "question": {
+          "en": "Can I count every advertised reward as day-one limited pulls?"
+        },
+        "answer": {
+          "en": "No. Login, exploration, tasks and web rewards have different dates, eligibility and ticket types, and advertised totals can overlap. Count only eligible rewards you can claim, separate beginner, standard and limited tickets, and keep one-time rewards apart from recurring income."
+        }
       }
     ]
   },
@@ -225,6 +245,32 @@
         },
         "answer": {
           "en": "New updates may need additional resources. If the same content downloads on every start, record the game and launcher versions, resource names, verification result, free space and install path, then follow the regional FAQ. China’s November 27 notice described download and verification improvements at that time, prioritizing iOS. Check the current version and later notices for today’s fix status; this China notice does not establish the same issue in Japan."
+        }
+      },
+      {
+        "id": "official-download",
+        "contentId": "download",
+        "question": {
+          "en": "Where should I download the official game?"
+        },
+        "answer": {
+          "en": "For Japan, start from Yostar’s official Windows page or the official mobile store links. China’s official and channel clients have separate account conditions. China cloud gaming is a separate route; it does not establish native Mac, Japan cloud, Steam or PS5 support."
+        },
+        "claimRevisions": {
+          "cn-cloud-gaming-launch": 1
+        }
+      },
+      {
+        "id": "verify-error",
+        "contentId": "download",
+        "question": {
+          "en": "What should I try if Japan’s file verification or extra-data download fails?"
+        },
+        "answer": {
+          "en": "Japan’s FAQ says to retry the download after a verification failure, then restart the launcher if it continues. For extra-data download failure, restart the game; for an in-game forced close, restart the device. Keep these stages separate and record the exact error before contacting support."
+        },
+        "claimRevisions": {
+          "jp-launch-troubleshooting": 1
         }
       }
     ]
@@ -346,6 +392,36 @@
         },
         "claimRevisions": {
           "cn-test-recharge-return": 1
+        }
+      },
+      {
+        "id": "materials",
+        "contentId": "home",
+        "question": {
+          "en": "Where can I find missing production or upgrade materials?"
+        },
+        "answer": {
+          "en": "For a home-production shortage, work backward from the required product to its ingredients, station, field and worker suitability. For a character upgrade, use the exact item’s current source entry. We do not yet provide every recipe, character material table or gathering location."
+        }
+      },
+      {
+        "id": "duplicate-kibo",
+        "contentId": "kibo-guide",
+        "question": {
+          "en": "Can I release all duplicate Kibo at once?"
+        },
+        "answer": {
+          "en": "First retain candidates for combat, travel, collection and home jobs, check locks and active assignments, then compare individual skills and suitability. Matching appearance or low rarity alone is not a reason to clear storage. The complete bulk-release flow, material returns and undo rules remain unverified."
+        }
+      },
+      {
+        "id": "daily-reset",
+        "contentId": "resources",
+        "question": {
+          "en": "When do daily and weekly tasks reset?"
+        },
+        "answer": {
+          "en": "China’s 普罗米利亚游记 notice specifies daily tasks at 04:00 server time and weekly tasks on Monday at 04:00 server time. These are travel-pass rules, not a common reset for dungeons, shops, realm Kibo or Japan’s tasks. Check each current timer; one-time launch gifts do not establish a fixed monthly income."
         }
       }
     ]

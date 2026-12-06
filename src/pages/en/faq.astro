@@ -10,7 +10,7 @@ type Group = Omit<(typeof questions)[number], 'questions'> & { questions: Questi
 const groups: Group[] = resolveQuestions(questions, 'en', { entries: await allGuides(), sources, claims });
 const alternates = [...locales.map(locale => ({ lang: languageTag[locale], href: `${origin}/${locale}/faq/` })), { lang: 'x-default', href: `${origin}/zh-hans/faq/` }];
 ---
-<Base locale="en" title="Azur Promilia FAQ: Accounts, Rewards, Codes & Login" description="English answers to Azur Promilia release, accounts, Japan rewards, redeem codes, storage and login questions, with links to regional sources and support." alternates={alternates}>
+<Base locale="en" title="Azur Promilia FAQ: Regions, Rewards, Farming & Kibo" description="English answers on regional versions, downloads, rewards, pull budgets, farm materials, duplicate Kibo and task resets, with conditions and sources in each guide." alternates={alternates}>
   <div class="container">
     <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/en/">Home</a><span>/</span>FAQ</nav>
     <header class="page-heading"><p class="eyebrow">ANSWERS FOR YOUR FIRST SESSION</p><h1>Azur Promilia FAQ</h1><p>Find a short answer, then follow the guide for regional conditions, steps and original sources.</p></header>

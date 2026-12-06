@@ -16,7 +16,7 @@ const context = { entries, sources, claims };
 
 test('English FAQ answers resolve to English guides and stop exposing withdrawn reward evidence', () => {
   const resolved = resolveQuestions(englishGroups, 'en', context).flatMap(group => group.questions);
-  assert.equal(resolved.length, 26);
+  assert.equal(resolved.length, 33);
   assert.equal(new Set(resolved.map(question => question.id)).size, resolved.length);
   assert.ok(resolved.every(question => question.available && question.href.startsWith('/en/')));
   const withdrawn = sources.map(source => source.id === 'jp-kibo-adventure-rules-2026-11-21' ? { ...source, status: 'unavailable' } : source);
@@ -35,6 +35,16 @@ test('FAQ entries have unique anchors, both languages, current claim pins and re
       assert.ok(question.available, `${locale}/${question.id} has a stale dependency or missing guide`);
       assert.ok(question.href.startsWith(`/${locale}/`));
     }
+  }
+});
+
+test('reset FAQ in all languages withdraws when the travel-pass evidence is unavailable', () => {
+  const withdrawn = sources.map(source => source.id === 'cn-travel-pass-2026-12-06' ? { ...source, status: 'unavailable' } : source);
+  for (const locale of ['zh-hans', 'ja', 'en']) {
+    const questions = locale === 'en' ? englishGroups : groups;
+    const answer = resolveQuestions(questions, locale, { ...context, sources: withdrawn }).flatMap(group => group.questions).find(question => question.id === 'daily-reset');
+    assert.equal(answer.available, false, locale);
+    assert.equal(answer.href, null);
   }
 });
 

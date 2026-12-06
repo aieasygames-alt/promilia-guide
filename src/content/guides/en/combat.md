@@ -52,6 +52,8 @@ order: 7
 minutes: 15
 revisions:
   - date: "2026-12-06"
+    note: "Localization review: labeled the モフリーネ detail link as Japanese and retained the original regional name."
+  - date: "2026-12-06"
     note: "Added Anais healing and charged-attack support; separated the base third-hit branch from the second duplicate upgrade."
   - date: "2026-12-05"
     note: "Site review: clarified dated notices and snapshots, aligned existing route references and shared facts, and retained verification limits."
@@ -70,6 +72,8 @@ revisions:
   - date: "2026-11-28"
     note: Added attributed launch material, exchange and teleport routes from Traditional Chinese posts and screenshots, with regional limits. Published under standing development and deployment authorization; no independent gameplay or language review claimed.
 readerUpdates:
+  - date: "2026-12-06"
+    note: "Localization review: labeled the モフリーネ detail link as Japanese and retained the original regional name."
   - date: "2026-12-06"
     note: "Added Anais healing and charged-attack support; separated the base third-hit branch from the second duplicate upgrade."
   - date: "2026-12-05"
@@ -115,7 +119,7 @@ Read the individual guide in [Chinese](/zh-hans/characters/anais/) or [Japanese]
 
 [AppMedia's December 1 Japan guide](https://appmedia.jp/azurpromilia/80593519) suggests **Xiaoyu (塗山小玉), the protagonist (主人公), and メイプル**. メイプル supplies light marks; the protagonist helps supply wind marks. The protagonist occupies one slot. Keep this Japan recommendation separate from the China launch examples below.
 
-For an anima alternative to 花ノ舞, the source lists 儚き紙に心寄せ, 待ちきれなくて and キッチンの秘密. Read each trigger: using different attack actions, consuming marks and using a 星響 skill are different requirements. Choose an owned option whose effect you can activate. [Mofurine's Japan acquisition route](/ja/kibo/downybrinny/) also covers a light-mark support option; the linked detail is in Japanese. This is not a requirement to pull a signature anima or duplicates.
+For an anima alternative to 花ノ舞, the source lists 儚き紙に心寄せ, 待ちきれなくて and キッチンの秘密. Read each trigger: using different attack actions, consuming marks and using a 星響 skill are different requirements. Choose an owned option whose effect you can activate. <a href="/ja/kibo/downybrinny/" lang="ja">モフリーネ acquisition guide (Japanese)</a> also covers a light-mark support option; the linked detail is in Japanese. This is not a requirement to pull a signature anima or duplicates.
 
 The Japan guide describes 大空の調べ as +120 EX strength at two pieces, then +8% EX damage **when the wearer consumes a mark**, lasting 15 seconds and stacking up to three times at four pieces. The China post below gives 110 / 7%. Preserve that regional difference and check your own equipment tooltip.
 

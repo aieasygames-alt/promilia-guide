@@ -89,6 +89,8 @@ order: 13
 minutes: 15
 revisions:
   - date: "2026-12-06"
+    note: "Localization review: retained the Japanese name モフリーネ without presenting a transliteration as an official English client term; preserved the previous section anchor."
+  - date: "2026-12-06"
     note: "Added regional Mokoon and Cabbird acquisition/use summaries with individual guides, suffix checks, eggs and care."
   - date: "2026-12-05"
     note: "Added the attributed feeding-station care use for 摩空球 and links to home jobs and workforce planning."
@@ -119,6 +121,8 @@ revisions:
   - date: "2026-11-28"
     note: Added attributed launch material, exchange and teleport routes from Traditional Chinese posts and screenshots, with regional limits. Published under standing development and deployment authorization; no independent gameplay or language review claimed.
 readerUpdates:
+  - date: "2026-12-06"
+    note: "Localization review: retained the Japanese name モフリーネ without presenting a transliteration as an official English client term; preserved the previous section anchor."
   - date: "2026-12-06"
     note: "Added regional Mokoon and Cabbird acquisition/use summaries with individual guides, suffix checks, eggs and care."
   - date: "2026-12-05"
@@ -218,9 +222,10 @@ The inspected portions support the UI observations above. The complete bulk-sele
 
 <span id="downybrinny-route"></span>
 
-## Finding Mofurine and Japan phantom beasts
+<span id="finding-mofurine-and-japan-phantom-beasts"></span>
+## Finding モフリーネ and Japan phantom beasts
 
-The [Japanese Mofurine detail](/ja/kibo/downybrinny/) now covers the 珍種のキボ map filter and a selection-egg-to-farm-hatching route. The location is a candidate spawn, not a verified fixed weekday schedule. The following phantom-beast route also uses Japan source names, not confirmed English client terms.
+The <a href="/ja/kibo/downybrinny/" lang="ja">モフリーネ detail (Japanese)</a> now covers the 珍種のキボ map filter and a selection-egg-to-farm-hatching route. The location is a candidate spawn, not a verified fixed weekday schedule. モフリーネ is the Japanese source name; no official English client name is established here. The following phantom-beast route also uses Japan source names, not confirmed English client terms.
 
 <span id="krisha-route"></span>
 
