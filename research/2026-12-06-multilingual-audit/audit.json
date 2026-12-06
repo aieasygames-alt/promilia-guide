@@ -49,7 +49,7 @@
         }
       ],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/en/characters/",
@@ -146,7 +146,7 @@
         }
       ],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/en/faq/",
@@ -192,7 +192,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 33,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/en/guides/banner-rules/",
@@ -238,7 +238,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/en/guides/cloud-gaming/",
@@ -284,7 +284,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/en/guides/download/",
@@ -330,7 +330,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/en/guides/getting-started/",
@@ -385,7 +385,7 @@
         }
       ],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/en/guides/global-release/",
@@ -431,7 +431,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/en/guides/launch/",
@@ -477,7 +477,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/en/guides/platforms/",
@@ -523,7 +523,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/en/guides/recharge-return/",
@@ -569,7 +569,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/en/guides/redeem-codes/",
@@ -615,7 +615,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/en/guides/requirements/",
@@ -661,7 +661,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/en/guides/reroll/",
@@ -707,7 +707,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/en/guides/resources/",
@@ -753,7 +753,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/en/guides/support/",
@@ -799,7 +799,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/en/",
@@ -856,7 +856,7 @@
         }
       ],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/en/kibo/",
@@ -963,7 +963,7 @@
         }
       ],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/en/privacy/",
@@ -1009,7 +1009,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/en/search/",
@@ -1038,7 +1038,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/en/systems/combat/",
@@ -1118,7 +1118,7 @@
         }
       ],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/en/systems/home/",
@@ -1181,7 +1181,7 @@
         }
       ],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/en/systems/kibo/",
@@ -1257,7 +1257,7 @@
         }
       ],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/",
@@ -1314,7 +1314,7 @@
         }
       ],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/ja/about/",
@@ -1356,7 +1356,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/ja/characters/anais/",
@@ -1398,7 +1398,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 5
     },
     {
       "route": "/ja/characters/",
@@ -1444,7 +1444,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/ja/characters/maple/",
@@ -1486,7 +1486,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 5
     },
     {
       "route": "/ja/characters/metsa/",
@@ -1528,7 +1528,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 7
     },
     {
       "route": "/ja/characters/xiaoyu/",
@@ -1570,7 +1570,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 6
     },
     {
       "route": "/ja/contact/",
@@ -1612,7 +1612,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/ja/database/",
@@ -1654,7 +1654,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/ja/editorial-policy/",
@@ -1696,7 +1696,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/ja/faq/",
@@ -1742,7 +1742,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 33,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/ja/guides/banner-rules/",
@@ -1788,7 +1788,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/ja/guides/cloud-gaming/",
@@ -1834,7 +1834,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/ja/guides/download/",
@@ -1880,7 +1880,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/ja/guides/getting-started/",
@@ -1926,7 +1926,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/ja/guides/global-release/",
@@ -1972,7 +1972,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/ja/guides/",
@@ -2014,7 +2014,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/ja/guides/launch/",
@@ -2060,7 +2060,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/ja/guides/platforms/",
@@ -2106,7 +2106,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/ja/guides/recharge-return/",
@@ -2152,7 +2152,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/ja/guides/redeem-codes/",
@@ -2198,7 +2198,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/ja/guides/requirements/",
@@ -2244,7 +2244,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/ja/guides/reroll/",
@@ -2290,7 +2290,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/ja/guides/resources/",
@@ -2336,7 +2336,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/ja/guides/support/",
@@ -2382,7 +2382,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/ja/",
@@ -2428,7 +2428,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/ja/kibo/cabbird/",
@@ -2470,7 +2470,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 5
     },
     {
       "route": "/ja/kibo/downybrinny/",
@@ -2512,7 +2512,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 4
     },
     {
       "route": "/ja/kibo/",
@@ -2558,7 +2558,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/ja/kibo/krisha/",
@@ -2600,7 +2600,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 6
     },
     {
       "route": "/ja/kibo/mokoon/",
@@ -2642,7 +2642,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 5
     },
     {
       "route": "/ja/kibo/phantomfly/",
@@ -2684,7 +2684,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 5
     },
     {
       "route": "/ja/privacy/",
@@ -2730,7 +2730,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/ja/search/",
@@ -2759,7 +2759,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/ja/systems/combat/",
@@ -2805,7 +2805,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/ja/systems/home/",
@@ -2851,7 +2851,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/ja/systems/",
@@ -2893,7 +2893,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/ja/systems/kibo/",
@@ -2939,7 +2939,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/ja/updates/",
@@ -2981,7 +2981,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/zh-hans/about/",
@@ -3023,7 +3023,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/zh-hans/characters/anais/",
@@ -3065,7 +3065,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 5
     },
     {
       "route": "/zh-hans/characters/",
@@ -3111,7 +3111,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/zh-hans/characters/maple/",
@@ -3153,7 +3153,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 5
     },
     {
       "route": "/zh-hans/characters/metsa/",
@@ -3195,7 +3195,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 7
     },
     {
       "route": "/zh-hans/characters/xiaoyu/",
@@ -3237,7 +3237,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 6
     },
     {
       "route": "/zh-hans/contact/",
@@ -3279,7 +3279,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/zh-hans/database/",
@@ -3321,7 +3321,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/zh-hans/editorial-policy/",
@@ -3363,7 +3363,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/zh-hans/faq/",
@@ -3409,7 +3409,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 33,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/zh-hans/guides/banner-rules/",
@@ -3455,7 +3455,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/zh-hans/guides/cloud-gaming/",
@@ -3501,7 +3501,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/zh-hans/guides/download/",
@@ -3547,7 +3547,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/zh-hans/guides/getting-started/",
@@ -3593,7 +3593,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/zh-hans/guides/global-release/",
@@ -3639,7 +3639,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/zh-hans/guides/",
@@ -3681,7 +3681,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/zh-hans/guides/launch/",
@@ -3727,7 +3727,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/zh-hans/guides/platforms/",
@@ -3773,7 +3773,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/zh-hans/guides/recharge-return/",
@@ -3819,7 +3819,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/zh-hans/guides/redeem-codes/",
@@ -3865,7 +3865,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/zh-hans/guides/requirements/",
@@ -3911,7 +3911,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/zh-hans/guides/reroll/",
@@ -3957,7 +3957,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/zh-hans/guides/resources/",
@@ -4003,7 +4003,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/zh-hans/guides/support/",
@@ -4049,7 +4049,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/zh-hans/",
@@ -4095,7 +4095,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/zh-hans/kibo/cabbird/",
@@ -4137,7 +4137,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 5
     },
     {
       "route": "/zh-hans/kibo/downybrinny/",
@@ -4179,7 +4179,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 4
     },
     {
       "route": "/zh-hans/kibo/",
@@ -4225,7 +4225,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/zh-hans/kibo/krisha/",
@@ -4267,7 +4267,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 6
     },
     {
       "route": "/zh-hans/kibo/mokoon/",
@@ -4309,7 +4309,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 5
     },
     {
       "route": "/zh-hans/kibo/phantomfly/",
@@ -4351,7 +4351,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 5
     },
     {
       "route": "/zh-hans/privacy/",
@@ -4397,7 +4397,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/zh-hans/search/",
@@ -4426,7 +4426,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/zh-hans/systems/combat/",
@@ -4472,7 +4472,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/zh-hans/systems/home/",
@@ -4518,7 +4518,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/zh-hans/systems/",
@@ -4560,7 +4560,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/zh-hans/systems/kibo/",
@@ -4606,7 +4606,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     },
     {
       "route": "/zh-hans/updates/",
@@ -4648,7 +4648,7 @@
       ],
       "crossLanguageLinks": [],
       "faq": 0,
-      "details": 0
+      "detailSections": 0
     }
   ],
   "guideInventory": [

@@ -13,7 +13,19 @@
 
 ## 发布
 
-PR、CI与线上同SHA验收结果在实际完成后补记；本地通过不代表已上线。
+[PR #46](https://github.com/aieasygames-alt/promilia-guide/pull/46)已合并。源分支完整head为`32e745978b547a6c27e84e4c63601bdd9f223c8c`，功能发布SHA为**`e9bf229d7a1ed957ee129f73f42e439f468d4b8b`**。PR的push与pull_request两轮质量检查均通过，包含196项浏览器回归；Cloudflare预览成功，同head的托管预览122/122技术检查通过并保持noindex。
+
+[功能提交主分支CI](https://github.com/aieasygames-alt/promilia-guide/actions/runs/47601086899)的verify与production验收均成功。正式manifest在以下检查前后均指向上述功能SHA：
+
+| 正式站验收 | 结果 |
+| --- | --- |
+| 技术、索引策略、安全头和永久重定向 |136/136 |
+|100页：HTTP、语言、标题、canonical、hreflang、FAQ数量、广告关闭，另查修正段及旧锚点 |810/810 |
+|实际三语搜索、320px／768px与无JS短答 |15/15 |
+
+线上搜索已实际检索中文“重复奇波”、日文“キャバード”和英文“duplicate”，分别到达对应语言FAQ或详情。报告脚本另修正了详情章节计数字段，使用真实的`data-entity-guide-section`；18个详情页面及其章节数与报告一致。此字段修正不改变网站页面。
+
+本记录提交本身会触发后续部署，其自身SHA无法写入本文件；最新生产身份以`/build-info.json`及同SHA的main Actions为准。交付前继续核对记录提交的部署结果。原始日志、截图和独立线上验证脚本保存在本机忽略目录，没有将日志中的运行时日期当作游戏来源核查日期。
 
 ## 保留范围
 
