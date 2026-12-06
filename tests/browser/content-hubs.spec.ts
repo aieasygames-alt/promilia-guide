@@ -6,7 +6,7 @@ test('bilingual database and FAQ connect actual profiles, answers and guides on 
   for (const locale of ['zh-hans', 'ja']) {
     await page.goto(`/${locale}/database/`);
     await expect(page.locator('section[aria-labelledby="characters"] tbody tr')).toHaveCount(7);
-    await expect(page.locator('section[aria-labelledby="kibo"] tbody tr')).toHaveCount(7);
+    await expect(page.locator('section[aria-labelledby="kibo"] tbody tr')).toHaveCount(8);
     await expect(page.locator('.world-regions dt')).toHaveCount(5);
     await expect(page.getByRole('link', { name: locale === 'ja' ? '資料の読み方' : '资料怎么看', exact: false })).toHaveAttribute('href', `/${locale}/faq/#database`);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);

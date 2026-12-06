@@ -7,12 +7,15 @@ title: "蓝色星原战斗与开荒配队：小玉奇波、灵子与装备"
 description: "小玉怎么配队、选灵子与装备？分别整理国服和日服来源，补刻印触发、替代选择、装备地下城奖励表、农园制作与继承流程。"
 author: "Promilia Guide 编辑部"
 publishedAt: "2026-11-14"
-updatedAt: "2026-12-05"
+updatedAt: "2026-12-06"
 gameVersion: "公测正式版"
 gameRegion: "中国大陆与日本向第三方攻略分别标注，繁中材料另列"
 verification: "editorial"
 status: "published"
 sourceRefs:
+  - jp-appmedia-anais-2026-12-06
+  - cn-home-character-roster-2026-12-06
+  - jp-anais-profile-2026-12-06
   - jp-game8-metsa-followup-2026-12-05
   - cn-character-pair-official-2026-12-03
   - jp-character-pair-official-2026-12-03
@@ -29,15 +32,17 @@ sourceRefs:
   - cn-standard-character-pool-2026-11-26
   - tc-community-weekly-materials-2026-11-28
   - tc-community-map-travel-2026-11-28
-sourceRevision: 11
+sourceRevision: 12
 translationStatus: "published"
-reviewer: Codex（按既有开发发布授权进行内容复审）
-reviewedAt: "2026-12-05"
+reviewer: "Codex (December 6 authorized implementation; editorial and translation checks, no independent gameplay or human language review)"
+reviewedAt: "2026-12-06"
 aliases: [ "蓝色星原", "藍色星原", "Azur Promilia", "azurpromilia", "azure promilia", "azur promillia", "アズールプロミリア" ]
 related: [ "reroll", "banner-rules", "getting-started" ]
 order: 7
 minutes: 15
 revisions:
+  - date: "2026-12-06"
+    note: "新增艾妮丝治疗与重击支援，区分基础三段派生与2凸星響派生条件。"
   - date: "2026-12-05"
     note: "全站复审：修正公告时态与日期快照，同步已补路线和共享事实；保留未核实范围。"
   - date: "2026-12-05"
@@ -72,6 +77,8 @@ checklist:
   - id: performance
     text: 遇到卡顿或闪退时查看设备排查指南
 readerUpdates:
+  - date: "2026-12-06"
+    note: "新增艾妮丝治疗与重击支援，区分基础三段派生与2凸星響派生条件。"
   - date: "2026-12-05"
     note: "全站复审：修正公告时态与日期快照，同步已补路线和共享事实；保留未核实范围。"
   - date: "2026-12-05"
@@ -91,6 +98,13 @@ readerUpdates:
   - date: "2026-11-28"
     note: 改为技能不触发与命中问题排查，清单同步调整为操作检查。
 ---
+
+<span id="anais-support"></span>
+## 艾妮丝／アニス：治疗与重击支援怎么接
+
+缺全队治疗或重击支援时，可先看[艾妮丝配队与操作详情](/zh-hans/characters/anais/)。日本[AppMedia攻略](https://appmedia.jp/azurpromilia/80593510)区分星響即时回复、光刻印与攻击增益，以及星極持续回复、充能和光／地刻印消耗后的重击增益。参考队为アニス＋キャスベル＋蘭香子，按已有队友与实际缺口选择，不作伤害排名。
+
+重击二段有两个入口：基础操作是普攻第三段后持续长按；星響后可派生另列在2凸效果中。照视频操作却没出二段时，先核对视频的调律状态，再检查动作。中期旅路の錬磨与后期慈悲の光也需分别核对星響、回复触发条件；名称与机制保留日本范围，不推定国服同参数。
 
 <span id="xiaoyu-build"></span>
 ## 日服小玉：先看印记供给，再选已有装备

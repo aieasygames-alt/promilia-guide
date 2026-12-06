@@ -5,7 +5,7 @@ for (const locale of ['zh-hans', 'ja', 'en']) {
     await page.setViewportSize({ width: 320, height: 850 });
     await page.goto(`/${locale}/kibo/`);
     const index = page.locator('[data-kibo-practical-index]');
-    await expect(index.locator('[data-kibo-guide]')).toHaveCount(3);
+    await expect(index.locator('[data-kibo-guide]')).toHaveCount(5);
     for (const id of ['phantomfly', 'krisha', 'downybrinny']) {
       const href = locale === 'en' ? `/en/systems/kibo/#${id}-route` : `/${locale}/kibo/${id}/`;
       await expect(page.locator(`[data-kibo-introduction="${id}"] a[href="${href}"]`)).toBeVisible();

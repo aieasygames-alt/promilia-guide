@@ -3304,5 +3304,265 @@
         "note": "Original-content prize draw, separate from in-game scout rewards. The original post does not separately label the timezone; full eligibility and prize terms remain in that post."
       }
     }
+  },
+  {
+    "id": "cn-home-character-roster-2026-12-06",
+    "title": "国服官网角色展示：12个名称与自我介绍",
+    "url": "https://azurpromilia.manjuu.com/home/",
+    "kind": "official",
+    "publisher": "蓝色星原：旅谣国服官方网站",
+    "publishedAt": null,
+    "checkedAt": "2026-12-06",
+    "gameVersion": "正式服务 / 2026-12-06网页核对",
+    "gameRegion": "中国大陆",
+    "status": "verified",
+    "excerpt": "涂山小玉、源千代、阿比、姬瑟贝露、枫糖、忒拉拉、兰香子、艾妮丝、夏儿、芃芃、佩佩、米蒂。艾妮丝自我介绍为来自卡尔依疗养院的护士，官网标识Anais。",
+    "note": "读取首页12个角色名称与介绍；不据此补属性、星级、实装或卡池可抽性。",
+    "evidenceFile": "research/2026-12-06-catalog-refresh/README.md",
+    "localized": {
+      "ja": {
+        "title": "中国本土公式：12名のキャラクター紹介",
+        "note": "公式の紹介と第三者の攻略を区別。対象地域・確認範囲は本文と出典を参照してください。"
+      },
+      "en": {
+        "title": "China official homepage: twelve character introductions",
+        "note": "Source checked December 6. Regional scope and limits are explained in the guide; official introductions and third-party gameplay references remain separate.",
+        "publisher": "蓝色星原：旅谣国服官方网站"
+      }
+    }
+  },
+  {
+    "id": "jp-home-character-roster-2026-12-06",
+    "title": "日本官网首页：12个角色名称复查",
+    "url": "https://azurpromilia.jp/",
+    "kind": "official",
+    "publisher": "Yostar / アズールプロミリア公式",
+    "publishedAt": null,
+    "checkedAt": "2026-12-06",
+    "gameVersion": "正式服务 / 2026-12-06网页核对",
+    "gameRegion": "日本",
+    "status": "verified",
+    "excerpt": "メイプル、アニス、テララ、源千代、蘭香子、塗山小玉、アビィ、キャスベル、シャル、ポンポン、ペイペイ、ミィティ。",
+    "note": "读取首页名称、角色图alt与介绍入口；不把12名当全部可用角色。",
+    "evidenceFile": "research/2026-12-06-catalog-refresh/README.md",
+    "localized": {
+      "ja": {
+        "title": "日本公式トップ：12名のキャラクター紹介",
+        "note": "公式の紹介と第三者の攻略を区別。対象地域・確認範囲は本文と出典を参照してください。"
+      },
+      "en": {
+        "title": "Japan official homepage: twelve character introductions",
+        "note": "Source checked December 6. Regional scope and limits are explained in the guide; official introductions and third-party gameplay references remain separate.",
+        "publisher": "Yostar / アズールプロミリア公式"
+      }
+    }
+  },
+  {
+    "id": "cn-kibo-showcase-2026-12-06",
+    "title": "国服官网奇波复查：24名、18份介绍图",
+    "url": "https://azurpromilia.manjuu.com/home/",
+    "kind": "official",
+    "publisher": "蓝色星原：旅谣国服官方网站",
+    "publishedAt": null,
+    "checkedAt": "2026-12-06",
+    "gameVersion": "正式服务 / 2026-12-06网页核对",
+    "gameRegion": "中国大陆",
+    "status": "verified",
+    "excerpt": "新芽山谷7份介绍，弗利斯城邦8份介绍，辰王朝3份介绍；另有骊渊蛟、珍美螺、戏风鸢、香浮浮、椒饱饱、鲜灵灵名称展示。",
+    "note": "12月6日逐条打开18个介绍弹窗并核对原图URL；6个名称仍为禁用入口。戏风鸢去重，椒饱饱与鲜灵灵分别计名。地区分组不证明实际捕获地或实装。",
+    "evidenceFile": "research/2026-12-06-catalog-refresh/README.md",
+    "localized": {
+      "ja": {
+        "title": "中国本土公式キボ紹介：24名・18枚の画像を再確認",
+        "note": "公式の紹介と第三者の攻略を区別。対象地域・確認範囲は本文と出典を参照してください。"
+      },
+      "en": {
+        "title": "China official Kibo showcase recheck: 24 names and 18 introduction images",
+        "note": "Source checked December 6. Regional scope and limits are explained in the guide; official introductions and third-party gameplay references remain separate.",
+        "publisher": "蓝色星原：旅谣国服官方网站"
+      }
+    }
+  },
+  {
+    "id": "cn-standard-character-pool-2026-12-06",
+    "title": "国服常驻角色名单复查：五星、四星各10名",
+    "url": "https://azurpromilia.manjuu.com/home/news/detail/912772234182004736",
+    "kind": "official",
+    "publisher": "蓝色星原：旅谣国服官方网站",
+    "publishedAt": "2026-11-26",
+    "checkedAt": "2026-12-06",
+    "gameVersion": "正式服务 / 2026-12-06网页核对",
+    "gameRegion": "中国大陆",
+    "status": "verified",
+    "excerpt": "五星：米砂、末音、法兰塔、璐璐卡、夏儿、阿比、红宝石、兰香子、姬瑟贝露、佩佩。四星：诺诺、忒拉拉、西芙莉雅、寒悠悠、莉莉、米蒂、芃芃、艾妮丝、卡塔露、枫糖。首次累计50次后获得1次常驻五星自选，此后每累计200次额外1次。",
+    "note": "重新读取11月26日公告并查看观测内容一览原图；仍列五星、四星角色各10名。仅证明该公告名单，不保证之后追加或当前客户端卡池变化。",
+    "evidenceFile": "research/2026-12-06-catalog-refresh/README.md",
+    "localized": {
+      "ja": {
+        "title": "中国本土の恒常キャラ公示を再確認：星5・星4各10名",
+        "note": "公式の紹介と第三者の攻略を区別。対象地域・確認範囲は本文と出典を参照してください。"
+      },
+      "en": {
+        "title": "China launch standard-pool notice rechecked: ten five-stars and ten four-stars",
+        "note": "Source checked December 6. Regional scope and limits are explained in the guide; official introductions and third-party gameplay references remain separate.",
+        "publisher": "蓝色星原：旅谣国服官方网站"
+      }
+    }
+  },
+  {
+    "id": "jp-cabbird-profile-2026-12-06",
+    "title": "日本官方キャバード／CABBIRD生态介绍复查",
+    "url": "https://azurpromilia.jp/kibo/cabbird",
+    "kind": "official",
+    "publisher": "Yostar / アズールプロミリア公式",
+    "publishedAt": null,
+    "checkedAt": "2026-12-06",
+    "gameVersion": "正式服务 / 2026-12-06网页核对",
+    "gameRegion": "日本",
+    "status": "verified",
+    "excerpt": "キャバード (CABBIRD)、異生類-翼形族。知的種族に人気、温和、頭の葉っぱを引かれるのを嫌がり、撫でると尾羽を広げる。",
+    "note": "确认名称、分类和生态；获取、工种、产物及进化来自另列第三方资料。",
+    "evidenceFile": "research/2026-12-06-catalog-refresh/README.md",
+    "localized": {
+      "ja": {
+        "title": "日本公式：キャバード（CABBIRD）の生態紹介",
+        "note": "公式の紹介と第三者の攻略を区別。対象地域・確認範囲は本文と出典を参照してください。"
+      },
+      "en": {
+        "title": "Japan official: キャバード (CABBIRD) introduction",
+        "note": "Source checked December 6. Regional scope and limits are explained in the guide; official introductions and third-party gameplay references remain separate.",
+        "publisher": "Yostar / アズールプロミリア公式"
+      }
+    }
+  },
+  {
+    "id": "jp-anais-profile-2026-12-06",
+    "title": "日本官方アニス／Anais人物介绍复查",
+    "url": "https://azurpromilia.jp/character/anais",
+    "kind": "official",
+    "publisher": "Yostar / アズールプロミリア公式",
+    "publishedAt": null,
+    "checkedAt": "2026-12-06",
+    "gameVersion": "正式服务 / 2026-12-06网页核对",
+    "gameRegion": "日本",
+    "status": "verified",
+    "excerpt": "アニス (Anais)。カルノン療養院から派遣されました、看護師のアニスです。みんなのお世話はわたしに任せて。",
+    "note": "读取具名人物页；国服疗养院表记保留当前国服原文，不由日本名反译。技能不是官网人物设定。",
+    "evidenceFile": "research/2026-12-06-catalog-refresh/README.md",
+    "localized": {
+      "ja": {
+        "title": "日本公式：アニス（Anais）の人物紹介",
+        "note": "公式の紹介と第三者の攻略を区別。対象地域・確認範囲は本文と出典を参照してください。"
+      },
+      "en": {
+        "title": "Japan official: アニス (Anais) profile",
+        "note": "Source checked December 6. Regional scope and limits are explained in the guide; official introductions and third-party gameplay references remain separate.",
+        "publisher": "Yostar / アズールプロミリア公式"
+      }
+    }
+  },
+  {
+    "id": "jp-appmedia-mokyun-2026-12-06",
+    "title": "AppMedia：モーキュンNo.86的位置、照料与支援",
+    "url": "https://appmedia.jp/azurpromilia/80624866",
+    "kind": "community",
+    "publisher": "AppMedia編集部",
+    "publishedAt": null,
+    "checkedAt": "2026-12-06",
+    "gameVersion": "正式服务 / 2026-12-06网页核对",
+    "gameRegion": "日本向正式服第三方资料",
+    "status": "verified",
+    "excerpt": "No.86、風、成熟期、マウント不可、世話50〜70；牧場：鋭いくちばし、まだらの風切り羽。フリス分布图。モーキュンの速達：全队回复与EX强度支援。",
+    "note": "读取基本信息、分布与通常战斗特殊技能；未采纳奇波对战段落，该段出现与本体风属性不符的水属性模板内容。范围数值只作日本第三方记录，非固定个体评分或国服参数。",
+    "evidenceFile": "research/2026-12-06-catalog-refresh/README.md",
+    "localized": {
+      "ja": {
+        "title": "AppMedia：モーキュンNo.86の出現・世話・支援",
+        "note": "公式の紹介と第三者の攻略を区別。対象地域・確認範囲は本文と出典を参照してください。"
+      },
+      "en": {
+        "title": "AppMedia: モーキュン No.86 habitat, care and support",
+        "note": "Source checked December 6. Regional scope and limits are explained in the guide; official introductions and third-party gameplay references remain separate.",
+        "publisher": "AppMedia編集部"
+      }
+    }
+  },
+  {
+    "id": "jp-appmedia-cabbird-2026-12-06",
+    "title": "AppMedia：キャバードNo.13获取、进化与产蛋",
+    "url": "https://appmedia.jp/azurpromilia/80624626",
+    "kind": "community",
+    "publisher": "AppMedia編集部",
+    "publishedAt": null,
+    "checkedAt": "2026-12-06",
+    "gameVersion": "正式服务 / 2026-12-06网页核对",
+    "gameRegion": "日本向正式服第三方资料",
+    "status": "verified",
+    "excerpt": "No.13、木、成熟期；畑仕事15〜30、世話15〜30；牧場：鋭いくちばし、まだらの風切り羽、新鮮な卵。芽吹の谷与フリス分布图；キャベッコLv.40进化。特殊技能葉ばたき乱舞提供木刻印。",
+    "note": "读取成体No.13，另查看No.12前体，避免把キャベッコ当菜鸡成体；未采用奇波对战模板段。进化等级、适性范围只适用于日本第三方记录，不覆盖国服No.13A。",
+    "evidenceFile": "research/2026-12-06-catalog-refresh/README.md",
+    "localized": {
+      "ja": {
+        "title": "AppMedia：キャバードNo.13の入手・進化・卵",
+        "note": "公式の紹介と第三者の攻略を区別。対象地域・確認範囲は本文と出典を参照してください。"
+      },
+      "en": {
+        "title": "AppMedia: キャバード No.13 acquisition, evolution and eggs",
+        "note": "Source checked December 6. Regional scope and limits are explained in the guide; official introductions and third-party gameplay references remain separate.",
+        "publisher": "AppMedia編集部"
+      }
+    }
+  },
+  {
+    "id": "jp-appmedia-anais-2026-12-06",
+    "title": "AppMedia：アニス治疗、刻印、重击支援与装备",
+    "url": "https://appmedia.jp/azurpromilia/80593510",
+    "kind": "community",
+    "publisher": "AppMedia編集部",
+    "publishedAt": null,
+    "checkedAt": "2026-12-06",
+    "gameVersion": "正式服务 / 2026-12-06网页核对",
+    "gameRegion": "日本向正式服第三方资料",
+    "status": "verified",
+    "excerpt": "星4、光／地、支援。星響即时全队回复、光刻印、攻击增益；星極持续回复、星極充能，消耗光或地刻印强化重击。队例アニス＋キャスベル＋蘭香子；中期旅路の錬磨、后期慈悲の光。",
+    "note": "读取配队、技能、调律、装备与灵子条件；区分基础普攻三段后重击派生与2凸星響后派生，不作国服同数值、伤害排名、必抽或完整养成材料证明。",
+    "evidenceFile": "research/2026-12-06-catalog-refresh/README.md",
+    "localized": {
+      "ja": {
+        "title": "AppMedia：アニスの回復・刻印・重撃支援と装備",
+        "note": "公式の紹介と第三者の攻略を区別。対象地域・確認範囲は本文と出典を参照してください。"
+      },
+      "en": {
+        "title": "AppMedia: アニス healing, marks, charged-attack support and equipment",
+        "note": "Source checked December 6. Regional scope and limits are explained in the guide; official introductions and third-party gameplay references remain separate.",
+        "publisher": "AppMedia編集部"
+      }
+    }
+  },
+  {
+    "id": "cn-taptap-catalog-jobs-2026-12-06",
+    "title": "TapTap家园工具续查：菜鸡No.13／13A、产蛋与分布",
+    "url": "https://www.taptap.cn/tools/35760",
+    "kind": "community",
+    "publisher": "来自网络 / TapTap工具",
+    "publishedAt": null,
+    "checkedAt": "2026-12-06",
+    "gameVersion": "正式服务 / 2026-12-06网页核对",
+    "gameRegion": "中国大陆PC公测配置（工具声明）",
+    "status": "verified",
+    "excerpt": "牧场新鲜的蛋列表区分菜鸡No.13与No.13A；普通No.13有新芽山谷、弗利斯分布图，13A具体地点待核对。放养奇波决定产物，牧场监工单独安排并看照料。",
+    "note": "同一工具续查，不作另一独立旁证。不采用日均、地图X/Y、点位数作固定刷新证明。跨工种推荐搜索菜鸡返回0条，不能据此断言没有工种；岗位范围以日本第三方资料分区说明。",
+    "evidenceFile": "research/2026-12-06-catalog-refresh/README.md",
+    "localized": {
+      "ja": {
+        "title": "TapTapツール再確認：菜鸡No.13／13A・卵と分布",
+        "note": "公式の紹介と第三者の攻略を区別。対象地域・確認範囲は本文と出典を参照してください。"
+      },
+      "en": {
+        "title": "TapTap tool recheck: 菜鸡 No.13/13A, eggs and distribution",
+        "note": "Source checked December 6. Regional scope and limits are explained in the guide; official introductions and third-party gameplay references remain separate.",
+        "publisher": "来自网络 / TapTap工具"
+      }
+    }
   }
 ]

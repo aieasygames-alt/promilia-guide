@@ -5,32 +5,39 @@ import { isEntityDetailPublishable } from '../lib/entity-publication.mjs';
 import type { Locale } from '../lib/content';
 interface Props { locale: Locale }
 const { locale } = Astro.props;
+const extraLabels = {
+  'zh-hans': { filter:'按主要用途筛选', all:'全部用途', travel:'探索移动', support:'战斗支援', farm:'家园生产与照料', acquired:'获取方式', checked:'攻略核对', count:'份实用资料' },
+  ja: { filter:'主な用途で絞り込む', all:'すべての用途', travel:'探索・移動', support:'戦闘支援', farm:'農園の生産・世話', acquired:'入手方法', checked:'ガイド確認', count:'件の実用ガイド' },
+  en: { filter:'Filter by main use', all:'All uses', travel:'Travel', support:'Combat support', farm:'Farm production and care', acquired:'Acquisition', checked:'Guide checked', count:'practical guides' },
+}[locale];
 const c = {
   'zh-hans': {
     title: '先按获取方式与用途找奇波',
     intro: '先从下方已有实用资料的奇波开始。下方另列官网外形图和基础生态介绍；有攻略链接的条目可继续查看获取步骤与用途。',
     read: '获取与用途攻略', scope: '适用范围',
-    foot: '生产岗位要核对个体工作能力与岗位要求。这些详情尚无完整生产适性数据，可先查家园岗位与食物流程。',
+    foot: '菜鸡补产蛋与耕作照料，摩空球补照料用途；生产岗位仍需核对个体工作能力与岗位要求。完整生产适性表尚未核齐。',
     home: '家园岗位、派遣与食物',
   },
   ja: {
     title: '入手方法と使い道からキボを探す',
     intro: 'まずは手順と出典があるキボを案内します。下には公式画像と基礎的な生態紹介も掲載。攻略リンクのある個体では、入手手順と使い道まで読めます。',
     read: '入手・用途ガイド', scope: '対象地域',
-    foot: '農園の配置は個体の作業能力と仕事の条件で確認してください。ここで紹介するキボの完全な作業適性表は未確認です。',
+    foot: 'キャバードは卵・畑仕事・世話、モーキュンは世話の資料を追加。配置は個体と仕事の条件で確認し、完全な作業適性表とは区別してください。',
     home: '農園の配置・派遣・食料',
   },
   en: {
     title: 'Find a Kibo by acquisition route and purpose',
     intro: 'Start with Kibo for which we have source-dated practical routes. English links open the regional systems guide; Chinese and Japanese detail pages are labelled by language. Official English client names remain unconfirmed for 森彩灵蝶 and 柯瑞夏.',
     read: 'Read the route in English', scope: 'Source region',
-    foot: 'Farm jobs require individual work abilities and station conditions. We do not have a complete production-suitability table for the Kibo listed here.',
+    foot: 'New references cover eggs, cultivation and care for キャバード, plus care for モーキュン. Check individual abilities and station conditions; this is not a complete production-suitability table.',
     home: 'Farm jobs, dispatch and food',
   },
 }[locale];
 const rows = [
   {
     id: 'phantomfly',
+    uses: ['travel', 'support'],
+    acquisition: { 'zh-hans':'野外捕获；骑乘另需鞍具与许可', ja:'野外捕獲。騎乗は鞍・許可を別に確認', en:'Wild capture; riding requires separate saddle/permission checks' },
     name: '森彩灵蝶 / モルフォーレ',
     purpose: { 'zh-hans': '探索移动 · 飞行鞍具', ja: '探索移動・飛行用の鞍', en: 'Travel · flying saddle' },
     route: { 'zh-hans': '雾叶密林捕获→家园工作台→制作鞍具→轮盘装备；附抓到不能飞的排查。', ja: '日本の主線・FURY・鞍素材と地域の飛行許可、中国本土の捕獲・輪盤を別々に案内。', en: 'China capture marker → farm workbench → saddle crafting → equip the wheel; includes checks when riding is unavailable.' },
@@ -38,6 +45,8 @@ const rows = [
   },
   {
     id: 'krisha',
+    uses: ['support'],
+    acquisition: { 'zh-hans':'主线前置与幻域兽共用捕获机会', ja:'主線条件と幻域獣の共通捕獲枠', en:'Main-story prerequisites and a shared phantom-beast capture allowance' },
     name: '柯瑞夏 / セレーシャ · No.196',
     purpose: { 'zh-hans': '幻域兽 · 恢复与支援', ja: '幻域獣・回復と支援', en: 'Phantom beast · recovery and support' },
     route: { 'zh-hans': '分地区核对主线前置、丰饶谷地南侧标记、投卡录像与共用周捕获机会。', ja: '地域別の主線条件、ハーベストバレー南部、カード使用動画と共通の週捕獲枠を確認。', en: 'Separate China and Japan prerequisites, the southern habitat marker, card-use video and shared weekly capture allowance.' },
@@ -45,10 +54,30 @@ const rows = [
   },
   {
     id: 'downybrinny',
+    uses: ['support'],
+    acquisition: { 'zh-hans':'珍种地图候选／选蛋孵化', ja:'珍種の地図候補・選択タマゴの孵化', en:'Rare map candidates or a selected egg to hatch' },
     name: '绒心布里尼 / モフリーネ',
     purpose: { 'zh-hans': '珍种寻找 · 选蛋孵化 · 光印记', ja: '珍種探し・選択タマゴ・光の刻印', en: 'Rare markers · choice egg · light marks' },
     route: { 'zh-hans': '地图珍种筛选或检查选蛋门槛→背包选蛋→农园孵化；位置为随机候选。', ja: '珍種フィルターで探すか、交換条件を確認→バッグで選択→農園で孵化。出現位置は候補です。', en: 'Check rare map markers or egg-exchange requirements, choose the egg in the bag, then hatch at the farm. Candidate locations are not fixed spawns.' },
     scope: { 'zh-hans': '日本向正式服攻略；国服条件未实测', ja: '日本向け正式サービス攻略', en: 'Japan launch guide; China requirements not independently tested' },
+  },
+  {
+    id: 'mokoon',
+    uses: ['farm', 'support'],
+    acquisition: { 'zh-hans':'野外位置与追踪录像；非完整捕获流程', ja:'野外の位置・追跡動画。捕獲全工程ではない', en:'Wild-location and tracking references; not a complete capture recording' },
+    name: '摩空球 / モーキュン · No.86',
+    purpose: { 'zh-hans':'投食照料 · 回复与EX支援', ja:'給餌の世話・回復とEX支援', en:'Feeding care · healing and EX support' },
+    route: { 'zh-hans':'00:27地图→00:33滑翔→00:47名称追踪；另看投食岗位与日本牧场产物。', ja:'00:27地図→00:33滑空→00:47名前と追跡。給餌担当・日本の牧場産物も確認。', en:'00:27 map → 00:33 glide → 00:47 name and tracking. Separate feeding care from ranch products.' },
+    scope: { 'zh-hans':'国服位置／派工与日本战斗资料分列', ja:'中国本土の位置・派工と日本の戦闘資料を区別', en:'China location/job references; Japan combat details' },
+  },
+  {
+    id: 'cabbird',
+    uses: ['farm', 'support'],
+    acquisition: { 'zh-hans':'分地区分布图；日本前体Lv.40进化', ja:'地域別分布図・日本の前体Lv.40進化', en:'Regional distribution maps; Japan pre-evolution at Lv.40' },
+    name: '菜鸡 / キャバード · No.13',
+    purpose: { 'zh-hans':'牧场产蛋 · 耕作与照料 · 木刻印', ja:'牧場の卵・畑仕事・世話・木の刻印', en:'Ranch eggs · cultivation and care · wood marks' },
+    route: { 'zh-hans':'先分普通No.13与13A，再查获取、放养与岗位；不套用固定评分或工具日均。', ja:'通常No.13と13Aを区別して入手・放養・担当を確認。評価固定・工具の日平均は保証しません。', en:'Distinguish ordinary No.13 from 13A before checking acquisition, grazing and jobs. No fixed score or daily yield guarantee.' },
+    scope: { 'zh-hans':'日本进化／工种与国服工具产蛋候选分列', ja:'日本の進化・適性と中国本土ツールの卵候補を区別', en:'Japan evolution/job data; China tool egg candidates' },
   },
 ].filter(row => {
   const entity = entities.find(entity => entity.id === row.id)!;
@@ -58,23 +87,49 @@ const rows = [
 <section class="practical-kibo" aria-labelledby="practical-kibo-title" data-kibo-practical-index data-pagefind-body>
   <h2 id="practical-kibo-title">{c.title}</h2>
   <p>{c.intro}</p>
+  <div class="purpose-filter" data-kibo-purpose-controls hidden>
+    <label for="kibo-purpose-filter">{extraLabels.filter}</label>
+    <select id="kibo-purpose-filter" data-kibo-purpose-filter>{['all', 'travel', 'support', 'farm'].map(value => <option value={value}>{extraLabels[value as 'all' | 'travel' | 'support' | 'farm']}</option>)}</select>
+    <span role="status" data-kibo-purpose-status data-count-label={extraLabels.count}>{rows.length} {extraLabels.count}</span>
+  </div>
   <div class="route-grid">
-    {rows.map(row => <article data-kibo-guide={row.id}>
+    {rows.map(row => <article data-kibo-guide={row.id} data-kibo-uses={row.uses.join(' ')}>
       <p class="purpose">{row.purpose[locale]}</p>
       <h3>{row.name}</h3>
       <p>{row.route[locale]}</p>
+      <p class="scope">{extraLabels.acquired}：{row.acquisition[locale]}</p>
       <p class="scope">{c.scope}：{row.scope[locale]}</p>
+      <p class="scope">{extraLabels.checked}：<time datetime={entities.find(e => e.id === row.id)!.detailReview[locale === 'en' ? 'zh-hans' : locale]!.reviewedAt}>{entities.find(e => e.id === row.id)!.detailReview[locale === 'en' ? 'zh-hans' : locale]!.reviewedAt}</time></p>
       <a href={locale === 'en' ? `/en/systems/kibo/#${row.id}-route` : `/${locale}/kibo/${row.id}/`}>{c.read} →</a>
       {locale === 'en' && <p class="languages"><a href={`/zh-hans/kibo/${row.id}/`} lang="zh-Hans">简体中文详情</a> · <a href={`/ja/kibo/${row.id}/`} lang="ja">日本語の詳細</a></p>}
     </article>)}
   </div>
   <p>{c.foot} <a href={`/${locale}/systems/home/`}>{c.home} →</a></p>
 </section>
+<script>
+  for (const root of document.querySelectorAll<HTMLElement>('[data-kibo-practical-index]')) {
+    const controls = root.querySelector<HTMLElement>('[data-kibo-purpose-controls]');
+    const select = root.querySelector<HTMLSelectElement>('[data-kibo-purpose-filter]');
+    const status = root.querySelector<HTMLElement>('[data-kibo-purpose-status]');
+    const cards = [...root.querySelectorAll<HTMLElement>('[data-kibo-guide]')];
+    if (!controls || !select || !status) continue;
+    controls.hidden = false;
+    const update = () => {
+      for (const card of cards) card.hidden = select.value !== 'all' && !card.dataset.kiboUses?.split(' ').includes(select.value);
+      status.textContent = `${cards.filter(card => !card.hidden).length} ${status.dataset.countLabel}`;
+    };
+    select.addEventListener('change', update);
+    update();
+  }
+</script>
 <style>
   .practical-kibo { margin:0 0 3rem; border-top:2px solid var(--green); padding-top:1.5rem; line-height:1.9; }
   h2 { font-size:1.4rem; } h3 { margin:.3rem 0; font-size:1.1rem; } p { color:var(--muted); }
   .route-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; }
   article { min-width:0; border:1px solid var(--line); border-radius:var(--radius); padding:1.2rem; }
+  [hidden] { display:none !important; }
+  .purpose-filter { display:flex; flex-wrap:wrap; gap:.6rem 1rem; align-items:center; margin:1rem 0; font-size:.9rem; }
+  select { max-width:100%; padding:.5rem; border:1px solid var(--line); border-radius:var(--radius); background:var(--paper, #fff); color:var(--ink); font:inherit; }
   .purpose { color:var(--green); font-size:.85rem; margin:0; font-weight:700; }
   .scope,.languages { font-size:.85rem; } a { color:var(--green); text-decoration:underline; text-underline-offset:.2em; }
   @media(max-width:850px) { .route-grid { grid-template-columns:1fr; } }

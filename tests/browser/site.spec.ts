@@ -124,12 +124,12 @@ test('official character and kibo catalogs render bilingual source-backed entrie
     await expect(page.locator('[data-entity-id="anais"] .entity-image')).toHaveAttribute('alt', new RegExp(characterNames[0]));
     await expect(page.locator('[data-entity-catalog="character"]')).toContainText(characterNames[0]);
     await expect(page.locator('[data-entity-catalog="character"]')).toContainText(characterNames[3]);
-    await expect(page.locator('[data-entity-id="anais"] .entity-card-footer a')).toHaveAttribute('href', locale === 'ja' ? 'https://azurpromilia.jp/character' : 'https://azurpromilia.manjuu.com/home/');
+    await expect(page.locator('[data-entity-id="anais"] .entity-card-footer a')).toHaveAttribute('href', locale === 'ja' ? 'https://azurpromilia.jp/character/anais' : 'https://azurpromilia.manjuu.com/home/');
 
     await page.goto(`/${locale}/kibo/`);
     const kibo = page.locator('[data-entity-catalog="kibo"] [data-entity-id]');
-    await expect(kibo).toHaveCount(7);
-    await expect(kibo.locator('.entity-image')).toHaveCount(7);
+    await expect(kibo).toHaveCount(8);
+    await expect(kibo.locator('.entity-image')).toHaveCount(8);
     await expect(kibo.first().locator('.entity-image')).toHaveAttribute('alt', new RegExp(kiboNames[0]));
     await expect(page.locator('[data-entity-catalog="kibo"]')).toContainText(kiboNames[0]);
     await expect(page.locator('[data-entity-catalog="kibo"]')).toContainText(kiboNames[4]);

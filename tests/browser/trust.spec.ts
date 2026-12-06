@@ -54,7 +54,7 @@ test('copy reports clipboard outcomes and disables at the actual expiry', async 
 
 test('unreviewed details are explicitly excluded from indexing and CV claims', async ({ page }) => {
   for (const locale of ['zh-hans', 'ja']) {
-    await page.goto(`/${locale}/characters/anais/`);
+    await page.goto(`/${locale}/characters/cathbelle/`);
     await expect(page.locator('[data-entity-review-note]')).toBeVisible();
     await expect(page.locator('[data-pagefind-body]')).toHaveCount(0);
     await expect(page.locator('body')).toHaveAttribute('data-pagefind-ignore', 'all');
@@ -65,12 +65,12 @@ test('unreviewed details are explicitly excluded from indexing and CV claims', a
   }
 });
 
-test('pending entity revisions are readable in preview while remaining outside search', async ({ page }) => {
+test('ecology-only Kibo stay readable in preview while remaining outside search', async ({ page }) => {
   for (const locale of ['zh-hans', 'ja']) {
-    for (const path of ['kibo/cabbird']) {
+    for (const path of ['kibo/staray']) {
       await page.goto(`/${locale}/${path}/`);
-      await expect(page.locator('[data-entity-detail][data-detail-status="draft"]')).toBeVisible();
-      await expect(page.locator('[data-entity-detail] p')).toHaveCount(3);
+      await expect(page.locator('[data-entity-review-note]')).toBeVisible();
+      await expect(page.locator('[data-entity-detail]')).toHaveCount(0);
       await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', /noindex/);
       await expect(page.locator('[data-pagefind-body]')).toHaveCount(0);
       await expect(page.locator('.entity-card-footer a')).toHaveAttribute('href', /azurpromilia\.(jp|manjuu\.com)/);

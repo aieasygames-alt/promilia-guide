@@ -7,12 +7,15 @@ title: 蓝色星原家园进阶攻略：心得解锁、种田、订单加工与�
 description: 家园配方锁住、有种子却不种、订单材料不会做？按心得解锁、开地派遣、加工交单、行情和家园币购物梳理公测生产路线，附地区菜单对照。
 author: Promilia Guide 编辑部
 publishedAt: "2026-11-21"
-updatedAt: "2026-12-05"
+updatedAt: "2026-12-06"
 gameVersion: 公测正式版
 gameRegion: 中国大陆、日本；韩语／繁中社区记录分区说明
 verification: editorial
 status: published
 sourceRefs:
+  - jp-appmedia-mokyun-2026-12-06
+  - jp-appmedia-cabbird-2026-12-06
+  - cn-taptap-catalog-jobs-2026-12-06
   - cn-taptap-home-jobs-2026-12-05
   - jp-game8-ranch-2026-12-05
   - cn-launch-benefits-images-2026-11-21
@@ -24,7 +27,7 @@ sourceRefs:
   - jp-public-launch-2026-11-26
   - kr-community-auto-seeds-2026-11-27
   - tc-community-home-yamou-2026-11-26
-sourceRevision: 11
+sourceRevision: 12
 translationStatus: published
 aliases:
   - 家园
@@ -37,6 +40,8 @@ related:
 order: 12
 minutes: 17
 revisions:
+  - date: "2026-12-06"
+    note: "接通菜鸡产蛋与耕作照料、摩空球投食岗位详情，区分放养生产者和照料。"
   - date: "2026-12-05"
     note: "补按建筑派工、专用词条适用范围、照料分工、四类非食材反查及自填缺岗清单。"
   - date: "2026-12-05"
@@ -69,9 +74,11 @@ claimRevisions:
   cn-rewards-conditions: 1
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
-reviewer: "Codex (publication authorized by December 5 priority implementation request and standing authorization; editorial and translation checks, no independent gameplay or human language review)"
-reviewedAt: "2026-12-05"
+reviewer: "Codex (December 6 authorized implementation; editorial and translation checks, no independent gameplay or human language review)"
+reviewedAt: "2026-12-06"
 readerUpdates:
+  - date: "2026-12-06"
+    note: "接通菜鸡产蛋与耕作照料、摩空球投食岗位详情，区分放养生产者和照料。"
   - date: "2026-12-05"
     note: "补按建筑派工、专用词条适用范围、照料分工、四类非食材反查及自填缺岗清单。"
   - date: "2026-12-05"
@@ -85,6 +92,7 @@ readerUpdates:
   - date: "2026-11-28"
     note: 按种子、岗位、食物和仓储整理生产问题，补充缺粮时的调整建议。
 ---
+
 
 ## 先跑通一条产线，再扩大派遣
 
@@ -193,6 +201,8 @@ readerUpdates:
 只缺奶时，先核对食谱需要多少、库存还差多少，把可用的产奶个体安排进去；若库存没有增加，再查看生产状态、照料、食物和收取情况。已有蛋但缺蜜汁时，应按缺口调整放养，而不是继续增加产蛋个体。保留加工和交单需要的原料后，再考虑出售多余材料。
 
 这里不采用工具的“基础日均”数字：页面没有给出足够的等级、照料、天赋、家园加成及计时测试过程，无法据此比较稳定时产、周收益或“毕业配置”。放养名额、实际产量和当前菜单仍以自己的客户端显示为准。
+
+已有菜鸡时，可接着查[普通No.13与13A、产蛋和耕作照料](/zh-hans/kibo/cabbird/)；需要投食点照料时，查[摩空球位置与岗位用途](/zh-hans/kibo/mokoon/)。两篇详情把地区条件与个体能力分开，避免按物种名称直接填工位。
 
 <span id="china-home-jobs"></span>
 ## 国服家园怎么派工：先看建筑，再选个体

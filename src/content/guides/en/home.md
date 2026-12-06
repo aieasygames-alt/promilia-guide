@@ -8,12 +8,15 @@ description: "Plan a useful home production chain: recipe unlocks, farmland, see
   orders, market previews and currency priorities, with regional menu references."
 author: Promilia Guide
 publishedAt: "2026-11-28"
-updatedAt: "2026-12-05"
+updatedAt: "2026-12-06"
 gameVersion: Launch version
 gameRegion: China and Japan official information; Traditional Chinese, China and Korean community reports attributed separately
 verification: editorial
 status: published
 sourceRefs:
+  - jp-appmedia-mokyun-2026-12-06
+  - jp-appmedia-cabbird-2026-12-06
+  - cn-taptap-catalog-jobs-2026-12-06
   - cn-taptap-home-jobs-2026-12-05
   - jp-game8-ranch-2026-12-05
   - cn-launch-benefits-images-2026-11-21
@@ -32,11 +35,11 @@ claimRevisions:
   cn-rewards-conditions: 1
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
-sourceRevision: 11
-translatedFromRevision: 11
+sourceRevision: 12
+translatedFromRevision: 12
 translationStatus: published
-reviewer: "Codex (publication authorized by December 5 priority implementation request and standing authorization; editorial and translation checks, no independent gameplay or human language review)"
-reviewedAt: "2026-12-05"
+reviewer: "Codex (publication authorized December 6; editorial and translation checks, no independent gameplay or human language review)"
+reviewedAt: "2026-12-06"
 aliases:
   - Azur Promilia farm
   - Azur Promilia home
@@ -49,6 +52,8 @@ related:
 order: 12
 minutes: 17
 revisions:
+  - date: "2026-12-06"
+    note: "Linked individual egg, cultivation and care references for キャバード and feeding-care references for モーキュン."
   - date: "2026-12-05"
     note: "Added station-based jobs, trait scope, care roles, four non-food material lookups and a manual workforce checklist."
   - date: "2026-12-05"
@@ -64,6 +69,8 @@ revisions:
     note: Expanded with an attributed launch-day Traditional Chinese community route. Published under
       standing authorization; no independent language review or gameplay test claimed.
 readerUpdates:
+  - date: "2026-12-06"
+    note: "Linked individual egg, cultivation and care references for キャバード and feeding-care references for モーキュン."
   - date: "2026-12-05"
     note: "Added station-based jobs, trait scope, care roles, four non-food material lookups and a manual workforce checklist."
   - date: "2026-12-05"
@@ -79,6 +86,7 @@ readerUpdates:
     note: Added English guidance with original regional names, source attribution and practical next
       steps.
 ---
+
 
 ## Build one useful production chain first
 
@@ -187,6 +195,8 @@ The tool separates **放养奇波**, the grazing Kibo that determine material ty
 If only milk is missing, compare the recipe quantity with your stock and assign an available milk producer. If stock does not rise, check production status, care, food and collection. If eggs are plentiful but honey is missing, adjust grazing toward the shortage rather than adding more egg producers. Reserve ingredients needed for processing and orders before selling a surplus.
 
 This guide does not reproduce the tool’s “基础日均” daily estimates. It does not provide enough detail about level, care, traits, home bonuses or timing methods to establish stable hourly output, weekly profit or a final setup. Check available grazing slots and actual output in your current client.
+
+For owned candidates, see キャバード’s egg/cultivation/care guide in [Chinese](/zh-hans/kibo/cabbird/) or [Japanese](/ja/kibo/cabbird/), and モーキュン’s feeding-care guide in [Chinese](/zh-hans/kibo/mokoon/) or [Japanese](/ja/kibo/mokoon/). The guides separate regional conditions, ordinary No.13 versus China No.13A, and individual work abilities.
 
 <span id="china-home-jobs"></span>
 ## China home assignments: choose the station before the Kibo

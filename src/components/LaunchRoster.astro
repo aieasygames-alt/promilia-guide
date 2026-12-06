@@ -12,12 +12,16 @@ const c = {
 }[locale];
 const jp = sources.find(s => s.id === roster.japanSource);
 const cn = sources.find(s => s.id === roster.chinaSource);
+const cnNames = sources.find(s => s.id === roster.chinaNamesSource);
+const namesTitle = { 'zh-hans':'国服官网展示的12个角色名称', ja:'中国本土公式で紹介された12名', en:'Twelve names on China’s official homepage' }[locale];
+const namesNote = { 'zh-hans':'以下按官网展示顺序保留国服原名，不与上方日文名单逐行配对。名称展示不保证当前可抽取；下方两名的属性标签是较早的独立快照。', ja:'中国語の原名を公式の表示順で掲載。上の日本名と行ごとの対応を示す表ではありません。紹介は現在の抽選対象を保証せず、下の2名の属性表示は過去の別記録です。', en:'Chinese names follow the website order; they are not paired row by row with the Japanese list. A homepage introduction does not guarantee current banner availability. The two-character label table below is a separate, earlier snapshot.' }[locale];
 const usable = (source: typeof jp) => source?.status === 'verified' && source.kind === 'official' && source.url && source.checkedAt && source.excerpt;
 ---
 <LaunchCharacterPool locale={locale}/>
 {(usable(jp) || usable(cn)) && <section class="launch-roster" aria-labelledby="launch-roster-title" data-launch-roster data-pagefind-body>
   <h2 id="launch-roster-title">{c.title}</h2><p>{c.intro}</p>
   {usable(jp) && <><h3>{c.jp}</h3><ul class="name-list" lang="ja">{roster.japanNames.map(name => <li>{name}</li>)}</ul><p class="source"><a href={jp!.url!} target="_blank" rel="noopener noreferrer">{c.source} ↗</a> · {c.checked}: <time datetime={jp!.checkedAt!}>{jp!.checkedAt}</time></p></>}
+  {usable(cnNames) && <section data-china-character-names><h3>{namesTitle}</h3><p>{namesNote}</p><ul class="name-list" lang="zh-Hans">{roster.chinaNames.map(name => <li>{name}</li>)}</ul><p class="source"><a href={cnNames!.url!} target="_blank" rel="noopener noreferrer">{c.source} ↗</a> · {c.checked}: <time datetime={cnNames!.checkedAt!}>{cnNames!.checkedAt}</time></p></section>}
   {usable(cn) && <><h3>{c.cn}</h3><div class="table-scroll"><table><caption class="sr-only">{c.cn}</caption><thead><tr><th scope="col">{c.name}</th><th scope="col">{c.elements}</th><th scope="col">{c.role}</th><th scope="col">{c.rarity}</th></tr></thead><tbody>{roster.chinaPreviews.map(row => <tr><th scope="row" lang="zh-Hans">{row.name}</th><td lang="zh-Hans">{row.elements}</td><td lang="zh-Hans">{row.role}</td><td>{row.rarity}</td></tr>)}</tbody></table></div><p class="source"><a href={cn!.url!} target="_blank" rel="noopener noreferrer">{c.source} ↗</a> · {c.checked}: <time datetime={cn!.checkedAt!}>{cn!.checkedAt}</time></p></>}
   <p>{c.note}</p>
 </section>}
