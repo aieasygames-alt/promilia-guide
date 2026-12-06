@@ -1,0 +1,42 @@
+---
+import Base from '../../../layouts/Base.astro';
+import { entities } from '../../../data/entities';
+import { sources } from '../../../lib/facts';
+import { isEntityDetailPublishable, entityDetailLocales, englishEntity } from '../../../lib/entity-publication.mjs';
+import { origin, languageTag } from '../../../lib/publication.mjs';
+import { entityImageSrcSet, entityDetailSizes } from '../../../lib/entity-images';
+export function getStaticPaths() {
+  return entities.filter(entity => isEntityDetailPublishable(entity, 'en', sources)).map(entity => ({params:{kind:entity.kind === 'character' ? 'characters' : 'kibo', id:entity.id},props:{entity}}));
+}
+const {entity} = Astro.props;
+const entry = englishEntity(entity.id)!;
+const kind = entity.kind === 'character' ? 'characters' : 'kibo';
+const canonical = `${origin}/en/${kind}/${entity.id}/`;
+const alternates = [...entityDetailLocales(entity, sources).map(locale => ({lang:languageTag[locale],href:`${origin}/${locale}/${kind}/${entity.id}/`})),{lang:'x-default',href:`${origin}/${entityDetailLocales(entity, sources)[0]}/${kind}/${entity.id}/`}];
+const references = [...new Set([entity.sourceRefs[entry.sourceLocale as 'ja' | 'zh-hans'], ...(entity.detailSourceRefs || [])])].map(id => sources.find(source => source.id === id)!);
+const related = entities.filter(other => entity.relatedEntities?.includes(other.id) && isEntityDetailPublishable(other,'en',sources));
+const imageAlt = `Official regional illustration: ${entry.name}`;
+const schema = [{ '@context':'https://schema.org', '@type':'Article', headline:entry.title, description:entry.description, inLanguage:'en', url:canonical, mainEntityOfPage:canonical, datePublished:entry.reviewedAt,dateModified:entry.reviewedAt, image:`${origin}${entity.image}`,author:{'@type':'Organization',name:'Promilia Guide',url:origin},publisher:{'@type':'Organization',name:'Promilia Guide',url:origin} },{'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:[{name:'Home',item:`${origin}/en/`},{name:kind === 'characters' ? 'Characters' : 'Kibo',item:`${origin}/en/${kind}/`},{name:entry.name,item:canonical}].map((item,index)=>({'@type':'ListItem',position:index+1,...item}))}];
+---
+<Base locale="en" title={entry.title} description={entry.description} alternates={alternates} schema={schema} contentKind="practical-entity" publishedContent={true}>
+<div class="container">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/en/">Home</a><span>/</span><a href={`/en/${kind}/`}>{kind === 'characters' ? 'Characters' : 'Kibo'}</a><span>/</span>{entry.name}</nav>
+  <header class="page-heading"><p class="eyebrow">REGIONAL PRACTICAL GUIDE</p><h1 data-pagefind-meta="title">{entry.title}</h1><p>{entry.description}</p></header>
+  <article class="prose english-entity" data-pagefind-body data-entity-detail data-detail-status="published">
+    <figure class="entity-media" data-image-source={entity.imageSource}><img class="entity-image" src={entity.image} srcset={entityImageSrcSet(entity.image)} sizes={entityDetailSizes} width={entity.imageWidth || 1200} height={entity.imageHeight || 1200} alt={imageAlt} fetchpriority="high" decoding="async"/><figcaption>Official regional illustration; appearance alone does not establish gameplay abilities.</figcaption></figure>
+    <p class="notice" data-region-scope>{entry.scope}</p><p>English editorial update: <time datetime={entry.reviewedAt}>{entry.reviewedAt}</time>. Original source-check dates are listed below. AI-assisted translation and editorial review; independent native-language review and gameplay testing have not been completed.</p>
+    <p>{entry.intro}</p><p>Names retain regional labels. See the <a href="/en/glossary/">three-language terminology and name-status notes</a> before treating a website identifier as an English client name.</p>
+    <nav aria-label="On this page"><ul>{entry.sections.map(section => <li><a href={`#${section.id}`}>{section.title}</a></li>)}<li><a href="#gameplay-sources">Sources and check dates</a></li></ul></nav>
+    {entry.sections.map(section => <section id={section.id} data-entity-guide-section><h2>{section.title}</h2>{section.paragraphs.map(paragraph => <p>{paragraph}</p>)}</section>)}
+    <section id="gameplay-sources"><h2>Sources and check dates</h2><p>Official profiles and third-party gameplay sources serve different purposes. Publication here does not constitute a new visit to each original source.</p><ul>{references.map(reference => <li><a href={reference.url!} rel="noopener noreferrer" target="_blank">{reference.localized?.en?.title || reference.title}</a><p>{reference.localized?.en?.note || `Regional ${reference.kind === 'official' ? 'official profile or announcement' : 'third-party reference'}; the sections above state the supported information and limits.`}</p><small>{reference.localized?.en?.publisher || reference.publisher} · {reference.kind} · Source checked: {reference.checkedAt}</small></li>)}</ul></section>
+    <section><h2>Continue with your team or route</h2><ul>{related.map(other => <li><a href={`/en/${other.kind === 'character' ? 'characters' : 'kibo'}/${other.id}/`}>{englishEntity(other.id)!.name}</a></li>)}<li><a href={`/en/systems/${kind === 'characters' ? 'combat' : 'kibo'}/`}>{kind === 'characters' ? 'Combat, marks and equipment' : 'Capture cards, eggs and special forms'}</a></li><li><a href="/en/systems/home/">Farm jobs, food and ranch products</a></li><li><a href={`/en/${kind}/`}>Back to {kind}</a></li><li><a href="/en/#corrections">Report a correction</a></li></ul></section>
+  </article>
+</div>
+</Base>
+<style>
+.english-entity{max-width:850px;margin:0 auto 4rem;overflow-wrap:anywhere}
+.english-entity .entity-media{max-width:540px;margin:0 auto 2rem;aspect-ratio:auto}
+.entity-image{width:100%;height:auto;max-height:560px;object-fit:contain}
+.english-entity .entity-media figcaption{position:static;padding:.7rem;font-size:.8rem;color:var(--muted);background:transparent;letter-spacing:normal;line-height:1.6}
+small{font-size:.8rem;color:var(--muted)}section{scroll-margin-top:110px}
+</style>

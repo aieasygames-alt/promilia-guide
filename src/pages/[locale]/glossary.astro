@@ -1,0 +1,20 @@
+---
+import Base from '../../layouts/Base.astro';
+import terms from '../../data/terms.json';
+import { sources } from '../../lib/facts';
+import { locales, origin, languageTag } from '../../lib/publication.mjs';
+import type { Locale } from '../../lib/content';
+export function getStaticPaths(){return locales.map(locale=>({params:{locale}}));}
+const locale=Astro.params.locale as Locale;
+const c={
+'zh-hans':{title:'三语术语与名称核对',intro:'按中文、日文原名和本站英文用语查找。地区官网字样、资源标识、第三方名称对应和官方英语客户端名称是不同证据。',status:'名称状态',official:'地区官方表记',asset:'资源标识／第三方对应',editorial:'本站解释用语',checked:'原来源核对',source:'来源',review:'本表于2026-12-06做译文与术语复核，沿用原来源核查日期。未完成独立母语人工审校或英语客户端实测。'},
+ja:{title:'3言語の用語と名前の確認',intro:'中国語・日本語の原名と、本サイトの英語表記を調べられます。地域別の公式表記、画像識別子、第三者の名前照合、英語クライアント名は区別しています。',status:'名前の確認範囲',official:'地域別の公式表記',asset:'画像識別子・第三者の対応',editorial:'本サイトの説明用語',checked:'原出典の確認日',source:'出典',review:'2026-12-06に訳文と用語を点検し、原出典の確認日を保持しています。独立した母語話者による校閲・英語クライアントの実機確認は未実施です。'},
+en:{title:'Three-language terminology and name status',intro:'Look up original Chinese and Japanese labels alongside the English wording used here. Regional official lettering, asset identifiers, third-party name matches and English client names are different kinds of evidence.',status:'Name status',official:'Regional official lettering',asset:'Asset identifier / third-party match',editorial:'Editorial reading aid',checked:'Original source checked',source:'Source',review:'Translation and terminology checked on 2026-12-06, retaining original source-check dates. Independent native-language review and English-client testing have not been completed.'}
+}[locale];
+const visible=terms.filter(term=>term.sourceRefs.length && term.sourceRefs.every(id=>sources.some(source=>source.id===id && source.status==='verified' && source.url && source.checkedAt && source.excerpt)));
+const alternates=[...locales.map(l=>({lang:languageTag[l],href:`${origin}/${l}/glossary/`})),{lang:'x-default',href:`${origin}/zh-hans/glossary/`}];
+---
+<Base locale={locale} title={c.title} description={c.intro} alternates={alternates}>
+<div class="container"><header class="page-heading"><p class="eyebrow">REGIONAL NAMES &amp; TERMINOLOGY</p><h1>{c.title}</h1><p>{c.intro}</p></header><div class="prose" data-pagefind-body><p class="notice">{c.review}</p><nav aria-label={c.title}><ul>{visible.map(term=><li><a href={`#${term.id}`}>{locale==='en'?term.en:locale==='ja'?term.ja:term.zh}</a></li>)}</ul></nav><div class="term-grid">{visible.map(term=><section id={term.id} data-term={term.id}><h2>{locale==='en'?term.en:locale==='ja'?term.ja:term.zh}</h2><dl><div><dt>简体中文</dt><dd lang="zh-Hans">{term.zh}</dd></div><div><dt>日本語</dt><dd lang="ja">{term.ja}</dd></div><div><dt>English</dt><dd lang="en">{term.en}</dd></div><div><dt>{c.status}</dt><dd>{term.nameStatus==='regional-official'?c.official:term.nameStatus==='asset'?c.asset:c.editorial}</dd></div></dl><p>{term.note[locale]}</p><details><summary>{c.source}</summary><ul>{term.sourceRefs.map(id=>{const source=sources.find(s=>s.id===id)!;return <li><a href={source.url!} target="_blank" rel="noopener noreferrer">{source.localized?.[locale]?.title || (locale==='en'?`${source.publisher} — ${id}`:source.title)}</a><small>{c.checked}: {source.checkedAt}</small></li>})}</ul></details></section>)}</div></div></div>
+</Base>
+<style>.prose{max-width:1000px;margin:0 auto 4rem}.term-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}section{min-width:0;overflow-wrap:anywhere;border:1px solid var(--line);padding:1.2rem;scroll-margin-top:110px}h2{font-size:1.2rem}dl>div{display:grid;grid-template-columns:95px minmax(0,1fr);gap:.6rem;margin:.6rem 0}dt,small{color:var(--muted);font-size:.8rem}dd{margin:0}small{display:block}summary{cursor:pointer}@media(max-width:650px){.term-grid{grid-template-columns:1fr}}</style>

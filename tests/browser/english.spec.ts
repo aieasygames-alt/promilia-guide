@@ -13,7 +13,7 @@ test('English preparation checklist persists through Japanese switching and FAQ 
   await expect(page.locator('input[data-task="account"]')).toBeChecked();
   await page.locator('.related-questions a[href$="#q-first-day"]').click();
   await expect(page.locator('#q-first-day')).toHaveAttribute('open', '');
-  await expect(page.locator('[data-faq-id]')).toHaveCount(33);
+  await expect(page.locator('[data-faq-id]')).toHaveCount(39);
   await expect(page.locator('[data-answer-current="false"]')).toHaveCount(0);
   await page.locator('#q-first-day a').click();
   await expect(page).toHaveURL(/\/en\/guides\/getting-started\/$/);
@@ -66,11 +66,11 @@ test('English guides provide matching translations and native source / article U
     const schema = await page.locator('script[type="application/ld+json"]').textContent();
     expect(JSON.parse(schema!)[0].inLanguage).toBe('en');
     await page.locator('.language-selector summary').click();
-    await expect(page.locator('.language-selector a[lang="ja"]')).toHaveAttribute('href', `/ja/${topic}`);
+    expect(new URL((await page.locator('.language-selector a[lang="ja"]').getAttribute('href'))!,page.url()).pathname).toBe(`/ja/${topic}`);
     await page.locator('.language-selector a[lang="ja"]').click();
     await page.locator('.language-selector summary').click();
     await page.locator('.language-selector a[lang="en"]').click();
-    await expect(page).toHaveURL(new RegExp(`/en/${topic}$`));
+    await expect(page).toHaveURL(url=>url.pathname===`/en/${topic}`);
   }
   expect(errors).toEqual([]);
 });

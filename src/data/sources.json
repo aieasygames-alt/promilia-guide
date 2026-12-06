@@ -345,6 +345,11 @@
       "zh-hans": {
         "title": "日本官方奇波列表",
         "note": "核对日语名称、英文标识、分类和生态简介。"
+      },
+      "en": {
+        "title": "Japan official Kibo catalog: regional names and lettering",
+        "note": "The November 14 snapshot records Japanese names, Latin lettering, classification and ecology. It does not establish launch acquisition routes or English client names.",
+        "publisher": "Manjuu / Yostar — Japan official website"
       }
     }
   },
@@ -643,6 +648,11 @@
       "ja": {
         "title": "日本公式：メーツァ（Metsa）の人物紹介",
         "note": "公式一覧から詳細ページを照合。名前、ガーデナーという設定、ゆかりの地を確認。技能・CV・入手方法の根拠にはしません。"
+      },
+      "en": {
+        "title": "Japan official profile: メーツァ (Metsa)",
+        "note": "The November 23 profile confirms the name, gardener background and ローズランサ association. It is not evidence for skills, voice actor, farming efficiency or acquisition.",
+        "publisher": "Manjuu / Yostar — Japan official website"
       }
     },
     "publishedAt": null,

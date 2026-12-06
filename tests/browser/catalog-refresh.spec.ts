@@ -10,10 +10,11 @@ for (const locale of ['zh-hans', 'ja', 'en']) {
     await expect(index.locator('[data-kibo-guide]:visible')).toHaveCount(2);
     await expect(index.locator('[data-kibo-purpose-status]')).toContainText('2');
     for (const id of ['mokoon', 'cabbird']) {
-      const href = locale === 'en' ? `/en/systems/kibo/#${id}-route` : `/${locale}/kibo/${id}/`;
+      const href = `/${locale}/kibo/${id}/`;
       await index.locator(`[data-kibo-guide="${id}"] a[href="${href}"]`).click();
       if (locale === 'en') {
-        await expect(page.locator(`#${id}-route`)).toBeAttached();
+        await expect(page.locator('[data-entity-detail]')).toHaveAttribute('data-detail-status', 'published');
+        await expect(page.locator('#gameplay-sources a').first()).toBeVisible();
       } else {
         await expect(page.locator('[data-entity-detail]')).toHaveAttribute('data-detail-status', 'published');
         await expect(page.locator('#gameplay-sources a')).not.toHaveCount(0);
@@ -31,10 +32,10 @@ for (const locale of ['zh-hans', 'ja', 'en']) {
     await page.goto(`/${locale}/characters/`);
     await expect(page.locator('[data-china-character-names] li')).toHaveCount(12);
     await expect(page.locator('[data-china-character-names] time')).toHaveAttribute('datetime', '2026-12-06');
-    const href = locale === 'en' ? '/en/systems/combat/#anais-support' : `/${locale}/characters/anais/`;
+    const href = `/${locale}/characters/anais/`;
     await page.locator(`[data-character-guide="anais"] a[href="${href}"]`).click();
     await expect(page).toHaveURL(url => url.pathname + url.hash === href);
-    await expect(page.locator(locale === 'en' ? 'p:has(> #anais-support) + h2' : '#charged-attacks')).toBeVisible();
+    await expect(page.locator('#charged-attacks')).toBeVisible();
   });
 }
 
@@ -59,10 +60,10 @@ test('without JavaScript all five practical Kibo remain available in each langua
       await page.goto(`/${locale}/kibo/`);
       await expect(page.locator('[data-kibo-purpose-controls]')).toBeHidden();
       await expect(page.locator('[data-kibo-guide]:visible')).toHaveCount(5);
-      const href = locale === 'en' ? '/en/systems/kibo/#cabbird-route' : `/${locale}/kibo/cabbird/`;
+      const href = `/${locale}/kibo/cabbird/`;
       await page.locator(`[data-kibo-guide="cabbird"] a[href="${href}"]`).click();
       await expect(page).toHaveURL(url => url.pathname + url.hash === href);
-      await expect(page.locator(locale === 'en' ? 'p:has(> #cabbird-route) + h2' : '#ranch-eggs')).toBeVisible();
+      await expect(page.locator('#ranch-eggs')).toBeVisible();
     }
   } finally { await context.close(); }
 });

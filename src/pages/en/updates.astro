@@ -1,0 +1,15 @@
+---
+import Base from '../../layouts/Base.astro';
+import { visibleGuides, articlePath } from '../../lib/content';
+import { entities } from '../../data/entities';
+import { sources } from '../../lib/facts';
+import { englishEntity, isEntityDetailPublishable } from '../../lib/entity-publication.mjs';
+import { locales, languageTag, origin } from '../../lib/publication.mjs';
+const guides=await visibleGuides('en');
+const updates=[...guides.map(({data})=>({href:articlePath(data),title:data.title,date:data.updatedAt,note:data.readerUpdates?.filter(revision=>revision.date===data.updatedAt).map(revision=>revision.note).join(' ') || data.description})),...entities.filter(e=>isEntityDetailPublishable(e,'en',sources)).map(e=>({href:`/en/${e.kind==='character'?'characters':'kibo'}/${e.id}/`,title:englishEntity(e.id)!.title,date:englishEntity(e.id)!.reviewedAt,note:englishEntity(e.id)!.description}))].sort((a,b)=>b.date.localeCompare(a.date)||a.title.localeCompare(b.title));
+const alternates=[...locales.map(locale=>({lang:languageTag[locale],href:`${origin}/${locale}/updates/`})),{lang:'x-default',href:`${origin}/zh-hans/updates/`}];
+---
+<Base locale="en" title="Azur Promilia English guide updates and revision dates" description="Find the latest English guide revisions, character and Kibo details, and their regional source limits. Site revision dates are separate from game announcements." alternates={alternates}>
+<div class="container"><header class="page-heading"><p class="eyebrow">GUIDE REVISION HISTORY</p><h1>English guide updates</h1><p>Recent revisions to published English guides. These dates record editorial changes, separately from game updates and the original source-check dates.</p></header><section class="prose" data-pagefind-body><p class="notice">Read each guide for its regional scope and original sources. AI-assisted translation and editorial review do not establish independent native-language review or gameplay testing.</p><p><a href="/en/glossary/">Check regional names and terminology →</a></p><ol>{updates.map(update=><li data-guide-update><time datetime={update.date}>{update.date}</time><h2><a href={update.href}>{update.title}</a></h2><p>{update.note}</p></li>)}</ol></section></div>
+</Base>
+<style>.prose{max-width:850px;margin:0 auto 4rem}ol{list-style:none;padding:0}li{padding:1.3rem 0;border-top:1px solid var(--line)}h2{font-size:1.2rem;margin:.5rem 0}time{font-size:.85rem;color:var(--muted)}</style>

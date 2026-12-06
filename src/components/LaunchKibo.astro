@@ -37,7 +37,7 @@ const c = {
 }[locale];
 const source = sources.find(s => s.id === catalog.sourceRef);
 const available = source?.status === 'verified' && source.kind === 'official' && source.checkedAt === catalog.checkedAt && source.url && source.excerpt;
-const guideLink = (id: string) => entities.some(entity => entity.id === id && isEntityDetailPublishable(entity, locale === 'en' ? 'zh-hans' : locale, sources)) ? (locale === 'en' ? `/en/systems/kibo/#${id}-route` : `/${locale}/kibo/${id}/`) : undefined;
+const guideLink = (id: string) => entities.some(entity => entity.id === id && isEntityDetailPublishable(entity, locale, sources)) ? `/${locale}/kibo/${id}/` : undefined;
 const guideLabel = locale === 'en' ? 'Acquisition and use guide' : locale === 'ja' ? '入手・用途ガイド' : '获取与用途攻略';
 const groups = Object.entries(c.regions).map(([id,title]) => ({id,title,items:catalog.introductions.filter(row=>row.region===id)}));
 ---

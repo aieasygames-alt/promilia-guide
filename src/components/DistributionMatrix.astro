@@ -2,37 +2,38 @@
 import { channels, claims, sources } from '../lib/facts';
 import { distributionRows } from '../lib/distribution.mjs';
 import ScheduleTime from './ScheduleTime.astro';
-import type { ReferenceLocale as Locale } from '../lib/content';
+import type { Locale } from '../lib/content';
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const ja = locale === 'ja';
+const en = locale === 'en';
 const rows = distributionRows({ channels, claims, sources, locale });
 const evidence = [...new Map(rows.flatMap((row) => row.evidence.map((source) => [source.id, source] as const))).values()];
 ---
 <section class="distribution" data-distribution data-locale={locale} aria-labelledby="distribution-title">
-  <header class="distribution-heading"><p class="eyebrow">OFFICIAL DOWNLOADS</p><h2 id="distribution-title">{ja ? '地域・端末別の公式リンク' : '按地区和设备查找官方入口'}</h2><p>{ja ? '公式サイトとストアのリンク集です。インストールやエラーへの対処は上の本文をご覧ください。' : '这里汇总官网与商店入口，安装步骤和报错处理见上方正文。'}</p></header>
+  <header class="distribution-heading"><p class="eyebrow">OFFICIAL DOWNLOADS</p><h2 id="distribution-title">{en ? 'Official entries by region and device' : ja ? '地域・端末別の公式リンク' : '按地区和设备查找官方入口'}</h2><p>{en ? 'Choose a Japan or mainland China entry below. Other regional entries, installation and troubleshooting are in the guide above.' : ja ? '公式サイトとストアのリンク集です。インストールやエラーへの対処は上の本文をご覧ください。' : '这里汇总官网与商店入口，安装步骤和报错处理见上方正文。'}</p></header>
   <div class="distribution-filters" data-distribution-controls hidden>
-    <label>{ja ? '利用する地域' : '使用地区'}<select data-region-filter><option value="all">{ja ? 'すべての地域' : '全部地区'}</option><option value="cn">{ja ? '中国本土' : '中国大陆'}</option><option value="jp">{ja ? '日本' : '日本地区'}</option></select></label>
-    <label>{ja ? '利用する端末' : '使用设备'}<select data-platform-filter><option value="all">{ja ? 'すべての端末' : '全部设备'}</option><option value="pc">PC</option><option value="android">Android</option><option value="ios">iPhone / iPad</option></select></label>
-    <p data-distribution-count role="status" aria-live="polite" data-ja={String(ja)}>{ja ? `${rows.length} 件を表示` : `显示 ${rows.length} 项`}</p>
+    <label>{en ? 'Game region' : ja ? '利用する地域' : '使用地区'}<select data-region-filter><option value="all">{en ? 'All regions' : ja ? 'すべての地域' : '全部地区'}</option><option value="cn">{en ? 'Mainland China' : ja ? '中国本土' : '中国大陆'}</option><option value="jp">{en ? 'Japan' : ja ? '日本' : '日本地区'}</option></select></label>
+    <label>{en ? 'Device' : ja ? '利用する端末' : '使用设备'}<select data-platform-filter><option value="all">{en ? 'All devices' : ja ? 'すべての端末' : '全部设备'}</option><option value="pc">PC</option><option value="android">Android</option><option value="ios">iPhone / iPad</option></select></label>
+    <p data-distribution-count role="status" aria-live="polite" data-ja={String(ja)}>{en ? `${rows.length} entries shown` : ja ? `${rows.length} 件を表示` : `显示 ${rows.length} 项`}</p>
   </div>
   <div class="distribution-grid">{rows.map((row) => <article class="distribution-card" data-channel={row.id} data-region={row.region} data-platform={row.platform} data-stage={row.stage || 'pending'}>
-    <div class="distribution-card-top"><span class="distribution-region">{row.regionLabel}</span><span class={`pill ${row.stage ? '' : 'pending'}`}>{row.entryUrl ? (ja ? '公式リンク' : '官方入口') : (ja ? '公式サイトから選択' : '从官网选择平台')}</span></div>
-    <h3>{row.platformLabel}</h3><p class="distribution-summary">{ja ? (row.platform === 'pc' ? '公式サイトからPC版の案内へ進みます。' : '公式サイトまたはストアで、地域とアプリ名を確認してください。') : (row.platform === 'pc' ? '从对应地区官网进入PC下载，按页面提示安装。' : '进入官网或商店后，核对地区、应用名称与发行者。')}</p>
+    <div class="distribution-card-top"><span class="distribution-region">{row.regionLabel}</span><span class={`pill ${row.stage ? '' : 'pending'}`}>{row.entryUrl ? (en ? 'Official entry' : ja ? '公式リンク' : '官方入口') : (en ? 'Choose on the official website' : ja ? '公式サイトから選択' : '从官网选择平台')}</span></div>
+    <h3>{row.platformLabel}</h3><p class="distribution-summary">{en ? (row.platform === 'pc' ? 'Use the regional official PC entry and follow its installation instructions.' : 'Check the region, app name and publisher on the official website or store.') : ja ? (row.platform === 'pc' ? '公式サイトからPC版の案内へ進みます。' : '公式サイトまたはストアで、地域とアプリ名を確認してください。') : (row.platform === 'pc' ? '从对应地区官网进入PC下载，按页面提示安装。' : '进入官网或商店后，核对地区、应用名称与发行者。')}</p>
     <dl>
-      <div><dt>{ja ? 'サービス開始の日程' : '开服公告日程'}</dt><dd><ScheduleTime schedule={row.launch} locale={locale}/></dd></div>
-      <div><dt>{row.preloadUrl ? (ja ? '事前DL開始（公式発表）' : '预下载开始（官方公告）') : (ja ? '事前ダウンロード予定' : '预下载计划')}</dt><dd data-preload-schedule><ScheduleTime schedule={row.preload} locale={locale}/>{row.preload && <small>{row.preloadUrl ? (ja ? '公式が開始を発表。個別のファイル取得・インストール結果とは別です。' : '官方已公告开始；具体文件取得和安装结果另行确认。') : (ja ? '予定の確認です。現在の配布状況は別途確認してください。' : '此为计划，当前是否已开放须另行确认。')}</small>}{row.preloadUrl && <a href={row.preloadUrl} target="_blank" rel="noopener noreferrer">{ja ? '公式の配布先' : '官方分发入口'} ↗</a>}</dd></div>
-      {row.minimumOS && <div><dt>{ja ? 'ストアの互換性表示' : '商店兼容条件'}</dt><dd>{row.minimumOS}</dd></div>}
+      <div><dt>{en ? 'Announced opening time' : ja ? 'サービス開始の日程' : '开服公告日程'}</dt><dd><ScheduleTime schedule={row.launch} locale={locale}/></dd></div>
+      <div><dt>{row.preloadUrl ? (en ? 'Preload opening announcement' : ja ? '事前DL開始（公式発表）' : '预下载开始（官方公告）') : (en ? 'Preload schedule' : ja ? '事前ダウンロード予定' : '预下载计划')}</dt><dd data-preload-schedule><ScheduleTime schedule={row.preload} locale={locale}/>{row.preload && <small>{row.preloadUrl ? (en ? 'The opening was officially announced. A successful download or installation is a separate check.' : ja ? '公式が開始を発表。個別のファイル取得・インストール結果とは別です。' : '官方已公告开始；具体文件取得和安装结果另行确认。') : (en ? 'This is an announced schedule; check current distribution separately.' : ja ? '予定の確認です。現在の配布状況は別途確認してください。' : '此为计划，当前是否已开放须另行确认。')}</small>}{row.preloadUrl && <a href={row.preloadUrl} target="_blank" rel="noopener noreferrer">{en ? 'Official distribution page' : ja ? '公式の配布先' : '官方分发入口'} ↗</a>}</dd></div>
+      {row.minimumOS && <div><dt>{en ? 'Store compatibility' : ja ? 'ストアの互換性表示' : '商店兼容条件'}</dt><dd>{row.minimumOS}</dd></div>}
     </dl>
-    {row.entryUrl ? <a class="distribution-action" href={row.entryUrl} target="_blank" rel="noopener noreferrer">{ja ? '公式のダウンロード先へ' : '前往官方下载入口'} <span aria-hidden="true">↗</span></a> : <p class="distribution-pending">{ja ? '上の本文にある中国本土公式サイトから、利用する端末を選んでください。' : '请从上方正文中的国服官网进入，再选择对应平台。'}</p>}
-    {row.evidence.length > 0 && <p class="distribution-source-note">{ja ? `出典 ${row.evidence.length} 件 · 確認日 ` : `${row.evidence.length} 份来源 · 核对日期 `}{[...new Set(row.evidence.map((source) => source.checkedAt))].join(' / ')}</p>}
+    {row.entryUrl ? <a class="distribution-action" href={row.entryUrl} target="_blank" rel="noopener noreferrer">{en ? 'Open the official download entry' : ja ? '公式のダウンロード先へ' : '前往官方下载入口'} <span aria-hidden="true">↗</span></a> : <p class="distribution-pending">{en ? 'Use the official regional website linked above and select your device.' : ja ? '上の本文にある中国本土公式サイトから、利用する端末を選んでください。' : '请从上方正文中的国服官网进入，再选择对应平台。'}</p>}
+    {row.evidence.length > 0 && <p class="distribution-source-note">{en ? `${row.evidence.length} sources · Checked ` : ja ? `出典 ${row.evidence.length} 件 · 確認日 ` : `${row.evidence.length} 份来源 · 核对日期 `}{[...new Set(row.evidence.map((source) => source.checkedAt))].join(' / ')}</p>}
   </article>)}</div>
   <details class="distribution-evidence" data-distribution-evidence>
-    <summary>{ja ? '出典と確認日を見る' : '展开依据与核对日期'} <span data-evidence-count>({evidence.length})</span></summary>
-    <ul>{evidence.map((source) => <li data-evidence-channels={rows.filter((row) => row.evidence.some((item) => item.id === source.id)).map((row) => row.id).join(' ')}><a href={`#source-${source.id}`}>{source.title}</a><small>{ja ? '出典確認日' : '来源核对'}：{source.checkedAt}</small></li>)}</ul>
-    <p data-no-evidence hidden>{ja ? '選択中の地域・端末には、確認済みの出典がまだ登録されていません。' : '所选地区与设备尚无已核验来源。'}</p>
+    <summary>{en ? 'Show sources and check dates' : ja ? '出典と確認日を見る' : '展开依据与核对日期'} <span data-evidence-count>({evidence.length})</span></summary>
+    <ul>{evidence.map((source) => <li data-evidence-channels={rows.filter((row) => row.evidence.some((item) => item.id === source.id)).map((row) => row.id).join(' ')}><a href={`#source-${source.id}`}>{source.title}</a><small>{en ? 'Source checked' : ja ? '出典確認日' : '来源核对'}：{source.checkedAt}</small></li>)}</ul>
+    <p data-no-evidence hidden>{en ? 'No verified source is registered for this region and device.' : ja ? '選択中の地域・端末には、確認済みの出典がまだ登録されていません。' : '所选地区与设备尚无已核验来源。'}</p>
   </details>
-  <p class="distribution-footnote">{ja ? '中国本土の告知日程は、各端末の配布開始を保証しません。9月の「旅迹测试」は終了済みで、過去のテスト用入口・規約を正式版に流用しません。' : '国服公告日期不等于每个设备均已开放下载。9 月“旅迹测试”已经结束，历史测试入口与规则不能直接用于公测。'}</p>
+  <p class="distribution-footnote">{en ? 'An announced China launch date does not prove every device has an open download. The September test ended; its entries and rules do not establish launch conditions.' : ja ? '中国本土の告知日程は、各端末の配布開始を保証しません。9月の「旅迹测试」は終了済みで、過去のテスト用入口・規約を正式版に流用しません。' : '国服公告日期不等于每个设备均已开放下载。9 月“旅迹测试”已经结束，历史测试入口与规则不能直接用于公测。'}</p>
 </section>
 <script>
   document.querySelectorAll<HTMLElement>('[data-distribution]').forEach((section) => {
@@ -42,7 +43,7 @@ const evidence = [...new Map(rows.flatMap((row) => row.evidence.map((source) => 
     const cards = [...section.querySelectorAll<HTMLElement>('[data-channel]')];
     const evidence = [...section.querySelectorAll<HTMLElement>('[data-evidence-channels]')];
     const params = new URLSearchParams(location.search);
-    region.value = [...region.options].some((option) => option.value === params.get('region')) ? params.get('region')! : section.dataset.locale === 'ja' ? 'jp' : 'cn';
+    region.value = [...region.options].some((option) => option.value === params.get('region')) ? params.get('region')! : section.dataset.locale === 'en' ? 'all' : section.dataset.locale === 'ja' ? 'jp' : 'cn';
     platform.value = [...platform.options].some((option) => option.value === params.get('platform')) ? params.get('platform')! : 'all';
     section.querySelector<HTMLElement>('[data-distribution-controls]')!.hidden = false;
     const filter = (updateUrl = false) => {
@@ -52,7 +53,7 @@ const evidence = [...new Map(rows.flatMap((row) => row.evidence.map((source) => 
         card.hidden = !((region.value === 'all' || region.value === card.dataset.region) && (platform.value === 'all' || platform.value === card.dataset.platform));
         if (!card.hidden) { visible++; visibleIds.add(card.dataset.channel!); }
       });
-      count.textContent = count.dataset.ja === 'true' ? `${visible} 件を表示` : `显示 ${visible} 项`;
+      count.textContent = section.dataset.locale === 'en' ? `${visible} ${visible === 1 ? 'entry' : 'entries'} shown` : count.dataset.ja === 'true' ? `${visible} 件を表示` : `显示 ${visible} 项`;
       let evidenceCount = 0;
       evidence.forEach((item) => {
         item.hidden = !item.dataset.evidenceChannels!.split(' ').some((id) => visibleIds.has(id));
@@ -64,7 +65,7 @@ const evidence = [...new Map(rows.flatMap((row) => row.evidence.map((source) => 
         const url = new URL(location.href); url.searchParams.set('region', region.value); url.searchParams.set('platform', platform.value);
         history.replaceState(null, '', url);
       }
-      const languages = document.querySelectorAll<HTMLAnchorElement>('.language-button, .language-selector a[lang="zh-Hans"], .language-selector a[lang="ja"]');
+      const languages = document.querySelectorAll<HTMLAnchorElement>('.language-button, .language-selector a[lang="zh-Hans"], .language-selector a[lang="ja"], .language-selector a[lang="en"]');
       languages.forEach((language) => {
         if (!/\/(guides|systems)\/[^/]+\/$/.test(new URL(language.href).pathname)) return;
         const target = new URL(language.href); target.searchParams.set('region', region.value); target.searchParams.set('platform', platform.value);
@@ -76,5 +77,6 @@ const evidence = [...new Map(rows.flatMap((row) => row.evidence.map((source) => 
   });
 </script>
 <style>
+  .distribution dd small{display:block;margin-top:.4rem}
   .distribution{margin:32px 0 40px;padding:26px;border:1px solid var(--line);background:var(--card);border-radius:5px}.distribution-heading .eyebrow{font-size:9px;letter-spacing:.2em;margin-bottom:12px}.distribution h2{font:500 26px var(--serif);margin:0 0 12px}.distribution-heading>p:last-child{font-size:12px;color:var(--muted);line-height:1.9}.distribution-filters{display:flex;gap:16px;flex-wrap:wrap;align-items:end;padding:20px 0;border-bottom:1px solid var(--line);margin-bottom:20px}.distribution-filters[hidden]{display:none}.distribution-filters label{font-size:11px;display:grid;gap:7px;flex:1;min-width:130px}.distribution-filters select{width:100%;min-width:0;padding:10px;background:var(--paper);color:var(--ink);border:1px solid var(--line);font:inherit}.distribution-filters p{font-size:10px;color:var(--muted);padding-bottom:10px}.distribution-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.distribution-card{min-width:0;border:1px solid var(--line);border-top:3px solid var(--green);padding:20px;display:flex;flex-direction:column;overflow-wrap:anywhere}.distribution-card[hidden]{display:none}.distribution-card[data-stage="pending"]{border-top-color:var(--gold)}.distribution-card-top{display:flex;align-items:center;gap:8px;justify-content:space-between;flex-wrap:wrap}.distribution-region{font-size:10px;color:var(--muted)}.distribution h3{font:500 22px var(--serif);margin:18px 0 12px}.distribution-summary{font-size:12px;line-height:1.9;margin-bottom:16px}.distribution dl{font-size:11px;margin:0 0 18px}.distribution dl>div{border-top:1px solid var(--line);padding:10px 0}.distribution dt{color:var(--muted);font-size:10px;margin-bottom:5px}.distribution dd{margin:0}.distribution-action{display:flex;justify-content:space-between;padding:12px 14px;background:var(--green);color:var(--paper);font-size:12px;margin-top:auto}.distribution-pending{font-size:11px;color:var(--muted);margin-top:auto;padding:12px;background:var(--mint)}.distribution-source-note{font-size:10px;color:var(--muted);margin-top:14px}.distribution-evidence{border-top:1px solid var(--line);margin-top:20px;padding-top:16px}.distribution-evidence summary{font-size:12px;color:var(--green);cursor:pointer;min-height:32px}.distribution-evidence ul{padding:0;list-style:none;margin:8px 0 0}.distribution-evidence li{padding:12px 0;border-top:1px solid var(--line)}.distribution-evidence li[hidden]{display:none}.distribution-evidence a{font-size:11px;color:var(--green);line-height:1.8;text-decoration:underline;text-underline-offset:3px}.distribution-evidence small{display:block;font-size:10px;color:var(--muted);margin-top:5px}.distribution-evidence p{font-size:11px;color:var(--muted)}.distribution-footnote{font-size:11px;line-height:1.9;color:var(--muted);margin-top:22px;padding-left:14px;border-left:2px solid var(--gold)}@media(max-width:650px){.distribution{padding:20px}.distribution-grid{grid-template-columns:minmax(0,1fr)}.distribution h2{font-size:22px}.distribution-filters{gap:14px}.distribution-filters p{width:100%;padding:0}}
 </style>

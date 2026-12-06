@@ -47,7 +47,7 @@ const related = data.related.flatMap((id) => { const entry = visible.find((e) =>
 const references = effectiveSourceRefs(data, claims).map((id: string) => sources.find((s) => s.id === id)!);
 const url = origin + articlePath(data);
 const sectionLabel = data.section === 'systems' ? c.systems : c.guides;
-const hasDistribution = !en && ['download', 'platforms'].includes(data.contentId);
+const hasDistribution = ['download', 'platforms'].includes(data.contentId);
 const isRedeemCodes = !en && data.contentId === 'redeem-codes';
 const compactFacts = !en && data.claimRefs.length > 0;
 const [featureVisual, ...additionalVisuals] = pageVisuals(articlePath(data));
@@ -58,7 +58,7 @@ const toc = [
   ...(planningKind ? [{ id: 'practical-planner', text: planningCopy[locale][planningKind].title }] : []),
   ...headings.filter((heading) => heading.depth === 2).map((heading) => ({ id: heading.slug, text: heading.text })),
   ...(data.contentId === 'home' ? [{ id: 'home-workforce', text: workforceCopy[locale].title }] : []),
-  ...(hasDistribution ? [{ id: 'distribution-title', text: locale === 'ja' ? '地域・端末の早見表' : '地区与设备速查' }] : []),
+  ...(hasDistribution ? [{ id: 'distribution-title', text: en ? 'Entries by region and device' : locale === 'ja' ? '地域・端末の早見表' : '地区与设备速查' }] : []),
   { id: 'sources', text: c.sources },
 ];
 const schema = [
@@ -82,7 +82,7 @@ const schema = [
       <div class="prose"><Content/></div>
       {data.contentId === 'home' && <HomeWorkforce locale={locale}/>}
       {additionalVisuals.length > 0 && <section data-pagefind-ignore aria-label={en ? 'Related artwork' : locale === 'ja' ? '関連ビジュアル' : '相关画面'}>{additionalVisuals.map(id => <FeatureVisual id={id} locale={locale} sizes="(max-width: 650px) calc(100vw - 40px), (max-width: 1100px) calc(100vw - 80px), 780px"/>)}</section>}
-      {hasDistribution && <DistributionMatrix locale={referenceLocale}/>}
+      {hasDistribution && <DistributionMatrix locale={locale}/>}
       <RelatedQuestions locale={locale} contentId={data.contentId}/>
       {data.checklist.length > 0 && <Checklist locale={locale} contentId={data.contentId} items={data.checklist}/>}
       <section class="article-bottom" id="sources"><h2>{c.sources}</h2><details><summary>{en ? `View ${references.length} references` : locale === 'ja' ? `参考資料を見る（${references.length}件）` : `查看参考资料（${references.length}条）`}</summary><ul class="source-list">{references.map((source) => <li id={`source-${source.id}`}><strong>{source.url ? <a href={source.url} rel="noopener noreferrer" target="_blank">{source.localized?.[locale]?.title || source.title}</a> : source.localized?.[locale]?.title || source.title}</strong><small>{en ? source.localized?.en?.publisher || source.publisher : source.publisher}</small><small>{source.publishedAt && `${en ? 'Published' : locale === 'ja' ? '掲載日' : '发布'}：${source.publishedAt} · `}{source.checkedAt ? `${en ? 'Checked' : locale === 'ja' ? '確認日' : '查阅'}：${source.checkedAt}` : c.sourcePending}</small><span class={`pill ${source.status === 'verified' ? '' : 'pending'}`}>{source.kind === 'community' ? (en ? 'Player report' : locale === 'ja' ? 'プレイヤー投稿' : '玩家记录') : source.kind === 'official' ? (en ? 'Official source' : locale === 'ja' ? '公式資料' : '官方资料') : (en ? 'Reference' : locale === 'ja' ? '参考資料' : '参考资料')}</span></li>)}</ul></details></section>

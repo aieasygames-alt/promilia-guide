@@ -17,7 +17,14 @@
     "sourceRefs": [
       "jp-official-home-2026-11-14",
       "jp-publishing-2025-12-15"
-    ]
+    ],
+    "en": "Azur Promilia",
+    "nameStatus": "regional-official",
+    "note": {
+      "zh-hans": "各地区官网的游戏名；英语发行计划另查，不代表当前日服含英语。",
+      "ja": "地域別公式サイトの作品名。英語版の予定と、日本版の対応言語は別に確認してください。",
+      "en": "Regional official game titles. The separate English release plan does not establish English text in the Japan client."
+    }
   },
   {
     "id": "kibo",
@@ -32,7 +39,14 @@
     "sourceRefs": [
       "jp-official-home-2026-11-14",
       "jp-publishing-2025-12-15"
-    ]
+    ],
+    "en": "Kibo",
+    "nameStatus": "editorial",
+    "note": {
+      "zh-hans": "英语本站用语；引用的日本官网确认「キボ」，不据此声称英语客户端菜单已核验。",
+      "ja": "Kiboは本サイトの英語表記。出典は「キボ」を確認する資料で、英語クライアントのメニューは未確認です。",
+      "en": "Kibo is the English editorial spelling used here. The cited Japan page confirms キボ; an English client menu has not been checked."
+    }
   },
   {
     "id": "homestead",
@@ -47,6 +61,289 @@
     ],
     "sourceRefs": [
       "jp-google-play-2026-11-21"
-    ]
+    ],
+    "en": "Farm / homestead",
+    "nameStatus": "editorial",
+    "note": {
+      "zh-hans": "指各文中的家园经营范围，不表示家园、農園所有菜单一一对应。",
+      "ja": "拠点の生産・管理を説明する訳語です。家园と農園の全メニューが一対一で対応するとは限りません。",
+      "en": "Editorial labels for base production and management. They do not establish a one-to-one match for every regional menu."
+    }
+  },
+  {
+    "id": "xiaoyu",
+    "zh": "涂山小玉",
+    "ja": "塗山小玉",
+    "jaStatus": "verified",
+    "en": "Tushan Xiaoyu",
+    "nameStatus": "regional-official",
+    "aliases": [],
+    "sourceRefs": [
+      "cn-character-pair-official-2026-12-03",
+      "jp-character-pair-official-2026-12-03",
+      "jp-appmedia-xiaoyu-2026-12-03",
+      "jp-appmedia-maple-2026-12-03",
+      "jp-appmedia-equipment-2026-12-01",
+      "cn-community-xiaoyu-shicha-2026-11-26",
+      "cn-community-launch-teams-meng-2026-11-26"
+    ],
+    "note": {
+      "zh-hans": "地区官网或官方介绍图的名称／拉丁字样，不等于官方三语对照表或英语客户端名称确认。",
+      "ja": "地域別公式サイト・紹介画像の名前とラテン文字です。公式3言語対照表や英語クライアント名の確認ではありません。",
+      "en": "Names and Latin lettering from regional official pages or introduction images. This is not a complete official three-language table or English client confirmation."
+    }
+  },
+  {
+    "id": "maple",
+    "zh": "枫糖",
+    "ja": "メイプル",
+    "jaStatus": "verified",
+    "en": "Maple",
+    "nameStatus": "regional-official",
+    "aliases": [],
+    "sourceRefs": [
+      "cn-character-pair-official-2026-12-03",
+      "jp-character-pair-official-2026-12-03",
+      "jp-appmedia-maple-2026-12-03",
+      "jp-appmedia-xiaoyu-2026-12-03",
+      "cn-community-xiaoyu-shicha-2026-11-26",
+      "cn-community-launch-teams-meng-2026-11-26"
+    ],
+    "note": {
+      "zh-hans": "地区官网或官方介绍图的名称／拉丁字样，不等于官方三语对照表或英语客户端名称确认。",
+      "ja": "地域別公式サイト・紹介画像の名前とラテン文字です。公式3言語対照表や英語クライアント名の確認ではありません。",
+      "en": "Names and Latin lettering from regional official pages or introduction images. This is not a complete official three-language table or English client confirmation."
+    }
+  },
+  {
+    "id": "metsa",
+    "zh": "メーツァ",
+    "ja": "メーツァ",
+    "jaStatus": "verified",
+    "en": "Metsa",
+    "nameStatus": "regional-official",
+    "aliases": [],
+    "sourceRefs": [
+      "jp-metsa-profile-2026-11-23",
+      "jp-game8-metsa-build-2026-11-28",
+      "jp-metsa-official-art-2026-11-28",
+      "jp-game8-metsa-followup-2026-12-05"
+    ],
+    "note": {
+      "zh-hans": "地区官网或官方介绍图的名称／拉丁字样，不等于官方三语对照表或英语客户端名称确认。",
+      "ja": "地域別公式サイト・紹介画像の名前とラテン文字です。公式3言語対照表や英語クライアント名の確認ではありません。",
+      "en": "Names and Latin lettering from regional official pages or introduction images. This is not a complete official three-language table or English client confirmation."
+    }
+  },
+  {
+    "id": "anais",
+    "zh": "艾妮丝",
+    "ja": "アニス",
+    "jaStatus": "verified",
+    "en": "Anais",
+    "nameStatus": "regional-official",
+    "aliases": [],
+    "sourceRefs": [
+      "cn-home-character-roster-2026-12-06",
+      "jp-anais-profile-2026-12-06",
+      "jp-appmedia-anais-2026-12-06",
+      "cn-standard-character-pool-2026-12-06"
+    ],
+    "note": {
+      "zh-hans": "地区官网或官方介绍图的名称／拉丁字样，不等于官方三语对照表或英语客户端名称确认。",
+      "ja": "地域別公式サイト・紹介画像の名前とラテン文字です。公式3言語対照表や英語クライアント名の確認ではありません。",
+      "en": "Names and Latin lettering from regional official pages or introduction images. This is not a complete official three-language table or English client confirmation."
+    }
+  },
+  {
+    "id": "phantomfly",
+    "zh": "森彩灵蝶",
+    "ja": "モルフォーレ",
+    "jaStatus": "verified",
+    "en": "phantomfly",
+    "nameStatus": "asset",
+    "aliases": [],
+    "sourceRefs": [
+      "cn-kibo-showcase-2026-11-27",
+      "cn-community-butterfly-shicha-2026-11-27",
+      "jp-appmedia-kibo-selection-2026-12-03",
+      "jp-appmedia-morphore-route-2026-12-03"
+    ],
+    "note": {
+      "zh-hans": "中日名称对应来自第三方编号、外形与机制照合；拉丁字样为资源标识，不是已核验英语客户端名。",
+      "ja": "中日の対応は第三者の番号・姿・性能の照合によります。ラテン文字は画像識別子で、英語クライアント名は未確認です。",
+      "en": "Regional correspondence is based on third-party number, appearance and mechanics comparisons. The Latin label is an asset identifier, without English client confirmation."
+    }
+  },
+  {
+    "id": "krisha",
+    "zh": "柯瑞夏",
+    "ja": "セレーシャ",
+    "jaStatus": "verified",
+    "en": "KRISHA",
+    "nameStatus": "regional-official",
+    "aliases": [],
+    "sourceRefs": [
+      "cn-kibo-showcase-2026-11-27",
+      "cn-wanzi-krisha-launch-2026-11-27",
+      "cn-taptap-krisha-unlock-2026-11-30",
+      "cn-gamefun-krisha-2026-12-02",
+      "cn-xiyou-krisha-capture-2026-12-01",
+      "jp-appmedia-celestia-2026-12-01",
+      "jp-appmedia-phantom-2026-12-01",
+      "cn-yingkong-krisha-fullpart-2026-11-27",
+      "cn-cycle-shop-weilai-2026-12-05",
+      "jp-krisha-official-2026-12-02"
+    ],
+    "note": {
+      "zh-hans": "地区官网或官方介绍图的名称／拉丁字样，不等于官方三语对照表或英语客户端名称确认。",
+      "ja": "地域別公式サイト・紹介画像の名前とラテン文字です。公式3言語対照表や英語クライアント名の確認ではありません。",
+      "en": "Names and Latin lettering from regional official pages or introduction images. This is not a complete official three-language table or English client confirmation."
+    }
+  },
+  {
+    "id": "downybrinny",
+    "zh": "绒心布里尼",
+    "ja": "モフリーネ",
+    "jaStatus": "verified",
+    "en": "DOWNYBRINNY",
+    "nameStatus": "regional-official",
+    "aliases": [],
+    "sourceRefs": [
+      "cn-official-character-kibo-2026-11-14",
+      "jp-official-kibo-2026-11-14",
+      "jp-appmedia-downybrinny-2026-12-01"
+    ],
+    "note": {
+      "zh-hans": "地区官网或官方介绍图的名称／拉丁字样，不等于官方三语对照表或英语客户端名称确认。",
+      "ja": "地域別公式サイト・紹介画像の名前とラテン文字です。公式3言語対照表や英語クライアント名の確認ではありません。",
+      "en": "Names and Latin lettering from regional official pages or introduction images. This is not a complete official three-language table or English client confirmation."
+    }
+  },
+  {
+    "id": "mokoon",
+    "zh": "摩空球",
+    "ja": "モーキュン",
+    "jaStatus": "verified",
+    "en": "mokoon",
+    "nameStatus": "asset",
+    "aliases": [],
+    "sourceRefs": [
+      "cn-kibo-showcase-2026-12-06",
+      "jp-appmedia-mokyun-2026-12-06",
+      "cn-yumo-moqiu-location-2026-11-27",
+      "cn-suziyan-moqiu-track-2026-11-29",
+      "cn-taptap-home-jobs-2026-12-05"
+    ],
+    "note": {
+      "zh-hans": "中日名称对应来自第三方编号、外形与机制照合；拉丁字样为资源标识，不是已核验英语客户端名。",
+      "ja": "中日の対応は第三者の番号・姿・性能の照合によります。ラテン文字は画像識別子で、英語クライアント名は未確認です。",
+      "en": "Regional correspondence is based on third-party number, appearance and mechanics comparisons. The Latin label is an asset identifier, without English client confirmation."
+    }
+  },
+  {
+    "id": "cabbird",
+    "zh": "菜鸡",
+    "ja": "キャバード",
+    "jaStatus": "verified",
+    "en": "CABBIRD",
+    "nameStatus": "regional-official",
+    "aliases": [],
+    "sourceRefs": [
+      "cn-official-character-kibo-2026-11-14",
+      "jp-cabbird-profile-2026-12-06",
+      "jp-appmedia-cabbird-2026-12-06",
+      "cn-taptap-catalog-jobs-2026-12-06"
+    ],
+    "note": {
+      "zh-hans": "地区官网或官方介绍图的名称／拉丁字样，不等于官方三语对照表或英语客户端名称确认。",
+      "ja": "地域別公式サイト・紹介画像の名前とラテン文字です。公式3言語対照表や英語クライアント名の確認ではありません。",
+      "en": "Names and Latin lettering from regional official pages or introduction images. This is not a complete official three-language table or English client confirmation."
+    }
+  },
+  {
+    "id": "mark",
+    "zh": "刻印／印记",
+    "ja": "刻印",
+    "jaStatus": "verified",
+    "en": "Mark",
+    "nameStatus": "editorial",
+    "aliases": [],
+    "sourceRefs": [
+      "jp-appmedia-xiaoyu-2026-12-03"
+    ],
+    "note": {
+      "zh-hans": "攻略中的查找与解释用语；各地区原文分别引用，不是英语客户端官方译名或所有效果等同的证明。",
+      "ja": "攻略を読むための説明用語です。地域の原表記を区別し、英語版の公式訳や全効果の一致を示すものではありません。",
+      "en": "Reading aid used by these guides. Regional source labels stay distinct; this is not an official English client translation or proof of identical effects."
+    }
+  },
+  {
+    "id": "anima",
+    "zh": "灵子",
+    "ja": "アニマ",
+    "jaStatus": "verified",
+    "en": "Anima",
+    "nameStatus": "editorial",
+    "aliases": [],
+    "sourceRefs": [
+      "jp-game8-metsa-followup-2026-12-05"
+    ],
+    "note": {
+      "zh-hans": "攻略中的查找与解释用语；各地区原文分别引用，不是英语客户端官方译名或所有效果等同的证明。",
+      "ja": "攻略を読むための説明用語です。地域の原表記を区別し、英語版の公式訳や全効果の一致を示すものではありません。",
+      "en": "Reading aid used by these guides. Regional source labels stay distinct; this is not an official English client translation or proof of identical effects."
+    }
+  },
+  {
+    "id": "echo-skill",
+    "zh": "星响",
+    "ja": "星響",
+    "jaStatus": "verified",
+    "en": "星響 (skill label retained)",
+    "nameStatus": "editorial",
+    "aliases": [],
+    "sourceRefs": [
+      "jp-appmedia-xiaoyu-2026-12-03"
+    ],
+    "note": {
+      "zh-hans": "攻略中的查找与解释用语；各地区原文分别引用，不是英语客户端官方译名或所有效果等同的证明。",
+      "ja": "攻略を読むための説明用語です。地域の原表記を区別し、英語版の公式訳や全効果の一致を示すものではありません。",
+      "en": "Reading aid used by these guides. Regional source labels stay distinct; this is not an official English client translation or proof of identical effects."
+    }
+  },
+  {
+    "id": "ultimate-skill",
+    "zh": "星极",
+    "ja": "星極",
+    "jaStatus": "verified",
+    "en": "星極 (skill label retained)",
+    "nameStatus": "editorial",
+    "aliases": [],
+    "sourceRefs": [
+      "jp-game8-metsa-followup-2026-12-05"
+    ],
+    "note": {
+      "zh-hans": "攻略中的查找与解释用语；各地区原文分别引用，不是英语客户端官方译名或所有效果等同的证明。",
+      "ja": "攻略を読むための説明用語です。地域の原表記を区別し、英語版の公式訳や全効果の一致を示すものではありません。",
+      "en": "Reading aid used by these guides. Regional source labels stay distinct; this is not an official English client translation or proof of identical effects."
+    }
+  },
+  {
+    "id": "capture-card",
+    "zh": "星结卡",
+    "ja": "ステラカード",
+    "jaStatus": "verified",
+    "en": "Capture card",
+    "nameStatus": "editorial",
+    "aliases": [],
+    "sourceRefs": [
+      "jp-appmedia-downybrinny-2026-12-01"
+    ],
+    "note": {
+      "zh-hans": "攻略中的查找与解释用语；各地区原文分别引用，不是英语客户端官方译名或所有效果等同的证明。",
+      "ja": "攻略を読むための説明用語です。地域の原表記を区別し、英語版の公式訳や全効果の一致を示すものではありません。",
+      "en": "Reading aid used by these guides. Regional source labels stay distinct; this is not an official English client translation or proof of identical effects."
+    }
   }
 ]

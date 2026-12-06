@@ -9,7 +9,7 @@ description: Official Japan, Korea, China and Traditional Chinese PC/mobile
   installation and account steps.
 author: Promilia Guide
 publishedAt: "2026-11-25"
-updatedAt: "2026-12-05"
+updatedAt: "2026-12-06"
 gameVersion: Launch version
 gameRegion: Japan, mainland China, Traditional Chinese, Korea, SEA and English
   release, described separately
@@ -29,6 +29,15 @@ sourceRefs:
   - sea-official-news-2026-11-28
   - en-release-window-2026-10-13
   - cn-thanks-download-update-2026-11-27
+  - cn-preload-open-2026-11-24
+  - cn-download-home-followup-2026-11-24
+  - cn-launch-announcement-2026-10-23
+  - cn-launch-faq-2026-11-24
+  - cn-app-store-2026-11-14
+  - jp-preload-open-2026-11-24
+  - jp-launch-announcement-2026-10-23
+  - jp-launch-faq-2026-11-24
+  - jp-distribution-home-2026-11-24
 claimRefs:
   - cn-ios-compatibility
   - cn-launch-date
@@ -78,8 +87,9 @@ claimRevisions:
 sourceRevision: 21
 translatedFromRevision: 21
 translationStatus: published
-reviewer: Codex (content review; publication authorized in conversation)
-reviewedAt: "2026-12-05"
+reviewer: Codex (content review; publication authorized in conversation; English distribution wording and dependency checks; no
+  installation, gameplay or independent native-language review)
+reviewedAt: "2026-12-06"
 aliases:
   - Azur Promilia
   - azurpromilia
@@ -93,10 +103,15 @@ related:
   - getting-started
   - support
 revisions:
+  - date: "2026-12-06"
+    note: Added the English Japan/China region and device filter, retaining
+      source-region time zones, no-JavaScript access and verified claim
+      dependencies.
   - date: "2026-12-05"
-    note: "Site review: clarified dated notices and snapshots, aligned existing route references and shared facts, and retained verification limits."
+    note: "Site review: clarified dated notices and snapshots, aligned existing
+      route references and shared facts, and retained verification limits."
   - date: "2026-11-28"
-    note: "Clarified current login checks and the ongoing China download improvements."
+    note: Clarified current login checks and the ongoing China download improvements.
   - date: "2026-11-25"
     note: Published the English launch guide using the existing regional source
       checks. The project owner requested creation and production deployment in
@@ -132,10 +147,13 @@ revisions:
 order: 2
 minutes: 8
 readerUpdates:
+  - date: "2026-12-06"
+    note: Added a region and device filter for Japan and mainland China, with original time zones and official source links.
   - date: "2026-12-05"
-    note: "Site review: clarified dated notices and snapshots, aligned existing route references and shared facts, and retained verification limits."
+    note: "Site review: clarified dated notices and snapshots, aligned existing
+      route references and shared facts, and retained verification limits."
   - date: "2026-11-28"
-    note: "Clarified current login checks and the ongoing China download improvements."
+    note: Clarified current login checks and the ongoing China download improvements.
   - date: "2026-11-28"
     note: Official links and installation steps now come first, with shorter source
       notes.

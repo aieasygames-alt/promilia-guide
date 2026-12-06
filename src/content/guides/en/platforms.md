@@ -4,11 +4,12 @@ locale: en
 slug: platforms
 section: guides
 title: "Azur Promilia Platforms: Cross-Save, Steam, PS5 & Mac"
-description: Check PC/mobile cross-save for Japan and China, channel-account limits, official
-  Windows downloads and the difference between Mac cloud play and a native client.
+description: Check PC/mobile cross-save for Japan and China, channel-account
+  limits, official Windows downloads and the difference between Mac cloud play
+  and a native client.
 author: Promilia Guide
 publishedAt: "2026-11-28"
-updatedAt: "2026-12-05"
+updatedAt: "2026-12-06"
 gameVersion: Launch version
 gameRegion: Japan and mainland China, described separately
 verification: official
@@ -18,23 +19,55 @@ sourceRefs:
   - jp-launch-faq-2026-11-24
   - jp-pc-download-page-2026-11-24
   - cn-cloud-launch-2026-11-26
+  - cn-preload-open-2026-11-24
+  - cn-download-home-followup-2026-11-24
+  - cn-launch-announcement-2026-10-23
+  - cn-ios-store-reaudit-2026-12-05
+  - cn-app-store-2026-11-14
+  - jp-preload-open-2026-11-24
+  - jp-launch-announcement-2026-10-23
+  - jp-public-launch-2026-11-26
+  - jp-distribution-home-2026-11-24
 claimRefs:
   - cn-public-launch-platform-rules
   - jp-public-launch-platform-rules
   - cn-public-launch-requirements
   - jp-public-launch-requirements
   - cn-cloud-gaming-launch
+  - cn-platform-details
+  - cn-launch-date
+  - cn-preload-status
+  - cn-opening-time
+  - cn-ios-store
+  - cn-ios-compatibility
+  - jp-platform-details
+  - jp-release-status
+  - jp-preload-status
+  - jp-opening-time
+  - jp-official-entry
 claimRevisions:
   cn-public-launch-platform-rules: 1
   jp-public-launch-platform-rules: 1
   cn-public-launch-requirements: 1
   jp-public-launch-requirements: 1
   cn-cloud-gaming-launch: 1
+  cn-platform-details: 3
+  cn-launch-date: 2
+  cn-preload-status: 6
+  cn-opening-time: 4
+  cn-ios-store: 4
+  cn-ios-compatibility: 1
+  jp-platform-details: 3
+  jp-release-status: 3
+  jp-preload-status: 6
+  jp-opening-time: 2
+  jp-official-entry: 2
 sourceRevision: 14
 translatedFromRevision: 14
 translationStatus: published
-reviewer: Codex (content review; publication authorized in conversation)
-reviewedAt: "2026-12-05"
+reviewer: Codex (content review; publication authorized in conversation; English distribution wording and dependency checks; no
+  installation, gameplay or independent native-language review)
+reviewedAt: "2026-12-06"
 aliases:
   - Azur Promilia cross save
   - Azur Promilia Steam
@@ -47,17 +80,26 @@ related:
 order: 4
 minutes: 6
 revisions:
+  - date: "2026-12-06"
+    note: Added the English Japan/China region and device filter, retaining
+      source-region time zones, no-JavaScript access and verified claim
+      dependencies.
   - date: "2026-12-05"
-    note: "Site review: clarified dated notices and snapshots, aligned existing route references and shared facts, and retained verification limits."
+    note: "Site review: clarified dated notices and snapshots, aligned existing
+      route references and shared facts, and retained verification limits."
   - date: "2026-11-28"
-    note: Published a localized English guide under the project owner’s standing development and
-      deployment authorization. No independent language review or gameplay test is claimed.
+    note: Published a localized English guide under the project owner’s standing
+      development and deployment authorization. No independent language review
+      or gameplay test is claimed.
 readerUpdates:
+  - date: "2026-12-06"
+    note: Added a region and device filter for Japan and mainland China, with original time zones and official source links.
   - date: "2026-12-05"
-    note: "Site review: clarified dated notices and snapshots, aligned existing route references and shared facts, and retained verification limits."
+    note: "Site review: clarified dated notices and snapshots, aligned existing
+      route references and shared facts, and retained verification limits."
   - date: "2026-11-28"
-    note: Added English guidance with original regional names, source attribution and practical next
-      steps.
+    note: Added English guidance with original regional names, source attribution
+      and practical next steps.
 ---
 
 ## Does Azur Promilia have PC and mobile cross-save?
