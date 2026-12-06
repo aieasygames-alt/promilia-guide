@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-06",
+  "scope": "resources zh-hans/ja/en revision20",
+  "local": {
+    "typecheck": {
+      "errors": 0,
+      "warnings": 0,
+      "existingHints": 1
+    },
+    "unitTests": 77,
+    "affectedBrowserTests": 42,
+    "contentChecks": 83,
+    "searchNarrowNoJSChecks": 12,
+    "productionHTML": 94,
+    "guides": 48,
+    "pagefindPages": 77,
+    "sitemapURLs": 90,
+    "strictBuild": true,
+    "copyAudit": true
+  },
+  "publication": {
+    "status": "pending"
+  },
+  "limits": [
+    "No new GSC/Bing export this round",
+    "No independent client gameplay or native-language human review",
+    "Wind Kibo continuous launch route unverified",
+    "Krisha exact Chinese unlock quest, client coordinates, full uncut footage, full official multilingual mapping and English client name still unverified",
+    "AdSense application untouched; ads disabled"
+  ]
+}
