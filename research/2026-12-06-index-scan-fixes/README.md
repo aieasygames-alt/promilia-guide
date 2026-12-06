@@ -20,4 +20,4 @@
 
 ## 发布与后续
 
-本文件在发布前记录实施范围；实际PR、功能SHA、线上邮箱响应、全站标题与技术验收，以及Google逐页请求接收情况由后续发布记录补充。旧扫描结果不能即时消失，Bing重新扫描和Google实际索引仍由各平台处理。广告保持关闭，ads.txt、发布商验证、canonical、hreflang及正文证据边界保持。
+已通过[PR #48](https://github.com/aieasygames-alt/promilia-guide/pull/48)发布，功能SHA`299aec15c760a0c8490fe27c8c1549e90d2ae8e7`的main质量与生产CI通过。主域名同SHA技术136/136、113页内容与索引1,631/1,631、邮箱窄屏／无JS48/48通过；线上原始HTML已保留直接邮箱与mailto，全站无保护地址链接。Google接受11个重点页面请求，此后明确提示日额度用完并停止；Bing复扫`1206-index-fixes`已排队。逐页名单、配额边界及验收见[RELEASE.md](RELEASE.md)。旧扫描结果不能即时消失，新报告与Google实际索引仍由各平台处理。广告保持关闭，ads.txt、发布商验证、canonical、hreflang及正文证据边界保持。
