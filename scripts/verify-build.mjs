@@ -28,11 +28,14 @@ const isPreview = process.env.CONTENT_PREVIEW === 'true';
 const commitSha = process.env.CF_PAGES_COMMIT_SHA || process.env.GITHUB_SHA || null;
 if (commitSha && !/^[a-f0-9]{40}$/.test(commitSha)) fail('Build commit must be a full Git SHA');
 for (const file of htmlFiles) {
-  const $ = load(await readFile(file, 'utf8'));
+  const html = await readFile(file, 'utf8');
+  const $ = load(html);
   const path = file === 'dist/404.html' ? '/404/' : file.replace(/^dist/, '').replace(/index\.html$/, '');
   pages.set(path, { $, file });
   if ($('h1').length !== 1) fail(`${file}: expected exactly one h1`);
   if (!$('html').attr('lang')) fail(`${file}: missing language`);
+  if ($('html').attr('lang') === 'en' && [...$('title').text()].length > 70) fail(`${file}: English document title exceeds 70 characters; shorten the page title`);
+  if ($('.private-contact').length && !/<!--email_off-->[\s\S]*?class="private-contact"[\s\S]*?<!--\/email_off-->/.test(html)) fail(`${file}: contact email must retain its scoped Cloudflare obfuscation exception`);
   const canonical = $('link[rel=canonical]').attr('href');
   if (!canonical?.startsWith(origin + '/')) fail(`${file}: canonical must use production origin`);
   if (path !== '/404/' && canonical !== origin + path) fail(`${file}: canonical must reference this page`);
