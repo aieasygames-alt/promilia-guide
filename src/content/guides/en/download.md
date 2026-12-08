@@ -9,7 +9,7 @@ description: Official Japan, Korea, China and Traditional Chinese PC/mobile
   installation and account steps.
 author: Promilia Guide
 publishedAt: "2026-11-25"
-updatedAt: "2026-12-06"
+updatedAt: "2026-12-08"
 gameVersion: Launch version
 gameRegion: Japan, mainland China, Traditional Chinese, Korea, SEA and English
   release, described separately
@@ -84,12 +84,11 @@ claimRevisions:
   cn-launch-troubleshooting: 1
   cn-login-support-rules: 1
   cn-cloud-gaming-launch: 1
-sourceRevision: 21
-translatedFromRevision: 21
+sourceRevision: 22
+translatedFromRevision: 22
 translationStatus: published
-reviewer: Codex (content review; publication authorized in conversation; English distribution wording and dependency checks; no
-  installation, gameplay or independent native-language review)
-reviewedAt: "2026-12-06"
+reviewer: Codex (December 8 content update; publication authorized in conversation; reviewed region-scoped uninstall/account distinction; no account recovery, installation, gameplay or independent native-language review)
+reviewedAt: "2026-12-08"
 aliases:
   - Azur Promilia
   - azurpromilia
@@ -103,6 +102,8 @@ related:
   - getting-started
   - support
 revisions:
+  - date: "2026-12-08"
+    note: "Clarified that uninstalling a client and deleting an account are different actions, with region-specific scope for old test clients and Japan preload data."
   - date: "2026-12-06"
     note: Added the English Japan/China region and device filter, retaining
       source-region time zones, no-JavaScript access and verified claim
@@ -147,6 +148,8 @@ revisions:
 order: 2
 minutes: 8
 readerUpdates:
+  - date: "2026-12-08"
+    note: "Separated client uninstall, reinstall and account deletion; did not infer that reinstall restores progress."
   - date: "2026-12-06"
     note: Added a region and device filter for Japan and mainland China, with original time zones and official source links.
   - date: "2026-12-05"
@@ -223,6 +226,18 @@ Both regional FAQs recommend **at least 55GB free storage** on Android/iOS befor
 Use the China official site's current distribution route. The China FAQ requires **real-name verification before login**. Players using a channel account should follow that channel's login and distribution instructions; an official-server client does not automatically make a channel account interchangeable.
 
 The China FAQ says the old “旅迹测试” client cannot update directly to the launch client: uninstall that old test version and install the current launch client. This is a China test-client instruction; it is not a blanket requirement to uninstall a Japan pre-download.
+
+### Does uninstalling the game delete your account or progress?
+
+**Uninstalling a client and deleting a game account are different actions.** The China FAQ’s uninstall instruction applies to the old 旅迹测试 client before installing the launch client; it does not say to delete the account or reset progress. Japan’s FAQ also says that already downloaded prerelease data does not need to be removed and downloaded again.
+
+| Situation | Check first | Scope |
+| --- | --- | --- |
+| Japan update or additional-resource error | Follow the steps for the exact failing stage above and keep existing preload data | Not every error calls for a reinstall |
+| Replacing the old China test client | Follow the China FAQ for that test client, then install from the official release route | This instruction does not apply to Japan or other tests |
+| Deleting an account to reroll | Read the [Japan reroll and deletion risks](/en/guides/reroll/) first | Japan’s account terms say a deleted account cannot be restored; this is not a routine reset |
+
+The sources checked here do not establish that reinstalling automatically restores a login session or character data. Compare the region, distribution channel and sign-in method; if the original progress is missing, use the [support guide](/en/guides/support/) to contact the relevant regional support route.
 
 Japan's FAQ says players who already pre-downloaded do not need to download the whole client again. Follow the prompts for newly added resources instead.
 

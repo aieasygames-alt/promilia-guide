@@ -7,7 +7,7 @@ title: "キボ攻略：森彩灵蝶の捕獲・鞍と潜能訓練の入手先"
 description: "中国本土の投稿から森彩灵蝶の捕獲、作業台での鞍製作、ホイールへの装備を案内。日本の特典条件や潜能訓練用アイテムの交換先もまとめています。"
 author: Promilia Guide 編集部
 publishedAt: "2026-11-21"
-updatedAt: "2026-12-06"
+updatedAt: "2026-12-08"
 gameVersion: 正式サービス版
 gameRegion: 日本・中国本土、韓国・繁体字版の投稿は別記
 verification: editorial
@@ -50,7 +50,7 @@ sourceRefs:
   - kr-community-capture-budget-2026-11-27
   - kr-community-egg-card-2026-11-27
   - tc-community-weekly-materials-2026-11-28
-sourceRevision: 20
+sourceRevision: 21
 translationStatus: published
 aliases:
   - 异色 星彩 闪光
@@ -74,6 +74,8 @@ related:
 order: 13
 minutes: 15
 revisions:
+  - date: "2026-12-08"
+    note: "潜能訓練補給の繁体字版ショップ入口を見つけやすくし、柯瑞夏の地域別ルートを先頭で比較できるよう整理。"
   - date: "2026-12-06"
     note: "表現点検：ツール・進化前の呼び方を自然な日本語に修正。出典の再調査や独立した実機・母語校閲は行っていません。"
   - date: "2026-12-06"
@@ -136,10 +138,12 @@ claimRevisions:
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
   jp-preregister-benefits: 1
-translatedFromRevision: 20
-reviewer: "Codex (December 6 authorized implementation; editorial and translation checks, no independent gameplay or human language review)"
-reviewedAt: "2026-12-06"
+translatedFromRevision: 21
+reviewer: "Codex (December 8 content update; editorial and translation checks; no independent gameplay or human language review)"
+reviewedAt: "2026-12-08"
 readerUpdates:
+  - date: "2026-12-08"
+    note: "潜能訓練補給の入口と繁体字版の適用範囲、柯瑞夏の中国本土・日本向けルートを冒頭に整理。"
   - date: "2026-12-06"
     note: "表現点検：ツール・進化前の呼び方を自然な日本語に修正。出典の再調査や独立した実機・母語校閲は行っていません。"
   - date: "2026-12-06"
@@ -189,6 +193,8 @@ readerUpdates:
 日本のAppMediaはNo.13の卵・畑仕事・世話、進化前のキャベッコのLv.40進化を掲載しています。日本の条件を中国本土へ転用せず、卵不足は生産者の放養、作業不足は担当能力として別々に確認しましょう。
 
 個体別の手順は[森彩灵蝶の捕獲と鞍（中国本土版）](/ja/kibo/phantomfly/)、[セレーシャの解放・場所と週捕獲枠](/ja/kibo/krisha/)、[モフリーネの地図検索と孵化](/ja/kibo/downybrinny/)から読めます。このページには捕獲予算・潜能・イベント受取の共通確認を残しています。
+
+個体別の入口だけ探している場合は、[セレーシャ／柯瑞夏の中国本土・日本ルート](#krisha-route-quick)を先に確認してください。潜能訓練素材の場所は、[繁体字版「危機討伐」ショップの例](#potential-training)に掲載しています。地域や商品表示が違う場合は、その版の現在の画面を優先します。
 
 <span id="kibo-variants"></span>
 ## 中国本土版の「异色・星彩・闪光」：外見と育成を別々に確認
@@ -242,6 +248,16 @@ readerUpdates:
 [モフリーネの入手・用途](/ja/kibo/downybrinny/)には、冒険マップ「珍種のキボ」で探す方法と、選択タマゴを農園で孵化する手順をまとめています。候補地点から探すキボで、固定曜日の出現は確認できていません。
 
 <span id="krisha-route"></span>
+
+<span id="krisha-route-quick"></span>
+### セレーシャ／柯瑞夏：地域別ルートを先に確認
+
+| 対象版 | 前置条件 | 場所・入口 | 捕獲前に確認 |
+| --- | --- | --- | --- |
+| 中国本土「柯瑞夏」 | 弗利斯の当地主線。正確な任務名・レベルは未確認 | 「星临图志」→No.196「柯瑞夏」→「栖息地」；第92集では丰饶谷地南側マーカー | 当週のアマル蒂亚共通枠、チャレンジ名、画面の捕獲条件 |
+| 日本「セレーシャ」 | 主線「暗雲の嵐の中で」 | フリス「ハーベストバレー南部」の幻域獣チャレンジ | アマルテイアとの共通枠、HPとステラカードの現在表示 |
+
+中国本土の任務名・数字座標は資料にありません。日本の主線名を中国本土版へ当てはめず、異なる地域の入口を混ぜないでください。両名称の対応根拠は下の照合項目に記載しています。
 
 ### セレーシャ：主線の解放から捕獲まで
 
@@ -355,6 +371,7 @@ readerUpdates:
 森彩灵蝶は冒頭で作者の捕獲・騎乗手順を紹介しています。ほかの種類の詳しい捕獲・孵化手順、カードごとの効果表、再出現規則は引き続き確認が必要です。以下のWebイベント特典と野外の入手は分けて読んでください。
 
 
+<span id="potential-training"></span>
 ## キボの潜能訓練用アイテムはどこで交換する？
 
 **繁体字版の例では、「危機討伐」画面の左下にショップがあります。** [新葉綠素氏の11月28日の攻略](https://forum.gamer.com.tw/C.php?bsn=79865&snA=787)には入口と商品詳細の両方が掲載されています。「潛能訓練補給×100」の説明はキボの潜能訓練専用アイテムで、画像には「本週限購：0/1」と「已售罄」が表示されています。日本版の正式メニュー名や商品名との対応は、この資料だけでは確認できません。

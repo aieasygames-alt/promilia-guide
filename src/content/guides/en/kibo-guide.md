@@ -7,7 +7,7 @@ title: "Azur Promilia Kibo Guide: Butterfly Capture, Saddle & Training"
 description: "Follow an attributed China launch route to capture 森彩灵蝶, craft its saddle and equip it for riding. Also covers capture-card spending, potential training and regional rewards."
 author: Promilia Guide
 publishedAt: "2026-11-28"
-updatedAt: "2026-12-06"
+updatedAt: "2026-12-08"
 gameVersion: Launch version
 gameRegion: China capture and riding route; China/Japan rewards; Korean and Traditional Chinese reports attributed separately
 verification: editorial
@@ -63,11 +63,11 @@ claimRevisions:
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
   jp-preregister-benefits: 1
-sourceRevision: 20
-translatedFromRevision: 20
+sourceRevision: 21
+translatedFromRevision: 21
 translationStatus: published
-reviewer: "Codex (publication authorized December 6; editorial and translation checks, no independent gameplay or human language review)"
-reviewedAt: "2026-12-06"
+reviewer: "Codex (December 8 content update; publication authorized in conversation; editorial and translation checks; no independent gameplay or human language review)"
+reviewedAt: "2026-12-08"
 aliases:
   - 异色 星彩 闪光
   - Kibo variants
@@ -88,6 +88,8 @@ related:
 order: 13
 minutes: 15
 revisions:
+  - date: "2026-12-08"
+    note: "Moved the attributed Traditional Chinese potential-training shop example and the region-specific Krisha routes into a quick reference."
   - date: "2026-12-06"
     note: "Localization review: retained the Japanese name モフリーネ without presenting a transliteration as an official English client term; preserved the previous section anchor."
   - date: "2026-12-06"
@@ -121,6 +123,8 @@ revisions:
   - date: "2026-11-28"
     note: Added attributed launch material, exchange and teleport routes from Traditional Chinese posts and screenshots, with regional limits. Published under standing development and deployment authorization; no independent gameplay or language review claimed.
 readerUpdates:
+  - date: "2026-12-08"
+    note: "Added direct links to the potential-training shop evidence and the China/Japan Krisha route comparison, with regional limits."
   - date: "2026-12-06"
     note: "Localization review: retained the Japanese name モフリーネ without presenting a transliteration as an official English client term; preserved the previous section anchor."
   - date: "2026-12-06"
@@ -172,6 +176,8 @@ See the individual guide in [Chinese](/zh-hans/kibo/mokoon/) or [Japanese](/ja/k
 The [China home-job tool on TapTap](https://www.taptap.cn/tools/35760) separates ordinary 菜鸡 No.13 from No.13A. It provides distribution maps for ordinary No.13 and leaves 13A’s precise habitat unconfirmed. Match the number or suffix before comparing jobs; do not treat tool X/Y as client coordinates. To address an egg shortage, choose a grazing producer, then check the care assignment separately. A care job alone does not establish egg production, a fixed individual score or a daily yield.
 
 The individual guide is available in [Chinese](/zh-hans/kibo/cabbird/) and [Japanese](/ja/kibo/cabbird/).
+
+For the phantom-beast route, start with the [China/Japan 柯瑞夏 / セレーシャ route summary](#krisha-route-quick). The potential-training shop example is region-specific; see its [Traditional Chinese evidence and item scope](#potential-training).
 
 Use the [Kibo route index](/en/kibo/#practical-kibo-title) to choose a travel, recovery or light-mark route. The new individual guides are available in Chinese and Japanese; the regional steps below remain available in English. Official English client names for 森彩灵蝶 and 柯瑞夏 remain unconfirmed.
 
@@ -228,6 +234,16 @@ The inspected portions support the UI observations above. The complete bulk-sele
 The <a href="/ja/kibo/downybrinny/" lang="ja">モフリーネ detail (Japanese)</a> now covers the 珍種のキボ map filter and a selection-egg-to-farm-hatching route. The location is a candidate spawn, not a verified fixed weekday schedule. モフリーネ is the Japanese source name; no official English client name is established here. The following phantom-beast route also uses Japan source names, not confirmed English client terms.
 
 <span id="krisha-route"></span>
+
+<span id="krisha-route-quick"></span>
+### China/Japan route at a glance: 柯瑞夏 / セレーシャ
+
+| Edition | Prerequisite and entry | Location or next step | Check before capture |
+| --- | --- | --- | --- |
+| China, 柯瑞夏 | Local Friss story progress; exact quest name and level are unverified | 「星临图志」→No.196 柯瑞夏→「栖息地」; the video marks southern 丰饶谷地 | Shares one weekly capture with 阿玛尔蒂亚; check the current allowance and capture prompt |
+| Japan, セレーシャ | Clear 「暗雲の嵐の中で」 | Phantom-beast challenge in southern ハーベストバレー, フリス | Shares one weekly capture with アマルテイア; check current HP and ステラカード prompts |
+
+The cross-language identity is a third-party comparison by catalogue number, elements, appearance and traits, not an official multilingual name table. No reliable numeric coordinates are available. Keep the two regional routes separate.
 
 ### セレーシャ: story prerequisite, location and capture
 
@@ -332,6 +348,7 @@ The [Japan catalog](https://appmedia.jp/azurpromilia/80571718) lists No.171, win
 This guide separates official regional reward rules from community experiences. The butterfly route above follows a named China author; it does not establish a complete species map, exact coordinates or trait probabilities. Original names identify items in the cited edition; they do not establish official English names or equivalence between different regional names.
 
 
+<span id="potential-training"></span>
 ## Where can you exchange for Kibo potential-training supplies?
 
 **The Traditional Chinese launch screenshots show a shop at the bottom left of 「危機討伐」.** [新葉綠素’s November 28 guide](https://forum.gamer.com.tw/C.php?bsn=79865&snA=787) pictures both the entrance and 「潛能訓練補給×100」. The item description says it is for Kibo potential training. Its panel shows 「本週限購：0/1」 alongside 「已售罄」 (sold out). The labels below are retained for comparison; they are not confirmed English-client names.

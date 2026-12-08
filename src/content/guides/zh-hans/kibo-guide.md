@@ -7,7 +7,7 @@ title: "蓝色星原奇波攻略：森彩灵蝶捕获、鞍具与潜能培养"
 description: "森彩灵蝶在哪抓、抓到为什么不能飞？按公测作者原图整理雾叶密林捕获、珍贵的星结卡、工作台鞍具和轮盘装备步骤，附潜能补给与活动领取。"
 author: Promilia Guide 编辑部
 publishedAt: "2026-11-21"
-updatedAt: "2026-12-06"
+updatedAt: "2026-12-08"
 gameVersion: 公测正式版
 gameRegion: 中国大陆、日本；韩语／繁中社区记录分区说明
 verification: editorial
@@ -50,7 +50,7 @@ sourceRefs:
   - kr-community-capture-budget-2026-11-27
   - kr-community-egg-card-2026-11-27
   - tc-community-weekly-materials-2026-11-28
-sourceRevision: 20
+sourceRevision: 21
 translationStatus: published
 aliases:
   - 异色 星彩 闪光
@@ -74,6 +74,8 @@ related:
 order: 13
 minutes: 15
 revisions:
+  - date: "2026-12-08"
+    note: "将繁中版潜能训练商店证据和柯瑞夏分地区路径速览前置；保留国服任务名、坐标与跨服规则边界。"
   - date: "2026-12-06"
     note: "新增摩空球与菜鸡独立获取用途详情，补编号后缀、产蛋和照料边界。"
   - date: "2026-12-05"
@@ -132,9 +134,11 @@ claimRevisions:
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
   jp-preregister-benefits: 1
-reviewer: "Codex (December 6 authorized implementation; editorial and translation checks, no independent gameplay or human language review)"
-reviewedAt: "2026-12-06"
+reviewer: "Codex (December 8 content update; editorial and translation checks; no independent gameplay or human language review)"
+reviewedAt: "2026-12-08"
 readerUpdates:
+  - date: "2026-12-08"
+    note: "新增奇波训练补给和柯瑞夏地区路线的快速入口，强化繁中版截图及未知信息的说明。"
   - date: "2026-12-06"
     note: "新增摩空球与菜鸡独立获取用途详情，补编号后缀、产蛋和照料边界。"
   - date: "2026-12-05"
@@ -182,6 +186,8 @@ readerUpdates:
 日本AppMedia的キャバードNo.13列产蛋、耕作与照料，并给出前体キャベッコLv.40进化条件；这些条件保留日本范围。缺蛋时安排放养生产者，缺照料时检查岗位，不能把两件事合并成“派进去就产蛋”。
 
 按个体查资料可先看[森彩灵蝶捕获与鞍具](/zh-hans/kibo/phantomfly/)、[柯瑞夏位置与周捕获机会](/zh-hans/kibo/krisha/)和[绒心布里尼地图、选蛋与孵化](/zh-hans/kibo/downybrinny/)。下文保留跨种类的捕获预算、潜能与活动规则。
+
+找柯瑞夏时可先看[国服与日服路线速览](#krisha-route-quick)；潜能训练补给入口见[繁中版危机讨伐商店示例](#potential-training)。不同地区的菜单、商品和每周限购需以各自当前客户端为准。
 
 <span id="kibo-variants"></span>
 ## 异色、星彩、闪光怎么分？先把外观与培养分开核对
@@ -235,6 +241,16 @@ readerUpdates:
 绒心布里尼（モフリーネ）的[实用详情](/zh-hans/kibo/downybrinny/)已补日服地图「珍種のキボ」筛选、选蛋与孵化流程。是随机候选点，不要把官网生态中的“数量稀有”当作固定刷新规则。下面分别列中文公测资料与日本向攻略中的幻域兽路径。
 
 <span id="krisha-route"></span>
+
+<span id="krisha-route-quick"></span>
+### 柯瑞夏／セレーシャ路线速览：先按地区核对
+
+| 版本 | 前置与入口 | 位置或下一步 | 捕获前确认 |
+| --- | --- | --- | --- |
+| 国服柯瑞夏 | 弗利斯当地地图主线；精确任务名和等级未核 | 「星临图志」→No.196柯瑞夏→「栖息地」，第92集显示丰饶谷地南侧标记 | 与阿玛尔蒂亚共用每周一次；确认当周剩余次数和客户端捕获提示 |
+| 日服セレーシャ | 主线「暗雲の嵐の中で」 | フリス「ハーベストバレー南部」的幻域兽挑战 | 与アマルテイア共用每周一次；确认当前HP与ステラカード提示 |
+
+两地名称的对应来自编号、属性、外形和特性的第三方比对，不是官方多语言对照表。没有可靠数字坐标；请用当前版本的图鉴标记。国服任务名不能用日服名称代替。
 
 ### 柯瑞夏在哪？先完成弗利斯主线，再找丰饶谷地南侧
 
@@ -346,6 +362,7 @@ readerUpdates:
 前文森彩灵蝶已补上具名作者的捕获与骑乘步骤；其他种类的完整捕获路线、孵化操作与概率表仍未齐全。想领活动奇波可直接看下方的来源与邮件条件。
 
 
+<span id="potential-training"></span>
 ## 奇波潜能训练补给在哪换？从危机讨伐进商店
 
 **想找奇波潜能物资时，先检查「危機討伐」左下角的商店。** [新叶绿素11月28日的繁中公测攻略](https://forum.gamer.com.tw/C.php?bsn=79865&snA=787)同时展示了入口与商品详情：名称是「潛能訓練補給×100」，用途写为奇波潜能训练专用道具；截图显示「本週限購：0/1」和「已售罄」。这是作者所在版本的界面，国服和日服请按自己的菜单与道具说明对照。

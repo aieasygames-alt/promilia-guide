@@ -16,7 +16,7 @@ test('global English answer precedes regional choices without JavaScript', async
 
 test('search-intent guides distinguish storage, Japanese Mac support and serial-code input', async ({ page }) => {
   await page.goto('/en/guides/requirements/');
-  await expect(page.locator('h1')).toContainText('System Requirements & Size');
+  await expect(page.locator('h1')).toContainText('PC & Mobile Requirements');
   await expect(page.locator('.prose')).toContainText('not confirmed download or installed sizes');
   await expect(page.locator('.prose h2').filter({hasText:'Download size versus installed size'})).toBeVisible();
   await page.goto('/ja/guides/cloud-gaming/');
@@ -24,8 +24,36 @@ test('search-intent guides distinguish storage, Japanese Mac support and serial-
   await expect(page.locator('.prose')).toContainText('Windows・Android・iOS');
   await page.goto('/ja/guides/redeem-codes/');
   await expect(page.locator('h1')).toContainText('シリアルコード');
+  await expect(page.locator('.prose blockquote').first()).toContainText('現在も使用できるかは本ページでは確認していません');
   await expect(page.locator('.prose')).toContainText('設定→アカウント→引き換えコード');
   await expect(page.locator('.prose')).toContainText('2027年11月26日');
+});
+
+test('download guides separate client uninstall from account deletion and progress recovery', async ({ page }) => {
+  const expected: Record<'ja' | 'zh-hans' | 'en', string[]> = {
+    ja: ['アンインストールとゲームアカウントの削除は別の操作', '復元できるかは、確認した公式資料からは断定できません'],
+    'zh-hans': ['卸载客户端与删除游戏账号是两种不同操作', '不能证明重新安装会自动恢复登录状态或角色数据'],
+    en: ['Uninstalling a client and deleting a game account are different actions', 'do not establish that reinstalling automatically restores a login session or character data'],
+  };
+  for (const locale of ['ja', 'zh-hans', 'en'] as const) {
+    await page.goto(`/${locale}/guides/download/`);
+    await expect(page.locator('.prose')).toContainText(expected[locale][0]);
+    await expect(page.locator('.prose')).toContainText(expected[locale][1]);
+  }
+});
+
+test('Kibo guides expose region-scoped training supplies and Krisha routes', async ({ page }) => {
+  for (const locale of ['zh-hans', 'ja', 'en']) {
+    await page.goto(`/${locale}/systems/kibo/`);
+    await expect(page.locator('#krisha-route-quick')).toBeAttached();
+    await expect(page.locator('#potential-training')).toBeAttached();
+    await expect(page.locator('.prose')).toContainText('No.196');
+    await expect(page.locator('.prose')).toContainText('丰饶谷地');
+    if (locale !== 'zh-hans') await expect(page.locator('.prose')).toContainText('ハーベストバレー南部');
+  }
+  await page.goto('/zh-hans/systems/kibo/#potential-training');
+  await expect(page.locator('.prose')).toContainText('繁中公测攻略');
+  await expect(page.locator('.prose')).toContainText('按版本更新');
 });
 
 test('Metsa has published bilingual gameplay guidance with attributed sources', async ({ page }) => {
