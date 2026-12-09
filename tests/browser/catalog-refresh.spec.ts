@@ -7,8 +7,8 @@ for (const locale of ['zh-hans', 'ja', 'en']) {
     const index = page.locator('[data-kibo-practical-index]');
     const filter = index.locator('[data-kibo-purpose-filter]');
     await filter.selectOption('farm');
-    await expect(index.locator('[data-kibo-guide]:visible')).toHaveCount(2);
-    await expect(index.locator('[data-kibo-purpose-status]')).toContainText('2');
+    await expect(index.locator('[data-kibo-guide]:visible')).toHaveCount(5);
+    await expect(index.locator('[data-kibo-purpose-status]')).toContainText('5');
     for (const id of ['mokoon', 'cabbird']) {
       const href = `/${locale}/kibo/${id}/`;
       await index.locator(`[data-kibo-guide="${id}"] a[href="${href}"]`).click();
@@ -25,10 +25,10 @@ for (const locale of ['zh-hans', 'ja', 'en']) {
       await page.locator('[data-kibo-purpose-filter]').selectOption('farm');
     }
     await filter.selectOption('travel');
-    await expect(index.locator('[data-kibo-guide]:visible')).toHaveCount(1);
+    await expect(index.locator('[data-kibo-guide]:visible')).toHaveCount(3);
     await expect(index.locator('[data-kibo-guide="phantomfly"]')).toBeVisible();
     await filter.selectOption('all');
-    await expect(index.locator('[data-kibo-guide]:visible')).toHaveCount(5);
+    await expect(index.locator('[data-kibo-guide]:visible')).toHaveCount(9);
     await page.goto(`/${locale}/characters/`);
     await expect(page.locator('[data-china-character-names] li')).toHaveCount(12);
     await expect(page.locator('[data-china-character-names] time')).toHaveAttribute('datetime', '2026-12-06');
@@ -36,6 +36,9 @@ for (const locale of ['zh-hans', 'ja', 'en']) {
     await page.locator(`[data-character-guide="anais"] a[href="${href}"]`).click();
     await expect(page).toHaveURL(url => url.pathname + url.hash === href);
     await expect(page.locator('#charged-attacks')).toBeVisible();
+    await expect(page.locator('[data-entity-cv]')).toContainText('薄井友里');
+    await page.goto(`/${locale}/characters/cathbelle/`);
+    await expect(page.locator('[data-entity-cv]')).toContainText('小清水');
   });
 }
 
@@ -59,7 +62,7 @@ test('without JavaScript all five practical Kibo remain available in each langua
     for (const locale of ['zh-hans', 'ja', 'en']) {
       await page.goto(`/${locale}/kibo/`);
       await expect(page.locator('[data-kibo-purpose-controls]')).toBeHidden();
-      await expect(page.locator('[data-kibo-guide]:visible')).toHaveCount(5);
+      await expect(page.locator('[data-kibo-guide]:visible')).toHaveCount(9);
       const href = `/${locale}/kibo/cabbird/`;
       await page.locator(`[data-kibo-guide="cabbird"] a[href="${href}"]`).click();
       await expect(page).toHaveURL(url => url.pathname + url.hash === href);

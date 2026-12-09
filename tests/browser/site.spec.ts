@@ -119,8 +119,8 @@ test('official character and kibo catalogs render bilingual source-backed entrie
   ] as const) {
     await page.goto(`/${locale}/characters/`);
     const characters = page.locator('[data-entity-catalog="character"] [data-entity-id]');
-    await expect(characters).toHaveCount(await page.locator('.preview-bar').count() ? 8 : 7);
-    await expect(characters.locator('.entity-image')).toHaveCount(await page.locator('.preview-bar').count() ? 8 : 7);
+    await expect(characters).toHaveCount(await page.locator('.preview-bar').count() ? 12 : 11);
+    await expect(characters.locator('.entity-image')).toHaveCount(await page.locator('.preview-bar').count() ? 12 : 11);
     await expect(page.locator('[data-entity-id="anais"] .entity-image')).toHaveAttribute('alt', new RegExp(characterNames[0]));
     await expect(page.locator('[data-entity-catalog="character"]')).toContainText(characterNames[0]);
     await expect(page.locator('[data-entity-catalog="character"]')).toContainText(characterNames[3]);
@@ -128,8 +128,8 @@ test('official character and kibo catalogs render bilingual source-backed entrie
 
     await page.goto(`/${locale}/kibo/`);
     const kibo = page.locator('[data-entity-catalog="kibo"] [data-entity-id]');
-    await expect(kibo).toHaveCount(8);
-    await expect(kibo.locator('.entity-image')).toHaveCount(8);
+    await expect(kibo).toHaveCount(11);
+    await expect(kibo.locator('.entity-image')).toHaveCount(11);
     await expect(kibo.first().locator('.entity-image')).toHaveAttribute('alt', new RegExp(kiboNames[0]));
     await expect(page.locator('[data-entity-catalog="kibo"]')).toContainText(kiboNames[0]);
     await expect(page.locator('[data-entity-catalog="kibo"]')).toContainText(kiboNames[4]);
@@ -373,7 +373,7 @@ test('lightweight UI enhancements: homepage quick navigation, catalog filters, c
   await filterTabs.filter({ hasText: '弗利斯' }).click();
   await expect(page.locator('.entity-card:visible')).toHaveCount(3);
   await filterTabs.filter({ hasText: '全部' }).click();
-  await expect(page.locator('.entity-card:visible')).toHaveCount(8);
+  await expect(page.locator('.entity-card:visible')).toHaveCount(await page.locator('.preview-bar').count() ? 12 : 11);
 
   await page.goto('/zh-hans/guides/redeem-codes/');
   await expect(page.locator('[data-announced-code="AZPR1126"]')).toBeVisible();

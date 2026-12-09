@@ -1,6 +1,6 @@
 import {test,expect} from '@playwright/test';
-const details=[['characters','xiaoyu',6],['characters','maple',5],['characters','metsa',7],['characters','anais',5],['kibo','phantomfly',5],['kibo','krisha',6],['kibo','downybrinny',4],['kibo','mokoon',5],['kibo','cabbird',5]] as const;
-test('all nine English details have sources, loaded images and reciprocal language targets',async({page})=>{
+const details=[['characters','xiaoyu',6],['characters','maple',5],['characters','metsa',7],['characters','anais',5],['characters','charle',5],['characters','protagonist',5],['characters','cathbelle',5],['characters','lanko',5],['characters','chiyo',4],['kibo','phantomfly',5],['kibo','krisha',6],['kibo','downybrinny',4],['kibo','mokoon',5],['kibo','cabbird',5],['kibo','vespervamp',5],['kibo','royle',5],['kibo','amalthea',5],['kibo','flunefy',5]] as const;
+test('all eighteen English details have sources, loaded images and reciprocal language targets',async({page})=>{
  for(const [kind,id,sections] of details){
   await page.goto(`/en/${kind}/${id}/`);await expect(page.locator('html')).toHaveAttribute('lang','en');await expect(page.locator('[data-entity-guide-section]')).toHaveCount(sections);await expect(page.locator('#gameplay-sources a').first()).toBeVisible();await expect(page.locator('[data-region-scope]')).toBeVisible();
   await expect.poll(()=>page.locator('.entity-image').evaluate((img:HTMLImageElement)=>img.complete&&img.naturalWidth>0)).toBe(true);
@@ -16,8 +16,10 @@ test('English filter defaults to all regions and keeps selected region across al
  await page.locator('.language-selector summary').click();await page.locator('.language-selector a[lang="ja"]').click();await expect(page.locator('[data-platform-filter]')).toHaveValue('ios');await expect(page.locator('[data-region-filter]')).toHaveValue('jp');await page.locator('.language-selector summary').click();await page.locator('.language-selector a[lang="en"]').click();await expect(page).toHaveURL(/region=jp.*platform=ios/);await expect(page.locator('[data-region-filter]')).toHaveValue('jp');
 });
 test('localized names, terminology, updates and new FAQ entries work on narrow screens',async({page})=>{
- for(const width of [320,768]){await page.setViewportSize({width,height:850});for(const locale of ['ja','en']){await page.goto(`/${locale}/glossary/`);await expect(page.locator('[data-term]')).toHaveCount(17);await expect(page.locator('.brand-local-name').first()).toHaveText(locale==='ja'?'アズールプロミリア':'Azur Promilia');expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);}}
- await page.goto('/en/updates/');await expect(page.locator('[data-guide-update]')).toHaveCount(25);await page.locator('a[href="/en/characters/anais/"]').click();await expect(page.locator('#charged-attacks')).toBeVisible();
+ for(const width of [320,768]){await page.setViewportSize({width,height:850});for(const locale of ['ja','en']){await page.goto(`/${locale}/glossary/`);await expect(page.locator('[data-term]')).toHaveCount(27);await expect(page.locator('.brand-local-name').first()).toHaveText(locale==='ja'?'アズールプロミリア':'Azur Promilia');expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);}}
+ await page.goto('/en/updates/');await expect(page.locator('[data-guide-update]')).toHaveCount(35);await page.locator('a[href="/en/characters/anais/"]').click();await expect(page.locator('#charged-attacks')).toBeVisible();
+ await page.goto('/ja/characters/anais/');await expect(page.locator('[data-entity-cv]')).toContainText('薄井友里');
+ await page.goto('/ja/systems/home/#japan-cooking-potaufeu');await expect(page.locator('#japan-cooking-potaufeu')).toBeAttached();await expect(page.locator('main')).toContainText('ポカポカポトフ');
  await page.goto('/en/faq/#q-character-skill');await expect(page.locator('#q-character-skill')).toHaveAttribute('open','');
 });
 test('English search finds individual practical guides',async({page})=>{

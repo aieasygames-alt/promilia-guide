@@ -7,7 +7,7 @@ title: アズプロのガチャ天井：限定90・80回、初心者30回と引�
 description: 日本版アズールプロミリアの限定キャラ90回・アニマ80回、初心者8個で10連・30回保証、同種の引き継ぎと12月17日の期限。中国本土の基礎確率・券種は別表で整理。
 author: Promilia Guide 編集部
 publishedAt: "2026-11-21"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-09"
 gameVersion: 正式サービス版
 gameRegion: 中国本土・日本（地域別明記）
 verification: official
@@ -24,9 +24,9 @@ sourceRefs:
   - cn-anima-probability-2026-11-26
   - cn-beginner-probability-2026-11-26
   - jp-public-launch-2026-11-26
-sourceRevision: 10
+sourceRevision: 11
 translationStatus: published
-translatedFromRevision: 10
+translatedFromRevision: 11
 aliases:
   - ガチャ仕様
   - 天井
@@ -40,6 +40,7 @@ aliases:
   - 90回保証
   - 80回保証
 related:
+  - banner-schedule
   - resources
   - reroll
   - getting-started
@@ -81,8 +82,10 @@ claimRevisions:
   jp-banner-rules-system: 2
   cn-rewards-conditions: 1
 reviewer: 项目负责人（会话发布确认）
-reviewedAt: "2026-11-28"
+reviewedAt: "2026-12-09"
 readerUpdates:
+  - date: "2026-12-09"
+    note: "12月17日切り替わり予定（源千代）と天井引き継ぎ試算をまとめた常設ガチャスケジュールへの導線を追加しました。"
   - date: "2026-11-28"
     note: "中国本土の恒常選択が累計50・250・450回になる理由と、初心者とは累計を分ける例を追加しました。日本版の条件とは分けて記載しています。"
   - date: "2026-11-28"
@@ -106,6 +109,8 @@ readerUpdates:
 出典：[正式サービス開始・キャンペーン告知](https://azurpromilia.jp/news/5225)。星弦の観測の回数と絆心の観測の回数は、それぞれ次回の同種限定ガチャへ引き継がれます。キャラとアニマの回数を合算したり、別アカウントへ移したりできるという意味ではありません。終了は12月17日の早朝で、同日夜までではありません。
 
 天井は平均費用ではなく保証の上限です。星5が当期ピックアップになる条件と、各回に星5が出る確率も別の話です。対象の獲得後のカウントと履歴は、実際のガチャ詳細で確認してください。
+
+12月17日の切り替わり予定（第三者サイト掲載の「焔心を秘めし刀」源千代）と天井引き継ぎの試算は[ガチャスケジュール・引き継ぎ計算](/ja/guides/banner-schedule/)および[源千代 事前準備ガイド](/ja/characters/chiyo/)で確認できます。
 
 ## 始源の観測：8枚で10回、最大30回
 

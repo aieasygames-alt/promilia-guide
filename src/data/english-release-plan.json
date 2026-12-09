@@ -88,6 +88,14 @@
       ]
     },
     {
+      "contentId": "banner-schedule",
+      "label": "Evergreen banner schedule and Dec 17 Gen Chiyo",
+      "requiredClaims": [
+        "cn-banner-rules-system",
+        "jp-banner-rules-system"
+      ]
+    },
+    {
       "contentId": "reroll",
       "label": "Reroll and standard selector decisions",
       "requiredClaims": [

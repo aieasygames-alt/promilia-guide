@@ -5,25 +5,37 @@ for (const locale of ['zh-hans', 'ja', 'en']) {
     await page.setViewportSize({ width: 320, height: 850 });
     await page.goto(`/${locale}/characters/`);
     const index = page.locator('[data-character-practical-index]');
-    await expect(index.locator('[data-character-guide]')).toHaveCount(4);
-    for (const [id, anchor] of [['xiaoyu', 'xiaoyu-build'], ['maple', 'maple-support']]) {
+    await expect(index.locator('[data-character-guide]')).toHaveCount(9);
+    for (const id of ['xiaoyu', 'maple', 'protagonist', 'charle', 'cathbelle', 'lanko', 'chiyo']) {
       const href = `/${locale}/characters/${id}/`;
       await index.locator(`[data-character-guide="${id}"] a[href="${href}"]`).click();
       if (locale === 'en') {
         await expect(page.locator('html')).toHaveAttribute('lang', 'en');
-        await expect(page.locator('#rotation')).toBeVisible();
+        if (id !== 'chiyo') await expect(page.locator('#rotation')).toBeVisible();
+        if (id === 'protagonist') await expect(page.locator('#equipment')).toBeVisible();
+        if (id === 'charle') await expect(page.locator('#kibo-royle')).toBeVisible();
+        if (id === 'cathbelle') await expect(page.locator('#equipment')).toBeVisible();
+        if (id === 'lanko') await expect(page.locator('#rotation')).toBeVisible();
+        if (id === 'chiyo') { await expect(page.locator('#schedule')).toBeVisible(); await expect(page.locator('#selector-prep')).toBeVisible(); }
         await page.locator('.language-selector summary').click();
         await expect(page.locator(`.language-selector a[href="/ja/characters/${id}/"]`)).toBeVisible();
       } else {
         await expect(page.locator('[data-entity-detail]')).toHaveAttribute('data-detail-status', 'published');
-        await expect(page.locator('#rotation')).toContainText(id === 'maple' ? 'ニャンニャンラッシュ' : '縁結び');
+        if (id === 'maple' || id === 'xiaoyu') await expect(page.locator('#rotation')).toContainText(id === 'maple' ? 'ニャンニャンラッシュ' : '縁結び');
+        if (id === 'protagonist') await expect(page.locator('#equipment')).toContainText('旅路の錬磨');
+        if (id === 'charle') await expect(page.locator('#kibo-royle')).toContainText('ロイレー');
+        if (id === 'cathbelle') await expect(page.locator('#equipment')).toContainText('鋒砕き');
+        if (id === 'lanko') await expect(page.locator('#rotation')).toContainText('木棺');
+        if (id === 'chiyo') { await expect(page.locator('#schedule')).toContainText('焔心を秘めし刀'); await expect(page.locator('#selector-prep')).toContainText('蘭香子'); }
         const img = page.locator('.entity-image');
         await expect.poll(() => img.evaluate((i: HTMLImageElement) => i.complete && i.naturalWidth > 0)).toBe(true);
-        expect(await img.evaluate((i: HTMLImageElement) => Math.abs(i.naturalWidth / i.naturalHeight - 16 / 9))).toBeLessThan(0.01);
-        await page.locator(`.related-list a[href="/${locale}/kibo/phantomfly/"]`).click();
-        await expect(page.locator('#japan-route')).toContainText('FURY');
-        await expect(page.locator('#names')).toContainText('No.171');
-        await expect(page.locator('#names')).toContainText('phantomfly');
+        if (id === 'xiaoyu' || id === 'maple') {
+          expect(await img.evaluate((i: HTMLImageElement) => Math.abs(i.naturalWidth / i.naturalHeight - 16 / 9))).toBeLessThan(0.01);
+          await page.locator(`.related-list a[href="/${locale}/kibo/phantomfly/"]`).click();
+          await expect(page.locator('#japan-route')).toContainText('FURY');
+          await expect(page.locator('#names')).toContainText('No.171');
+          await expect(page.locator('#names')).toContainText('phantomfly');
+        }
       }
       expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
       await page.goto(`/${locale}/characters/`);

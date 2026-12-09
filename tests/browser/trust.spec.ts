@@ -54,7 +54,7 @@ test('copy reports clipboard outcomes and disables at the actual expiry', async 
 
 test('unreviewed details are explicitly excluded from indexing and CV claims', async ({ page }) => {
   for (const locale of ['zh-hans', 'ja']) {
-    await page.goto(`/${locale}/characters/cathbelle/`);
+    await page.goto(`/${locale}/characters/symphoria/`);
     await expect(page.locator('[data-entity-review-note]')).toBeVisible();
     await expect(page.locator('[data-pagefind-body]')).toHaveCount(0);
     await expect(page.locator('body')).toHaveAttribute('data-pagefind-ignore', 'all');

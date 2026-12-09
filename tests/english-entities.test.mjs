@@ -4,8 +4,8 @@ import { readFile } from 'node:fs/promises';
 import { entities } from '../src/data/entities.ts';
 import { englishEntities, englishEntity, entityDetailLocales, isEntityDetailPublishable, isEnglishEntityDetailPublishable, entityImpact } from '../src/lib/entity-publication.mjs';
 const sources=JSON.parse(await readFile('src/data/sources.json','utf8'));
-test('nine English practical details have distinct sections and current source snapshots',()=>{
-  assert.equal(englishEntities.length,9);assert.equal(new Set(englishEntities.map(e=>e.id)).size,9);
+test('eighteen English practical details have distinct sections and current source snapshots',()=>{
+  assert.equal(englishEntities.length,18);assert.equal(new Set(englishEntities.map(e=>e.id)).size,18);
   for(const entry of englishEntities){const entity=entities.find(e=>e.id===entry.id);assert.ok(isEntityDetailPublishable(entity,'en',sources),entry.id);assert.deepEqual(entityDetailLocales(entity,sources),['zh-hans','ja','en']);assert.ok(entry.sections.length>=4);assert.equal(new Set(entry.sections.map(s=>s.id)).size,entry.sections.length);}
 });
 test('English detail withdraws on original revision, original review, translation review or source changes',()=>{

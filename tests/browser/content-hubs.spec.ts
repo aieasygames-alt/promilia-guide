@@ -5,8 +5,8 @@ test('bilingual database and FAQ connect actual profiles, answers and guides on 
   await page.setViewportSize({ width: 320, height: 900 });
   for (const locale of ['zh-hans', 'ja']) {
     await page.goto(`/${locale}/database/`);
-    await expect(page.locator('section[aria-labelledby="characters"] tbody tr')).toHaveCount(7);
-    await expect(page.locator('section[aria-labelledby="kibo"] tbody tr')).toHaveCount(8);
+    await expect(page.locator('section[aria-labelledby="characters"] tbody tr')).toHaveCount(11);
+    await expect(page.locator('section[aria-labelledby="kibo"] tbody tr')).toHaveCount(11);
     await expect(page.locator('.world-regions dt')).toHaveCount(5);
     await expect(page.getByRole('link', { name: locale === 'ja' ? '資料の読み方' : '资料怎么看', exact: false })).toHaveAttribute('href', `/${locale}/faq/#database`);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
@@ -36,7 +36,7 @@ test('region filter includes the Japanese-name Metsa and matches its count and p
     await expect(page.locator('[data-entity-id="metsa"]')).toBeVisible();
     await expect(page.locator('[data-entity-id="symphoria"]')).toBeVisible();
     await page.locator('[data-filter-target="all"]').click();
-    await expect(page.locator('.entity-card:visible')).toHaveCount(await page.locator('.preview-bar').count() ? 8 : 7);
+    await expect(page.locator('.entity-card:visible')).toHaveCount(await page.locator('.preview-bar').count() ? 12 : 11);
   }
 });
 

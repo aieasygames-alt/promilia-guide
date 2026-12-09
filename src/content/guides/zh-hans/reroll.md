@@ -7,7 +7,7 @@ title: "蓝色星原首抽与自选建议：已有角色怎么选、刷初始值
 description: "常驻五星自选选谁？按已有末音、红宝石、法兰塔、夏儿等角色比较公测作者配队方案，并说明新手票预算、培养投入与重开账号代价。"
 author: Promilia Guide 编辑部
 publishedAt: "2026-11-15"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-09"
 gameVersion: 公测正式版
 gameRegion: 中国大陆、日本（分地区说明）
 verification: editorial
@@ -26,7 +26,8 @@ sourceRefs:
   - jp-account-terms-2026-11-24
   - jp-public-launch-2026-11-26
   - cn-beginner-probability-2026-11-26
-sourceRevision: 10
+  - jp-appmedia-standard-selector-2026-12-09
+sourceRevision: 11
 translationStatus: published
 aliases:
   - 刷初始
@@ -36,6 +37,7 @@ aliases:
   - 藍色星原刷首抽
   - 藍色星原首抽
 related:
+  - banner-schedule
   - banner-rules
   - combat
   - getting-started
@@ -88,8 +90,10 @@ claimRevisions:
   cn-preregister-mail-benefits: 1
   jp-account-deletion-terms: 1
 reviewer: 项目负责人（会话发布确认）
-reviewedAt: "2026-11-28"
+reviewedAt: "2026-12-09"
 readerUpdates:
+  - date: "2026-12-09"
+    note: "补充12月17日源千代前瞻下保留常驻自选、先领免费活动佩佩的提醒与互链。"
   - date: "2026-11-28"
     note: "补国服按手持选择常驻五星的候选表、低投入过渡与培养顺序；作者配队建议单独归因。"
   - date: "2026-11-28"
@@ -110,7 +114,7 @@ readerUpdates:
 | 只有夏儿，缺另外两位五星队友 | 先考虑已有的卡塔露、艾妮丝过渡，再决定自选 |
 | 已有涂山小玉，想围绕她组队 | 米砂是作者候选；也可先比较已有星临者、莉莉／枫糖的方案 |
 
-末音方案只需一位五星，但仍需对应队友。夏儿的三五星方案若缺两人，一次自选也补不齐；四星过渡不保证效果等同。表格不覆盖全部十名常驻五星，也不按强弱排序。角色名单与可选范围以[国服官方公示](https://azurpromilia.manjuu.com/home/news/detail/912772234182004736)及游戏内自选界面为准。**佩佩在官方五星常驻名单中**；不要因为个别攻略没有推荐她，就误以为已退池。源千代的官网介绍也不能证明当前已经可抽取。
+末音方案只需一位五星，但仍需对应队友。夏儿的三五星方案若缺两人，一次自选也补不齐；四星过渡不保证效果等同。表格不覆盖全部十名常驻五星，也不按强弱排序。角色名单与可选范围以[国服官方公示](https://azurpromilia.manjuu.com/home/news/detail/912772234182004736)及游戏内自选界面为准。**佩佩在官方五星常驻名单中**；但据[AppMedia 常驻五星兑换说明](https://appmedia.jp/azurpromilia/80597518)，佩佩与专属灵子「修行中」可通过活动「小小侠客养成记 / 小さな侠客育成」免费获取，且若你计划在12月17日抽取[源千代](/zh-hans/characters/chiyo/)（暗属性爆发），可暂留常驻自选等她实装后再看是否与[兰香子](/zh-hans/characters/lanko/)等暗队队友搭配，详见[卡池日历与自选留存分析](/zh-hans/guides/banner-schedule/)。
 
 ## 材料有限，选完后先培养谁？
 

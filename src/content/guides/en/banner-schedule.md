@@ -1,0 +1,101 @@
+---
+contentId: banner-schedule
+locale: en
+slug: banner-schedule
+section: guides
+title: "Azur Promilia Banner Schedule: Dec 17 Gen Chiyo"
+description: "Evergreen Azur Promilia banner calendar: official Dec 17 Xiaoyu close times, Japan third-party schedule for Gen Chiyo, 90/80 pity carryover calculator, and standard selector timing."
+author: Promilia Guide
+publishedAt: "2026-12-09"
+updatedAt: "2026-12-09"
+gameVersion: Launch version
+gameRegion: Japan and mainland China, described separately
+verification: editorial
+status: published
+claimRefs:
+  - cn-banner-rules-system
+  - jp-banner-rules-system
+claimRevisions:
+  cn-banner-rules-system: 4
+  jp-banner-rules-system: 2
+sourceRefs:
+  - cn-character-banner-2026-11-24
+  - cn-anima-banner-2026-11-24
+  - jp-public-launch-2026-11-26
+  - cn-standard-character-pool-2026-11-26
+  - cn-home-character-preview-2026-11-26
+  - jp-home-character-roster-2026-12-06
+  - jp-appmedia-banner-schedule-2026-12-09
+  - jp-appmedia-standard-selector-2026-12-09
+sourceRevision: 1
+translatedFromRevision: 1
+translationStatus: published
+aliases:
+  - Azur Promilia banner schedule
+  - Azur Promilia next banner
+  - Gen Chiyo banner
+  - Azur Promilia Gen Chiyo
+  - Dec 17 banner
+  - Flame Heart Blade banner
+related:
+  - banner-rules
+  - reroll
+  - resources
+  - combat
+order: 10
+minutes: 8
+reviewer: "Codex (publication authorized December 9; no independent native-language review or gameplay test)"
+reviewedAt: "2026-12-09"
+revisions:
+  - date: "2026-12-09"
+    note: "Added evergreen banner calendar and pity carryover calculator covering the December 17 transition from Xiaoyu to Japan third-party schedule previews for Gen Chiyo."
+readerUpdates:
+  - date: "2026-12-09"
+    note: "Published evergreen banner schedule and carryover calculator, distinguishing official Dec 17 end times from Japan third-party Gen Chiyo previews and standard selector timing."
+---
+
+## Separate official Dec 17 end times from third-party previews
+
+**The closing time for the launch banners is verified by official announcements in both mainland China and Japan, while the December 17 follow-up lineup currently comes from a third-party Japanese schedule.** According to the [Japan official launch notice](https://azurpromilia.jp/news/5225) and mainland China banner announcements, the first limited character and anima banners end simultaneously on **December 17, 2026 at 04:59 JST / 03:59 UTC+8**. Do not assume the banners remain active until the evening of December 17.
+
+For the next rotation, [AppMedia's December 9 banner schedule](https://appmedia.jp/azurpromilia/80590888) lists **焔心を秘めし刀** featuring **源千代 (Minamoto Chiyo)** and the companion anima banner **孤剣は鞘へ** (featured anima name currently left blank on that page) running **December 17, 2026 through January 5, 2027**. Official regional maintenance notices still have to confirm exact server downtime hours, China's banner titles, boosted four-star units, and the featured five-star anima.
+
+This English page retains original regional banner and ticket names so you can verify the exact prompt inside your Japanese or mainland China client. Official global English launch plans target summer 2027, subject to change, and are tracked separately from these active regional schedules.
+
+## Pull 涂山小玉 now or carry pity to Dec 17 源千代?
+
+Comparing the confirmed official homepage roles from mainland China and Japan helps frame your pull decision before the early-morning December 17 cutoff:
+
+| Comparison item | 塗山小玉 / 涂山小玉 (Ends Dec 17) | 源千代 (Dec 17 schedule preview · Pending official notice) |
+| --- | --- | --- |
+| Official homepage preview | China preview: Wind & Light / 猛攻 (5★) | China preview: Dark / Burst (5★) |
+| Limited guarantee rule | 90 max for characters; 100% featured on 5★ | Carries over the same 90-pull character counter |
+| Character guide link | [Xiaoyu teams & rotation](/en/characters/xiaoyu/) | [Gen Chiyo pre-banner prep](/en/characters/chiyo/) |
+| When each choice fits | You already built high character pity or want Wind/Light damage | You plan a Dark Burst squad or prefer saving tickets past Dec 17 |
+
+Any pulls made on the current limited character banner without obtaining a five-star carry directly to the next limited character banner, and limited anima pulls up to 80 carry separately to the next limited anima banner. Never include beginner pulls or standard pulls in those numbers, and keep **璀璨忆痕 / 煌めく痕跡** (limited character), **析光忆痕 / 析光の痕跡** (limited anima), and **纯粹忆痕 / 無垢な痕跡** (beginner/standard) in separate budgets. Full probability increments appear in [regional pity and banner rules](/en/guides/banner-rules/).
+
+## Holding the standard 5★ selector before Dec 17
+
+If you play on mainland China and have unlocked—or are close to unlocking—the 50-pull standard five-star selector, holding off until December 17 can prevent wasted value. [AppMedia's December 9 standard-selector guide](https://appmedia.jp/azurpromilia/80597518) highlights two practical reasons to wait:
+
+1. **Wait to inspect 源千代 and dark-team synergy**: AppMedia notes that because 源千代 is a dark burst character, players planning to summon her may benefit from saving the standard selector (no expiry is listed there, though you should always check your live in-game selector screen) until her release confirms whether **蘭香子 / 兰香子** or another teammate completes your lineup. Read our [Lanko off-field support guide](/en/characters/lanko/) and [Cathbelle break guide](/en/characters/cathbelle/) to preview existing dark-element teammates.
+2. **Do not spend the selector on free event 佩佩**: The same guide warns against picking **ペイペイ / 佩佩**, because both Peipei and her signature anima **修行中** are obtainable free from the **小さな侠客育成 / 小小侠客养成记** event. Compare other standard picks in [reroll and selector choices](/en/guides/reroll/).
+
+Note that the exact 50 / 250 / 450 cumulative standard-selector thresholds were verified from mainland China's official disclosure; Japanese client selector conditions should always be checked in-game.
+
+## Other Dec 17 and Jan 5 regional deadlines to check
+
+Banner turnover is not the only timer closing around this window:
+
+- **December 17, 2026 (03:59 UTC+8 / 04:59 in JP post)**: Kibo Scout events (`奇波侦查队` in China and `キボ偵察隊` in Japan) close; claim any unlocked point tiers before maintenance.
+- **January 5, 2027 (03:59 UTC+8 / 04:59 JST / before maintenance)**: China's `普罗米利亚游记` travel pass period, Japan's Xiaoyu story event `花逢ひの縁契りて` (exchange shop uses its own timer), and the ten limited-ticket thank-you mail in China, Traditional Chinese and Japan expire sequentially. Check claim conditions in [launch rewards and event deadlines](/en/guides/resources/).
+
+## What remains unverified until official Dec 17 notices arrive
+
+To keep third-party schedules strictly separate from official facts, the items below remain pending until regional maintenance and banner disclosures go live:
+
+- Official mainland China banner names and exact maintenance start/end hours on December 17;
+- The featured five-star anima name, stats and passive text for `孤剣は鞘へ`;
+- The boosted four-star character and four-star anima lineups on both December 17 banners;
+- Confirmed voice actor credit, skill multipliers, ascension materials and post-release team benchmarks for 源千代.

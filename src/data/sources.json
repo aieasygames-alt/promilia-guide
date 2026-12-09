@@ -324,6 +324,11 @@
       "zh-hans": {
         "title": "日本官方角色列表",
         "note": "核对日语名称、英文名、角色简介和所属/相关地区；本次按请求收录前四个角色。"
+      },
+      "en": {
+        "title": "Japan official character catalog: profiles and regional labels",
+        "note": "The November 14 snapshot records Japanese names, Latin lettering, profiles and affiliations. It does not establish launch skills or English client names.",
+        "publisher": "Manjuu / Yostar — Japan official website"
       }
     }
   },
@@ -3572,6 +3577,344 @@
         "title": "TapTap tool recheck: 菜鸡 No.13/13A, eggs and distribution",
         "note": "Source checked December 6. Regional scope and limits are explained in the guide; official introductions and third-party gameplay references remain separate.",
         "publisher": "来自网络 / TapTap工具"
+      }
+    }
+  },
+  {
+    "id": "jp-appmedia-vespervamp-2026-12-09",
+    "title": "AppMedia：ナイトフォール（No.175）出现地点、进化、飞行速度与技能",
+    "url": "https://appmedia.jp/azurpromilia/80605969",
+    "kind": "community",
+    "publisher": "AppMedia編集部",
+    "publishedAt": null,
+    "checkedAt": "2026-12-09",
+    "gameVersion": "正式服务 / 2026-12-09网页核对",
+    "gameRegion": "日本向正式服第三方资料",
+    "status": "verified",
+    "excerpt": "No.175、闇／風、完全体、飛行マウント690〜825（心得+5%で724〜866、+10%で759〜907）。作業適性：手作業30〜45、鍛造30〜45；牧場生産物：凝結した晶核、秘文の円盤。芽吹の谷での捕獲、またはバッティLv.30→ニィバットLv.45→シェディーバLv.60＋血月の霧華×1で進化。特性：野性の咬撃・影舞；特殊スキル暗影の爪撃で自身と闇属性パートナーの会心率上昇・裂傷付与・回復。",
+    "note": "读取基本资料、飞行速度、作业适性、牧场产物、芽吹の谷捕获与三段进化及通常战斗技能；不采纳奇波对战模板段，不推定国服坐标、掉率或英文客户端名称。",
+    "evidenceFile": "plans/CURRENT-STATUS.md",
+    "localized": {
+      "ja": {
+        "title": "AppMedia：ナイトフォール（No.175）の出現場所・進化・飛行速度とスキル",
+        "note": "日本向け第三者攻略の記載です。中国本土版の座標やドロップ率、英語版クライアント名は未確認です。"
+      },
+      "en": {
+        "title": "AppMedia: ナイトフォール (No.175) location, evolution, flight speed and skills",
+        "note": "Source checked December 9, 2026. Japan-oriented third-party launch guide; official profiles stay separate, and China coordinates or drop rates remain unverified.",
+        "publisher": "AppMedia編集部"
+      }
+    }
+  },
+  {
+    "id": "jp-appmedia-royle-2026-12-09",
+    "title": "AppMedia：ロイレー（No.165A）シャル专属解锁条件、速度与技能",
+    "url": "https://appmedia.jp/azurpromilia/80625118",
+    "kind": "community",
+    "publisher": "AppMedia編集部",
+    "publishedAt": null,
+    "checkedAt": "2026-12-09",
+    "gameVersion": "正式服务 / 2026-12-09网页核对",
+    "gameRegion": "日本向正式服第三方资料",
+    "status": "verified",
+    "excerpt": "No.165A、光、成熟期。シャルの専用キボで、シャルの絆レベル6報酬として入手。陸上・飛行マウント速度850（スキル込み977；心得+10%時935／スキル込み1074）。作業適性：元素40；牧場生産物：獣霊の角、ふわふわの綿毛。特性「聖なる懲戒」でキボ特殊スキル命中敵の光属性被ダメージ増加（最大10スタック）；特殊スキル光耀連撃。",
+    "note": "仅采用基本信息、シャル羁绊Lv.6获取条件、陆空坐骑速度、元素适性、牧场产物及通常战斗技能；不采纳奇波对战中与光属性不一致的水属性技能模板段。中文正式译名与英文客户端名称未核。",
+    "evidenceFile": "plans/CURRENT-STATUS.md",
+    "localized": {
+      "ja": {
+        "title": "AppMedia：ロイレー（No.165A）の入手条件・マウント速度とスキル",
+        "note": "シャルの絆レベル6報酬・マウント速度・通常戦闘スキルを参照。キボファイトの水属性スキル欄は採用していません。"
+      },
+      "en": {
+        "title": "AppMedia: ロイレー (No.165A) bond unlock, mount speed and combat skills",
+        "note": "Source checked December 9, 2026. Japan-oriented third-party guide for シャル's bond Lv.6 companion; Kibo Fight template skills and non-Japanese client names remain unverified.",
+        "publisher": "AppMedia編集部"
+      }
+    }
+  },
+  {
+    "id": "jp-appmedia-charle-2026-12-09",
+    "title": "AppMedia：シャル（夏儿）配队、装备、灵子、奇波与声优",
+    "url": "https://appmedia.jp/azurpromilia/80593471",
+    "kind": "community",
+    "publisher": "AppMedia編集部",
+    "publishedAt": null,
+    "checkedAt": "2026-12-09",
+    "gameVersion": "正式服务 / 2026-12-09网页核对",
+    "gameRegion": "日本向正式服第三方资料",
+    "status": "verified",
+    "excerpt": "星5、爆発、水／光、専用キボ：ロイレー、声優：大西沙織、所属：アヴァリアン（ハイエルフ）。水または光の刻印を揃えて星響の引き寄せ・星極・強化槍投げで瞬間火力を出す。編成例：シャル＋アビィ＋ルルカ；装備：中級「反復の楽章」、上級「秘刃の破勢」；アニマ：「夜に羽ばたく想い」（代用：寄り添う思い出、碧水の激浪、積み重ねる努力）；キボ：イエローアルビ、アマルテイア。",
+    "note": "读取配队例、技能循环、装备、灵子、奇波、专属奇波ロイレー与日文声优大西沙織；不采纳强度评分或抽卡建议，不推定国服同数值。",
+    "evidenceFile": "plans/CURRENT-STATUS.md",
+    "localized": {
+      "ja": {
+        "title": "AppMedia：シャルの編成・装備・アニマ・キボと声優",
+        "note": "日本向け第三者攻略の記載です。ランキング評価やガチャ推奨は採用せず、中国本土版との数値一致も保証しません。"
+      },
+      "en": {
+        "title": "AppMedia: シャル (Charle) teams, equipment, anima, Kibo and voice actor",
+        "note": "Source checked December 9, 2026. Japan-oriented third-party launch guide; rankings and pull advice are omitted, and China numerical parity is unverified.",
+        "publisher": "AppMedia編集部"
+      }
+    }
+  },
+  {
+    "id": "jp-appmedia-protagonist-2026-12-09",
+    "title": "AppMedia：主人公（星臨者）刻印支援、配队、装备与探索获取",
+    "url": "https://appmedia.jp/azurpromilia/80593456",
+    "kind": "community",
+    "publisher": "AppMedia編集部",
+    "publishedAt": null,
+    "checkedAt": "2026-12-09",
+    "gameVersion": "正式服务 / 2026-12-09网页核对",
+    "gameRegion": "日本向正式服第三方资料",
+    "status": "verified",
+    "excerpt": "星4、増幅、無属性。直前に味方が獲得した属性の刻印を星響（CT12秒）・星極（最終段命中が必要）・退場時の星閃（CT24秒）で増やす汎用サポーター。星響で味方全体へ防御貫通「輝映」付与、退場時全体攻撃力UP。編成例：塗山小玉＋メイプル＋主人公、ルビーナ＋キャスベル＋主人公。装備：「旅路の錬磨」4セット（星響後30秒、全体全属性ダメ+25%）；アニマ：「星の意志」（芽吹の谷探索レベル報酬、代用：夜に棲む梟の声、熱気あふれる、畑仕事の時間、太古の鍵）。凸素材は探索レベルと星の律動提出で入手。",
+    "note": "读取刻印复制机制、队例、旅路の錬磨装备、星の意志及替代灵子和探索凸素材来源；不采纳评级分数，不推定国服同数值。",
+    "evidenceFile": "plans/CURRENT-STATUS.md",
+    "localized": {
+      "ja": {
+        "title": "AppMedia：主人公（星臨者）の刻印支援・編成・装備と凸素材",
+        "note": "日本向け第三者攻略の記載です。総合評価ランクは採用せず、中国本土版との同一数値は保証しません。"
+      },
+      "en": {
+        "title": "AppMedia: Protagonist (星臨者) mark support, teams, equipment and upgrades",
+        "note": "Source checked December 9, 2026. Japan-oriented third-party launch guide; tier rankings are omitted and China numerical parity remains unverified.",
+        "publisher": "AppMedia編集部"
+      }
+    }
+  },
+  {
+    "id": "jp-appmedia-cv-2026-12-09",
+    "title": "AppMedia：日本版角色声优一览",
+    "url": "https://appmedia.jp/azurpromilia/80599717",
+    "kind": "community",
+    "publisher": "AppMedia編集部",
+    "publishedAt": null,
+    "checkedAt": "2026-12-09",
+    "gameVersion": "正式服务 / 2026-12-09网页核对",
+    "gameRegion": "日本向正式服第三方资料",
+    "status": "verified",
+    "excerpt": "日本版声優一覧：アニス＝薄井友里、メーツァ＝伊藤静、シャル＝大西沙織、主人公（女）＝田村好、塗山小玉＝内田真礼、メイプル＝久保田未夢。",
+    "note": "记录日本向第三方攻略整理的日文配音表记；不覆盖中文配音或未核实的男主人公配音。",
+    "evidenceFile": "plans/CURRENT-STATUS.md",
+    "localized": {
+      "ja": {
+        "title": "AppMedia：キャラクター声優一覧",
+        "note": "日本向け第三者攻略による声優情報の整理です。ゲーム内クレジットとあわせて確認してください。"
+      },
+      "en": {
+        "title": "AppMedia: Japanese voice actor list",
+        "note": "Source checked December 9, 2026. Third-party compilation of Japanese voice credits; Chinese voice casts are separate.",
+        "publisher": "AppMedia編集部"
+      }
+    }
+  },
+  {
+    "id": "jp-appmedia-cooking-2026-12-09",
+    "title": "AppMedia：日本版料理用途、調理場与ポカポカポトフ金策",
+    "url": "https://appmedia.jp/azurpromilia/80619340",
+    "kind": "community",
+    "publisher": "AppMedia編集部",
+    "publishedAt": null,
+    "checkedAt": "2026-12-09",
+    "gameVersion": "正式服务 / 2026-12-09网页核对",
+    "gameRegion": "日本向正式服第三方资料",
+    "status": "verified",
+    "excerpt": "キボの食事は序盤〜終盤前まで調理鍋で作れるポポクッキー（小）が低コスト。星識Lv.35で工作工房から「調理場」を製作可能になり、星識Lv.40で解放される「ポカポカポトフ」は調理場専用（調理鍋不可）で普通品質でも販売価格3,024と高くコイン稼ぎ向き。捕獲料理は友愛団子（30秒間HP1%未満にならない）、幸運の蒸しパン（60秒間スターリンク成功率上昇）。",
+    "note": "记录日本向第三方攻略中的料理设施区分、ポカポカポトフ解锁等级与普通品质售价及捕获取向料理；未核实完整食材配方、单位时间净收益及国服价格是否一致。",
+    "evidenceFile": "plans/CURRENT-STATUS.md",
+    "localized": {
+      "ja": {
+        "title": "AppMedia：料理のおすすめと作り方（ポカポカポトフ・捕獲料理）",
+        "note": "日本向け第三者攻略の整理です。全材料レシピや時間あたり利益、他地域の同一価格は未確認です。"
+      },
+      "en": {
+        "title": "AppMedia: Recommended cooking dishes, 調理場 and ポカポカポトフ selling",
+        "note": "Source checked December 9, 2026. Japan-oriented third-party launch guide; full ingredient lists, profit per hour and regional price parity remain unverified.",
+        "publisher": "AppMedia編集部"
+      }
+    }
+  },
+  {
+    "id": "jp-appmedia-coins-2026-12-09",
+    "title": "AppMedia：輝くコイン行情查看与出荷精算",
+    "url": "https://appmedia.jp/azurpromilia/80588623",
+    "kind": "community",
+    "publisher": "AppMedia編集部",
+    "publishedAt": null,
+    "checkedAt": "2026-12-09",
+    "gameVersion": "正式服务 / 2026-12-09网页核对",
+    "gameRegion": "日本向正式服第三方资料",
+    "status": "verified",
+    "excerpt": "注文掲示板の「行商の手記」で当日と翌日の値上がり相場を確認し、レシピ解放済みかつ材料を揃えやすい料理・加工品を値上がり日に出荷箱へ入れる。急ぎでない場合は早期売却ではなく通常精算で相場反映を待つ。",
+    "note": "记录日本向第三方攻略中的行情查看与出荷结算区分；不作为固定利润倍率或全地区统一价格证明。",
+    "evidenceFile": "plans/CURRENT-STATUS.md",
+    "localized": {
+      "ja": {
+        "title": "AppMedia：輝くコインの稼ぎ方・行商の手記と出荷精算",
+        "note": "日本向け第三者攻略の整理です。相場倍率や他地域の同一仕様はゲーム内画面で確認してください。"
+      },
+      "en": {
+        "title": "AppMedia: Earning 輝くコイン via market notes and shipment settlement",
+        "note": "Source checked December 9, 2026. Japan-oriented third-party launch guide; market multipliers and cross-region parity remain unverified.",
+        "publisher": "AppMedia編集部"
+      }
+    }
+  },
+  {
+    "id": "jp-appmedia-amalthea-2026-12-09",
+    "title": "AppMedia：アマルテイア（No.197）出现地点、选蛋、周捕限制与技能",
+    "url": "https://appmedia.jp/azurpromilia/80606473",
+    "kind": "community",
+    "publisher": "AppMedia編集部",
+    "publishedAt": null,
+    "checkedAt": "2026-12-09",
+    "gameVersion": "正式服务 / 2026-12-09网页核对",
+    "gameRegion": "日本向正式服第三方资料",
+    "status": "verified",
+    "excerpt": "No.197、水／光、完全体、不可骑乘。水やり40〜60・畑仕事40〜60；牧場：獣霊の角・ふわふわの綿毛。フリス「メルトレイク東部」幻域獣（与セレーシャ共用每周1体捕获上限，倒下或捕获后1分钟刷新），或「資源交換 - 天道の余塵」恒光のタマゴ・選択→「恒光の甘露のタマゴ」。特性：太古の血脈（全队免疫裂伤与毒）・重波（水光增伤最高7%）；特殊技能輝光の甘露（水光增伤2.7%〜13.5%＆全队回复）。",
+    "note": "读取幻域兽位置、每周共享上限、恒光の甘露のタマゴ替代路线、水／光辅助技能与浇水／耕作适性；保留中文客户端译名与实测概率未核边界。",
+    "evidenceFile": "plans/CURRENT-STATUS.md",
+    "localized": {
+      "ja": {
+        "title": "AppMedia：アマルテイア（No.197）の出現場所・選択タマゴ・スキル",
+        "note": "メルトレイク東部の幻域獣、週1体制限、恒光の甘露のタマゴ経路と水・光支援スキルを参照。他地域の同一仕様は未確認です。"
+      },
+      "en": {
+        "title": "AppMedia: アマルテイア (No.197) location, choice egg and water/light skills",
+        "note": "Source checked December 9, 2026. Japan-oriented third-party guide for the メルトレイク東部 phantom beast and choice-egg route; China parity remains unverified.",
+        "publisher": "AppMedia編集部"
+      }
+    }
+  },
+  {
+    "id": "jp-appmedia-flunefy-2026-12-09",
+    "title": "AppMedia：フルネフィ（No.42）出现地点、进化、EX支援与作业适性",
+    "url": "https://appmedia.jp/azurpromilia/80624716",
+    "kind": "community",
+    "publisher": "AppMedia編集部",
+    "publishedAt": null,
+    "checkedAt": "2026-12-09",
+    "gameVersion": "正式服务 / 2026-12-09网页核对",
+    "gameRegion": "日本向正式服第三方资料",
+    "status": "verified",
+    "excerpt": "No.42、風、成熟期、不可骑乘。手作業35〜55・世話35〜55；牧場：凝結した晶核・秘文の円盤。芽吹の谷野外捕获或フーモLv.30→フリィフLv.60进化。特性：リィフ（自身会心ダメ-10%、自身与搭档EX強度+13%）；特殊スキルフルネフィの飛舞（8秒风域最多叠3层风伤加成）。",
+    "note": "读取基本资料、芽吹の谷捕获与二段进化、手作业／照料适性与风／EX支援技能；不采纳奇波对战水属性模板段，中文“风音花”仅沿用No.42第三方编号对照。",
+    "evidenceFile": "plans/CURRENT-STATUS.md",
+    "localized": {
+      "ja": {
+        "title": "AppMedia：フルネフィ（No.42）の出現場所・進化・EX支援",
+        "note": "日本向け第三者攻略の記載です。キボファイトの水属性スキル欄は不採用で、中国本土版の連続ルートは未確認です。"
+      },
+      "en": {
+        "title": "AppMedia: フルネフィ (No.42) capture, evolution and wind EX support",
+        "note": "Source checked December 9, 2026. Japan-oriented third-party guide for No.42; Kibo Fight water template fields are omitted and China continuous routes stay unverified.",
+        "publisher": "AppMedia編集部"
+      }
+    }
+  },
+  {
+    "id": "jp-appmedia-cathbelle-2026-12-09",
+    "title": "AppMedia：キャスベル（姬瑟贝露）破韧循环、配队、装备与声优",
+    "url": "https://appmedia.jp/azurpromilia/80593483",
+    "kind": "community",
+    "publisher": "AppMedia編集部",
+    "publishedAt": null,
+    "checkedAt": "2026-12-09",
+    "gameVersion": "正式服务 / 2026-12-09网页核对",
+    "gameRegion": "日本向正式服第三方资料",
+    "status": "verified",
+    "excerpt": "星5、破壊、雷／闇、声優：小清水亜美。星響确保雷闇刻印，接特殊蓄力第2形态削减体势条，星極后破韧赋予全队攻击增益。配队例：ルビーナ＋主人公＋キャスベル／モーレン＋ミィティ＋キャスベル（替代：ファランタ・ミィティ）。装备：「鋒砕き」4件套；灵子：「徹底掃除！」（代用：破壊大王・火力強化・森境の霊）；奇波：獄鬼面・蒜鳥。",
+    "note": "读取破韧角色定位、例队与替代、鋒砕き装备、徹底掃除！及漫游记可换破壊大王灵子、奇波与声优小清水亜美；不采纳评级分数或国服同数值推定。",
+    "evidenceFile": "plans/CURRENT-STATUS.md",
+    "localized": {
+      "ja": {
+        "title": "AppMedia：キャスベルの編成・装備・アニマ・キボと声優",
+        "note": "日本向け第三者攻略の記載です。総合評価ランクは採用せず、中国本土版との数値一致は保証しません。"
+      },
+      "en": {
+        "title": "AppMedia: キャスベル (Cathbelle) break rotation, teams, gear and CV",
+        "note": "Source checked December 9, 2026. Japan-oriented third-party launch guide; tier rankings are omitted and China numerical parity remains unverified.",
+        "publisher": "AppMedia編集部"
+      }
+    }
+  },
+  {
+    "id": "jp-appmedia-lanko-2026-12-09",
+    "title": "AppMedia：蘭香子（兰香子）木棺持续支援、配队、装备与声优",
+    "url": "https://appmedia.jp/azurpromilia/80593480",
+    "kind": "community",
+    "publisher": "AppMedia編集部",
+    "publishedAt": null,
+    "checkedAt": "2026-12-09",
+    "gameVersion": "正式服务 / 2026-12-09网页核对",
+    "gameRegion": "日本向正式服第三方资料",
+    "status": "verified",
+    "excerpt": "星5、増幅、闇／氷、専用キボ：大白大黒、声優：工藤文音。星響召唤木棺后以普攻末段与技能强化形态，切人后木棺仍继续攻击并提供全队攻击与星極全队增伤。配队例：蘭香子＋キャスベル＋アニス。装备：中级「反復の楽章」、上级「破陣の勇志」4件套；灵子：「千朔の夢」（代用：闇に潜む者・夜に棲む梟の声・熱気あふれる・畑仕事の時間・太古の鍵）；奇波：ネビュリオン・黒白無安。",
+    "note": "读取木棺后台机制、キャスベル＋アニス例队、反復の楽章／破陣の勇志装备、千朔の夢与替代灵子、奇波及声优工藤文音；不采纳评级分数或必抽推荐。",
+    "evidenceFile": "plans/CURRENT-STATUS.md",
+    "localized": {
+      "ja": {
+        "title": "AppMedia：蘭香子の編成・装備・アニマ・キボと声優",
+        "note": "日本向け第三者攻略の記載です。ランキング評価は採用せず、中国本土版との同一数値は保証しません。"
+      },
+      "en": {
+        "title": "AppMedia: 蘭香子 (Lanko) off-field support, teams, gear and CV",
+        "note": "Source checked December 9, 2026. Japan-oriented third-party launch guide; rankings are omitted and China numerical parity remains unverified.",
+        "publisher": "AppMedia編集部"
+      }
+    }
+  },
+  {
+    "id": "jp-appmedia-banner-schedule-2026-12-09",
+    "title": "AppMedia：アズプロ卡池日程与保底继承整理（含12/17源千代预告）",
+    "url": "https://appmedia.jp/azurpromilia/80590888",
+    "kind": "community",
+    "publisher": "AppMedia編集部",
+    "publishedAt": null,
+    "checkedAt": "2026-12-09",
+    "gameVersion": "正式服务 / 2026-12-09网页核对",
+    "gameRegion": "日本向正式服第三方资料",
+    "status": "verified",
+    "excerpt": "開催中：キャラガチャ「桃花の契り」（PU：塗山小玉，2026/11/26〜12/17）、アニマガチャ「花霞を胸に」（PU：花ノ舞，2026/11/26〜12/17）。開催予定：「焔心を秘めし刀」（PU：源千代，2026/12/17〜1/5）、「孤剣は鞘へ」（2026/12/17〜1/5，PU欄空欄）。星弦の観測（煌めく痕跡）90連・絆心の観測（析光の痕跡）80連で星5確定、すり抜けなし・同種ガチャへ引き継ぎ、恒常50連で星5選択。",
+    "note": "读取12/17日服第三方预告日程「焔心を秘めし刀」（源千代）与「孤剣は鞘へ」（2026/12/17〜1/5，PUアニマ空栏）及保底继承整理；标注为日本第三方卡池日程，国服池名、确切维护时分及未官宣PUアニマ均以官方后续公告为准。",
+    "evidenceFile": "plans/CURRENT-STATUS.md",
+    "localized": {
+      "ja": {
+        "title": "AppMedia：ガチャスケジュール一覧・天井・引き継ぎ",
+        "note": "2026年12月9日確認の日本向け第三者攻略ページ。12月17日予定の「焔心を秘めし刀」（源千代）、「孤剣は鞘へ」（PU未記載）を含むが、正式なメンテナンス時刻・詳細は公式告知待ちです。"
+      },
+      "en": {
+        "title": "AppMedia: Japan banner schedule, pity carryover and upcoming Dec 17 Gen Chiyo",
+        "note": "Source checked December 9, 2026. Japan-oriented third-party schedule listing 焔心を秘めし刀 (源千代) and 孤剣は鞘へ (PU Anima blank) for 2026/12/17–1/5; exact maintenance hours and China equivalents await official announcements.",
+        "publisher": "AppMedia編集部"
+      }
+    }
+  },
+  {
+    "id": "jp-appmedia-standard-selector-2026-12-09",
+    "title": "AppMedia：恒常星5自选推荐（含为源千代留自选与佩佩活动获取提醒）",
+    "url": "https://appmedia.jp/azurpromilia/80597518",
+    "kind": "community",
+    "publisher": "AppMedia編集部",
+    "publishedAt": null,
+    "checkedAt": "2026-12-09",
+    "gameVersion": "正式服务 / 2026-12-09网页核对",
+    "gameRegion": "日本向正式服第三方资料",
+    "status": "verified",
+    "excerpt": "イベント「小さな侠客育成」で「ペイペイ」とモチーフ「修行中」を無料入手できるため恒常星5交換では非推奨。源千代を引く予定の場合は、闇属性の爆発キャラであり闇の刻印を獲得できる「蘭香子」と相性が良い可能性が高く、交換期限も記載がないため実装後に決めるため残しておく選択肢を紹介。",
+    "note": "读取「佩佩＋修行中可由活动免费取得故不优先兑换」及「计划抽取12/17源千代可暂留常驻自选以观望与蘭香子搭配」的日本第三方建议；仍标注各地活动与自选条款以客户端实机说明为准。",
+    "evidenceFile": "plans/CURRENT-STATUS.md",
+    "localized": {
+      "ja": {
+        "title": "AppMedia：恒常星5キャラ交換おすすめ（源千代を見越した温存・ペイペイ注意）",
+        "note": "2026年12月9日確認の日本向け第三者攻略。イベント配布のペイペイに関する注意と、源千代（闇・爆発）と蘭香子の相性を踏まえた温存案を掲載。実装後の評価は確定していません。"
+      },
+      "en": {
+        "title": "AppMedia: Standard 5-star selector advice (holding for Gen Chiyo & free event Peipei)",
+        "note": "Source checked December 9, 2026. Japan-oriented third-party selector guide noting free ペイペイ + 修行中 from 小さな侠客育成 and suggesting players targeting 源千代 hold the selector until after her Dec 17 release.",
+        "publisher": "AppMedia編集部"
       }
     }
   }

@@ -79,6 +79,42 @@ const rows = [
     route: { 'zh-hans':'先分普通No.13与13A，再查获取、放养与岗位；不套用固定评分或工具日均。', ja:'通常No.13と13Aを区別して入手・放養・担当を確認。作業評価やツールの推定日産量が、すべての個体に当てはまるとは限りません。', en:'Distinguish ordinary No.13 from 13A before checking acquisition, grazing and jobs. No fixed score or daily yield guarantee.' },
     scope: { 'zh-hans':'日本进化／工种与国服工具产蛋候选分列', ja:'日本の進化・適性と中国本土ツールの卵候補を区別', en:'Japan evolution/job data; China tool egg candidates' },
   },
+  {
+    id: 'vespervamp',
+    uses: ['travel', 'farm', 'support'],
+    acquisition: { 'zh-hans':'芽吹の谷直接捕获或三段进化（Lv.30/45/60）', ja:'芽吹の谷での捕獲、またはバッティからの3段階進化', en:'芽吹の谷 capture or three-stage evolution' },
+    name: '怯影之翼 / ナイトフォール · No.175',
+    purpose: { 'zh-hans':'飞行坐骑 · 手作业／锻造 · 暗风战斗', ja:'飛行マウント・手作業／鍛造・闇風スキル', en:'Flight mount · craft/forge · dark-wind support' },
+    route: { 'zh-hans':'核对690–907飞行速度档位、芽吹の谷与进化路线及暗队暴击／裂伤配合。', ja:'飛行速度690〜907の心得補正、進化素材「血月の霧華」と闇編成向け会心支援を確認。', en:'Compare 690–907 flight speeds, evolution materials, crafting/forging ratings and dark crit support.' },
+    scope: { 'zh-hans':'官网生态双语；捕获、进化与技能来自日本攻略', ja:'公式生態と日本向け第三者攻略を区別', en:'Bilingual official profile; Japan launch guide mechanics' },
+  },
+  {
+    id: 'royle',
+    uses: ['travel', 'support'],
+    acquisition: { 'zh-hans':'夏儿（シャル）羁绊 Lv.6 专属解锁（非野外捕获）', ja:'シャルの絆Lv.6報酬で入手（野生捕獲なし）', en:'Unlocked at Charle Bond Lv.6 (not wild capture)' },
+    name: 'ロイレー · No.165A（夏儿专属）',
+    purpose: { 'zh-hans':'高速陆空坐骑 · 光易伤特性 · 元素岗位', ja:'高速陸上／飛行マウント・光被ダメ増加・元素適性', en:'Fast land/flight mount · light debuff · elemental job' },
+    route: { 'zh-hans':'先持有夏儿并升至羁绊 Lv.6 领取；陆空基础 850、含技能可达 977–1074。', ja:'シャルの絆Lv.6達成で解放。陸上・飛行とも基本850、スキル込み最大1074の高速移動を確認。', en:'Raise シャル to Bond Lv.6 to claim this exclusive 850–1,074 speed mount and light-debuff partner.' },
+    scope: { 'zh-hans':'日本向攻略整理；中文正式译名与英文名待核', ja:'日本向け第三者攻略に基づく整理', en:'Japan launch guide; CN/EN client names unverified' },
+  },
+  {
+    id: 'amalthea',
+    uses: ['farm', 'support'],
+    acquisition: { 'zh-hans':'弗利斯メルトレイク東部（与柯瑞夏共周1体）／日服选蛋孵化', ja:'メルトレイク東部の幻域獣（週1体共通）／選択タマゴ', en:'メルトレイク東部 phantom beast (shared weekly cap) or choice egg' },
+    name: '阿玛尔蒂亚 / アマルテイア · No.197',
+    purpose: { 'zh-hans':'幻域兽 · 水／光增伤与免异常 · 浇水／耕作', ja:'幻域獣・水光支援と状態異常無効・農園水やり', en:'Phantom beast · water/light support · watering/farm' },
+    route: { 'zh-hans':'与柯瑞夏共用每周1次捕获上限；另可通过日服「恒光の甘露のタマゴ」兑换孵化。', ja:'セレーシャと共通の週1枠・恒光の甘露のタマゴ経路・裂傷／毒無効と水光支援を整理。', en:'Compare weekly phantom-beast priority with Krisha or hatch 恒光の甘露のタマゴ for water/light buffs.' },
+    scope: { 'zh-hans':'日本向攻略整理；中文客户端名与实测概率待核', ja:'日本向け第三者攻略に基づく整理', en:'Japan launch guide; CN/EN client parity unverified' },
+  },
+  {
+    id: 'flunefy',
+    uses: ['farm', 'support'],
+    acquisition: { 'zh-hans':'芽吹の谷分布图／フーモ Lv.30→フリィフ Lv.60 进化', ja:'芽吹の谷で捕獲／フーモLv.30→フリィフLv.60進化', en:'芽吹の谷 spawns or two-stage evolution (Lv.30/60)' },
+    name: '风音花 / フルネフィ · No.42',
+    purpose: { 'zh-hans':'伙伴 EX 强度 +13% · 风伤区 · 手作业／照料', ja:'EX強度+13%・風ダメージエリア・手作業／世話', en:'Partner EX strength +13% · wind field · craft/care' },
+    route: { 'zh-hans':'先核对图鉴 No.42 编号；适合涂山小玉风／EX 支援，不可骑乘，兼顾手作业与照料。', ja:'No.42の分布図・進化条件・EX強度支援と手作業／世話35〜55を確認（風の刻印供給は別）。', en:'Check No.42 map spawns, Lv.30/60 evolution, +13% EX trait and craft/care suitability.' },
+    scope: { 'zh-hans':'No.42 第三方编号对照；国服连续路线待核', ja:'日本向け第三者攻略（No.42）に基づく整理', en:'Japan No.42 guide; China route matched by ID only' },
+  },
 ].filter(row => {
   const entity = entities.find(entity => entity.id === row.id)!;
   return isEntityDetailPublishable(entity, locale, sources);

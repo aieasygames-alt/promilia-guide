@@ -7,7 +7,7 @@ title: "蓝色星原抽卡保底与常驻自选：90／80／30次、50次自选"
 description: "限定角色90次、灵子80次、新手30次怎么计算？整理国服概率、常驻50／250／450次自选节点，区分新手票消耗与常驻计数；日服规则按日本公告单列。"
 author: Promilia Guide 编辑部
 publishedAt: "2026-11-21"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-09"
 gameVersion: 公测正式版
 gameRegion: 中国大陆、日本（分地区说明）
 verification: official
@@ -24,7 +24,7 @@ sourceRefs:
   - cn-anima-probability-2026-11-26
   - cn-beginner-probability-2026-11-26
   - jp-public-launch-2026-11-26
-sourceRevision: 10
+sourceRevision: 11
 translationStatus: published
 aliases:
   - 抽卡规则
@@ -42,6 +42,7 @@ aliases:
   - 90抽保底
   - 灵子80抽
 related:
+  - banner-schedule
   - resources
   - reroll
   - getting-started
@@ -83,8 +84,10 @@ claimRevisions:
   jp-banner-rules-system: 2
   cn-rewards-conditions: 1
 reviewer: 项目负责人（会话发布确认）
-reviewedAt: "2026-11-28"
+reviewedAt: "2026-12-09"
 readerUpdates:
+  - date: "2026-12-09"
+    note: "补充前往12月17日卡池日历与源千代事前准备页的互链，明确官方结束时刻与第三方预告边界。"
   - date: "2026-11-28"
     note: "增加国服常驻50／250／450次自选节点，区分随机五星保底、新手票消耗与常驻累计次数。"
   - date: "2026-11-28"
@@ -136,6 +139,8 @@ readerUpdates:
 | 始源の観測 | 五星角色 | 30回内；無垢な痕跡8枚十连 | 累计30回结束 |
 
 日本[11月26日正式上线公告](https://azurpromilia.jp/news/5225)独立写明两限定类别各自引继至下期，观测功能随游戏推进解锁。具体任务名、等级、日本基础概率与递增幅度需日本版详情；不把国服的0.800%、1.200%或71／61起点写成日本规则。
+
+想按日期对照12月17日换池节点、试算跨期保底差额，或查看日服第三方站刊载的下期「焔心を秘めし刀」（源千代）预告日程，可继续看[常青卡池日历](/zh-hans/guides/banner-schedule/)与[源千代预备指南](/zh-hans/characters/chiyo/)。
 
 ## 国服常驻自选：50次、250次、450次分别是什么？
 

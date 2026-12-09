@@ -2,6 +2,7 @@
   {
     "id": "anais",
     "name": "Anais (アニス / 艾妮丝)",
+    "cv": "Yuri Usui (薄井友里, per AppMedia)",
     "title": "Anais guide: healing, charged attacks and support equipment",
     "description": "Use Japan-sourced healing and charged-attack triggers, distinguish the second duplicate upgrade, and choose equipment around your available team.",
     "scope": "Mechanics and equipment: Japan-oriented launch guides. China evidence confirms the official name and November 26 standard-pool listing only.",
@@ -47,15 +48,16 @@
     ],
     "sourceLocale": "ja",
     "status": "published",
-    "revision": 2,
-    "translatedFromRevision": 2,
+    "revision": 3,
+    "translatedFromRevision": 3,
     "reviewer": "Codex: source-bounded English editorial and translation check; no independent native-language or gameplay review",
-    "reviewedAt": "2026-12-06",
+    "reviewedAt": "2026-12-09",
     "sourceChecks": {
       "cn-standard-character-pool-2026-12-06": "2026-12-06",
       "cn-home-character-roster-2026-12-06": "2026-12-06",
       "jp-appmedia-anais-2026-12-06": "2026-12-06",
-      "jp-anais-profile-2026-12-06": "2026-12-06"
+      "jp-anais-profile-2026-12-06": "2026-12-06",
+      "jp-appmedia-cv-2026-12-09": "2026-12-09"
     }
   },
   {
@@ -124,6 +126,7 @@
   {
     "id": "metsa",
     "name": "Metsa (メーツァ)",
+    "cv": "Shizuka Ito (伊藤静, per AppMedia / Game8)",
     "title": "Metsa guide: collect seeds, heal and support wood or wind teams",
     "description": "Separate Metsa’s healing seeds from charge seeds, troubleshoot collection and choose Japan-sourced Kibo, anima and equipment.",
     "scope": "Japan-oriented Game8 launch guides checked on November 28 and December 5; official profile details are separate from third-party mechanics.",
@@ -188,15 +191,16 @@
     ],
     "sourceLocale": "ja",
     "status": "published",
-    "revision": 4,
-    "translatedFromRevision": 4,
+    "revision": 5,
+    "translatedFromRevision": 5,
     "reviewer": "Codex: source-bounded English editorial and translation check; no independent native-language or gameplay review",
-    "reviewedAt": "2026-12-06",
+    "reviewedAt": "2026-12-09",
     "sourceChecks": {
       "jp-metsa-profile-2026-11-23": "2026-11-23",
       "jp-game8-metsa-build-2026-11-28": "2026-11-28",
       "jp-metsa-official-art-2026-11-28": "2026-11-28",
-      "jp-game8-metsa-followup-2026-12-05": "2026-12-05"
+      "jp-game8-metsa-followup-2026-12-05": "2026-12-05",
+      "jp-appmedia-cv-2026-12-09": "2026-12-09"
     }
   },
   {
@@ -589,6 +593,560 @@
       "cn-suziyan-moqiu-track-2026-11-29": "2026-12-03",
       "cn-kibo-showcase-2026-12-06": "2026-12-06",
       "cn-yumo-moqiu-location-2026-11-27": "2026-12-03"
+    }
+  },
+  {
+    "id": "vespervamp",
+    "name": "Vespervamp (ナイトフォール / 怯影之翼)",
+    "title": "Vespervamp guide: capture, evolution, flight speed",
+    "description": "Check Vespervamp (No.175) capture and three-stage evolution, 690–907 flight mount speeds, craft/forge work ratings and dark-wind skills.",
+    "scope": "Official names and ecology come from bilingual official catalogs; acquisition, evolution, flight speed, farm ratings and skills come from Japan-oriented AppMedia launch notes checked December 9.",
+    "intro": "Vespervamp (ナイトフォール in Japan, 怯影之翼 in China) is listed on both regional official catalogs. The practical acquisition, evolution, flight speed and farm suitability below come from AppMedia’s Japan-oriented No.175 guide rather than independent gameplay testing.",
+    "sections": [
+      {
+        "id": "acquisition",
+        "title": "Wild capture or three-stage evolution",
+        "paragraphs": [
+          "AppMedia lists ナイトフォール as No.175 (dark/wind, final stage) and gives two routes: direct capture in 芽吹の谷, or evolving from earlier stages.",
+          "Check your in-game catalog for habitat prompts and material drops; fixed spawn coordinates and drop rates are unverified."
+        ]
+      },
+      {
+        "id": "flight",
+        "title": "Flight mount speed and bonus tiers",
+        "paragraphs": [
+          "The guide lists flying mount speeds of 690–825 at +0% bonus, 724–866 at +5% (星識 Lv.35), and 759–907 at +10% (星識 Lv.60), with no separate active speed-skill multiplier.",
+          "Compare owned individuals under the same bonus tier rather than mixing +0% and +10% numbers."
+        ]
+      },
+      {
+        "id": "farm",
+        "title": "Crafting, forging and ranch outputs",
+        "paragraphs": [
+          "Japan notes list 手作業 30–45 and 鍛造 30–45, with ranch products 凝結した晶核 and 秘文の円盤.",
+          "Individual stats vary within the range, so inspect a captured Kibo’s actual ratings and your current recipe shortfall before replacing existing workers."
+        ]
+      },
+      {
+        "id": "combat",
+        "title": "Combat skills and dark-team support",
+        "paragraphs": [
+          "Traits include 野性の咬撃 (7% lifesteal) and 影舞 (+22% crit damage against 裂傷 targets). Special skill 暗影の爪撃 raises crit rate for itself and dark partners (1.5% base up to 7.5%), applies 裂傷 and heals.",
+          "Normal skills cover dark (暗影の巨力) and wind (風柱連発); Kibo Fight template fields are omitted."
+        ]
+      },
+      {
+        "id": "scope",
+        "title": "Regional scope and unverified items",
+        "paragraphs": [
+          "VESPERVAMP is the Latin lettering shown on the official websites; official English client names, China drop rates and fixed coordinates remain unverified."
+        ]
+      }
+    ],
+    "sourceLocale": "ja",
+    "status": "published",
+    "revision": 2,
+    "translatedFromRevision": 2,
+    "reviewer": "Codex: source-bounded English editorial and translation check; no independent native-language or gameplay review",
+    "reviewedAt": "2026-12-09",
+    "sourceChecks": {
+      "jp-official-kibo-2026-11-14": "2026-11-14",
+      "jp-appmedia-vespervamp-2026-12-09": "2026-12-09"
+    }
+  },
+  {
+    "id": "royle",
+    "name": "ロイレー (No.165A / Charle companion)",
+    "title": "Royle (ロイレー) unlock: bond Lv.6 & mount speed",
+    "description": "How to get ロイレー (No.165A): unlocked via シャル Bond Lv.6 instead of wild capture, with 850–1074 land/flight mount speeds and light-debuff skills.",
+    "scope": "Japan-oriented AppMedia launch guide checked December 9; regional character listings confirm シャル and 夏儿 separately. Official English client spelling is unverified.",
+    "intro": "ロイレー (No.165A, light, mature) is not caught in the wild. It is an exclusive Kibo unlocked when シャル reaches Bond Lv.6. The speed, skill and work details below follow AppMedia’s Japan launch notes.",
+    "imageAlt": "Azur Promilia official Kibo showcase visual (standalone artwork for ロイレー is not archived here).",
+    "imageCaption": "Official Kibo showcase visual; standalone official illustration for ロイレー is not archived here.",
+    "sections": [
+      {
+        "id": "unlock",
+        "title": "Unlocked at Bond Lv.6 with Charle",
+        "paragraphs": [
+          "AppMedia notes that ロイレー is obtained as the Bond (affinity) Lv.6 reward for the 5-star character シャル, rather than appearing as a wild field spawn or evolving from another species.",
+          "You need シャル on your roster first before working toward the bond reward."
+        ]
+      },
+      {
+        "id": "mount-speed",
+        "title": "Land and flight mount speeds (850 to 1,074)",
+        "paragraphs": [
+          "The source lists both land and flight mount support at 850 base speed (977 with skill), scaling to 892 (1,025 with skill) at +5% bonus and 935 (1,074 with skill) at +10% bonus.",
+          "Because it reaches high speed on both ground and air, Japan guides treat it as one of the fastest traversal mounts."
+        ]
+      },
+      {
+        "id": "combat",
+        "title": "Light resistance debuff and combat skills",
+        "paragraphs": [
+          "Trait 聖なる懲戒 increases light damage taken by targets hit by its special skill (1.4% per stack, up to 10 stacks for 24s); special skill 光耀連撃 deals multi-hit light damage.",
+          "Water-element Kibo Fight template entries on the source page are omitted because they conflict with its light-element profile."
+        ]
+      },
+      {
+        "id": "farm",
+        "title": "Elemental station rating and ranch items",
+        "paragraphs": [
+          "AppMedia lists 元素 work suitability at 40–40 and ranch products 獣霊の角 and ふわふわの綿毛.",
+          "Check your current station and material priorities before assigning an exclusive traversal mount to farm duty."
+        ]
+      },
+      {
+        "id": "scope",
+        "title": "Name status and unverified details",
+        "paragraphs": [
+          "Regional official homepages list シャル and 夏儿, while the official English client name, China localized name for ロイレー and exact bond-gift EXP numbers remain unverified."
+        ]
+      }
+    ],
+    "sourceLocale": "ja",
+    "status": "published",
+    "revision": 1,
+    "translatedFromRevision": 1,
+    "reviewer": "Codex: source-bounded English editorial and translation check; no independent native-language or gameplay review",
+    "reviewedAt": "2026-12-09",
+    "sourceChecks": {
+      "jp-home-character-roster-2026-12-06": "2026-12-06",
+      "jp-appmedia-royle-2026-12-09": "2026-12-09",
+      "jp-appmedia-charle-2026-12-09": "2026-12-09"
+    }
+  },
+  {
+    "id": "charle",
+    "name": "Charle (シャル / 夏儿)",
+    "cv": "Saori Onishi (大西沙織, per AppMedia)",
+    "title": "Charle (シャル) build, teams, gear & Royle unlock",
+    "description": "Japan-sourced 5-star water/light burst attacker guide: シャル + アビィ + ルルカ teams, 秘刃の破勢 gear, anima options and Bond Lv.6 ロイレー.",
+    "scope": "Official regional homepages and China standard-pool disclosure confirm 夏儿 and シャル; combat, gear, voice credit and ロイレー details follow Japan-oriented AppMedia guides checked December 9.",
+    "intro": "Charle (シャル / 夏儿) is a 5-star water/light burst attacker whose enhanced spear throw scales off collected water or light marks, and whose Bond Lv.6 unlocks the mount Kibo ロイレー. Mechanics below are from Japan launch guides, without tier rankings or China numerical parity claims.",
+    "imageAlt": "Azur Promilia official character ensemble visual (standalone portrait for シャル is not archived here).",
+    "imageCaption": "Official character ensemble visual; standalone portrait for シャル is not archived here.",
+    "sections": [
+      {
+        "id": "role",
+        "title": "Burst role and standard-pool context",
+        "paragraphs": [
+          "AppMedia describes シャル as a 5-star water/light burst attacker who pulls enemies in with 星響 for attack and poise buffs before spending collected marks with 星極 and an enhanced spear throw.",
+          "China’s November 26 standard-pool notice lists 夏儿 among ten 5-star characters; Japan banner terms and rates remain separate."
+        ]
+      },
+      {
+        "id": "rotation",
+        "title": "Team example and mark rotation",
+        "paragraphs": [
+          "The Japan team example is シャル + アビィ + ルルカ (with Kibo such as イエローアルビ and アマルテイア), using ルルカ’s crit support alongside Charle’s crit scaling.",
+          "If those teammates are missing, check whether owned supports like Protagonist or Anais can supply water or light marks before switching in for the spear throw."
+        ]
+      },
+      {
+        "id": "equipment",
+        "title": "Equipment and anima triggers",
+        "paragraphs": [
+          "Midgame gear suggestion is 反復の楽章; endgame suggestion is 秘刃の破勢 (2-piece +8% crit rate, 4-piece stacking crit damage up to 10 stacks).",
+          "Recommended anima is 夜に羽ばたく想い (+20% charged crit rate and +40% charged damage with 2+ water/light marks), with substitutes including 寄り添う思い出, 碧水の激浪 and 積み重ねる努力."
+        ]
+      },
+      {
+        "id": "kibo-royle",
+        "title": "Combat Kibo and Bond Lv.6 Royle",
+        "paragraphs": [
+          "AppMedia recommends イエローアルビ for light damage/crit damage or アマルテイア for water/light team buffs and healing.",
+          "Raising シャル to Bond Lv.6 also unlocks her exclusive land/flight mount Kibo ロイレー (No.165A); see the separate ロイレー guide for mount speeds and skills."
+        ]
+      },
+      {
+        "id": "scope",
+        "title": "Voice credit and regional scope",
+        "paragraphs": [
+          "AppMedia lists Saori Onishi (大西沙織) as the Japanese voice actor and アヴァリアン as her faction. English client spelling and full material totals remain unverified."
+        ]
+      }
+    ],
+    "sourceLocale": "ja",
+    "status": "published",
+    "revision": 1,
+    "translatedFromRevision": 1,
+    "reviewer": "Codex: source-bounded English editorial and translation check; no independent native-language or gameplay review",
+    "reviewedAt": "2026-12-09",
+    "sourceChecks": {
+      "jp-home-character-roster-2026-12-06": "2026-12-06",
+      "jp-appmedia-charle-2026-12-09": "2026-12-09",
+      "jp-appmedia-royle-2026-12-09": "2026-12-09",
+      "cn-standard-character-pool-2026-12-06": "2026-12-06",
+      "jp-appmedia-cv-2026-12-09": "2026-12-09"
+    }
+  },
+  {
+    "id": "protagonist",
+    "name": "Protagonist (主人公 / 星臨者)",
+    "cv": "Konomi Tamura (田村好, female protagonist, per AppMedia)",
+    "title": "Protagonist build: mark copy, teams & gear",
+    "description": "Free 4-star amplifier guide: copy the previous ally mark via 星響/星極, pair with Xiaoyu or Rubina, and equip 旅路の錬磨 plus exploration-reward 星の意志.",
+    "scope": "Japan-oriented AppMedia launch guide checked December 9; China low-cost Xiaoyu team notes appear separately on the combat guide.",
+    "intro": "Available to every player without gacha pulls, the Protagonist (主人公 / 星臨者) is a 4-star non-elemental amplifier who copies the last elemental mark gained by an ally. The rotation, 旅路の錬磨 gear and 星の意志 anima below come from AppMedia’s Japan launch guide.",
+    "imageAlt": "Azur Promilia official world promotional visual (standalone protagonist portrait is not archived here).",
+    "imageCaption": "Official world visual; standalone portrait for the Protagonist is not archived here.",
+    "sections": [
+      {
+        "id": "role",
+        "title": "Universal mark amplifier and team examples",
+        "paragraphs": [
+          "Switching to the Protagonist and using 星響 (12s CD) adds another mark of whichever element an ally gained immediately before, while applying defense penetration (輝映) and a switch-out team attack buff.",
+          "AppMedia highlights two setups: 塗山小玉 + メイプル + 主人公 (supplying scarce wind marks) and ルビーナ + キャスベル + 主人公 (supplying lightning marks)."
+        ]
+      },
+      {
+        "id": "rotation",
+        "title": "Rotation rule: generate the target mark first",
+        "paragraphs": [
+          "Always gain the desired elemental mark via a teammate or Kibo skill before switching to the Protagonist; switching in with no prior mark cannot target a specific element.",
+          "Note that 星極 must connect with its final hit to add a mark, and the exit 星閃 skill (24s CD) adds one more mark on switch-out."
+        ]
+      },
+      {
+        "id": "equipment",
+        "title": "Equipment: 旅路の錬磨 4-piece set",
+        "paragraphs": [
+          "AppMedia recommends 旅路の錬磨 for both midgame and endgame builds: 2 pieces give +10% attack, and 4 pieces grant +25% team all-element damage for 30 seconds after 星響.",
+          "Early progression can use 斥候 pieces until you assemble a working 4-piece 旅路の錬磨 set."
+        ]
+      },
+      {
+        "id": "anima-dupes",
+        "title": "Exploration-reward anima 星の意志 and upgrades",
+        "paragraphs": [
+          "The recommended anima 星の意志 (restoring 3.2 星極 charge on mark gain) is earned from 芽吹の谷 exploration-level rewards rather than gacha. Alternatives include 夜に棲む梟の声, 熱気あふれる, 畑仕事の時間 and 太古の鍵.",
+          "Duplicate upgrade materials come from exploration levels and 星の律動 submissions."
+        ]
+      },
+      {
+        "id": "scope",
+        "title": "Voice credit and regional scope",
+        "paragraphs": [
+          "AppMedia lists Konomi Tamura (田村好) for the female protagonist (male voice credit is not listed on that table). China numerical parity and English client names remain unverified."
+        ]
+      }
+    ],
+    "sourceLocale": "ja",
+    "status": "published",
+    "revision": 1,
+    "translatedFromRevision": 1,
+    "reviewer": "Codex: source-bounded English editorial and translation check; no independent native-language or gameplay review",
+    "reviewedAt": "2026-12-09",
+    "sourceChecks": {
+      "jp-public-launch-2026-11-26": "2026-12-06",
+      "jp-appmedia-protagonist-2026-12-09": "2026-12-09",
+      "jp-appmedia-xiaoyu-2026-12-03": "2026-12-03",
+      "jp-appmedia-cv-2026-12-09": "2026-12-09"
+    }
+  },
+  {
+    "id": "cathbelle",
+    "name": "Cathbelle (キャスベル / 姬瑟贝露)",
+    "cv": "Ami Koshimizu (小清水亜美, per AppMedia)",
+    "title": "Cathbelle build: break rotation, teams & gear",
+    "description": "Japan-sourced 5-star lightning/dark breaker guide: 星響 marks, second-form charged break, 鋒砕き 4-piece gear and 徹底掃除！ or 破壊大王 anima.",
+    "scope": "Bilingual official catalogs confirm Cathbelle and 姬瑟贝露; break rotation, teams, gear, anima and voice credit follow Japan-oriented AppMedia guides checked December 9.",
+    "intro": "Cathbelle (キャスベル / 姬瑟贝露) is a 5-star lightning/dark breaker who builds marks with 星響, shreds stagger bars with her second-form special charged attack and buffs team attack when breaking after 星極. Mechanics below come from AppMedia’s Japan launch guide.",
+    "sections": [
+      {
+        "id": "role",
+        "title": "Breaker role and post-break team buff",
+        "paragraphs": [
+          "AppMedia lists キャスベル as a 5-star lightning/dark breaker whose main window pairs 星極 with a stagger break to grant a team-wide attack buff.",
+          "China’s November 26 standard-pool disclosure lists 姬瑟贝露 among ten 5-star characters; regional banner terms remain separate."
+        ]
+      },
+      {
+        "id": "rotation",
+        "title": "Team examples and substitutes",
+        "paragraphs": [
+          "AppMedia lists two setups: ルビーナ + 主人公 + キャスベル (using Protagonist to supply lightning marks) and モーレン + ミィティ + キャスベル.",
+          "Named alternatives are ファランタ (strong break efficiency without lightning-mark generation) and ミィティ (supplies lightning marks without filling the breaker role)."
+        ]
+      },
+      {
+        "id": "equipment",
+        "title": "Equipment: 鋒砕き 4-piece and anima choices",
+        "paragraphs": [
+          "AppMedia recommends 鋒砕き 4-piece across midgame and endgame: 2 pieces give +15% break efficiency, and 4 pieces stack +2.5% team damage per normal or charged attack (up to 6 stacks for 30s).",
+          "Signature anima is 徹底掃除！ (+18% break efficiency on mark-consuming charged attacks and +24% team crit rate after mark-consuming 星極). Substitutes include 破壊大王 (exchangeable via プロミリア漫遊記), 火力強化 and 森境の霊."
+        ]
+      },
+      {
+        "id": "kibo",
+        "title": "Choose Kibo for your active team",
+        "paragraphs": [
+          "Because キャスベル flexes across fire, lightning and dark teams, pick Kibo around the team’s gap: 獄鬼面 for dark/fire break efficiency or 蒜鳥 for general poison and attack support."
+        ]
+      },
+      {
+        "id": "scope",
+        "title": "Voice credit and regional scope",
+        "paragraphs": [
+          "AppMedia lists Ami Koshimizu (小清水亜美) as the Japanese voice actor. China numerical parity, full material totals and English client names remain unverified."
+        ]
+      }
+    ],
+    "sourceLocale": "ja",
+    "status": "published",
+    "revision": 2,
+    "translatedFromRevision": 2,
+    "reviewer": "Codex: source-bounded English editorial and translation check; no independent native-language or gameplay review",
+    "reviewedAt": "2026-12-09",
+    "sourceChecks": {
+      "jp-official-character-2026-11-14": "2026-11-14",
+      "jp-appmedia-cathbelle-2026-12-09": "2026-12-09",
+      "cn-standard-character-pool-2026-12-06": "2026-12-06",
+      "jp-appmedia-cv-2026-12-09": "2026-12-09"
+    }
+  },
+  {
+    "id": "lanko",
+    "name": "Lanko (蘭香子 / 兰香子)",
+    "cv": "Ayane Kudo (工藤文音, per AppMedia)",
+    "title": "Lanko (蘭香子) build: off-field support & gear",
+    "description": "Japan-sourced 5-star dark/ice amplifier guide: upgrade the wooden coffin after 星響, buff EX damage with 破陣の勇志 and pair with Cathbelle and Anais.",
+    "scope": "Regional official homepages and China standard-pool disclosure confirm 蘭香子 and 兰香子; off-field mechanics, gear and voice credit follow AppMedia’s Japan guide checked December 9.",
+    "intro": "Lanko (蘭香子 / 兰香子) is a 5-star dark/ice amplifier whose 星響 summons a wooden coffin that keeps attacking off-field while boosting team attack and EX damage. Details below are from AppMedia’s Japan launch guide.",
+    "imageAlt": "Azur Promilia official character ensemble visual (standalone portrait for 蘭香子 is not archived here).",
+    "imageCaption": "Official character ensemble visual; standalone portrait for 蘭香子 is not archived here.",
+    "sections": [
+      {
+        "id": "role",
+        "title": "Off-field coffin attacks and team buffs",
+        "paragraphs": [
+          "AppMedia describes 蘭香子 as a dark/ice amplifier: after summoning her coffin with 星響, finishing a normal attack chain or skill upgrades its form, increasing both coffin damage and team-wide attack.",
+          "Because the coffin persists after switching out, follow with 星極 for team damage up before swapping to your attacker. China’s standard-pool notice lists 兰香子 among ten 5-star characters."
+        ]
+      },
+      {
+        "id": "rotation",
+        "title": "Team example with Cathbelle and Anais",
+        "paragraphs": [
+          "AppMedia’s example is 蘭香子 + キャスベル + アニス (with Kibo ネビュリオン, 獄鬼面 and セレーシャ), combining Anais’s healing/charged support, Cathbelle’s break and Lanko’s off-field buffs.",
+          "Separate China launch posts also mention 兰香子 as a third-slot candidate for Xiaoyu + Maple; compare your team’s mark and survival gaps first."
+        ]
+      },
+      {
+        "id": "equipment",
+        "title": "Gear: 反復の楽章, 破陣の勇志 and 千朔の夢",
+        "paragraphs": [
+          "Midgame gear suggestion is 反復の楽章; endgame suggestion is 破陣の勇志 4-piece (2 pieces +120 EX strength, 4 pieces +20% team EX damage for 30s after 星極).",
+          "Top anima candidate is 千朔の夢 (stacking team attack after dark damage), with substitutes 闇に潜む者, 夜に棲む梟の声, 熱気あふれる, 畑仕事の時間 and 太古の鍵."
+        ]
+      },
+      {
+        "id": "kibo",
+        "title": "Recommended Kibo and exclusive companion note",
+        "paragraphs": [
+          "AppMedia lists 大白大黒 as her exclusive Kibo on the summary card, and recommends ネビュリオン (status effects plus dark damage/attack buffs) or 黒白無安 (+9.5% team crit rate) in combat."
+        ]
+      },
+      {
+        "id": "scope",
+        "title": "Voice credit and regional scope",
+        "paragraphs": [
+          "AppMedia lists Ayane Kudo (工藤文音) as the Japanese voice actor. China numerical parity, full material totals and confirmed English client spelling remain unverified."
+        ]
+      }
+    ],
+    "sourceLocale": "ja",
+    "status": "published",
+    "revision": 1,
+    "translatedFromRevision": 1,
+    "reviewer": "Codex: source-bounded English editorial and translation check; no independent native-language or gameplay review",
+    "reviewedAt": "2026-12-09",
+    "sourceChecks": {
+      "jp-home-character-roster-2026-12-06": "2026-12-06",
+      "jp-appmedia-lanko-2026-12-09": "2026-12-09",
+      "cn-standard-character-pool-2026-12-06": "2026-12-06",
+      "jp-appmedia-cv-2026-12-09": "2026-12-09"
+    }
+  },
+  {
+    "id": "chiyo",
+    "name": "Minamoto Chiyo (源千代)",
+    "title": "Gen Chiyo (源千代) Dec 17 Prep: Dark Burst & Selector Hold",
+    "description": "Pre-banner guide for 源千代: official Dark/Burst five-star preview, Japan third-party Dec 17 schedule 焔心を秘めし刀, 90-pull carryover and standard selector timing.",
+    "scope": "Official CN/JP homepage listings checked November 26 and December 6; Dec 17 banner schedule and selector-saving notes come from Japan-oriented AppMedia pages checked December 9 and await official regional notices.",
+    "intro": "Gen Chiyo (源千代 / Minamoto Chiyo) appears on both the mainland China and Japan official homepages (China labels her five-star Dark / Burst). While official December 17 maintenance notices are not live yet, AppMedia lists her as the featured unit on 焔心を秘めし刀 starting December 17. Use this pre-banner guide to prepare tickets, pity carryover and dark-team candidates.",
+    "imageAlt": "Azur Promilia official character ensemble visual (standalone official artwork for 源千代 is not archived here).",
+    "imageCaption": "Official character ensemble illustration; standalone official portrait for 源千代 is not archived here.",
+    "sections": [
+      {
+        "id": "overview",
+        "title": "Officially confirmed role: Dark / Burst five-star",
+        "paragraphs": [
+          "Mainland China’s official website preview displays 源千代 with Dark element and Burst role labels alongside five-star status, and Japan’s 12-character roster includes 源千代. Homepage previews do not confirm current summon pool availability on their own.",
+          "AppMedia’s December 9 standard-selector commentary also describes her as a Dark Burst character. Exact skill multipliers, rotation strings and live damage comparisons stay unverified until her banner goes live."
+        ]
+      },
+      {
+        "id": "schedule",
+        "title": "Dec 17 transition schedule and 90-pull pity carryover",
+        "paragraphs": [
+          "The launch banners for Xiaoyu close on December 17, 2026 at 04:59 JST / 03:59 UTC+8. AppMedia schedules 焔心を秘めし刀 (源千代) and companion anima banner 孤剣は鞘へ (featured anima blank) for December 17 through January 5.",
+          "Because limited character banners enforce a 90-pull hard guarantee with 100% featured rate-up and cross-banner carryover within the same category, any leftover non-five-star count from Xiaoyu moves directly into Gen Chiyo’s banner. Use the evergreen banner calendar and carryover calculator linked below to tally saved limited tickets."
+        ]
+      },
+      {
+        "id": "selector-prep",
+        "title": "Holding the standard 5★ selector and dark teammates",
+        "paragraphs": [
+          "AppMedia advises players who plan to summon 源千代 to consider holding their standard five-star selector (no expiry is listed on that page, though you should verify your in-game screen) until December 17 reveals her synergy with 蘭香子 (Lanko), a dark mark amplifier.",
+          "Published dark-related character guides on this site include Lanko and lightning/dark breaker Cathbelle, linked directly below. Also claim ペイペイ (Peipei) and her anima 修行中 from the 小さな侠客育成 event before touching any standard selector."
+        ]
+      },
+      {
+        "id": "pending",
+        "title": "Unverified items reserved for Dec 17 launch",
+        "paragraphs": [
+          "The following details are intentionally left open pending official Dec 17 notices and live release: confirmed voice actor (listed as blank on AppMedia’s CV page), exact maintenance hours, boosted four-star lineup, China banner titles, featured five-star anima on 孤剣は鞘へ, ascension materials and official English client names."
+        ]
+      }
+    ],
+    "sourceLocale": "ja",
+    "status": "published",
+    "revision": 1,
+    "translatedFromRevision": 1,
+    "reviewer": "Codex: source-bounded English editorial and translation check; no independent native-language or gameplay review",
+    "reviewedAt": "2026-12-09",
+    "sourceChecks": {
+      "jp-home-character-roster-2026-12-06": "2026-12-06",
+      "cn-character-banner-2026-11-24": "2026-12-06",
+      "jp-public-launch-2026-11-26": "2026-12-06",
+      "jp-appmedia-banner-schedule-2026-12-09": "2026-12-09",
+      "jp-appmedia-standard-selector-2026-12-09": "2026-12-09",
+      "jp-appmedia-lanko-2026-12-09": "2026-12-09",
+      "jp-appmedia-cathbelle-2026-12-09": "2026-12-09"
+    }
+  },
+  {
+    "id": "amalthea",
+    "name": "Amalthea (アマルテイア / No.197)",
+    "title": "Amalthea (No.197): location, egg & weekly cap",
+    "description": "Where to find phantom beast アマルテイア (No.197) in メルトレイク東部, the shared weekly capture cap with Krisha, choice-egg alternative and water/light skills.",
+    "scope": "Japan-oriented AppMedia phantom-beast and species guides checked December 1 and December 9; official English client names and China numerical parity remain unverified.",
+    "intro": "Amalthea (アマルテイア, No.197, water/light, final stage, non-mount) is a phantom beast that shares a weekly capture slot of one per week with Krisha (セレーシャ). Location, egg exchange and skill details below come from AppMedia’s Japan launch guides.",
+    "imageAlt": "Azur Promilia official Kibo showcase visual (standalone artwork for アマルテイア is not archived here).",
+    "imageCaption": "Official Kibo showcase visual; standalone official illustration for アマルテイア is not archived here.",
+    "sections": [
+      {
+        "id": "location-weekly",
+        "title": "Location and shared weekly phantom-beast limit",
+        "paragraphs": [
+          "AppMedia places アマルテイア in メルトレイク東部 (northeast Melt Lake in フリス). Check the phantom-beast challenge marker on your adventure map.",
+          "It shares a strict weekly capture limit of one phantom beast per week with セレーシャ: once you capture either one, the other cannot be star-linked until the weekly reset, even though defeated phantom beasts respawn after one minute."
+        ]
+      },
+      {
+        "id": "choice-egg",
+        "title": "Alternative route: 恒光の甘露のタマゴ",
+        "paragraphs": [
+          "AppMedia also lists a guaranteed hatch route: purchase 恒光のタマゴ・選択 from 資源交換 - 天道の余塵, select 恒光の甘露のタマゴ from your bag, and hatch it at the farm.",
+          "Check your 星識 level, currency stock and remaining shop limits before exchanging."
+        ]
+      },
+      {
+        "id": "vs-krisha",
+        "title": "Choosing between Amalthea and Krisha each week",
+        "paragraphs": [
+          "Because the weekly capture slot is shared, pick based on your main attacker’s element: アマルテイア supports water/light teams (such as Charle) with ailment immunity and healing, while Krisha should be checked separately for wood/light recovery setups."
+        ]
+      },
+      {
+        "id": "combat",
+        "title": "Water/light buffs and bleed/poison immunity",
+        "paragraphs": [
+          "Trait 太古の血脈 grants team-wide immunity to 裂傷 (bleed) and 毒 (poison), while 重波 stacks up to +7% water/light damage on hits.",
+          "Special skill 輝光の甘露 (18s CD) grants +2.7% to +13.5% team water/light damage scaling with max HP and heals the team for 3.5% of its max HP."
+        ]
+      },
+      {
+        "id": "farm-scope",
+        "title": "Farm ratings, ranch items and scope limits",
+        "paragraphs": [
+          "AppMedia lists 水やり 40–60 and 畑仕事 40–60, with ranch products 獣霊の角 and ふわふわの綿毛. Confirmed English client names and China drop/quest details remain unverified."
+        ]
+      }
+    ],
+    "sourceLocale": "ja",
+    "status": "published",
+    "revision": 1,
+    "translatedFromRevision": 1,
+    "reviewer": "Codex: source-bounded English editorial and translation check; no independent native-language or gameplay review",
+    "reviewedAt": "2026-12-09",
+    "sourceChecks": {
+      "jp-official-kibo-2026-11-14": "2026-11-14",
+      "jp-appmedia-amalthea-2026-12-09": "2026-12-09",
+      "jp-appmedia-phantom-2026-12-01": "2026-12-01"
+    }
+  },
+  {
+    "id": "flunefy",
+    "name": "Flunefy (フルネフィ / No.42)",
+    "title": "Flunefy (No.42): capture, evolution & EX buff",
+    "description": "No.42 フルネフィ guide: 芽吹の谷 map spawns, two-stage evolution (フーモ Lv.30 to フリィフ Lv.60), +13% partner EX strength trait and craft/care ratings.",
+    "scope": "Japan-oriented AppMedia guides checked December 3 and December 9; China No.42 风音花 comparison comes from a third-party launch build post. Official multilingual table and English client name remain unverified.",
+    "intro": "Flunefy (フルネフィ, No.42, wind, mature, non-mount) boosts its partner’s EX strength and creates a wind-damage field. China community guides refer to No.42 as 风音花; acquisition, evolution and work ratings below come from AppMedia’s Japan guide.",
+    "imageAlt": "Azur Promilia official Kibo showcase visual (standalone artwork for フルネフィ is not archived here).",
+    "imageCaption": "Official Kibo showcase visual; standalone official illustration for フルネフィ is not archived here.",
+    "sections": [
+      {
+        "id": "acquisition",
+        "title": "Wild spawns in 芽吹の谷 (No.42)",
+        "paragraphs": [
+          "AppMedia lists 芽吹の谷 as its habitat, and its distribution map marks three day/night locations north of the central vortex in 芽吹の谷.",
+          "China build author 时差 also lists 风音花 No.42 for Xiaoyu; verify No.42 in your own regional catalog before searching."
+        ]
+      },
+      {
+        "id": "evolution",
+        "title": "Two-stage evolution chain",
+        "paragraphs": [
+          "If you do not catch the mature form directly, AppMedia lists a two-step evolution chain: raise フーモ to Lv.30 to evolve into フリィフ, then raise フリィフ to Lv.60 to evolve into フルネフィ."
+        ]
+      },
+      {
+        "id": "combat",
+        "title": "Combat role: +13% partner EX strength",
+        "paragraphs": [
+          "Trait リィフ reduces its own crit damage by 10% while boosting both its own and its partner’s EX strength by 13%. Special skill フルネフィの飛舞 (24s CD) creates an 8s wind field stacking team wind damage up to three times.",
+          "While it pairs well with EX attackers like Xiaoyu, it does not directly generate wind marks itself. Water-element Kibo Fight template rows on the source page are omitted."
+        ]
+      },
+      {
+        "id": "farm",
+        "title": "Crafting, care ratings and ranch items",
+        "paragraphs": [
+          "AppMedia lists 手作業 35–55 and 世話 35–55, with ranch products 凝結した晶核 and 秘文の円盤. Compare your captured individual’s actual stats before reassigning farm stations."
+        ]
+      },
+      {
+        "id": "scope",
+        "title": "Name matching and unverified items",
+        "paragraphs": [
+          "The pairing between 风音花 and フルネフィ relies on third-party catalog number No.42 rather than an official multilingual table; continuous China capture footage and confirmed English client names remain unverified."
+        ]
+      }
+    ],
+    "sourceLocale": "ja",
+    "status": "published",
+    "revision": 1,
+    "translatedFromRevision": 1,
+    "reviewer": "Codex: source-bounded English editorial and translation check; no independent native-language or gameplay review",
+    "reviewedAt": "2026-12-09",
+    "sourceChecks": {
+      "jp-official-kibo-2026-11-14": "2026-11-14",
+      "jp-appmedia-flunefy-2026-12-09": "2026-12-09",
+      "jp-appmedia-kibo-maps-2026-12-03": "2026-12-03",
+      "cn-community-xiaoyu-shicha-2026-11-26": "2026-11-28"
     }
   }
 ]

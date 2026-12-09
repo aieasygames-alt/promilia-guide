@@ -7,12 +7,14 @@ title: 蓝色星原家园进阶攻略：心得解锁、种田、订单加工与�
 description: 家园配方锁住、有种子却不种、订单材料不会做？按心得解锁、开地派遣、加工交单、行情和家园币购物梳理公测生产路线，附地区菜单对照。
 author: Promilia Guide 编辑部
 publishedAt: "2026-11-21"
-updatedAt: "2026-12-06"
+updatedAt: "2026-12-09"
 gameVersion: 公测正式版
 gameRegion: 中国大陆、日本；韩语／繁中社区记录分区说明
 verification: editorial
 status: published
 sourceRefs:
+  - jp-appmedia-cooking-2026-12-09
+  - jp-appmedia-coins-2026-12-09
   - jp-appmedia-mokyun-2026-12-06
   - jp-appmedia-cabbird-2026-12-06
   - cn-taptap-catalog-jobs-2026-12-06
@@ -27,12 +29,14 @@ sourceRefs:
   - jp-public-launch-2026-11-26
   - kr-community-auto-seeds-2026-11-27
   - tc-community-home-yamou-2026-11-26
-sourceRevision: 12
+sourceRevision: 13
 translationStatus: published
 aliases:
   - 家园
   - ホーム
   - 派遣
+  - ポトフ
+  - ポカポカポトフ
 related:
   - getting-started
   - resources
@@ -40,6 +44,8 @@ related:
 order: 12
 minutes: 17
 revisions:
+  - date: "2026-12-09"
+    note: "按日本向 AppMedia 攻略补料理设施区分、星識40级ポカポカポトフ金策与行商の手記行情查看；保留配方与国服同价未核边界。"
   - date: "2026-12-06"
     note: "接通菜鸡产蛋与耕作照料、摩空球投食岗位详情，区分放养生产者和照料。"
   - date: "2026-12-05"
@@ -74,9 +80,11 @@ claimRevisions:
   cn-rewards-conditions: 1
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
-reviewer: "Codex (December 6 authorized implementation; editorial and translation checks, no independent gameplay or human language review)"
-reviewedAt: "2026-12-06"
+reviewer: "Codex (editorial and translation checks under standing authorization; no independent gameplay or human language review)"
+reviewedAt: "2026-12-09"
 readerUpdates:
+  - date: "2026-12-09"
+    note: "补充日本版料理设施区分（調理鍋与調理場）、星識 40 级ポカポカポトフ售卖思路、捕获取向料理与行情查看提示。"
   - date: "2026-12-06"
     note: "接通菜鸡产蛋与耕作照料、摩空球投食岗位详情，区分放养生产者和照料。"
   - date: "2026-12-05"
@@ -281,5 +289,18 @@ TapTap玩家雅中林阁的[11月26日家园1–15级规划](https://www.taptap.
 ## 日本版寮与生产设施分开考虑
 
 日本[正式上线公告](https://azurpromilia.jp/news/5225)中的農園「寮」用于角色交流：塗山小玉专用「春還る花亭」售至**2027年1月5日04:59 JST**，メーツァ专用「翠緑の秘苑」常驻销售。装饰、睡衣和头像等套装内容不构成生产加成或必购前置的依据。
+
+<span id="japan-cooking-potaufeu"></span>
+## 日本版料理与「ポカポカポトフ」：区分調理鍋与調理場
+
+**后期用「ポカポカポトフ」赚取輝くコイン前，先确认星識等级与已建造的设施，它不能在早期調理鍋制作。** 根据12月9日核对的日本向 [AppMedia 料理攻略](https://appmedia.jp/azurpromilia/80619340) 与 [輝くコイン攻略](https://appmedia.jp/azurpromilia/80588623)，前中期的奇波喂食、后期出货金策与野外捕获料理各有分工：
+
+| 用途（日本资料） | 料理与设施 | 解锁与要点 | 注意边界 |
+| --- | --- | --- | --- |
+| 奇波日常饱食 | ポポクッキー（小）（調理鍋） | 仅需 1 种食材 ×4，低成本维持家园奇波饱食度 | 完整食材性价比与国服同配方未独立实测 |
+| 后期出货换币 | ポカポカポトフ（調理場） | 星識 Lv.35 工作工房解锁調理場；星識 Lv.40 解锁料理，普通品质售价 3,024 | 仅限調理場制作，調理鍋无法查看或制作；单位小时净收益未核 |
+| 辅助野外捕获 | 友愛団子 / 幸運の蒸しパン | 友愛団子 30 秒内防 HP 降至 1% 以下；幸運の蒸しパン 60 秒提升星结成功率 | 需先预留制作材料，不代表必抓成功 |
+
+出货换币时，可在注文掲示板打开「行商の手記」查看当日与次日涨价商品，优先把已解锁配方且材料容易凑齐的料理或加工品留在涨价日放进出货箱；如果不急用货币，等待通常结算（常规精算）比提前折价卖出更稳妥。本节仅整理日本向第三方资料，完整食材表与国服对应售价仍待独立核对。
 
 家园尚未开放时，按当前主线和锁定条件继续[新手入门](/zh-hans/guides/getting-started/)；已经开放，就先完成一条“需求→原料→加工→交付”的产线，再逐步扩充。

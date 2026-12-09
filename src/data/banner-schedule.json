@@ -1,0 +1,128 @@
+{
+  "active": [
+    {
+      "id": "xiaoyu-char-1",
+      "kind": "character",
+      "pityCap": 90,
+      "verification": "official",
+      "entityId": "xiaoyu",
+      "bannerName": {
+        "zh-hans": "桃笺为契（国服）／ 桃花の契り（日服）",
+        "ja": "桃花の契り（日本）／ 桃笺为契（中国本土）",
+        "en": "桃花の契り (Japan) / 桃笺为契 (China)"
+      },
+      "featured": {
+        "zh-hans": "五星角色：涂山小玉（风·光／猛攻）",
+        "ja": "星5キャラ：塗山小玉（中国本土表記：风・光／猛攻）",
+        "en": "5★ Character: 塗山小玉 / 涂山小玉 (Wind·Light)"
+      },
+      "window": {
+        "zh-hans": "2026-11-26 开服后 ～ 2026-12-17 03:59 (UTC+8) ／ 04:59 (JST)",
+        "ja": "2026年11月26日開始 ～ 2026年12月17日 04:59 (JST) ／ 03:59 (UTC+8)",
+        "en": "Nov 26, 2026 – Dec 17, 2026 04:59 JST / 03:59 UTC+8"
+      },
+      "endIso": "2026-12-17T03:59:00+08:00"
+    },
+    {
+      "id": "xiaoyu-anima-1",
+      "kind": "anima",
+      "pityCap": 80,
+      "verification": "official",
+      "entityId": null,
+      "bannerName": {
+        "zh-hans": "绯影入怀（国服）／ 花霞を胸に（日服）",
+        "ja": "花霞を胸に（日本）／ 绯影入怀（中国本土）",
+        "en": "花霞を胸に (Japan) / 绯影入怀 (China)"
+      },
+      "featured": {
+        "zh-hans": "五星灵子：花之舞（日服名：花ノ舞）",
+        "ja": "星5アニマ：花ノ舞（中国本土名：花之舞）",
+        "en": "5★ Anima: 花ノ舞 (JP) / 花之舞 (CN)"
+      },
+      "window": {
+        "zh-hans": "2026-11-26 开服后 ～ 2026-12-17 03:59 (UTC+8) ／ 04:59 (JST)",
+        "ja": "2026年11月26日開始 ～ 2026年12月17日 04:59 (JST) ／ 03:59 (UTC+8)",
+        "en": "Nov 26, 2026 – Dec 17, 2026 04:59 JST / 03:59 UTC+8"
+      },
+      "endIso": "2026-12-17T03:59:00+08:00"
+    }
+  ],
+  "upcoming": [
+    {
+      "id": "chiyo-char-1",
+      "kind": "character",
+      "pityCap": 90,
+      "verification": "third-party",
+      "entityId": "chiyo",
+      "bannerName": {
+        "zh-hans": "焔心を秘めし刀（日服第三方日程；国服池名待官宣）",
+        "ja": "焔心を秘めし刀（AppMedia日程・公式告知待ち）",
+        "en": "焔心を秘めし刀 (Japan third-party schedule; CN title pending)"
+      },
+      "featured": {
+        "zh-hans": "五星角色：源千代（官网已公开：暗属性／爆发）",
+        "ja": "星5キャラ：源千代（中国本土公式表示：暗属性・爆発）",
+        "en": "5★ Character: 源千代 (Minamoto Chiyo — CN preview: Dark / Burst)"
+      },
+      "window": {
+        "zh-hans": "预计 2026-12-17 ～ 2027-01-05（具体维护与开池时分待官方公告）",
+        "ja": "予定：2026年12月17日 ～ 2027年1月5日（メンテナンス時刻は公式発表待ち）",
+        "en": "Listed Dec 17, 2026 – Jan 5, 2027 (exact maintenance hours pending official notice)"
+      },
+      "startDate": "2026-12-17"
+    },
+    {
+      "id": "chiyo-anima-1",
+      "kind": "anima",
+      "pityCap": 80,
+      "verification": "third-party",
+      "entityId": null,
+      "bannerName": {
+        "zh-hans": "孤剣は鞘へ（日服第三方日程；国服池名待官宣）",
+        "ja": "孤剣は鞘へ（AppMedia日程・公式告知待ち）",
+        "en": "孤剣は鞘へ (Japan third-party schedule; CN title pending)"
+      },
+      "featured": {
+        "zh-hans": "限定五星灵子／アニマ（日服攻略页未填名称，待官方公布）",
+        "ja": "限定星5アニマ（AppMedia一覧ではPU名未記載・公式発表待ち）",
+        "en": "Featured 5★ Anima (blank in AppMedia schedule; pending official notice)"
+      },
+      "window": {
+        "zh-hans": "预计 2026-12-17 ～ 2027-01-05（与角色卡池同档期，待官宣）",
+        "ja": "予定：2026年12月17日 ～ 2027年1月5日（キャラガチャと同時期予定・公式待ち）",
+        "en": "Listed Dec 17, 2026 – Jan 5, 2027 (paired schedule; pending official notice)"
+      },
+      "startDate": "2026-12-17"
+    }
+  ],
+  "decemberDeadlines": [
+    {
+      "id": "kibo-scout",
+      "date": "2026-12-17",
+      "title": {
+        "zh-hans": "奇波侦查队 / キボ偵察隊",
+        "ja": "キボ偵察隊 / 奇波侦查队",
+        "en": "Kibo Scout Event (奇波侦查队 / キボ偵察隊)"
+      },
+      "deadline": {
+        "zh-hans": "国服 12/17 03:59 (UTC+8)；日服原帖 12/17 04:59",
+        "ja": "日本 12月17日 04:59（元投稿時区なし）；中国本土 03:59 (UTC+8)",
+        "en": "CN Dec 17 03:59 UTC+8; JP post Dec 17 04:59"
+      }
+    },
+    {
+      "id": "phase-one-long",
+      "date": "2027-01-05",
+      "title": {
+        "zh-hans": "普罗米利亚游记（国服）、花逢ひの縁契りて（日服）与三地感谢礼十连",
+        "ja": "花逢ひの縁契りて・各地域の感謝10連メール・中国本土游记",
+        "en": "Story Event 花逢ひの縁契りて, CN Pass & 10-Pull Thank-You Mail"
+      },
+      "deadline": {
+        "zh-hans": "2027-01-05 03:59 (UTC+8) / 04:59 (JST) / 维护前",
+        "ja": "2027年1月5日 04:59 (JST) ／ メンテナンス開始前",
+        "en": "Jan 5, 2027 04:59 JST / 03:59 UTC+8 / before maintenance"
+      }
+    }
+  ]
+}

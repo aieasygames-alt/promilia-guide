@@ -106,6 +106,7 @@ const relatedEntities = entities.filter(e => entity.relatedEntities?.includes(e.
       </div>
       <h1 data-pagefind-meta="title">{entity.names[locale]}</h1>
       <p class="entity-romanized" data-pagefind-meta="description">{entity.romanized}</p>
+      {entity.cv && <p class="entity-cv" data-entity-cv>{ja ? '声優（CV）：' : '日文配音（CV）：'}<strong>{entity.cv[locale]}</strong></p>}
     </header>
 
     {!detailPublished && <p class="notice" data-entity-review-note>{ja ? '公式の人物・生態紹介をまとめたページです。スキルや育成の詳細ガイドは含みません。' : '本页提供官方名称与介绍，暂不含完整技能、培养和实战攻略。'}</p>}
@@ -158,6 +159,7 @@ const relatedEntities = entities.filter(e => entity.relatedEntities?.includes(e.
           <h2>{ja ? '関連する攻略情報' : '相关推荐指南'}</h2>
           <div class="related-list">
             <a href={`/${locale}/systems/combat/`}>{ja ? '戦闘・刻印と装備の入手手順' : '战斗刻印与装备获取流程'}<Icon name="arrow" size={18}/></a>
+            {['chiyo', 'xiaoyu'].includes(entity.id) && <a href={`/${locale}/guides/banner-schedule/`}>{ja ? 'ガチャスケジュールと天井引き継ぎ計算' : '常青卡池日历与保底继承试算'}<Icon name="arrow" size={18}/></a>}
             {relatedEntities.map(related => <a href={`/${locale}/${related.kind === 'character' ? 'characters' : 'kibo'}/${related.id}/`}>{related.names[locale]}<Icon name="arrow" size={18}/></a>)}
             <a href={`/${locale}/guides/launch/`}>{ja ? '配信日と対象地域' : '公测日期与地区'}<Icon name="arrow" size={18}/></a>
             <a href={`/${locale}/guides/download/`}>{ja ? '公式の配布先と端末' : '官方入口与设备速查'}<Icon name="arrow" size={18}/></a>

@@ -7,12 +7,16 @@ title: "キボ攻略：森彩灵蝶の捕獲・鞍と潜能訓練の入手先"
 description: "中国本土の投稿から森彩灵蝶の捕獲、作業台での鞍製作、ホイールへの装備を案内。日本の特典条件や潜能訓練用アイテムの交換先もまとめています。"
 author: Promilia Guide 編集部
 publishedAt: "2026-11-21"
-updatedAt: "2026-12-08"
+updatedAt: "2026-12-09"
 gameVersion: 正式サービス版
 gameRegion: 日本・中国本土、韓国・繁体字版の投稿は別記
 verification: editorial
 status: published
 sourceRefs:
+  - jp-appmedia-amalthea-2026-12-09
+  - jp-appmedia-flunefy-2026-12-09
+  - jp-appmedia-vespervamp-2026-12-09
+  - jp-appmedia-royle-2026-12-09
   - jp-appmedia-mokyun-2026-12-06
   - jp-appmedia-cabbird-2026-12-06
   - cn-taptap-catalog-jobs-2026-12-06
@@ -50,7 +54,7 @@ sourceRefs:
   - kr-community-capture-budget-2026-11-27
   - kr-community-egg-card-2026-11-27
   - tc-community-weekly-materials-2026-11-28
-sourceRevision: 21
+sourceRevision: 22
 translationStatus: published
 aliases:
   - 异色 星彩 闪光
@@ -74,6 +78,8 @@ related:
 order: 13
 minutes: 15
 revisions:
+  - date: "2026-12-09"
+    note: "アマルテイア・フルネフィ・ナイトフォール・ロイレーの個別ガイドへの導線を追加。"
   - date: "2026-12-08"
     note: "潜能訓練補給の繁体字版ショップ入口を見つけやすくし、柯瑞夏の地域別ルートを先頭で比較できるよう整理。"
   - date: "2026-12-06"
@@ -138,10 +144,12 @@ claimRevisions:
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
   jp-preregister-benefits: 1
-translatedFromRevision: 21
+translatedFromRevision: 22
 reviewer: "Codex (December 8 content update; editorial and translation checks; no independent gameplay or human language review)"
-reviewedAt: "2026-12-08"
+reviewedAt: "2026-12-09"
 readerUpdates:
+  - date: "2026-12-09"
+    note: "アマルテイア（No.197）、フルネフィ（No.42）、ナイトフォール（No.175）、シャル専用キボ・ロイレー（No.165A）の個別ガイドに接続。"
   - date: "2026-12-08"
     note: "潜能訓練補給の入口と繁体字版の適用範囲、柯瑞夏の中国本土・日本向けルートを冒頭に整理。"
   - date: "2026-12-06"
@@ -263,7 +271,7 @@ readerUpdates:
 
 [AppMediaの個体攻略](https://appmedia.jp/azurpromilia/80609122)による日本向けのルートです。メインストーリー「暗雲の嵐の中で」をクリア→フリスの「ハーベストバレー南部」へ→幻域獣チャレンジでセレーシャのHPを削る→ステラカードで捕獲、の順です。見つからない場合は、まず主線のクリア状態を確認しましょう。
 
-[幻域獣の総覧](https://appmedia.jp/azurpromilia/80608459)では、アマルテイアはメルトレイクの右上と案内されています。同資料は、アマルテイアとセレーシャを合わせて**週1体までスターリンクできる**と説明しています。どちらを捕獲するか、残り枠を確認してから選びましょう。討伐の再挑戦と捕獲枠は別です。特殊個体やタマゴの説明には資料内で不一致があるため、異色・成功率の保証や卵による別ルートは掲載していません。
+[幻域獣の総覧](https://appmedia.jp/azurpromilia/80608459)では、アマルテイアはメルトレイクの右上と案内されています。同資料は、アマルテイアとセレーシャを合わせて**週1体までスターリンクできる**と説明しています。どちらを捕獲するか、残り枠を確認してから選びましょう。具体的な場所・選択タマゴ・水光支援の詳細は[アマルテイア攻略](/ja/kibo/amalthea/)を参照してください。討伐の再挑戦と捕獲枠は別です。特殊個体やタマゴの説明には資料内で不一致があるため、異色・成功率の保証や卵による別ルートは掲載していません。
 
 ### 中国語の「柯瑞夏」はセレーシャ？図鑑番号と特性で照合
 
@@ -319,7 +327,7 @@ readerUpdates:
 3. [雨墨会黑氏の11月27日・18秒の位置動画](https://www.bilibili.com/video/BV1C61tzUEN1/)も参考になります。約00:06にフリス全体、00:11に川と青い植生のそばのマーカーを表示します。2本の地点を同一とは扱いません。
 4. 到着後は自分の捕獲表示に従って判断します。短編は場所と追跡操作の参考で、固定リポップ、確定捕獲、カード消費枚数の証明ではありません。
 
-分布図の「100%」は捕獲成功率として案内せず、画像上の位置からゲーム内座標も作りません。风音花の中国公測の連続ルート・捕獲実録は未確認です。「岚音花」の検索で見つかった動画は旧二次テストのため、正式版の名前や経路を変更する根拠にしていません。
+分布図の「100%」は捕獲成功率として案内せず、画像上の位置からゲーム内座標も作りません。风音花の中国公測の連続ルート・捕獲実録は未確認です。「岚音花」の検索で見つかった動画は旧二次テストのため、正式版の名前や経路を変更する根拠にしていません。日本版のNo.42進化やEX支援は[フルネフィ攻略](/ja/kibo/flunefy/)へ。飛行マウントの比較には[ナイトフォール（No.175）](/ja/kibo/vespervamp/)とシャル専用キボ[ロイレー（No.165A）](/ja/kibo/royle/)も参照できます。
 
 ### 摩空球を農園用に残すなら何を確認する？
 

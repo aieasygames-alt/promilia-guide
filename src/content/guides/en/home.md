@@ -8,12 +8,14 @@ description: "Plan a useful home production chain: recipe unlocks, farmland, see
   orders, market previews and currency priorities, with regional menu references."
 author: Promilia Guide
 publishedAt: "2026-11-28"
-updatedAt: "2026-12-06"
+updatedAt: "2026-12-09"
 gameVersion: Launch version
 gameRegion: China and Japan official information; Traditional Chinese, China and Korean community reports attributed separately
 verification: editorial
 status: published
 sourceRefs:
+  - jp-appmedia-cooking-2026-12-09
+  - jp-appmedia-coins-2026-12-09
   - jp-appmedia-mokyun-2026-12-06
   - jp-appmedia-cabbird-2026-12-06
   - cn-taptap-catalog-jobs-2026-12-06
@@ -35,16 +37,19 @@ claimRevisions:
   cn-rewards-conditions: 1
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
-sourceRevision: 12
-translatedFromRevision: 12
+sourceRevision: 13
+translatedFromRevision: 13
 translationStatus: published
-reviewer: "Codex (publication authorized December 6; editorial and translation checks, no independent gameplay or human language review)"
-reviewedAt: "2026-12-06"
+reviewer: "Codex (publication authorized December 9; editorial and translation checks, no independent gameplay or human language review)"
+reviewedAt: "2026-12-09"
 aliases:
   - Azur Promilia farm
   - Azur Promilia home
   - Azur Promilia seeds
   - Azur Promilia food
+  - ポトフ
+  - ポカポカポトフ
+  - Pot-au-feu
 related:
   - getting-started
   - resources
@@ -52,6 +57,8 @@ related:
 order: 12
 minutes: 17
 revisions:
+  - date: "2026-12-09"
+    note: "Added Japan cooking station distinctions, 星識 Lv.40 ポカポカポトフ coin selling, capture dishes and market-note settlement tips from AppMedia."
   - date: "2026-12-06"
     note: "Linked individual egg, cultivation and care references for キャバード and feeding-care references for モーキュン."
   - date: "2026-12-05"
@@ -69,6 +76,8 @@ revisions:
     note: Expanded with an attributed launch-day Traditional Chinese community route. Published under
       standing authorization; no independent language review or gameplay test claimed.
 readerUpdates:
+  - date: "2026-12-09"
+    note: "Added Japan cooking tips distinguishing 調理鍋 from 調理場, 星識 Lv.40 ポカポカポトフ selling, capture dishes and 行商の手記 shipment timing."
   - date: "2026-12-06"
     note: "Linked individual egg, cultivation and care references for キャバード and feeding-care references for モーキュン."
   - date: "2026-12-05"
@@ -275,5 +284,18 @@ If a station still stops, read its message and check **seeds or ingredients → 
 ## Japan housing is separate from production unlocks
 
 Japan’s [launch announcement](https://azurpromilia.jp/news/5225) lists farm housing, **寮**, for character interactions. 塗山小玉’s **春還る花亭** is listed until **January 5, 2027, 04:59 JST**; メーツァ’s **翠緑の秘苑** is a permanent sale. Decorations, pajamas and avatar items do not establish a production bonus or mandatory farming purchase.
+
+<span id="japan-cooking-potaufeu"></span>
+## Japan cooking and ポカポカポトフ: check 調理場 vs. 調理鍋
+
+**Before planning late-game coin sales around ポカポカポトフ, check both your 星識 level and which kitchen station is built: it cannot be crafted in the starter 調理鍋.** Per Japan-oriented [AppMedia cooking](https://appmedia.jp/azurpromilia/80619340) and [coin-farming](https://appmedia.jp/azurpromilia/80588623) guides checked December 9, dishes split across three distinct roles:
+
+| Role (Japan reference) | Dish & station | Unlock & key detail | Scope limit |
+| --- | --- | --- | --- |
+| Working Kibo food | ポポクッキー（小） (調理鍋) | Uses 4 units of a single ingredient to keep Kibo fed at low cost | Cross-region ingredient parity not tested |
+| Late-game coin sales | ポカポカポトフ (調理場) | 調理場 unlocks at 星識 Lv.35 via 工作工房; dish unlocks at 星識 Lv.40 and sells for 3,024 at normal quality | Cannot be cooked in 調理鍋; hourly net profit unverified |
+| Capture support | 友愛団子 / 幸運の蒸しパン | 友愛団子 prevents wild Kibo HP dropping below 1% for 30s; 幸運の蒸しパン slightly boosts capture rate for 60s | Does not guarantee capture; reserve ingredients first |
+
+When shipping processed goods or dishes for coins, open **行商の手記** from the order board to check today’s and tomorrow’s price-up items, then place easily supplied dishes into the shipment box on their bonus day and wait for regular settlement instead of selling early when currency is not urgent. Exact ingredient lists and China price parity remain unverified.
 
 If the home is still locked, follow your current quest and its requirements through [the beginner guide](/en/guides/getting-started/). Once it is open, finish one chain from demand to ingredients, processing and delivery, then expand.

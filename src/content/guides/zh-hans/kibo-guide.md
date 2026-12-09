@@ -7,12 +7,16 @@ title: "蓝色星原奇波攻略：森彩灵蝶捕获、鞍具与潜能培养"
 description: "森彩灵蝶在哪抓、抓到为什么不能飞？按公测作者原图整理雾叶密林捕获、珍贵的星结卡、工作台鞍具和轮盘装备步骤，附潜能补给与活动领取。"
 author: Promilia Guide 编辑部
 publishedAt: "2026-11-21"
-updatedAt: "2026-12-08"
+updatedAt: "2026-12-09"
 gameVersion: 公测正式版
 gameRegion: 中国大陆、日本；韩语／繁中社区记录分区说明
 verification: editorial
 status: published
 sourceRefs:
+  - jp-appmedia-amalthea-2026-12-09
+  - jp-appmedia-flunefy-2026-12-09
+  - jp-appmedia-vespervamp-2026-12-09
+  - jp-appmedia-royle-2026-12-09
   - jp-appmedia-mokyun-2026-12-06
   - jp-appmedia-cabbird-2026-12-06
   - cn-taptap-catalog-jobs-2026-12-06
@@ -50,7 +54,7 @@ sourceRefs:
   - kr-community-capture-budget-2026-11-27
   - kr-community-egg-card-2026-11-27
   - tc-community-weekly-materials-2026-11-28
-sourceRevision: 21
+sourceRevision: 22
 translationStatus: published
 aliases:
   - 异色 星彩 闪光
@@ -74,6 +78,8 @@ related:
 order: 13
 minutes: 15
 revisions:
+  - date: "2026-12-09"
+    note: "接通阿玛尔蒂亚（No.197）、风音花／フルネフィ（No.42）、怯影之翼（No.175）与ロイレー（No.165A）独立详情页。"
   - date: "2026-12-08"
     note: "将繁中版潜能训练商店证据和柯瑞夏分地区路径速览前置；保留国服任务名、坐标与跨服规则边界。"
   - date: "2026-12-06"
@@ -134,9 +140,11 @@ claimRevisions:
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
   jp-preregister-benefits: 1
-reviewer: "Codex (December 8 content update; editorial and translation checks; no independent gameplay or human language review)"
-reviewedAt: "2026-12-08"
+reviewer: "Codex (December 9 content update; editorial and translation checks; no independent gameplay or human language review)"
+reviewedAt: "2026-12-09"
 readerUpdates:
+  - date: "2026-12-09"
+    note: "新增阿玛尔蒂亚（No.197）、风音花／フルネフィ（No.42）、怯影之翼／ナイトフォール及夏儿专属坐骑ロイレー（No.165A）详情入口。"
   - date: "2026-12-08"
     note: "新增奇波训练补给和柯瑞夏地区路线的快速入口，强化繁中版截图及未知信息的说明。"
   - date: "2026-12-06"
@@ -286,7 +294,7 @@ readerUpdates:
 
 依据[AppMedia个体攻略](https://appmedia.jp/azurpromilia/80609122)：完成主线「暗雲の嵐の中で」→前往フリス的「ハーベストバレー南部」→进入幻域兽挑战→削减目标HP后使用「ステラカード」捕获。目标是上表对应的セレーシャ；未满足主线时先回任务列表。该日文任务名不直接充当国服任务名。
 
-[幻域兽总览](https://appmedia.jp/azurpromilia/80608459)称アマルテイア位于メルトレイク右上，且二者**共用每周1体的捕获机会**。选择前先看当周剩余次数；重复讨伐与捕获次数不是一回事。第三方文章的异色和选蛋表述存在不一致，本页不提供异色保证、固定成功率或另一条选蛋路线。
+[幻域兽总览](https://appmedia.jp/azurpromilia/80608459)称アマルテイア位于メルトレイク右上，且二者**共用每周1体的捕获机会**。选择前先看当周剩余次数；重复讨伐与捕获次数不是一回事。具体位置、选蛋与水光增伤对比见[阿玛尔蒂亚（アマルテイア）攻略](/zh-hans/kibo/amalthea/)。第三方文章的异色和选蛋表述存在不一致，本页不提供异色保证、固定成功率或另一条选蛋路线。
 
 另找到[映空Evileve11月27日的第二分集「抓捕全流程」](https://www.bilibili.com/video/BV1WW1JztE5D/?p=2)，时长21:54；第一分集仅01:35，观看时需选第二集。已确认第二集开头的战斗画面，但约一分钟后出现登录限制，未核完整段及片尾，不能将作者的分集标题认定为本站验证过的“全程无剪辑”。它也未补齐中文任务名、数字坐标或主线解锁全过程。
 
@@ -310,7 +318,7 @@ readerUpdates:
 3. [雨墨会黑11月27日的18秒位置视频](https://www.bilibili.com/video/BV1C61tzUEN1/)提供另一处缩放地图参考：约00:06看弗利斯大图，00:11看河道与蓝色植被旁标记。两位作者展示的点不必视为同一点。
 4. 到场后按当前星结提示决定是否投卡。上述短片主要支持找位置和追踪操作，不证明固定刷新时间、必定成功或统一卡片消耗。
 
-分布图上的“100%”标记不在这里解释为捕获成功率，也不将图片像素换算成游戏数字坐标。风音花的中文连续带跑与捕获实录仍未核到；检索到的“岚音花”视频明确属于旧二测，不能据此改写正式服名称或获取路线。
+分布图上的“100%”标记不在这里解释为捕获成功率，也不将图片像素换算成游戏数字坐标。风音花的中文连续带跑与捕获实录仍未核到；检索到的“岚音花”视频明确属于旧二测，不能据此改写正式服名称或获取路线。需要查 No.42 日本向捕获、二段进化与 EX 强度支援时，可查看[风音花／フルネフィ实用详情](/zh-hans/kibo/flunefy/)；飞行坐骑另可对照[怯影之翼／ナイトフォール](/zh-hans/kibo/vespervamp/)与夏儿专属坐骑[ロイレー（No.165A）](/zh-hans/kibo/royle/)。
 
 ### 摩空球抓到后可以留作什么用途？
 

@@ -7,7 +7,7 @@ title: "アズプロの特典と12月の期限：キボ偵察隊・地域別報�
 description: "12月17日の限定観測とキボ偵察隊、ストーリーの別期限、中国本土游记の任務更新・ポイント規則を整理。感謝メール、Web報酬、投稿抽選も区別。"
 author: Promilia Guide 編集部
 publishedAt: "2026-11-21"
-updatedAt: "2026-12-06"
+updatedAt: "2026-12-09"
 gameVersion: 正式サービス版
 gameRegion: 日本・中国本土・繁体字版（地域別に記載）
 verification: official
@@ -38,9 +38,9 @@ sourceRefs:
   - tc-thanks-mail-2026-11-27
   - jp-thanks-mail-2026-11-27
   - jp-redeem-azpr1126-2026-11-26
-sourceRevision: 20
+sourceRevision: 21
 translationStatus: published
-translatedFromRevision: 20
+translatedFromRevision: 21
 aliases:
   - リソース計画
   - 序盤攻略
@@ -51,6 +51,7 @@ aliases:
   - クロディーメ 入手
   - アニス 配布
 related:
+  - banner-schedule
   - getting-started
   - banner-rules
   - reroll
@@ -132,8 +133,10 @@ claimRevisions:
   cn-test-recharge-return: 1
   cn-preregister-mail-benefits: 1
 reviewer: Codex（按既有开发发布授权进行内容复审）
-reviewedAt: "2026-12-06"
+reviewedAt: "2026-12-09"
 readerUpdates:
+  - date: "2026-12-09"
+    note: "12月期限の冒頭から12月17日源千代予定と天井引き継ぎを扱うガチャスケジュールページへの導線を追加しました。"
   - date: "2026-12-06"
     note: "12月の期限表、中国本土游记の日常・週常更新と当期ポイント規則、コミュニティ企画と偵察隊の違いを追加。"
   - date: "2026-12-05"
@@ -155,7 +158,7 @@ readerUpdates:
 <span id="december-deadlines"></span>
 ## 12月の期限：利用する地域と受取先を先に確認
 
-**12月17日に終了するのは初回限定観測とキボ偵察隊です。小玉のストーリーイベントと中国本土の游记には別の期限があります。** 以下は告知の日程です。現在の対象・進度・受取状態は、利用している地域のゲーム内で確認してください。
+**12月17日に終了するのは初回限定観測とキボ偵察隊です。小玉のストーリーイベントと中国本土の游记には別の期限があります。** 以下は告知の日程です。現在の対象・進度・受取状態は、利用している地域のゲーム内で確認してください。次回12月17日の源千代予定と天井引き継ぎの比較は[ガチャスケジュール](/ja/guides/banner-schedule/)を参照できます。
 
 | 対象版・項目 | 告知の終了時刻 | 終了前の確認 |
 | --- | --- | --- |

@@ -20,3 +20,36 @@ test('post-launch guides expose regional evidence, event dates and community att
     await expect(page.locator('.prose a[href="https://www.taptap.cn/moment/875181885217573464"]')).toBeVisible();
   }
 });
+
+test('evergreen banner schedule separates official closing times from Dec 17 Gen Chiyo previews and calculates pity carryover', async ({ page }) => {
+  await page.setViewportSize({ width: 320, height: 850 });
+  for (const locale of ['zh-hans', 'ja', 'en']) {
+    await page.goto(`/${locale}/guides/banner-schedule/`);
+    const board = page.locator('[data-banner-schedule]');
+    await expect(board).toBeVisible();
+    await expect(board.locator('[data-banner-id="xiaoyu-char-1"]')).toContainText(locale === 'zh-hans' ? '涂山小玉' : '塗山小玉');
+    await expect(board.locator('[data-banner-id="chiyo-char-1"]')).toContainText('源千代');
+    await expect(board.locator('[data-banner-id="chiyo-char-1"]')).toContainText('焔心を秘めし刀');
+    await expect(board.locator(`a[href="/${locale}/characters/xiaoyu/"]`)).toBeVisible();
+    await expect(board.locator(`a[href="/${locale}/characters/chiyo/"]`)).toBeVisible();
+
+    const calc = board.locator('[data-pity-calculator]');
+    await calc.locator('select[name="poolKind"]').selectOption('character');
+    await calc.locator('input[name="currentPity"]').fill('40');
+    await calc.locator('input[name="tickets"]').fill('35');
+    await calc.locator('button[type="submit"]').click();
+    await expect(calc.locator('[data-pity-result="remaining"]')).toHaveText('50');
+    await expect(calc.locator('[data-pity-result="shortfall"]')).toHaveText('15');
+    await expect(calc.locator('[data-pity-result="surplus"]')).toHaveText('0');
+
+    await calc.locator('select[name="poolKind"]').selectOption('anima');
+    await calc.locator('input[name="currentPity"]').fill('30');
+    await calc.locator('input[name="tickets"]').fill('70');
+    await calc.locator('button[type="submit"]').click();
+    await expect(calc.locator('[data-pity-result="remaining"]')).toHaveText('50');
+    await expect(calc.locator('[data-pity-result="shortfall"]')).toHaveText('0');
+    await expect(calc.locator('[data-pity-result="surplus"]')).toHaveText('20');
+
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  }
+});

@@ -345,5 +345,241 @@
       "ja": "攻略を読むための説明用語です。地域の原表記を区別し、英語版の公式訳や全効果の一致を示すものではありません。",
       "en": "Reading aid used by these guides. Regional source labels stay distinct; this is not an official English client translation or proof of identical effects."
     }
+  },
+  {
+    "id": "vespervamp",
+    "zh": "怯影之翼",
+    "ja": "ナイトフォール",
+    "jaStatus": "verified",
+    "en": "Vespervamp (ナイトフォール / 怯影之翼)",
+    "nameStatus": "regional-official",
+    "aliases": [
+      "VESPERVAMP",
+      "ナイトフォール",
+      "怯影之翼"
+    ],
+    "sourceRefs": [
+      "cn-official-character-kibo-2026-11-14",
+      "jp-official-kibo-2026-11-14",
+      "jp-appmedia-vespervamp-2026-12-09"
+    ],
+    "note": {
+      "zh-hans": "两地官方图鉴名称与拉丁字样 VESPERVAMP；不构成官方完整多语表或英文客户端正式名确认。",
+      "ja": "日中公式サイトの名称とラテン文字表記（VESPERVAMP）です。公式3言語対照表や英語版クライアント名の確認ではありません。",
+      "en": "Regional official catalog names and VESPERVAMP lettering. This does not establish an official multilingual table or confirmed English client name."
+    }
+  },
+  {
+    "id": "royle",
+    "zh": "ロイレー（夏儿专属奇波）",
+    "ja": "ロイレー",
+    "jaStatus": "verified",
+    "en": "ロイレー (Royle / No.165A)",
+    "nameStatus": "editorial",
+    "aliases": [
+      "ロイレー",
+      "Royle",
+      "No.165A"
+    ],
+    "sourceRefs": [
+      "jp-appmedia-royle-2026-12-09",
+      "jp-appmedia-charle-2026-12-09"
+    ],
+    "note": {
+      "zh-hans": "日本向第三方攻略中记载的夏儿（シャル）羁绊 Lv.6 专属奇波名与编号；中文正式译名和英文客户端名称尚未核实。",
+      "ja": "日本向け第三者攻略に記載されたシャルの絆Lv.6専用キボ名（No.165A）です。中国本土版・英語版の正式名称は未確認です。",
+      "en": "Japanese guide name (No.165A) for Charle's Bond Lv.6 exclusive Kibo. Official Chinese localization and English client names remain unverified."
+    }
+  },
+  {
+    "id": "charle",
+    "zh": "夏儿",
+    "ja": "シャル",
+    "jaStatus": "verified",
+    "en": "Charle (シャル / 夏儿)",
+    "nameStatus": "regional-official",
+    "aliases": [
+      "夏儿",
+      "夏兒",
+      "シャル",
+      "Charle"
+    ],
+    "sourceRefs": [
+      "cn-home-character-roster-2026-12-06",
+      "jp-home-character-roster-2026-12-06",
+      "jp-appmedia-charle-2026-12-09"
+    ],
+    "note": {
+      "zh-hans": "中国大陆官网展示「夏儿」与日本官网展示「シャル」；攻略中对照日文配队资料，不代表官方完整多语表或英文客户端正式名称。",
+      "ja": "中国本土公式の「夏儿」と日本公式の「シャル」の表記です。公式多言語対照表や英語クライアント名の確定ではありません。",
+      "en": "Regional official names 夏儿 (China) and シャル (Japan). Not an official three-language table or confirmed English client name."
+    }
+  },
+  {
+    "id": "protagonist",
+    "zh": "主人公（星临者）",
+    "ja": "主人公（星臨者）",
+    "jaStatus": "verified",
+    "en": "Protagonist (星臨者 / 星临者)",
+    "nameStatus": "regional-official",
+    "aliases": [
+      "主人公",
+      "星临者",
+      "星臨者",
+      "Protagonist"
+    ],
+    "sourceRefs": [
+      "cn-launch-benefits-2026-11-20",
+      "jp-public-launch-2026-11-26",
+      "jp-appmedia-protagonist-2026-12-09"
+    ],
+    "note": {
+      "zh-hans": "两地官方公告使用的主角称谓（星临者／星臨者）；与日本第三方攻略中的「主人公」对应说明。",
+      "ja": "両地域の公式告知で用いられる呼称（星臨者／星临者）と、攻略記事の「主人公」表記の整理です。",
+      "en": "Official regional titles for the player character (星臨者 / 星临者) alongside the Japanese guide label 主人公; English client text remains unverified."
+    }
+  },
+  {
+    "id": "cathbelle",
+    "zh": "姬瑟贝露",
+    "ja": "キャスベル",
+    "jaStatus": "verified",
+    "en": "Cathbelle (キャスベル / 姬瑟贝露)",
+    "nameStatus": "regional-official",
+    "aliases": [
+      "姬瑟贝露",
+      "姬瑟貝露",
+      "キャスベル",
+      "Cathbelle"
+    ],
+    "sourceRefs": [
+      "cn-official-character-kibo-2026-11-14",
+      "jp-official-character-2026-11-14",
+      "jp-appmedia-cathbelle-2026-12-09"
+    ],
+    "note": {
+      "zh-hans": "两地官网人物表记（姬瑟贝露／キャスベル）与拉丁标识 Cathbelle；不代表英文客户端正式名或两服同数值。",
+      "ja": "日中公式サイトのキャラクター名とラテン表記（Cathbelle）です。英語クライアント名や数値の一致は未確認です。",
+      "en": "Regional official names 姬瑟贝露 and キャスベル with Cathbelle lettering; English client name and cross-region numerical parity remain unverified."
+    }
+  },
+  {
+    "id": "lanko",
+    "zh": "兰香子",
+    "ja": "蘭香子",
+    "jaStatus": "verified",
+    "en": "Lanko (蘭香子 / 兰香子)",
+    "nameStatus": "regional-official",
+    "aliases": [
+      "兰香子",
+      "蘭香子",
+      "Lanko",
+      "Ranko"
+    ],
+    "sourceRefs": [
+      "cn-home-character-roster-2026-12-06",
+      "jp-home-character-roster-2026-12-06",
+      "jp-appmedia-lanko-2026-12-09"
+    ],
+    "note": {
+      "zh-hans": "国服与日服官网公开角色名（兰香子／蘭香子）；英文客户端正式拼写仍待核实。",
+      "ja": "日中公式サイトに掲載された表記（蘭香子／兰香子）です。英語クライアントの正式表記は未確認です。",
+      "en": "Regional official names 兰香子 and 蘭香子; confirmed English client spelling remains unverified."
+    }
+  },
+  {
+    "id": "amalthea",
+    "zh": "阿玛尔蒂亚（アマルテイア）",
+    "ja": "アマルテイア",
+    "jaStatus": "verified",
+    "en": "Amalthea (アマルテイア / No.197)",
+    "nameStatus": "editorial",
+    "aliases": [
+      "阿玛尔蒂亚",
+      "阿瑪爾蒂亞",
+      "アマルテイア",
+      "Amalthea",
+      "No.197"
+    ],
+    "sourceRefs": [
+      "jp-appmedia-amalthea-2026-12-09",
+      "jp-appmedia-phantom-2026-12-01"
+    ],
+    "note": {
+      "zh-hans": "日本向第三方攻略中的幻域兽名称与编号 No.197；中文「阿玛尔蒂亚」为常见音译参考，尚未取得官方多语对照表。",
+      "ja": "日本向け第三者攻略における幻域獣No.197の表記です。中国本土版・英語版の公式多言語表は未確認です。",
+      "en": "Japanese guide name (No.197) for the Melt Lake phantom beast; official Chinese and English client names remain unverified."
+    }
+  },
+  {
+    "id": "flunefy",
+    "zh": "风音花（フルネフィ）",
+    "ja": "フルネフィ",
+    "jaStatus": "verified",
+    "en": "Flunefy (フルネフィ / No.42)",
+    "nameStatus": "editorial",
+    "aliases": [
+      "风音花",
+      "風音花",
+      "フルネフィ",
+      "Flunefy",
+      "No.42"
+    ],
+    "sourceRefs": [
+      "jp-appmedia-flunefy-2026-12-09",
+      "jp-appmedia-kibo-maps-2026-12-03",
+      "cn-community-xiaoyu-shicha-2026-11-26"
+    ],
+    "note": {
+      "zh-hans": "日本向攻略「フルネフィ」与中文公测配装帖「风音花」通过第三方编号 No.42 并列，不构成官方多语表或英文客户端名称确认。",
+      "ja": "日本の「フルネフィ」と中国本土投稿の「风音花」を第三者図鑑番号No.42で並記しています。公式対照表ではありません。",
+      "en": "No.42 links Japan's フルネフィ and China community label 风音花 via third-party numbering rather than an official multilingual table."
+    }
+  },
+  {
+    "id": "chiyo",
+    "zh": "源千代",
+    "ja": "源千代（みなもとちよ）",
+    "jaStatus": "verified",
+    "en": "Minamoto Chiyo (源千代)",
+    "nameStatus": "regional-official",
+    "aliases": [
+      "源千代",
+      "みなもとちよ",
+      "Minamoto Chiyo",
+      "Gen Chiyo"
+    ],
+    "sourceRefs": [
+      "cn-home-character-preview-2026-11-26",
+      "jp-home-character-roster-2026-12-06",
+      "jp-appmedia-banner-schedule-2026-12-09"
+    ],
+    "note": {
+      "zh-hans": "国服与日服官网公开角色名（暗属性·爆发·五星预览）；12月17日限定卡池「焔心を秘めし刀」日程出自日本第三方资料，英文客户端正式拼写仍待核实。",
+      "ja": "日中公式サイトで公開されたキャラ名（中国本土表記：暗・爆発・星5）。12月17日の「焔心を秘めし刀」予定はAppMedia記載によるもので、英語正式名は未確認です。",
+      "en": "Regional official preview name 源千代 (Dark / Burst 5-star in China); Dec 17 banner schedule comes from Japan third-party guides and official English spelling remains unverified."
+    }
+  },
+  {
+    "id": "flame-heart-banner",
+    "zh": "焔心を秘めし刀 / 孤剣は鞘へ（日服下期预告池名）",
+    "ja": "焔心を秘めし刀 / 孤剣は鞘へ",
+    "jaStatus": "unverified",
+    "en": "焔心を秘めし刀 / 孤剣は鞘へ (Dec 17 schedule labels)",
+    "nameStatus": "editorial",
+    "aliases": [
+      "焔心を秘めし刀",
+      "孤剣は鞘へ",
+      "源千代卡池",
+      "焰心秘刃"
+    ],
+    "sourceRefs": [
+      "jp-appmedia-banner-schedule-2026-12-09"
+    ],
+    "note": {
+      "zh-hans": "12月9日日本 AppMedia 卡池日程刊载的12/17–1/5预告池名（角色源千代／アニマ栏空）；国服正式译名及官方维护通知尚未发布。",
+      "ja": "12月9日確認のAppMediaガチャスケジュール（12/17〜1/5予定）に掲載されたガチャ名。公式のお知らせ・中国本土版名称はまだ確認できていません。",
+      "en": "Dec 17–Jan 5 banner titles listed on AppMedia's Japan schedule (源千代 character banner and companion anima banner); official regional announcements remain pending."
+    }
   }
 ]

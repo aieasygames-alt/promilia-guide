@@ -7,12 +7,16 @@ title: "Azur Promilia Combat Guide: Xiaoyu Build, Teams & Kibo"
 description: "Xiaoyu team and anima alternatives, mark triggers and an equipment acquisition-to-inheritance route. Japan and China sources are separated with original client names."
 author: Promilia Guide
 publishedAt: "2026-11-28"
-updatedAt: "2026-12-06"
+updatedAt: "2026-12-09"
 gameVersion: Launch version
 gameRegion: "Japan and China build sources separated; Traditional Chinese material routes separately attributed"
 verification: editorial
 status: published
 sourceRefs:
+  - jp-appmedia-protagonist-2026-12-09
+  - jp-appmedia-charle-2026-12-09
+  - jp-appmedia-cathbelle-2026-12-09
+  - jp-appmedia-lanko-2026-12-09
   - jp-appmedia-anais-2026-12-06
   - cn-home-character-roster-2026-12-06
   - jp-anais-profile-2026-12-06
@@ -33,11 +37,11 @@ sourceRefs:
   - tc-community-map-travel-2026-11-28
 claimRefs: []
 claimRevisions: {}
-sourceRevision: 12
-translatedFromRevision: 12
+sourceRevision: 13
+translatedFromRevision: 13
 translationStatus: published
-reviewer: "Codex (publication authorized December 6; editorial and translation checks, no independent gameplay or human language review)"
-reviewedAt: "2026-12-06"
+reviewer: "Codex (publication authorized December 9; editorial and translation checks, no independent gameplay or human language review)"
+reviewedAt: "2026-12-09"
 aliases:
   - Xiaoyu build
   - 涂山小玉
@@ -51,6 +55,8 @@ related:
 order: 7
 minutes: 15
 revisions:
+  - date: "2026-12-09"
+    note: "Added links to individual Protagonist, Charle, Cathbelle and Lanko practical guides."
   - date: "2026-12-06"
     note: "Localization review: labeled the モフリーネ detail link as Japanese and retained the original regional name."
   - date: "2026-12-06"
@@ -72,6 +78,8 @@ revisions:
   - date: "2026-11-28"
     note: Added attributed launch material, exchange and teleport routes from Traditional Chinese posts and screenshots, with regional limits. Published under standing development and deployment authorization; no independent gameplay or language review claimed.
 readerUpdates:
+  - date: "2026-12-09"
+    note: "Linked practical English character guides for Protagonist, Charle, Cathbelle and Lanko."
   - date: "2026-12-06"
     note: "Localization review: labeled the モフリーネ detail link as Japanese and retained the original regional name."
   - date: "2026-12-06"
@@ -112,7 +120,7 @@ checklist:
 
 For the second charged-attack form, the base route is to keep holding attack after the third normal hit. A branch immediately after 星響 is listed under the **second duplicate upgrade**, so do not assume that route is available on an unupgraded character. Midgame 旅路の錬磨 uses a 星響 trigger; the advanced 慈悲の光 set uses healing. These are Japan-oriented references, without a controlled damage comparison or proof of identical China parameters. Anais is lettering on the regional official websites, not a verified English client term.
 
-Read the individual guide in [Chinese](/zh-hans/characters/anais/) or [Japanese](/ja/characters/anais/).
+Read the individual guide in [English](/en/characters/anais/), [Chinese](/zh-hans/characters/anais/) or [Japanese](/ja/characters/anais/), or compare [Protagonist](/en/characters/protagonist/), [Charle](/en/characters/charle/), [Cathbelle](/en/characters/cathbelle/) and [Lanko](/en/characters/lanko/).
 
 <span id="xiaoyu-build"></span>
 ## Japan Xiaoyu build: supply marks before replacing equipment

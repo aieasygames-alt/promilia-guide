@@ -7,7 +7,7 @@ title: "蓝色星原公测福利：12月活动期限、奇波侦查队与游记"
 description: "整理12月17日卡池与奇波侦查队截止、国服游记任务刷新和点数上限口径、社区奇波征集，以及三地感谢礼与网页奖励领取条件。"
 author: Promilia Guide 编辑部
 publishedAt: "2026-11-21"
-updatedAt: "2026-12-06"
+updatedAt: "2026-12-09"
 gameVersion: 公测正式版
 gameRegion: 中国大陆、日本、繁中（分地区说明）
 verification: official
@@ -38,7 +38,7 @@ sourceRefs:
   - tc-thanks-mail-2026-11-27
   - jp-thanks-mail-2026-11-27
   - jp-redeem-azpr1126-2026-11-26
-sourceRevision: 20
+sourceRevision: 21
 translationStatus: published
 aliases:
   - 开荒资源
@@ -50,6 +50,7 @@ aliases:
   - 公测奖励没到账
   - 星彩・クロディーメ
 related:
+  - banner-schedule
   - getting-started
   - banner-rules
   - reroll
@@ -129,8 +130,10 @@ claimRevisions:
   cn-test-recharge-return: 1
   cn-preregister-mail-benefits: 1
 reviewer: Codex（按既有开发发布授权进行内容复审）
-reviewedAt: "2026-12-06"
+reviewedAt: "2026-12-09"
 readerUpdates:
+  - date: "2026-12-09"
+    note: "在12月活动期限节增加前往12月17日源千代与常青卡池日历的直达链接。"
   - date: "2026-12-06"
     note: "补12月活动截止对照、国服游记日常／周常刷新及本期任务点数规则，区分社区星结征集与游戏内侦查队。"
   - date: "2026-12-05"
@@ -152,7 +155,7 @@ readerUpdates:
 <span id="december-deadlines"></span>
 ## 12月活动期限：先看所在地区，再排领取顺序
 
-**12月17日先到期的是首期限定卡池和奇波侦查队；日服小玉剧情活动、国服游记另有期限。** 下表是公告日程，当前开放状态、目标进度和可领取奖励仍须进入对应地区客户端确认。
+**12月17日先到期的是首期限定卡池和奇波侦查队；日服小玉剧情活动、国服游记另有期限。** 下表是公告日程，当前开放状态、目标进度和可领取奖励仍须进入对应地区客户端确认；换池决策与12月17日下期源千代预告见[常青卡池日历](/zh-hans/guides/banner-schedule/)。
 
 | 地区／项目 | 公告截止时间 | 截止前检查什么 |
 | --- | --- | --- |

@@ -21,6 +21,7 @@ import { sources, claims } from '../../../lib/facts';
 import { effectiveSourceRefs, publicationIssues } from '../../../lib/editorial.mjs';
 import RelatedQuestions from '../../../components/RelatedQuestions.astro';
 import PlanningTools from '../../../components/PlanningTools.astro';
+import BannerSchedule from '../../../components/BannerSchedule.astro';
 import HomeWorkforce from '../../../components/HomeWorkforce.astro';
 import { workforceCopy } from '../../../data/home-workforce';
 import { planningCopy } from '../../../data/planning-tools';
@@ -56,6 +57,7 @@ const toc = [
   ...(en && data.contentId === 'global-release' ? [{ id: 'english-release-answer', text: 'Global English release date' }] : []),
   ...(data.contentId === 'global-release' ? [{ id: 'regional-gateway-title', text: en ? 'Official regional entries' : locale === 'ja' ? '地域別の公式入口' : '各地区官方入口' }] : []),
   ...(planningKind ? [{ id: 'practical-planner', text: planningCopy[locale][planningKind].title }] : []),
+  ...(data.contentId === 'banner-schedule' ? [{ id: 'banner-schedule-board', text: en ? 'Banner Schedule & Pity Carryover' : locale === 'ja' ? 'ガチャ日程・引き継ぎ試算' : '卡池日历与保底继承试算' }] : []),
   ...headings.filter((heading) => heading.depth === 2).map((heading) => ({ id: heading.slug, text: heading.text })),
   ...(data.contentId === 'home' ? [{ id: 'home-workforce', text: workforceCopy[locale].title }] : []),
   ...(hasDistribution ? [{ id: 'distribution-title', text: en ? 'Entries by region and device' : locale === 'ja' ? '地域・端末の早見表' : '地区与设备速查' }] : []),
@@ -78,6 +80,7 @@ const schema = [
       {data.contentId === 'redeem-codes' && <AnnouncedCodes locale={locale}/>}
       {isRedeemCodes && <RedeemCodeBox locale={referenceLocale}/>}
       {en && data.contentId === 'redeem-codes' && <EnglishCodeStatus/>}
+      {data.contentId === 'banner-schedule' && <BannerSchedule locale={locale}/>}
       {planningKind && <PlanningTools locale={locale} kind={planningKind}/>}
       <div class="prose"><Content/></div>
       {data.contentId === 'home' && <HomeWorkforce locale={locale}/>}

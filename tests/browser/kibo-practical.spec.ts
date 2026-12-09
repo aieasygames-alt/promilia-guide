@@ -5,15 +5,21 @@ for (const locale of ['zh-hans', 'ja', 'en']) {
     await page.setViewportSize({ width: 320, height: 850 });
     await page.goto(`/${locale}/kibo/`);
     const index = page.locator('[data-kibo-practical-index]');
-    await expect(index.locator('[data-kibo-guide]')).toHaveCount(5);
-    for (const id of ['phantomfly', 'krisha', 'downybrinny']) {
+    await expect(index.locator('[data-kibo-guide]')).toHaveCount(9);
+    for (const id of ['phantomfly', 'krisha', 'downybrinny', 'vespervamp', 'royle', 'amalthea', 'flunefy']) {
       const href = `/${locale}/kibo/${id}/`;
-      await expect(page.locator(`[data-kibo-introduction="${id}"] a[href="${href}"]`)).toBeVisible();
+      if (['phantomfly', 'krisha', 'downybrinny'].includes(id)) {
+        await expect(page.locator(`[data-kibo-introduction="${id}"] a[href="${href}"]`)).toBeVisible();
+      }
       await index.locator(`[data-kibo-guide="${id}"] a[href="${href}"]`).click();
       if (locale === 'en') {
         await expect(page.locator('[data-entity-detail]')).toHaveAttribute('data-detail-status', 'published');
         await expect(page.locator('#gameplay-sources a').first()).toBeVisible();
         await expect(page.locator('html')).toHaveAttribute('lang', 'en');
+        if (id === 'vespervamp') await expect(page.locator('#flight')).toBeVisible();
+        if (id === 'royle') await expect(page.locator('#unlock')).toBeVisible();
+        if (id === 'amalthea') await expect(page.locator('#location-weekly')).toBeVisible();
+        if (id === 'flunefy') await expect(page.locator('#evolution')).toBeVisible();
       } else {
         await expect(page.locator('[data-entity-detail]')).toHaveAttribute('data-detail-status', 'published');
         await expect(page.locator('#gameplay-sources a').first()).toBeVisible();
@@ -25,6 +31,10 @@ for (const locale of ['zh-hans', 'ja', 'en']) {
         }
         if (id === 'phantomfly') await expect(page.locator('#saddle ol li')).toHaveCount(3);
         if (id === 'downybrinny') await expect(page.locator('#check-before-spending')).toBeVisible();
+        if (id === 'vespervamp') await expect(page.locator('#flight')).toContainText('690');
+        if (id === 'royle') await expect(page.locator('#unlock')).toContainText('Lv.6');
+        if (id === 'amalthea') await expect(page.locator('#location-weekly')).toContainText('メルトレイク');
+        if (id === 'flunefy') await expect(page.locator('#evolution')).toContainText('Lv.60');
       }
       expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
       await page.goto(`/${locale}/kibo/`);

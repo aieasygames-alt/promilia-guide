@@ -1,0 +1,412 @@
+---
+import type { Locale } from '../lib/content';
+import scheduleData from '../data/banner-schedule.json';
+
+interface Props {
+  locale: Locale;
+}
+const { locale } = Astro.props;
+
+const copy = {
+  'zh-hans': {
+    kicker: 'PROMILIA BANNER CALENDAR',
+    title: '卡池日历与保底继承试算',
+    intro: '先分清“官方已确认结束时刻”与“日本第三方站刊载的下期预告日程”；同类限定保底自动跨期继承，但角色池、灵子池、新手池与常驻池彼此独立计算。',
+    activeHeading: '当期进行中（官方公告）',
+    upcomingHeading: '12/17 预告档期（日服第三方日程·待官宣）',
+    officialBadge: '官方公告已核',
+    pendingBadge: '第三方预告 · 待官宣',
+    pityPrefix: '保底上限：',
+    charProfile: '查看角色前瞻与攻略',
+    calcTitle: '12/17 跨期保底与票券试算',
+    calcIntro: '输入当前同类限定池已垫抽数与手里存票，计算跨入下期后至多还需补足的抽数。',
+    poolLabel: '限定池类别',
+    poolChar: '限定角色观测（90 抽保底 · 100% 当期 UP）',
+    poolAnima: '限定灵子 / アニマ观测（80 抽保底 · 100% 当期 UP）',
+    pityLabel: '当前同类池已垫抽数（连续未出 5★）',
+    ticketsLabel: '当前已备好对应限定票数（不含新手/常驻券）',
+    calculate: '计算跨期差额',
+    reset: '重置',
+    blank: '输入已垫抽数与持有票数后点击计算。',
+    invalid: '请输入合法整数：角色池已垫 0–89，灵子池已垫 0–79，票数 0–1000。',
+    success: '已按同类限定池跨期继承规则计算。',
+    noScript: '未启用脚本时也可手动计算：下期至多还需抽数 = 保底上限（角色 90／灵子 80）减去当前同类已垫次数。',
+    resMaxRemaining: '距离下一位限定五星至多还需（抽）',
+    resShortfall: '若只靠手头限定票还差（抽）',
+    resSurplus: '打满大保底后预计结余（抽）',
+    calcNote: '限角用璀璨忆痕 / 煌めく痕跡，限灵用析光忆痕 / 析光の痕跡；新手“纯粹忆痕 / 無垢な痕跡”不计入限定保底。',
+  },
+  ja: {
+    kicker: 'PROMILIA BANNER CALENDAR',
+    title: 'ガチャスケジュール・天井引き継ぎ計算',
+    intro: '公式告知で確定している「現在開催分の終了時刻」と、日本の第三者攻略サイトに掲載された「12/17予定ガチャ」を分けて表示しています。同種限定ガチャの天井回数は次回へ引き継がれます。',
+    activeHeading: '開催中の限定ガチャ（公式告知）',
+    upcomingHeading: '12/17 開催予定（第三者サイト予定・公式待ち）',
+    officialBadge: '公式告知',
+    pendingBadge: '第三者予定 · 公式待ち',
+    pityPrefix: '天井上限：',
+    charProfile: 'キャラ事前準備・ガイドを見る',
+    calcTitle: '次回ガチャ天井引き継ぎ計算機',
+    calcIntro: '現在の同種限定ガチャの経過回数と手持ち限定チケットを入力し、12/17 以降に天井まで最大あと何連必要か試算します。',
+    poolLabel: '限定ガチャ種別',
+    poolChar: '星弦の観測・限定キャラ（90回天井・PU100%）',
+    poolAnima: '絆心の観測・限定アニマ（80回天井・PU100%）',
+    pityLabel: '現在の同種カウント（星5未獲得回数）',
+    ticketsLabel: '手持ちの対応限定チケット枚数',
+    calculate: '残り必要数を計算',
+    reset: 'リセット',
+    blank: '現在の回数と所持チケットを入力して計算してください。',
+    invalid: '正しい整数を入力してください（キャラ 0〜89 回、アニマ 0〜79 回、枚数 0〜1000）。',
+    success: '同種限定ガチャの引き継ぎ条件で計算しました。',
+    noScript: 'スクリプト無効時は「天井上限（キャラ90／アニマ80）− 現在の同種カウント」で最大必要回数を計算できます。',
+    resMaxRemaining: '次の限定星5確定まで最大（回）',
+    resShortfall: '手持ちチケットからの不足分（回）',
+    resSurplus: '天井到達後の見込み余剰（回）',
+    calcNote: '初心者用の無垢な痕跡／純粋憶痕は限定カウントに加算されません。キャラとアニマの回数も別集計です。',
+  },
+  en: {
+    kicker: 'PROMILIA BANNER CALENDAR',
+    title: 'Banner Schedule & Pity Carryover Calculator',
+    intro: 'Verified official closing times are separated from Japan third-party schedule previews for December 17. Limited character and anima counters carry over separately within their own category.',
+    activeHeading: 'Active Limited Banners (Official Notices)',
+    upcomingHeading: 'Dec 17 Preview Schedule (Japan Third-Party · Pending Official Notice)',
+    officialBadge: 'Official notice',
+    pendingBadge: 'Third-party schedule · Pending',
+    pityPrefix: 'Hard pity: ',
+    charProfile: 'View character guide & prep',
+    calcTitle: 'Carryover & Ticket Shortfall Calculator',
+    calcIntro: 'Enter your current pulls without a five-star in that same limited category and your saved limited tickets for that pool.',
+    poolLabel: 'Limited banner category',
+    poolChar: 'Limited Character (90 max pity · 100% featured)',
+    poolAnima: 'Limited Anima / 灵子 (80 max pity · 100% featured)',
+    pityLabel: 'Current pity count without a 5★',
+    ticketsLabel: 'Saved limited tickets for this category',
+    calculate: 'Calculate Carryover',
+    reset: 'Reset',
+    blank: 'Enter current pity and saved tickets, then calculate.',
+    invalid: 'Enter whole numbers within range: 0–89 character pity, 0–79 anima pity, 0–1000 tickets.',
+    success: 'Calculated using same-category limited carryover rules.',
+    noScript: 'Without scripts, subtract your current same-category pity from 90 (character) or 80 (anima) to get maximum remaining pulls.',
+    resMaxRemaining: 'Max pulls to next featured 5★',
+    resShortfall: 'Tickets still needed (if short)',
+    resSurplus: 'Leftover tickets after hard pity',
+    calcNote: 'Do not count beginner/standard tickets (無垢な痕跡 / 纯粹忆痕) toward limited pity, and never combine character and anima histories.',
+  },
+}[locale];
+
+const allBanners = [
+  { group: copy.activeHeading, items: scheduleData.active, isOfficial: true },
+  { group: copy.upcomingHeading, items: scheduleData.upcoming, isOfficial: false },
+];
+---
+<section class="banner-calendar" id="banner-schedule-board" data-banner-schedule aria-labelledby="banner-schedule-board-title">
+  <p class="calendar-kicker">{copy.kicker}</p>
+  <h2 id="banner-schedule-board-title">{copy.title}</h2>
+  <p class="calendar-intro">{copy.intro}</p>
+
+  {allBanners.map(section => (
+    <div class="schedule-group">
+      <h3>{section.group}</h3>
+      <div class="schedule-grid">
+        {section.items.map(item => (
+          <article class={`schedule-card ${section.isOfficial ? 'is-official' : 'is-pending'}`} data-banner-id={item.id} data-verification={item.verification}>
+            <div class="schedule-badges">
+              <span class={`badge ${section.isOfficial ? 'badge-official' : 'badge-pending'}`}>
+                {section.isOfficial ? copy.officialBadge : copy.pendingBadge}
+              </span>
+              <span class="badge badge-pity">{copy.pityPrefix}{item.pityCap}</span>
+            </div>
+            <h4>{item.bannerName[locale]}</h4>
+            <p class="featured-line">{item.featured[locale]}</p>
+            <p class="window-line">
+              {'endIso' in item ? (
+                <time datetime={item.endIso}>{item.window[locale]}</time>
+              ) : (
+                <time datetime={item.startDate}>{item.window[locale]}</time>
+              )}
+            </p>
+            {item.entityId && (
+              <a class="card-link" href={`/${locale}/characters/${item.entityId}/`}>{copy.charProfile} →</a>
+            )}
+          </article>
+        ))}
+      </div>
+    </div>
+  ))}
+
+  <div class="pity-box" data-pity-calculator data-blank={copy.blank} data-invalid={copy.invalid} data-success={copy.success}>
+    <h3>{copy.calcTitle}</h3>
+    <p>{copy.calcIntro}</p>
+    <form class="pity-form" hidden>
+      <div class="pity-fields">
+        <label for="pity-pool-kind">
+          {copy.poolLabel}
+          <select id="pity-pool-kind" name="poolKind">
+            <option value="character">{copy.poolChar}</option>
+            <option value="anima">{copy.poolAnima}</option>
+          </select>
+        </label>
+        <label for="pity-current-count">
+          {copy.pityLabel}
+          <input id="pity-current-count" name="currentPity" type="number" inputmode="numeric" min="0" max="89" step="1" value="0" required autocomplete="off"/>
+        </label>
+        <label for="pity-saved-tickets">
+          {copy.ticketsLabel}
+          <input id="pity-saved-tickets" name="tickets" type="number" inputmode="numeric" min="0" max="1000" step="1" value="0" required autocomplete="off"/>
+        </label>
+      </div>
+      <div class="pity-actions">
+        <button class="button" type="submit">{copy.calculate}</button>
+        <button class="button secondary" type="reset">{copy.reset}</button>
+      </div>
+      <p class="pity-status" role="status" aria-live="polite">{copy.blank}</p>
+      <dl class="pity-results" hidden>
+        <div><dt>{copy.resMaxRemaining}</dt><dd data-pity-result="remaining">—</dd></div>
+        <div><dt>{copy.resShortfall}</dt><dd data-pity-result="shortfall">—</dd></div>
+        <div><dt>{copy.resSurplus}</dt><dd data-pity-result="surplus">—</dd></div>
+      </dl>
+    </form>
+    <noscript><p>{copy.noScript}</p></noscript>
+    <p class="pity-note">{copy.calcNote}</p>
+  </div>
+</section>
+
+<script>
+  document.querySelectorAll<HTMLElement>('[data-pity-calculator]').forEach(box => {
+    const form = box.querySelector<HTMLFormElement>('form');
+    if (!form) return;
+    const poolSelect = form.elements.namedItem('poolKind') as HTMLSelectElement | null;
+    const pityInput = form.elements.namedItem('currentPity') as HTMLInputElement | null;
+    const ticketsInput = form.elements.namedItem('tickets') as HTMLInputElement | null;
+    const status = form.querySelector<HTMLElement>('[role="status"]');
+    const results = form.querySelector<HTMLElement>('.pity-results');
+    if (!poolSelect || !pityInput || !ticketsInput || !status || !results) return;
+
+    const clear = () => {
+      results.hidden = true;
+      status.textContent = box.dataset.blank || '';
+    };
+    const syncCap = () => {
+      pityInput.max = poolSelect.value === 'anima' ? '79' : '89';
+    };
+
+    form.hidden = false;
+    syncCap();
+    poolSelect.addEventListener('change', () => {
+      syncCap();
+      clear();
+    });
+    form.addEventListener('input', clear);
+    form.addEventListener('reset', () => {
+      setTimeout(() => {
+        syncCap();
+        clear();
+      }, 0);
+    });
+
+    form.addEventListener('submit', event => {
+      event.preventDefault();
+      const cap = poolSelect.value === 'anima' ? 80 : 90;
+      const currentPity = pityInput.valueAsNumber;
+      const tickets = ticketsInput.valueAsNumber;
+      const valid = Number.isInteger(currentPity) && Number.isInteger(tickets)
+        && currentPity >= 0 && currentPity < cap
+        && tickets >= 0 && tickets <= 1000;
+      if (!valid) {
+        results.hidden = true;
+        status.textContent = box.dataset.invalid || '';
+        return;
+      }
+      const remaining = cap - currentPity;
+      const shortfall = Math.max(0, remaining - tickets);
+      const surplus = Math.max(0, tickets - remaining);
+      const map: Record<string, number> = { remaining, shortfall, surplus };
+      form.querySelectorAll<HTMLElement>('[data-pity-result]').forEach(node => {
+        const key = node.dataset.pityResult!;
+        node.textContent = String(map[key]);
+      });
+      status.textContent = box.dataset.success || '';
+      results.hidden = false;
+    });
+  });
+</script>
+
+<style>
+  .banner-calendar {
+    margin: 0 0 2.2rem;
+    padding: clamp(1rem, 3vw, 1.8rem);
+    border: 1px solid var(--line);
+    border-top: 3px solid var(--green);
+    background: var(--paper, #faf9f4);
+    border-radius: var(--radius);
+    line-height: 1.8;
+    scroll-margin-top: 7rem;
+  }
+  .calendar-kicker {
+    font-size: .72rem;
+    letter-spacing: .16em;
+    color: var(--green);
+    margin: 0 0 .4rem;
+  }
+  h2 {
+    font-size: 1.45rem;
+    line-height: 1.45;
+    margin: 0 0 .6rem;
+  }
+  .calendar-intro {
+    color: var(--muted);
+    margin: 0 0 1.4rem;
+  }
+  .schedule-group + .schedule-group {
+    margin-top: 1.5rem;
+  }
+  .schedule-group h3 {
+    font-size: 1.05rem;
+    margin: 0 0 .75rem;
+  }
+  .schedule-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: .9rem;
+  }
+  .schedule-card {
+    min-width: 0;
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: .45rem;
+  }
+  .schedule-card.is-official {
+    border-left: 3px solid var(--green);
+  }
+  .schedule-card.is-pending {
+    border-left: 3px solid #9a6b24;
+  }
+  .schedule-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .4rem;
+  }
+  .badge {
+    font-size: .76rem;
+    padding: .15rem .55rem;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+  }
+  .badge-official {
+    color: var(--green);
+    border-color: var(--green);
+  }
+  .badge-pending {
+    color: #825311;
+    border-color: #d6b685;
+    background: #fcf6eb;
+  }
+  .badge-pity {
+    color: var(--muted);
+  }
+  .schedule-card h4 {
+    font-size: 1rem;
+    margin: .1rem 0 0;
+    line-height: 1.5;
+  }
+  .featured-line {
+    font-size: .92rem;
+    font-weight: 600;
+    margin: 0;
+  }
+  .window-line {
+    font-size: .86rem;
+    color: var(--muted);
+    margin: 0;
+  }
+  .card-link {
+    margin-top: .2rem;
+    font-size: .88rem;
+    color: var(--green);
+    text-decoration: underline;
+    text-underline-offset: .2em;
+  }
+  .pity-box {
+    margin-top: 1.6rem;
+    padding-top: 1.3rem;
+    border-top: 1px solid var(--line);
+  }
+  .pity-box h3 {
+    font-size: 1.15rem;
+    margin: 0 0 .4rem;
+  }
+  .pity-box > p {
+    color: var(--muted);
+    margin: 0 0 1rem;
+    font-size: .92rem;
+  }
+  .pity-fields {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: .85rem;
+    margin-bottom: 1rem;
+  }
+  label {
+    font-size: .88rem;
+    min-width: 0;
+  }
+  select, input {
+    display: block;
+    width: 100%;
+    margin-top: .35rem;
+    border: 1px solid var(--line);
+    background: #fff;
+    border-radius: 5px;
+    padding: .55rem .7rem;
+    color: var(--ink);
+    font: inherit;
+  }
+  .pity-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .7rem;
+  }
+  .pity-status, .pity-note {
+    font-size: .86rem;
+    color: var(--muted);
+    margin: .75rem 0 0;
+  }
+  .pity-results {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: .9rem;
+    margin: 1rem 0 .2rem;
+  }
+  .pity-results div {
+    border-top: 1px solid var(--line);
+    padding-top: .6rem;
+  }
+  dt {
+    font-size: .82rem;
+    color: var(--muted);
+  }
+  dd {
+    font-size: 1.55rem;
+    font-variant-numeric: tabular-nums;
+    color: var(--green);
+    margin: .15rem 0 0;
+  }
+  [hidden] {
+    display: none !important;
+  }
+  @media (max-width: 720px) {
+    .schedule-grid,
+    .pity-fields,
+    .pity-results {
+      grid-template-columns: 1fr;
+    }
+    .pity-actions .button {
+      width: 100%;
+      justify-content: center;
+    }
+  }
+</style>

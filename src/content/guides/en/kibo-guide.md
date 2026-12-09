@@ -7,12 +7,16 @@ title: "Azur Promilia Kibo Guide: Butterfly Capture, Saddle & Training"
 description: "Follow an attributed China launch route to capture 森彩灵蝶, craft its saddle and equip it for riding. Also covers capture-card spending, potential training and regional rewards."
 author: Promilia Guide
 publishedAt: "2026-11-28"
-updatedAt: "2026-12-08"
+updatedAt: "2026-12-09"
 gameVersion: Launch version
 gameRegion: China capture and riding route; China/Japan rewards; Korean and Traditional Chinese reports attributed separately
 verification: editorial
 status: published
 sourceRefs:
+  - jp-appmedia-amalthea-2026-12-09
+  - jp-appmedia-flunefy-2026-12-09
+  - jp-appmedia-vespervamp-2026-12-09
+  - jp-appmedia-royle-2026-12-09
   - jp-appmedia-mokyun-2026-12-06
   - jp-appmedia-cabbird-2026-12-06
   - cn-taptap-catalog-jobs-2026-12-06
@@ -63,11 +67,11 @@ claimRevisions:
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
   jp-preregister-benefits: 1
-sourceRevision: 21
-translatedFromRevision: 21
+sourceRevision: 22
+translatedFromRevision: 22
 translationStatus: published
-reviewer: "Codex (December 8 content update; publication authorized in conversation; editorial and translation checks; no independent gameplay or human language review)"
-reviewedAt: "2026-12-08"
+reviewer: "Codex (December 9 content update; publication authorized in conversation; editorial and translation checks; no independent gameplay or human language review)"
+reviewedAt: "2026-12-09"
 aliases:
   - 异色 星彩 闪光
   - Kibo variants
@@ -88,6 +92,8 @@ related:
 order: 13
 minutes: 15
 revisions:
+  - date: "2026-12-09"
+    note: "Added reciprocal links to Amalthea, Flunefy, Vespervamp and Royle practical guides."
   - date: "2026-12-08"
     note: "Moved the attributed Traditional Chinese potential-training shop example and the region-specific Krisha routes into a quick reference."
   - date: "2026-12-06"
@@ -123,6 +129,8 @@ revisions:
   - date: "2026-11-28"
     note: Added attributed launch material, exchange and teleport routes from Traditional Chinese posts and screenshots, with regional limits. Published under standing development and deployment authorization; no independent gameplay or language review claimed.
 readerUpdates:
+  - date: "2026-12-09"
+    note: "Linked practical English guides for Amalthea (No.197), Flunefy (No.42), Vespervamp (No.175) and Royle (No.165A)."
   - date: "2026-12-08"
     note: "Added direct links to the potential-training shop evidence and the China/Japan Krisha route comparison, with regional limits."
   - date: "2026-12-06"
@@ -274,7 +282,7 @@ In [未来可惜r’s November 29 China footage](https://www.bilibili.com/video/
 
 Part 92 shows 「星临图志 → 栖息地」 with a target marker south of 丰饶谷地 in 弗利斯城邦. It describes one capture per week shared with No.197 阿玛尔蒂亚. Multiple replies in a [November 30 unlock discussion](https://www.taptap.cn/moment/876353432057808875) also tell the player to finish the local story.
 
-1. Check your 弗利斯 story progress. Being able to catch the other phantom beast does not establish that this encounter is unlocked. These Chinese sources do not establish the exact quest title or a fixed level requirement.
+1. Check your 弗利斯 story progress. Being able to catch the other phantom beast does not establish that this encounter is unlocked. These Chinese sources do not establish the exact quest title or a fixed level requirement. See the [Amalthea (No.197) guide](/en/kibo/amalthea/) for the メルトレイク東部 spawn, choice-egg alternative and weekly slot comparison.
 2. Find No.196 柯瑞夏 in 「星临图志」 and open 「栖息地」. Follow the southern marker shown in the second half of part 92; no numeric coordinates are supplied.
 3. Fight the target, then follow the current Starlink prompts to use a card. [三颗西柚树’s December 1 capture recording](https://www.bilibili.com/video/BV1oo18zyE82/) shows aiming and card selection from about 04:49, then a 柯瑞夏 acquisition screen marked “NEW” at 05:46. Check HP and card requirements in your own client. This successful attempt does not establish a guaranteed card, fixed card count or exact HP threshold.
 4. Check the week's remaining allowance before capturing. Repeating a fight does not establish another capture if you already used the shared allowance on the other beast.
@@ -305,7 +313,7 @@ Another source is [映空Evileve’s November 27 recording, part 2, labelled 抓
 3. [雨墨会黑’s 18-second November 27 location video](https://www.bilibili.com/video/BV1C61tzUEN1/) offers another zoomed map: about 00:06 shows the wider 弗利斯 region and 00:11 a marker near a river and blue vegetation. The two authors’ points are not assumed to be identical.
 4. On arrival, check your current capture prompt before spending cards. These short clips support locating and tracking, without establishing a fixed respawn schedule, guaranteed capture or card count.
 
-The maps’ “100%” labels are not treated as capture probabilities, and image positions are not converted into invented game coordinates. A continuous China launch route and capture recording for 风音花 remain unverified. The 岚音花 video found in search is explicitly from an older second test, so it does not establish a launch name change or acquisition route.
+The maps’ “100%” labels are not treated as capture probabilities, and image positions are not converted into invented game coordinates. A continuous China launch route and capture recording for 风音花 remain unverified. The 岚音花 video found in search is explicitly from an older second test, so it does not establish a launch name change or acquisition route. For Japan-sourced No.42 evolution and EX support, see the [Flunefy (No.42) guide](/en/kibo/flunefy/); for flight mount comparisons, also see [Vespervamp (No.175)](/en/kibo/vespervamp/) and Charle’s Bond Lv.6 mount [Royle (No.165A)](/en/kibo/royle/).
 
 ### A home use to check before releasing 摩空球
 

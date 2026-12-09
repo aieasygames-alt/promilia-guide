@@ -7,12 +7,14 @@ title: アズールプロミリア農園攻略｜レシピ解放・栽培・注�
 description: レシピが開かない、種があるのに育たない、注文を作れないときに。繁体字版の開拓ルートを参考に、解放条件・畑・加工・相場・通貨の使い方を整理。
 author: Promilia Guide 編集部
 publishedAt: "2026-11-21"
-updatedAt: "2026-12-06"
+updatedAt: "2026-12-09"
 gameVersion: 正式サービス版
 gameRegion: 日本・中国本土、韓国・繁体字版の投稿は別記
 verification: editorial
 status: published
 sourceRefs:
+  - jp-appmedia-cooking-2026-12-09
+  - jp-appmedia-coins-2026-12-09
   - jp-appmedia-mokyun-2026-12-06
   - jp-appmedia-cabbird-2026-12-06
   - cn-taptap-catalog-jobs-2026-12-06
@@ -27,12 +29,14 @@ sourceRefs:
   - jp-public-launch-2026-11-26
   - kr-community-auto-seeds-2026-11-27
   - tc-community-home-yamou-2026-11-26
-sourceRevision: 12
+sourceRevision: 13
 translationStatus: published
 aliases:
   - 家园
   - ホーム
   - 派遣
+  - ポトフ
+  - ポカポカポトフ
 related:
   - getting-started
   - resources
@@ -40,6 +44,8 @@ related:
 order: 12
 minutes: 17
 revisions:
+  - date: "2026-12-09"
+    note: "AppMediaの料理・コイン稼ぎ記事に基づき、調理鍋と調理場の違い、星識Lv.40「ポカポカポトフ」、行商の手記と通常精算を追記。"
   - date: "2026-12-06"
     note: "キャバードの卵・畑仕事・世話とモーキュンの給餌担当へ接続。放養と世話を区別。"
   - date: "2026-12-05"
@@ -74,10 +80,12 @@ claimRevisions:
   cn-rewards-conditions: 1
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
-translatedFromRevision: 12
-reviewer: "Codex (December 6 authorized implementation; editorial and translation checks, no independent gameplay or human language review)"
-reviewedAt: "2026-12-06"
+translatedFromRevision: 13
+reviewer: "Codex (editorial and translation checks under standing authorization; no independent gameplay or human language review)"
+reviewedAt: "2026-12-09"
 readerUpdates:
+  - date: "2026-12-09"
+    note: "日本版の調理鍋と調理場の違い、星識Lv.40「ポカポカポトフ」のコイン稼ぎと捕獲料理、行商の手記を使った出荷手順を追記。"
   - date: "2026-12-06"
     note: "キャバードの卵・畑仕事・世話とモーキュンの給餌担当へ接続。放養と世話を区別。"
   - date: "2026-12-05"
@@ -280,5 +288,18 @@ TapTapの雅中林阁による[11月26日の農園1～15レベル計画](https:/
 ## 日本版の寮は生産施設とは分けて選ぶ
 
 [日本の正式サービス開始告知](https://azurpromilia.jp/news/5225)の「寮」は農園でキャラと交流する内容です。塗山小玉専用「春還る花亭」は**2027年1月5日04:59（日本時間）**まで、メーツァ専用「翠緑の秘苑」は常設販売。装飾・寝間着・アイコンなどのセットを、生産ボーナスや農業の必須購入条件とは扱いません。
+
+<span id="japan-cooking-potaufeu"></span>
+## 日本版の料理と「ポカポカポトフ」：調理鍋と調理場を分けて確認
+
+**終盤のコイン稼ぎに「ポカポカポトフ」を作る場合は、星識レベルと設備を確認してください。序盤の調理鍋では作成できません。** 12月9日に確認した [AppMediaの料理ガイド](https://appmedia.jp/azurpromilia/80619340) と [輝くコインの稼ぎ方](https://appmedia.jp/azurpromilia/80588623) では、食事・金策・捕獲用の料理を以下のように分けて案内しています。
+
+| 用途（日本向け資料） | 料理と設備 | 解放条件・ポイント | 注意範囲 |
+| --- | --- | --- | --- |
+| 農園キボの食事 | ポポクッキー（小）（調理鍋） | 食材1種×4個で作れるため、序盤〜終盤前の満腹度維持に向きます | 時間あたりの最適効率は未検証 |
+| 終盤のコイン稼ぎ | ポカポカポトフ（調理場） | 星識Lv.35の工作工房で「調理場」を製作でき、星識Lv.40で解放。普通品質でも販売価格3,024 | 調理鍋では作れません。全レシピの利益比較は未確認 |
+| キボ捕獲の補助 | 友愛団子 / 幸運の蒸しパン | 友愛団子は30秒間HP1%未満にならず、幸運の蒸しパンは60秒間捕獲成功率を少し上げます | 捕獲確定ではなく、食材在庫とあわせて準備します |
+
+コイン稼ぎで出荷する際は、注文掲示板の「行商の手記」で当日と翌日の値上がり対象を確認し、レシピ解放済みかつ材料を揃えやすい料理・加工品を値上がり日に出荷箱へ入れる手順が紹介されています。通貨を急がない場合は、早期売却よりも通常の精算を待つ方が相場を反映しやすい点もあわせて確認してください。
 
 農園が未解放なら現在の任務とロック表示に沿って[初心者ガイド](/ja/guides/getting-started/)へ。解放済みなら、需要・原料・加工・納品の一巡を先に完成させ、必要に応じて広げていきましょう。

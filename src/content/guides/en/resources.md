@@ -38,13 +38,14 @@ aliases:
   - Azur Promilia free Kibo
   - Azur Promilia missing mail
 related:
+  - banner-schedule
   - getting-started
   - redeem-codes
   - support
   - banner-rules
 author: Promilia Guide
 publishedAt: "2026-11-26"
-updatedAt: "2026-12-06"
+updatedAt: "2026-12-09"
 gameVersion: Launch version
 gameRegion: Japan, mainland China and Traditional Chinese editions, described separately
 verification: editorial
@@ -54,11 +55,11 @@ claimRevisions:
   jp-kibo-web-rewards: 1
   cn-kibo-web-rewards: 1
   cn-preregister-mail-benefits: 1
-sourceRevision: 20
-translatedFromRevision: 20
+sourceRevision: 21
+translatedFromRevision: 21
 translationStatus: published
-reviewer: Codex (content review; publication authorized in conversation)
-reviewedAt: "2026-12-06"
+reviewer: "Codex (publication authorized December 9; no independent native-language review or gameplay test)"
+reviewedAt: "2026-12-09"
 minutes: 12
 revisions:
   - date: "2026-12-06"
@@ -94,6 +95,8 @@ revisions:
       authorized by the project owner’s current request and standing deployment
       instruction. No independent language review or gameplay test claimed.
 readerUpdates:
+  - date: "2026-12-09"
+    note: "Added direct cross-link from December deadlines to the Dec 17 Gen Chiyo and evergreen banner schedule page."
   - date: "2026-12-06"
     note: "Added regional December deadlines, China travel-pass daily/weekly resets and period-task points, and the separate community campaign."
   - date: "2026-12-05"
@@ -116,7 +119,7 @@ readerUpdates:
 <span id="december-deadlines"></span>
 ## December deadlines: check the region and claim destination
 
-**The first limited banners and Kibo scout events end on December 17. Japan’s Xiaoyu story event and China’s travel pass have separate deadlines.** These are announced schedules. Check the relevant regional client for current availability, objectives and unclaimed rewards.
+**The first limited banners and Kibo scout events end on December 17. Japan’s Xiaoyu story event and China’s travel pass have separate deadlines.** These are announced schedules. Check the relevant regional client for current availability, objectives and unclaimed rewards. For the Dec 17 banner rollover and Gen Chiyo preview schedule, see the [evergreen banner schedule](/en/guides/banner-schedule/).
 
 | Regional activity | Announced end | Check before the deadline |
 | --- | --- | --- |

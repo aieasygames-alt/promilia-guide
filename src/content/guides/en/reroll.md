@@ -8,7 +8,7 @@ description: Choose a China standard five-star around your existing team. Compar
   selector milestones, beginner tickets and account risks before rerolling.
 author: Promilia Guide
 publishedAt: "2026-11-28"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-09"
 gameVersion: Launch version
 gameRegion: Japan and mainland China, described separately
 verification: editorial
@@ -27,6 +27,7 @@ sourceRefs:
   - jp-account-terms-2026-11-24
   - jp-public-launch-2026-11-26
   - cn-beginner-probability-2026-11-26
+  - jp-appmedia-standard-selector-2026-12-09
 claimRefs:
   - cn-banner-rules-system
   - jp-banner-rules-system
@@ -45,17 +46,18 @@ claimRevisions:
   cn-test-recharge-return: 1
   cn-preregister-mail-benefits: 1
   jp-account-deletion-terms: 1
-sourceRevision: 10
-translatedFromRevision: 10
+sourceRevision: 11
+translatedFromRevision: 11
 translationStatus: published
-reviewer: Project owner (publication authorized in conversation)
-reviewedAt: "2026-11-28"
+reviewer: "Codex (publication authorized December 9; no independent native-language review or gameplay test)"
+reviewedAt: "2026-12-09"
 aliases:
   - Azur Promilia reroll
   - Azur Promilia selector
   - Azur Promilia best starter
   - Azur Promilia standard selector
 related:
+  - banner-schedule
   - banner-rules
   - combat
   - getting-started
@@ -67,6 +69,8 @@ revisions:
     note: Published a localized English guide under the project owner’s standing development and
       deployment authorization. No independent language review or gameplay test is claimed.
 readerUpdates:
+  - date: "2026-12-09"
+    note: "Added AppMedia's note to save the selector if targeting Dec 17 Gen Chiyo and to avoid spending it on free event Peipei."
   - date: "2026-11-28"
     note: Added English guidance with original regional names, source attribution and practical next
       steps.
@@ -102,7 +106,7 @@ Start with the characters you already own, then ask which eligible choice comple
 | Only 夏儿 | Keep your selector decision open while using available teammates | The article mentions 卡塔露 and 艾妮丝 as four-star transition candidates; their effects are not guaranteed equivalents |
 | A 涂山小玉 account | Compare 米砂 against an available 星临者 with 莉莉 or 枫糖 | These are the author’s different investment ideas, not a mandatory companion rule |
 
-The official roster uses **夏儿**; the community article transcribes it as 夏尔. **佩佩 is in the official permanent five-star pool.** The community claim excluding her conflicts with that disclosure and is not used. A profile announcement for another character, such as 源千代, does not by itself establish that character’s current summon availability. Check [the official China roster names](/en/characters/) and the actual selection screen.
+The official roster uses **夏儿**; the community article transcribes it as 夏尔. **佩佩 is in the official permanent five-star pool.** Note also [AppMedia's standard selector guide](https://appmedia.jp/azurpromilia/80597518): it advises against choosing **ペイペイ (佩佩)** because she and her anima **修行中** come free from **小さな侠客育成**, and suggests players targeting Dec 17 [源千代](/en/characters/chiyo/) can hold the selector until after launch to check her pairing with [蘭香子 / Lanko](/en/characters/lanko/). See the [banner schedule and selector hold guide](/en/guides/banner-schedule/) for details.
 
 ## Beginner guarantee: 24 tickets for 30 observations
 

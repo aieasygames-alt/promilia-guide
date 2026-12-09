@@ -72,33 +72,39 @@ export const entities: readonly Entity[] = [
       "ja": "アニスの公式キャラクタービジュアル"
     },
     "imageSource": "official",
-    "revision": 2,
+    "cv": {
+      "zh-hans": "薄井友里（日文配音，来源：AppMedia）",
+      "ja": "薄井友里（出典：AppMedia）"
+    },
+    "revision": 3,
     "catalogStatus": "verified",
     "detailReview": {
       "zh-hans": {
         "status": "published",
-        "revision": 2,
-        "reviewer": "Codex (editorial and translation checks under December 6 implementation authorization; no independent gameplay or human language review)",
-        "reviewedAt": "2026-12-06",
+        "revision": 3,
+        "reviewer": "Codex (editorial and translation checks under standing authorization; no independent gameplay or human language review)",
+        "reviewedAt": "2026-12-09",
         "sourceChecks": {
           "cn-standard-character-pool-2026-12-06": "2026-12-06",
           "cn-home-character-roster-2026-12-06": "2026-12-06",
           "jp-appmedia-anais-2026-12-06": "2026-12-06",
-          "jp-anais-profile-2026-12-06": "2026-12-06"
+          "jp-anais-profile-2026-12-06": "2026-12-06",
+          "jp-appmedia-cv-2026-12-09": "2026-12-09"
         }
       },
       "ja": {
         "status": "published",
-        "revision": 2,
-        "reviewer": "Codex (editorial and translation checks under December 6 implementation authorization; no independent gameplay or human language review)",
-        "reviewedAt": "2026-12-06",
+        "revision": 3,
+        "reviewer": "Codex (editorial and translation checks under standing authorization; no independent gameplay or human language review)",
+        "reviewedAt": "2026-12-09",
         "sourceChecks": {
           "cn-standard-character-pool-2026-12-06": "2026-12-06",
           "cn-home-character-roster-2026-12-06": "2026-12-06",
           "jp-appmedia-anais-2026-12-06": "2026-12-06",
-          "jp-anais-profile-2026-12-06": "2026-12-06"
+          "jp-anais-profile-2026-12-06": "2026-12-06",
+          "jp-appmedia-cv-2026-12-09": "2026-12-09"
         },
-        "translatedFromRevision": 2
+        "translatedFromRevision": 3
       }
     },
     "relatedEntities": [
@@ -109,19 +115,20 @@ export const entities: readonly Entity[] = [
     "detailSourceRefs": [
       "jp-anais-profile-2026-12-06",
       "jp-appmedia-anais-2026-12-06",
-      "cn-standard-character-pool-2026-12-06"
+      "cn-standard-character-pool-2026-12-06",
+      "jp-appmedia-cv-2026-12-09"
     ],
     "detailContent": {
-      "zh-hans": "艾妮丝／アニス适合缺治疗、光刻印或重击支援的队伍。本页依据日本向正式服第三方攻略整理操作和装备；中国常驻公示用于核对四星名单，不证明日本池子或两服技能数值相同。",
-      "ja": "アニスは、回復・光の刻印・チャージ攻撃支援が必要な編成で検討する支援役です。以下の操作・装備は日本向け第三者攻略に基づきます。中国本土の恒常公示は星4名簿の確認用で、日本のガチャ対象や同一数値を保証しません。"
+      "zh-hans": "艾妮丝／アニス适合缺治疗、光刻印或重击支援的队伍。本页依据日本向正式服第三方攻略整理操作、配音和装备；中国常驻公示用于核对四星名单，不证明日本池子或两服技能数值相同。",
+      "ja": "アニスは、回復・光の刻印・チャージ攻撃支援が必要な編成で検討する支援役です。以下の操作・装備・声優は日本向け第三者攻略に基づきます。中国本土の恒常公示は星4名簿の確認用で、日本のガチャ対象や同一数値を保証しません。"
     },
     "detailTitle": {
       "zh-hans": "艾妮丝／アニス攻略：治疗、重击支援、配队与装备",
-      "ja": "アニスの使い方：回復・重撃支援・編成と装備"
+      "ja": "アニスの使い方・声優（薄井友里）：回復・重撃支援と装備"
     },
     "detailDescription": {
-      "zh-hans": "区分即时与持续治疗，核对光／地刻印、重击增益、二段派生条件与中后期装备。技能采用日本版资料，附国服四星名单来源。",
-      "ja": "即時回復と継続回復、光・地の刻印、重撃支援、派生条件と装備を整理。日本向けの出典と中国本土の星4名簿を区別します。"
+      "zh-hans": "区分即时与持续治疗，核对光／地刻印、重击增益、二段派生条件与中后期装备。技能与日文配音薄井友里采用日本版资料，附国服四星名单来源。",
+      "ja": "即時回復と継続回復、光・地の刻印、重撃支援、派生条件と装備を整理。声優は薄井友里（出典：AppMedia）。日本向けの出典と中国本土の星4名簿を区別します。"
     },
     "gameRegion": {
       "zh-hans": "操作与装备：日本向正式服第三方攻略；国服仅核对官网名称与11月26日常驻公告",
@@ -259,18 +266,155 @@ export const entities: readonly Entity[] = [
       "ja": "キャスベルの公式キャラクタービジュアル"
     },
     "imageSource": "official",
-    "revision": 1,
+    "cv": {
+      "zh-hans": "小清水亚美（日文配音，来源：AppMedia）",
+      "ja": "小清水亜美（出典：AppMedia）"
+    },
+    "revision": 2,
     "catalogStatus": "verified",
+    "gameRegion": {
+      "zh-hans": "官网与常驻公示确认国服五星姬瑟贝露／日本官网キャスベル；破韧循环、装备与灵子来自日本向第三方攻略",
+      "ja": "日本公式プロフィールと、日本向け第三者攻略によるブレイク運用・装備・声優を掲載"
+    },
+    "relatedEntities": [
+      "protagonist",
+      "anais",
+      "lanko"
+    ],
+    "detailSourceRefs": [
+      "jp-appmedia-cathbelle-2026-12-09",
+      "cn-standard-character-pool-2026-12-06",
+      "jp-appmedia-cv-2026-12-09"
+    ],
+    "detailTitle": {
+      "zh-hans": "姬瑟贝露（キャスベル / Cathbelle）攻略：破韧、配队、装备与灵子",
+      "ja": "キャスベル（Cathbelle）の編成・装備・ブレイク運用と声優（小清水亜美）"
+    },
+    "detailDescription": {
+      "zh-hans": "姬瑟贝露（キャスベル）雷／暗破韧角色攻略：星響攒印、特殊蓄力二段破韧、星極增攻及鋒砕き／徹底掃除！装备搭配。",
+      "ja": "星5雷・闇ブレイカー「キャスベル」（CV：小清水亜美）のスキル回し、ルビーナ／モーレン編成、鋒砕き4セット、徹底掃除！・破壊大王の選び方を解説。"
+    },
+    "detailContent": {
+      "zh-hans": "姬瑟贝露（日本名：キャスベル，英文标识：Cathbelle，日文声优：小清水亜美）在国服常驻五星名单与两地官网人物介绍中均有收录。以下破韧机制、例队、装備「鋒砕き」与灵子来自12月9日核对的日本向 AppMedia 攻略，保留日文专名以便对照，不推定国服技能数值相同或代替强度榜。",
+      "ja": "キャスベル（中国本土表記：姬瑟贝露、CV：小清水亜美）は、日中の公式サイトに掲載されているキャラクターです。以下は12月9日確認のAppMedia攻略に基づくブレイク運用、編成例、装備・アニマの整理であり、当サイトの実測や総合評価ランクではありません。"
+    },
+    "detailSections": {
+      "zh-hans": [
+        {
+          "id": "role",
+          "title": "定位：雷／暗破韧与破韧后全队攻击支援",
+          "paragraphs": [
+            "AppMedia 将キャスベル列为星5雷／暗属性「破壊」角色，擅长用星響获取雷、暗刻印后，通过特殊蓄力攻击第二形态快速削减敌人体势条（破韧）。",
+            "施放星極技能后在限定时间内打入破韧，还可为全队提供攻击力增益；因此在体势条接近见底时开星極并击破，收益更高。国服11月26日常驻公示亦将「姬瑟贝露」列入五星常驻池。"
+          ]
+        },
+        {
+          "id": "rotation",
+          "title": "配队案例与低配替代思路",
+          "paragraphs": [
+            "日本攻略给出两组参考阵容：火队「ルビーナ＋主人公＋キャスベル」与暗雷队「モーレン＋ミィティ＋キャスベル」。主人公用于提前补充雷刻印，破韧后再切主C打爆发。",
+            "如果缺少特定辅助，原文也提到可用「ファランタ」（高难破韧效率出色但无法产雷印）或「ミィティ」（雷印供给丰富但非破韧位）按缺口替换。"
+          ],
+          "steps": [
+            "开局先由队友或奇波补充所需属性刻印，再切入キャスベル。",
+            "使用星閃／星響获取雷暗刻印并打出特殊蓄力第二形态快速削韧。",
+            "待敌人体势条较低时开启星極完成破韧，触发全队攻击增益后切回主C输出。"
+          ]
+        },
+        {
+          "id": "equipment",
+          "title": "装备「鋒砕き」与灵子（含漫游记可换「破壊大王」）",
+          "paragraphs": [
+            "中级与上级装备均推荐「鋒砕き」四件套：2件提升破韧效率 15%，4件在佩戴者每次普攻或蓄力攻击后为全队叠加 2.5% 增伤（最多 6 层，持续 30 秒），适合站场打蓄力削韧。",
+            "专属灵子推荐「徹底掃除！」（蓄力耗雷／暗印加破韧效率，星極耗印加全队暴击率 24%）。没有专属时，可通过漫游记兑换「破壊大王」（破韧后全队攻击 +30%），或备选「火力強化」「森境の霊」。"
+          ]
+        },
+        {
+          "id": "kibo",
+          "title": "推荐奇波：按队伍属性缺口二选一",
+          "paragraphs": [
+            "由于キャスベル常跨火、雷、暗多队打工，AppMedia 建议按当前队伍需要的刻印或增伤挑奇波：偏暗／火输出与高破韧时可选「獄鬼面」（暗属性破韧效率提升），缺通用增伤或木毒辅助时可看「蒜鳥」。"
+          ]
+        },
+        {
+          "id": "scope",
+          "title": "声优与资料适用范围",
+          "paragraphs": [
+            "日文版声优为小清水亜美。本页机制、装备与灵子名称沿用日本向第三方资料，国服具体文本译名、各阶段养成材料总表及实际倍率差异仍待独立核实。"
+          ]
+        }
+      ],
+      "ja": [
+        {
+          "id": "role",
+          "title": "役割：体勢削りとブレイク時の全体攻撃バフ",
+          "paragraphs": [
+            "キャスベルは星5・破壊・雷／闇属性のブレイカーです。星響スキルで雷・闇の刻印を確保し、星閃や星響から特殊チャージ攻撃の第2形態へ繋ぐことで、敵の体勢ゲージを大きく削れます。",
+            "星極スキル発動後の一定時間内にブレイクさせると味方全体へ攻撃力バフを配れるため、体勢ゲージが減ってきた段階で星極スキルを合わせるのが基本です。中国本土の恒常星5公示名簿（姬瑟贝露）にも含まれています。"
+          ]
+        },
+        {
+          "id": "rotation",
+          "title": "編成例と入れ替え候補（ルビーナ軸・モーレン軸）",
+          "paragraphs": [
+            "AppMediaでは「キャスベル＋ルビーナ＋主人公」と「キャスベル＋モーレン＋ミィティ」の2例が紹介されています。",
+            "代用候補として、高難易度向きのブレイカー「ファランタ」（雷刻印付与は不可）や、雷刻印を補いやすい「ミィティ」（非ブレイカー）が挙げられており、手持ちの不足に合わせて組み替えられます。"
+          ],
+          "steps": [
+            "味方や主人公で事前に雷刻印を用意し、キャスベルへ交代します。",
+            "星閃・星響スキルと特殊チャージ攻撃第2形態で体勢ゲージを削ります。",
+            "ブレイク直前で星極スキルを使って撃破し、全体バフを乗せてメイン火力へ交代します。"
+          ]
+        },
+        {
+          "id": "equipment",
+          "title": "装備「鋒砕き」とアニマ「徹底掃除！」「破壊大王」",
+          "paragraphs": [
+            "中級（雷棘・夕暮れ等）・上級（冥夜・迅霆等）ともにおすすめ装備は「鋒砕き」4セットです。2セットでブレイク効率+15%、4セットで通常攻撃またはチャージ攻撃のたびに味方全体の与ダメージを2.5%増加（最大6スタック・30秒）できます。",
+            "アニマは「徹底掃除！」（特殊ステ：ブレイク値180、星極で雷・闇刻印消費時に全体会心率+24%）が最有力。未所持ならプロミリア漫遊記で交換できる「破壊大王」や、「火力強化」「森境の霊」が代用候補になります。"
+          ]
+        },
+        {
+          "id": "kibo",
+          "title": "おすすめキボ：編成の刻印・支援に合わせて選ぶ",
+          "paragraphs": [
+            "出張先の編成によって求められる支援が変わるため、闇・火の被ブレイク効率を上げる「獄鬼面」や、毒・汎用強化支援の「蒜鳥」などから不足する役割を補います。"
+          ]
+        },
+        {
+          "id": "scope",
+          "title": "声優・確認範囲と未確認事項",
+          "paragraphs": [
+            "声優は小清水亜美。本ページの運用や数値は12月9日確認の日本向けAppMedia攻略に基づいており、中国本土版での同一数値や英語クライアント正式名は確認していません。"
+          ]
+        }
+      ]
+    },
     "detailReview": {
       "zh-hans": {
-        "status": "draft",
-        "revision": 1,
-        "sourceChecks": {}
+        "status": "published",
+        "revision": 2,
+        "reviewer": "Codex (editorial and translation checks under standing authorization; no independent gameplay or human language review)",
+        "reviewedAt": "2026-12-09",
+        "sourceChecks": {
+          "cn-official-character-kibo-2026-11-14": "2026-11-14",
+          "jp-appmedia-cathbelle-2026-12-09": "2026-12-09",
+          "cn-standard-character-pool-2026-12-06": "2026-12-06",
+          "jp-appmedia-cv-2026-12-09": "2026-12-09"
+        }
       },
       "ja": {
-        "status": "draft",
-        "revision": 1,
-        "sourceChecks": {}
+        "status": "published",
+        "revision": 2,
+        "reviewer": "Codex (editorial and translation checks under standing authorization; no independent gameplay or human language review)",
+        "reviewedAt": "2026-12-09",
+        "sourceChecks": {
+          "jp-official-character-2026-11-14": "2026-11-14",
+          "jp-appmedia-cathbelle-2026-12-09": "2026-12-09",
+          "cn-standard-character-pool-2026-12-06": "2026-12-06",
+          "jp-appmedia-cv-2026-12-09": "2026-12-09"
+        },
+        "translatedFromRevision": 2
       }
     }
   },
@@ -401,33 +545,39 @@ export const entities: readonly Entity[] = [
       "zh-hans": "jp-metsa-profile-2026-11-23",
       "ja": "jp-metsa-profile-2026-11-23"
     },
-    "revision": 4,
+    "cv": {
+      "zh-hans": "伊藤静（日文配音，来源：AppMedia／Game8）",
+      "ja": "伊藤静（出典：AppMedia・Game8）"
+    },
+    "revision": 5,
     "catalogStatus": "verified",
     "detailReview": {
       "zh-hans": {
         "status": "published",
-        "revision": 4,
-        "reviewer": "Codex (publication authorized by December 5 content instruction and standing authorization; editorial checks, no independent gameplay or human language review)",
-        "reviewedAt": "2026-12-05",
+        "revision": 5,
+        "reviewer": "Codex (editorial and translation checks under standing authorization; no independent gameplay or human language review)",
+        "reviewedAt": "2026-12-09",
         "sourceChecks": {
           "jp-metsa-profile-2026-11-23": "2026-11-23",
           "jp-game8-metsa-build-2026-11-28": "2026-11-28",
           "jp-metsa-official-art-2026-11-28": "2026-11-28",
-          "jp-game8-metsa-followup-2026-12-05": "2026-12-05"
+          "jp-game8-metsa-followup-2026-12-05": "2026-12-05",
+          "jp-appmedia-cv-2026-12-09": "2026-12-09"
         }
       },
       "ja": {
         "status": "published",
-        "revision": 4,
-        "reviewer": "Codex (publication authorized by December 5 content instruction and standing authorization; editorial checks, no independent gameplay or human language review)",
-        "reviewedAt": "2026-12-05",
+        "revision": 5,
+        "reviewer": "Codex (editorial and translation checks under standing authorization; no independent gameplay or human language review)",
+        "reviewedAt": "2026-12-09",
         "sourceChecks": {
           "jp-metsa-profile-2026-11-23": "2026-11-23",
           "jp-game8-metsa-build-2026-11-28": "2026-11-28",
           "jp-metsa-official-art-2026-11-28": "2026-11-28",
-          "jp-game8-metsa-followup-2026-12-05": "2026-12-05"
+          "jp-game8-metsa-followup-2026-12-05": "2026-12-05",
+          "jp-appmedia-cv-2026-12-09": "2026-12-09"
         },
-        "translatedFromRevision": 4
+        "translatedFromRevision": 5
       }
     },
     "origin": {
@@ -449,7 +599,8 @@ export const entities: readonly Entity[] = [
     "detailSourceRefs": [
       "jp-game8-metsa-build-2026-11-28",
       "jp-metsa-official-art-2026-11-28",
-      "jp-game8-metsa-followup-2026-12-05"
+      "jp-game8-metsa-followup-2026-12-05",
+      "jp-appmedia-cv-2026-12-09"
     ],
     "detailSections": {
       "ja": [
@@ -1097,18 +1248,145 @@ export const entities: readonly Entity[] = [
       "ja": "ナイトフォールの公式キボビジュアル"
     },
     "imageSource": "official",
-    "revision": 1,
+    "revision": 2,
     "catalogStatus": "verified",
+    "gameRegion": {
+      "zh-hans": "官网名称与生态为官方资料；捕获、进化、飞行速度与岗位来自日本向第三方攻略",
+      "ja": "公式の生態紹介と、日本向け第三者攻略による入手・進化・飛行・作業情報を区別"
+    },
+    "relatedEntities": [
+      "phantomfly",
+      "royle"
+    ],
+    "detailSourceRefs": [
+      "jp-appmedia-vespervamp-2026-12-09"
+    ],
+    "detailTitle": {
+      "zh-hans": "怯影之翼（ナイトフォール / Vespervamp）获取、进化、飞行与用途",
+      "ja": "ナイトフォール（Vespervamp）の出現場所・進化・飛行速度・作業適性"
+    },
+    "detailDescription": {
+      "zh-hans": "怯影之翼（No.175／ナイトフォール）攻略：芽吹の谷捕获与三段进化、690–907飞行坐骑速度、手作业／锻造适性与暗风战斗技能。",
+      "ja": "ナイトフォール（No.175）の入手先・バッティからの進化、飛行速度690〜907、手作業・鍛造適性と牧場産物、闇・風スキルを解説。"
+    },
+    "detailContent": {
+      "zh-hans": "怯影之翼在中日官方图鉴中的对应标识为 VESPERVAMP（日本官方名称：ナイトフォール）。官方仅展示生态介绍；下方的获取、三段进化、飞行速度、家园适性与战斗技能整理自12月9日核对的日本向 AppMedia 攻略（No.175、暗／风、完全体），保留日文原名与范围说明，不推定国服坐标或英文客户端名。",
+      "ja": "ナイトフォール（VESPERVAMP）は、日中の公式サイトで紹介されているキボです。以下の出現エリア・進化・飛行速度・農園適性・戦闘スキルは、12月9日に確認した日本向けAppMedia攻略（No.175・闇／風・完全体）に基づく整理です。公式プロフィールと第三者攻略を区別し、未確認の座標や英語版クライアント名は推定しません。"
+    },
+    "detailSections": {
+      "zh-hans": [
+        {
+          "id": "acquisition",
+          "title": "获取方式：野外捕获或三段进化",
+          "paragraphs": [
+            "AppMedia 将ナイトフォール列为 No.175 暗／风完全体，提供两条路径：在芽吹の谷直接捕获，或从前体逐步进化后消耗进化素材进阶。",
+            "实际遇到哪只前体或材料掉落位置，仍以自己游戏内图鉴的生息地与进化界面提示为准；本页不提供固定刷新点或必出坐标。"
+          ],
+          "steps": [
+            "直接捕获：在芽吹の谷核对图鉴追踪或野外出现的完全体后使用星结卡。",
+            "进化路径：バッティ（Lv.30）→ ニィバット（Lv.45）→ シェディーバ（Lv.60）并准备「血月の霧華」×1 进化为ナイトフォール。"
+          ]
+        },
+        {
+          "id": "flight",
+          "title": "飞行坐骑速度与心得加成对比",
+          "paragraphs": [
+            "该资料记述其可作为飞行坐骑，基础飞行速度区间为 690–825；解锁星識 Lv.35 的 +5% 心得加成为 724–866，星識 Lv.60 的 +10% 心得加成为 759–907。没有单独的主动加速技能加成（与スキル込み同值）。",
+            "比较手头多只同种个体的快慢时，先确认双方处于同一心得加成档位，再看接近上限的程度。"
+          ]
+        },
+        {
+          "id": "farm",
+          "title": "家园岗位与牧场产物",
+          "paragraphs": [
+            "日本攻略列出手作業 30–45、鍛造 30–45 的工作适性区间，牧场产出为「凝結した晶核」与「秘文の円盤」。",
+            "不同个体数值会在区间内浮动，派驻前请先核对当前设施所需的适性与背包实际缺少的材料，不要单凭进化阶段替换现有高评分工人。"
+          ]
+        },
+        {
+          "id": "combat",
+          "title": "战斗技能与特性配合",
+          "paragraphs": [
+            "特性「野性の咬撃」提供 7% 吸血，「影舞」在攻击处于「裂傷」状态的敌人时提升自身 22% 暴击伤害；特殊技能「暗影の爪撃」（24 秒冷却）可为自身与暗属性伙伴提供随基础攻击力成长的暴击率增益（1.5% 起，最高 7.5%，持续 16 秒），并附加裂伤与回复。",
+            "通常技能包括暗属性「暗影の巨力」与风属性「風柱連発」，在暗队或需要裂伤配合的场合可先对照自己主力的属性与技能描述。"
+          ]
+        },
+        {
+          "id": "scope",
+          "title": "资料适用范围与未核实项",
+          "paragraphs": [
+            "本页的中文名称「怯影之翼」与英文标识「VESPERVAMP」来自官方介绍；编号 No.175、进化条件、飞行速度、适性与技能来自日本向第三方资料，不包括国服同数值验证、进化素材掉落率或独立伤害比较。",
+            "奇波对战模式下的模板字段未在本页采用。"
+          ]
+        }
+      ],
+      "ja": [
+        {
+          "id": "acquisition",
+          "title": "入手方法：芽吹の谷で捕獲または3段階進化",
+          "paragraphs": [
+            "AppMediaではNo.175・闇／風の完全体として、芽吹の谷での直接捕獲と進化前からの育成の2通りが案内されています。",
+            "実際の出現場所や必要素材の入手先はゲーム内の図鑑・進化画面でも確認してください。固定の湧き位置や確定ドロップ座標は掲載していません。"
+          ],
+          "steps": [
+            "直接捕獲：芽吹の谷で個体の出現を確認し、ステラカードで捕獲します。",
+            "進化ルート：バッティ（Lv.30）→ ニィバット（Lv.45）→ シェディーバ（Lv.60）＋進化素材「血月の霧華」×1 でナイトフォールへ進化します。"
+          ]
+        },
+        {
+          "id": "flight",
+          "title": "飛行マウント速度と心得補正の見方",
+          "paragraphs": [
+            "飛行マウントに対応し、基本の速度範囲は690〜825です。星識Lv.35の心得+5%で724〜866、Lv.60の+10%で759〜907と記載されています（スキルによる追加加速はなし）。",
+            "所持個体の速度を比べる際は、同じ心得補正の状態で上限値にどれだけ近いかを見てください。"
+          ]
+        },
+        {
+          "id": "farm",
+          "title": "農園の作業適性と牧場産物",
+          "paragraphs": [
+            "作業適性は手作業30〜45・鍛造30〜45、牧場の生産物は「凝結した晶核」「秘文の円盤」が挙げられています。",
+            "個体ごとに適性値は範囲内で変わるため、配置先で必要な適性と現在の不足素材を確認してから入れ替えを判断しましょう。"
+          ]
+        },
+        {
+          "id": "combat",
+          "title": "戦闘スキルと特性の特徴",
+          "paragraphs": [
+            "特性は吸血7%の「野性の咬撃」と、裂傷状態の敵への会心ダメージ+22%「影舞」。特殊スキル「暗影の爪撃」（CT24秒）は、自身と闇属性パートナーの会心率上昇（基礎攻撃力に応じて最大7.5%、16秒）に加えて裂傷付与とHP回復を行います。",
+            "通常スキルには闇の「暗影の巨力」と風の「風柱連発」があり、闇編成や裂傷を活かしたい場面で所持パートナーとの相性を確認できます。"
+          ]
+        },
+        {
+          "id": "scope",
+          "title": "確認範囲と未確認事項",
+          "paragraphs": [
+            "公式紹介の名前（ナイトフォール／VESPERVAMP）と、第三者攻略の数値・進化・作業情報を分けて掲載しています。中国本土版の正確なドロップ率・座標や英語クライアント正式名、キボファイトの別モード仕様は未確認です。"
+          ]
+        }
+      ]
+    },
     "detailReview": {
       "zh-hans": {
-        "status": "draft",
-        "revision": 1,
-        "sourceChecks": {}
+        "status": "published",
+        "revision": 2,
+        "reviewer": "Codex (editorial and translation checks under standing authorization; no independent gameplay or human language review)",
+        "reviewedAt": "2026-12-09",
+        "sourceChecks": {
+          "cn-official-character-kibo-2026-11-14": "2026-11-14",
+          "jp-appmedia-vespervamp-2026-12-09": "2026-12-09"
+        }
       },
       "ja": {
-        "status": "draft",
-        "revision": 1,
-        "sourceChecks": {}
+        "status": "published",
+        "revision": 2,
+        "reviewer": "Codex (editorial and translation checks under standing authorization; no independent gameplay or human language review)",
+        "reviewedAt": "2026-12-09",
+        "sourceChecks": {
+          "jp-official-kibo-2026-11-14": "2026-11-14",
+          "jp-appmedia-vespervamp-2026-12-09": "2026-12-09"
+        },
+        "translatedFromRevision": 2
       }
     }
   },
@@ -2114,6 +2392,1275 @@ export const entities: readonly Entity[] = [
           "cn-yumo-moqiu-location-2026-11-27": "2026-12-03"
         },
         "translatedFromRevision": 2
+      }
+    }
+  },
+  {
+    "id": "royle",
+    "kind": "kibo",
+    "order": 9,
+    "names": {
+      "zh-hans": "ロイレー（夏儿专属奇波）",
+      "ja": "ロイレー"
+    },
+    "romanized": "No.165A",
+    "identifierKind": "asset",
+    "aliases": {
+      "zh-hans": "ロイレー · Royle · No.165A · 夏儿专属奇波 · シャル専用キボ",
+      "ja": "ロイレー · No.165A · シャル専用キボ · 夏儿专属奇波"
+    },
+    "summary": {
+      "zh-hans": "光属性成熟期奇波，为夏儿（シャル）的专属坐骑兼战斗奇波；通过提升シャル羁绊等级至 Lv.6 解锁，不通过野外捕获。",
+      "ja": "光属性・成熟期のキボ。シャルの専用キボとして絆レベル6報酬で入手でき、陸上・飛行マウントの両方に対応します。"
+    },
+    "classification": {
+      "zh-hans": "专属奇波 · 光属性（No.165A）",
+      "ja": "専用キボ・光（No.165A）"
+    },
+    "feature": {
+      "zh-hans": "陆空坐骑（基础 850／含技能 977）／光易伤特性",
+      "ja": "陸上・飛行マウント（基本850／スキル込み977）／光被ダメージ増加"
+    },
+    "sourceRefs": {
+      "zh-hans": "cn-home-character-roster-2026-12-06",
+      "ja": "jp-home-character-roster-2026-12-06"
+    },
+    "image": "/images/feature/kibo-showcase.webp",
+    "imageWidth": 800,
+    "imageHeight": 449,
+    "imageAlt": {
+      "zh-hans": "蓝色星原奇波主题官方宣传图（ロイレー尚无单独存档立绘）",
+      "ja": "アズールプロミリアのキボ紹介公式ビジュアル（ロイレー単体画像は未収録）"
+    },
+    "imageSource": "official",
+    "revision": 1,
+    "catalogStatus": "verified",
+    "gameRegion": {
+      "zh-hans": "官网确认角色夏儿／シャル；ロイレー解锁条件、速度与技能来自日本向第三方攻略",
+      "ja": "日本公式でシャルを確認。ロイレーの解放条件・速度・スキルは日本向け第三者攻略に基づく"
+    },
+    "relatedEntities": [
+      "charle",
+      "phantomfly",
+      "vespervamp"
+    ],
+    "detailSourceRefs": [
+      "jp-appmedia-royle-2026-12-09",
+      "jp-appmedia-charle-2026-12-09"
+    ],
+    "detailTitle": {
+      "zh-hans": "ロイレー怎么获得？夏儿专属奇波解锁条件、坐骑速度与技能",
+      "ja": "ロイレーの入手方法・解放条件｜シャルの絆Lv.6専用キボと移動速度"
+    },
+    "detailDescription": {
+      "zh-hans": "ロイレー（No.165A）获取攻略：非野外捕获，需把夏儿（シャル）羁绊等级升至 Lv.6 领取；整理陆空坐骑 850–1074 速度、光易伤特性与元素岗位。",
+      "ja": "ロイレー（No.165A）は野生捕獲ではなくシャルの絆レベル6報酬で入手。陸上・飛行マウント速度（最大1074）、光属性デバフ特性、元素適性40を解説。"
+    },
+    "detailContent": {
+      "zh-hans": "ロイレー（No.165A、光属性、成熟期）无法在野外通过星结卡直接遇到，而是星5角色「夏儿／シャル」的专属奇波。以下解锁条件、移动速度、战斗技能与牧场资料均依据12月9日核对的日本向 AppMedia 攻略；当前使用官网奇波展示图作为配图，中文客户端正式译名与英文名仍待核实。",
+      "ja": "ロイレー（No.165A・光・成熟期）はフィールドでの野生捕獲ではなく、星5キャラクター「シャル」の専用キボです。以下の入手条件・マウント速度・スキル・作業適性は12月9日確認のAppMedia攻略に基づきます。単体の公式ビジュアルは未収録のため、公式のキボ集合画像を掲載しています。"
+    },
+    "detailSections": {
+      "zh-hans": [
+        {
+          "id": "unlock",
+          "title": "获取方式：夏儿（シャル）羁绊等级 Lv.6 奖励",
+          "paragraphs": [
+            "AppMedia 说明ロイレー是シャルの専用キボ，只有在获得「夏儿／シャル」后，将其羁绊（亲密度）等级提升到 Lv.6，才能作为专属奖励领取。",
+            "因此在地图或生息地中找不到野生刷新点；请先在角色攻略核对角色获取与队伍定位，再按游戏内好感／亲密度途径提升。"
+          ],
+          "steps": [
+            "确认已持有角色「夏儿／シャル」。",
+            "在角色好感或羁绊界面提升亲密度至 Lv.6。",
+            "达到 Lv.6 后领取专属奇波奖励ロイレー，没有额外的进化阶段。"
+          ]
+        },
+        {
+          "id": "mount-speed",
+          "title": "陆空坐骑速度：基础 850，含技能可达 977–1074",
+          "paragraphs": [
+            "资料显示ロイレー同时支持陆地与飞行骑乘，基础最低与最高速度均为 850，发动加速技能后可达 977。",
+            "加上星識等级的心得速度加成后，+5% 档位为 892（含技能 1025），+10% 档位为 935（含技能 1074），在日本攻略中被列为探索跑图速度最快的坐骑候选之一。"
+          ]
+        },
+        {
+          "id": "combat",
+          "title": "战斗特性与光属性技能",
+          "paragraphs": [
+            "特性「聖なる懲戒」可在奇波特殊技能命中时，使目标受到的光属性伤害提高 1.4%（最多叠 10 层，持续 24 秒）；特殊技能「光耀連撃」（24 秒冷却）向范围发射连续光束造成光属性伤害。",
+            "通常技能包含「光体追撃」「レーザー連射」与协力攻击「閃光の一撃」。AppMedia 另记有与光属性不一致的奇波对战水属性模板段，本页不予采纳。"
+          ]
+        },
+        {
+          "id": "farm",
+          "title": "家园元素适性与牧场产物",
+          "paragraphs": [
+            "日本攻略列出其工作适性为「元素 40〜40」，牧场产出为「獣霊の角」与「ふわふわの綿毛」。",
+            "由于属于单角色羁绊解锁的专属奇波，通常以坐骑探索和光系协同为主，派驻家园前可先核对当前设施对元素工种与材料的实际需求。"
+          ]
+        },
+        {
+          "id": "scope",
+          "title": "名称与版本范围说明",
+          "paragraphs": [
+            "国服与日服官网均已展示角色「夏儿／シャル」，但ロイレー的中文客户端正式定名、好感道具精确经验表以及英文客户端名尚未通过官方多语对照核实，本页保留日文原名「ロイレー」与编号 No.165A。"
+          ]
+        }
+      ],
+      "ja": [
+        {
+          "id": "unlock",
+          "title": "入手方法：シャルの絆レベル6報酬（野生捕獲なし）",
+          "paragraphs": [
+            "AppMediaによると、ロイレーは星5キャラ「シャル」の専用キボで、シャルの絆レベル（親密度）を6まで上げることで報酬として入手できます。",
+            "フィールド上での出現エリアや進化前キボは案内されておらず、入手したい場合はシャルの育成・親密度上げが前提となります。"
+          ],
+          "steps": [
+            "まずキャラクター「シャル」を所持しているか確認します。",
+            "シャルの絆レベル（親密度）をLv.6まで上げます。",
+            "報酬からロイレーを受け取ります。追加の進化段階はありません。"
+          ]
+        },
+        {
+          "id": "mount-speed",
+          "title": "マウント性能：陸上・飛行とも基本850、スキル込み最大1074",
+          "paragraphs": [
+            "陸上マウントと飛行マウントの両方に対応しており、心得補正+0%時の基本速度は850、スキル込みで977と記載されています。",
+            "星識Lv.35の心得+5%で892（スキル込み1025）、Lv.60の+10%で935（スキル込み1074）となり、移動速度を重視する際の有力候補になります。"
+          ]
+        },
+        {
+          "id": "combat",
+          "title": "戦闘スキルと光属性サポート特性",
+          "paragraphs": [
+            "特性「聖なる懲戒」は、キボ特殊スキルが命中した敵の光属性被ダメージを1.4%増加（最大10スタック・24秒）させます。特殊スキル「光耀連撃」（CT24秒）は連続光線で光属性ダメージを与えます。",
+            "通常スキルには「光体追撃」「レーザー連射」、協力攻撃「閃光の一撃」があります。なお、参照元のキボファイト欄にある水属性スキル表記は光属性の本データと整合しないため採用していません。"
+          ]
+        },
+        {
+          "id": "farm",
+          "title": "農園の作業適性と牧場産物",
+          "paragraphs": [
+            "作業適性は元素40〜40、牧場の生産物は「獣霊の角」「ふわふわの綿毛」と記載されています。",
+            "専用キボは1体限りの入手になりやすいため、探索の移動枠として使うか、元素担当・牧場枠に回すかを手持ちに応じて選んでください。"
+          ]
+        },
+        {
+          "id": "scope",
+          "title": "確認範囲と未確認事項",
+          "paragraphs": [
+            "本ページはAppMedia（2026年12月9日確認）の記載を整理したもので、親密度上げに必要な正確な贈り物数値、中国本土版での正式訳名、英語クライアント名は未確認です。"
+          ]
+        }
+      ]
+    },
+    "detailReview": {
+      "zh-hans": {
+        "status": "published",
+        "revision": 1,
+        "reviewer": "Codex (editorial and translation checks under standing authorization; no independent gameplay or human language review)",
+        "reviewedAt": "2026-12-09",
+        "sourceChecks": {
+          "cn-home-character-roster-2026-12-06": "2026-12-06",
+          "jp-appmedia-royle-2026-12-09": "2026-12-09",
+          "jp-appmedia-charle-2026-12-09": "2026-12-09"
+        }
+      },
+      "ja": {
+        "status": "published",
+        "revision": 1,
+        "reviewer": "Codex (editorial and translation checks under standing authorization; no independent gameplay or human language review)",
+        "reviewedAt": "2026-12-09",
+        "sourceChecks": {
+          "jp-home-character-roster-2026-12-06": "2026-12-06",
+          "jp-appmedia-royle-2026-12-09": "2026-12-09",
+          "jp-appmedia-charle-2026-12-09": "2026-12-09"
+        },
+        "translatedFromRevision": 1
+      }
+    }
+  },
+  {
+    "id": "charle",
+    "kind": "character",
+    "order": 8,
+    "names": {
+      "zh-hans": "夏儿",
+      "ja": "シャル"
+    },
+    "romanized": "Charle",
+    "aliases": {
+      "zh-hans": "夏儿 · 夏兒 · シャル · Charle · ロイレー",
+      "ja": "シャル · 夏儿 · Charle · ロイレー"
+    },
+    "summary": {
+      "zh-hans": "五星水／光属性爆发输出角色，依靠星響聚怪与水／光刻印强化后的投枪输出；羁绊 Lv.6 可解锁专属坐骑奇波ロイレー。",
+      "ja": "水・光属性の星5爆発アタッカー。星響で敵を引き寄せ、水・光の刻印を揃えて放つ強化槍投げが持ち味で、絆Lv.6で専用キボ・ロイレーを入手できます。"
+    },
+    "origin": {
+      "zh-hans": "阿瓦利安（日本资料：アヴァリアン／高等精灵）",
+      "ja": "アヴァリアン（ハイエルフ）"
+    },
+    "cv": {
+      "zh-hans": "大西沙织（日文配音，来源：AppMedia）",
+      "ja": "大西沙織（出典：AppMedia）"
+    },
+    "sourceRefs": {
+      "zh-hans": "cn-home-character-roster-2026-12-06",
+      "ja": "jp-home-character-roster-2026-12-06"
+    },
+    "image": "/images/feature/azur-promilia-character-ensemble.webp",
+    "imageWidth": 480,
+    "imageHeight": 270,
+    "imageAlt": {
+      "zh-hans": "蓝色星原多角色官方合集宣传图（夏儿尚无单独存档立绘）",
+      "ja": "アズールプロミリアのキャラクター集合公式ビジュアル（シャル単体画像は未収録）"
+    },
+    "imageSource": "official",
+    "revision": 1,
+    "catalogStatus": "verified",
+    "gameRegion": {
+      "zh-hans": "官网与常驻公示确认国服五星夏儿／日本官网シャル；玩法与配队来自日本向第三方攻略",
+      "ja": "日本公式でシャルを確認。編成・装備・声優・専用キボの詳細は日本向け第三者攻略に基づく"
+    },
+    "relatedEntities": [
+      "royle",
+      "protagonist",
+      "anais"
+    ],
+    "detailSourceRefs": [
+      "jp-appmedia-charle-2026-12-09",
+      "jp-appmedia-royle-2026-12-09",
+      "cn-standard-character-pool-2026-12-06",
+      "jp-appmedia-cv-2026-12-09"
+    ],
+    "detailTitle": {
+      "zh-hans": "夏儿（シャル）攻略：配队、装备、灵子与专属奇波ロイレー",
+      "ja": "シャル（Charle）の編成・装備・アニマ・専用キボ「ロイレー」と声優"
+    },
+    "detailDescription": {
+      "zh-hans": "夏儿（シャル）日本向玩法、配队（シャル＋アビィ＋ルルカ）、秘刃の破勢／夜に羽ばたく想い搭配，以及羁绊 Lv.6 解锁ロイレー说明。",
+      "ja": "星5水・光アタッカー「シャル」（CV：大西沙織）の運用、編成例、秘刃の破勢・夜に羽ばたく想い、絆Lv.6で獲得できる専用キボ・ロイレーを整理。"
+    },
+    "detailContent": {
+      "zh-hans": "夏儿（日本名：シャル，声优：大西沙織）在国服官网首页与11月26日常驻五星名单中列有「夏儿」，日本官网首页亦公开「シャル」。以下水／光输出机制、配队、装备、灵子与专属奇波条件来自12月9日核对的日本向 AppMedia 攻略，保留日文专名并分别注明地区范围；不作为强弱排名或必抽建议。",
+      "ja": "シャル（中国本土表記：夏儿、CV：大西沙織）は、日本・中国本土の公式サイトに掲載されているキャラクターです。以下は12月9日に確認したAppMedia攻略に基づく水・光アタッカーとしての運用、編成・装備・アニマ、専用キボ「ロイレー」の入手手順です。当サイト独自の実測や総合評価ランクではありません。"
+    },
+    "detailSections": {
+      "zh-hans": [
+        {
+          "id": "role",
+          "title": "定位与国服常驻名单边界",
+          "paragraphs": [
+            "AppMedia 将シャル列为星5水／光属性「爆発」主C，核心思路是先聚集水或光刻印，再用星響聚怪并提升自身攻击力与韧性，接着衔接高倍率星極与强化投枪打出瞬间爆发。",
+            "国服11月26日常驻观测公示将「夏儿」列入10名常驻五星角色之一；常驻名单与日本版卡池规则、各期概率各自独立，选择常驻自选或培养前先核对现有队伍是否已有成型主C。"
+          ]
+        },
+        {
+          "id": "rotation",
+          "title": "参考配队与刻印输出顺序",
+          "paragraphs": [
+            "日本攻略给出的代表三人队为「シャル＋アビィ＋ルルカ」，搭配奇波为イエローアルビ、アマルテイア等。其中ルルカ提供暴击辅助，与シャル的暴击向装备方向呼应。",
+            "如果缺少特定限定或五星队友，也可以先检查手头能稳定提供光／水刻印的角色（如主人公或艾妮丝），确保在切换シャル打蓄力投枪前已凑够至少2枚对应刻印。"
+          ],
+          "steps": [
+            "先由辅助与奇波准备水或光刻印。",
+            "切出シャル使用星響聚怪并获得攻击与强韧增益。",
+            "衔接星極与强化投枪完成爆发窗口，再切回辅助循环。"
+          ]
+        },
+        {
+          "id": "equipment",
+          "title": "装备与灵子选择条件",
+          "paragraphs": [
+            "中期装备候选为「反復の楽章」（2件攻击+10%，4件登场与命中破韧敌人时提升攻击）；后期推荐「秘刃の破勢」（2件暴击率+8%，4件暴击伤害时叠层提高暴伤，最多10层）。",
+            "灵子首选专属「夜に羽ばたく想い」（持有2枚以上水或光刻印时提升蓄力攻击暴击率与伤害）；已有替代灵子可对比「寄り添う思い出」「碧水の激浪」「積み重ねる努力」的触发条件，先用能满足的组合。"
+          ]
+        },
+        {
+          "id": "kibo-royle",
+          "title": "战斗奇波与羁绊 Lv.6 专属奇波ロイレー",
+          "paragraphs": [
+            "日本攻略的战斗搭档推荐「イエローアルビ」（提升光属性与暴伤）或幻域兽「アマルテイア」（水／光全队增伤与回复）。",
+            "此外，シャル拥有专属奇波「ロイレー」（No.165A），只需将シャル的羁绊等级提升至 Lv.6 即可领取。它不仅是高机动陆空坐骑，战斗中也能提供光属性易伤，详见ロイレー攻略。"
+          ]
+        },
+        {
+          "id": "scope",
+          "title": "声优与资料适用范围",
+          "paragraphs": [
+            "日本版声优为大西沙織，所属地区在日服资料中记为アヴァリアン（ハイエルフ）。中国大陆版配音信息及英文客户端正式拼写（官网当前展示或转写为 Charle）尚未取得独立官方多语对照，完整升级材料总表亦未核实。"
+          ]
+        }
+      ],
+      "ja": [
+        {
+          "id": "role",
+          "title": "役割：水・光の刻印を揃えて叩き込む瞬間火力アタッカー",
+          "paragraphs": [
+            "AppMediaでは星5・爆発・水／光のアタッカーとして紹介されています。星響スキルで敵を引き寄せながら攻撃力と強靭効果を上げ、水または光の刻印を揃えてから星極スキルと強化された槍投げへつなぐのが基本です。",
+            "中国本土版では11月26日の恒常観測公示（星5名簿10名）にも「夏儿」が含まれますが、日本版のガチャ仕様や数値の一致を保証するものではありません。"
+          ]
+        },
+        {
+          "id": "rotation",
+          "title": "編成例とスキルの回し方",
+          "paragraphs": [
+            "AppMediaの編成例は「シャル＋アビィ＋ルルカ」（キボ例：イエローアルビ、アマルテイア）です。ルルカによる会心支援と、シャルの会心系装備を伸ばす方針が噛み合います。",
+            "手持ちに揃っていない枠がある場合は、主人公やアニスなど水・光の刻印を補えるサポーターから代用し、槍投げ前に水・光刻印を2個以上用意できるかを先に確認してください。"
+          ],
+          "steps": [
+            "味方やキボのスキルで水または光の刻印を貯めます。",
+            "シャルに交代して星響スキルで集敵しつつ攻撃・強靭バフを獲得します。",
+            "星極スキルと強化されたチャージ槍投げを撃ち切り、再び刻印補充へ戻ります。"
+          ]
+        },
+        {
+          "id": "equipment",
+          "title": "装備・アニマの選び方",
+          "paragraphs": [
+            "中級装備の候補は「反復の楽章」（2セット攻撃+10%、4セット登場時やブレイク命中時に攻撃UP）、上級では会心を伸ばす「秘刃の破勢」（2セット会心率+8%、4セット会心ダメージ発生時に会心ダメージUP・最大10スタック）が挙げられています。",
+            "アニマは水／光刻印2個以上でチャージ攻撃の会心率とダメージが上がる「夜に羽ばたく想い」が候補です。未所持なら「寄り添う思い出」「碧水の激浪」「積み重ねる努力」など手持ちで発動条件を満たせるものから選びます。"
+          ]
+        },
+        {
+          "id": "kibo-royle",
+          "title": "おすすめキボと絆Lv.6専用「ロイレー」",
+          "paragraphs": [
+            "戦闘向けキボには光属性と会心ダメージを伸ばす「イエローアルビ」や、水・光ダメージ支援と回復を持つ「アマルテイア」が挙げられています。",
+            "また、シャルの絆レベル（親密度）を6まで上げると専用キボ「ロイレー」を獲得できます。陸上・飛行マウントの両方で高速移動できるほか光属性の被ダメージ増加特性も持つため、シャルを入手したら絆レベル上げとあわせてロイレーの個別ページも確認してみてください。"
+          ]
+        },
+        {
+          "id": "scope",
+          "title": "声優・確認範囲と未確認事項",
+          "paragraphs": [
+            "声優は大西沙織、所属はアヴァリアン（ハイエルフ）と記載されています。本ページの性能・編成・装備は日本向け第三者攻略に基づくものであり、中国本土版の同一数値や英語クライアント正式名、全育成素材の合計数は未確認です。"
+          ]
+        }
+      ]
+    },
+    "detailReview": {
+      "zh-hans": {
+        "status": "published",
+        "revision": 1,
+        "reviewer": "Codex (editorial and translation checks under standing authorization; no independent gameplay or human language review)",
+        "reviewedAt": "2026-12-09",
+        "sourceChecks": {
+          "cn-home-character-roster-2026-12-06": "2026-12-06",
+          "jp-appmedia-charle-2026-12-09": "2026-12-09",
+          "jp-appmedia-royle-2026-12-09": "2026-12-09",
+          "cn-standard-character-pool-2026-12-06": "2026-12-06",
+          "jp-appmedia-cv-2026-12-09": "2026-12-09"
+        }
+      },
+      "ja": {
+        "status": "published",
+        "revision": 1,
+        "reviewer": "Codex (editorial and translation checks under standing authorization; no independent gameplay or human language review)",
+        "reviewedAt": "2026-12-09",
+        "sourceChecks": {
+          "jp-home-character-roster-2026-12-06": "2026-12-06",
+          "jp-appmedia-charle-2026-12-09": "2026-12-09",
+          "jp-appmedia-royle-2026-12-09": "2026-12-09",
+          "cn-standard-character-pool-2026-12-06": "2026-12-06",
+          "jp-appmedia-cv-2026-12-09": "2026-12-09"
+        },
+        "translatedFromRevision": 1
+      }
+    }
+  },
+  {
+    "id": "protagonist",
+    "kind": "character",
+    "order": 9,
+    "names": {
+      "zh-hans": "主人公（星临者）",
+      "ja": "主人公（星臨者）"
+    },
+    "romanized": "Protagonist",
+    "aliases": {
+      "zh-hans": "主人公 · 星临者 · 星臨者 · Protagonist · 主角",
+      "ja": "主人公 · 星臨者 · せいりんしゃ · Protagonist"
+    },
+    "summary": {
+      "zh-hans": "所有玩家开局即可拥有的四星无属性「増幅」辅助，核心机制是复制队友刚获得的上一枚属性刻印，并提供全队防御穿透与攻击支援。",
+      "ja": "無属性・星4の汎用サポーター（増幅）。味方が直前に獲得した属性の刻印を増やせるため、塗山小玉をはじめ多様な編成で刻印供給役として活躍します。"
+    },
+    "cv": {
+      "zh-hans": "田村好（女主人公・日文配音，来源：AppMedia）",
+      "ja": "田村好（女主人公・出典：AppMedia）"
+    },
+    "sourceRefs": {
+      "zh-hans": "cn-launch-benefits-2026-11-20",
+      "ja": "jp-public-launch-2026-11-26"
+    },
+    "image": "/images/feature/home-world.webp",
+    "imageWidth": 1500,
+    "imageHeight": 843,
+    "imageAlt": {
+      "zh-hans": "蓝色星原星原世界官方主视觉图（主人公未单列独立立绘）",
+      "ja": "アズールプロミリアの世界観公式ビジュアル（主人公単体画像は未収録）"
+    },
+    "imageSource": "official",
+    "revision": 1,
+    "catalogStatus": "verified",
+    "gameRegion": {
+      "zh-hans": "操作循环、装备「旅路の錬磨」与灵子来自日本向第三方攻略；国服小玉队低配替代参考见战斗页",
+      "ja": "編成・装備（旅路の錬磨）・アニマ（星の意志）・凸素材は日本向け第三者攻略に基づく"
+    },
+    "relatedEntities": [
+      "xiaoyu",
+      "maple",
+      "charle"
+    ],
+    "detailSourceRefs": [
+      "jp-appmedia-protagonist-2026-12-09",
+      "jp-appmedia-xiaoyu-2026-12-03",
+      "jp-appmedia-cv-2026-12-09"
+    ],
+    "detailTitle": {
+      "zh-hans": "主人公（星临者）攻略：刻印复制、配队、装备「旅路の錬磨」与灵子",
+      "ja": "主人公（星臨者）の編成・おすすめ装備「旅路の錬磨」・アニマ「星の意志」と使い方"
+    },
+    "detailDescription": {
+      "zh-hans": "主人公（星临者）机制与养成指南：先切出目标属性刻印再上场用星響／星極／退场星閃复制刻印；搭配旅路の錬磨4件、探索获取专属灵子星の意志及突破素材。",
+      "ja": "星4無属性サポート「主人公（星臨者）」の刻印コピー手順、塗山小玉・ルビーナ編成、装備「旅路の錬磨」、芽吹の谷探索報酬アニマ「星の意志」と凸素材の集め方を解説。"
+    },
+    "detailContent": {
+      "zh-hans": "主人公（星临者）无须抽卡即可使用，在日本攻略中凭“复制上一枚任意属性刻印”成为多属性队伍的通用插件。以下机制、循环、装备「旅路の錬磨」、探索灵子「星の意志」与突破素材渠道来自12月9日核对的日本向 AppMedia 攻略；保留日文专名以便对照，不推定国服所有技能数值完全一致。",
+      "ja": "主人公（星臨者）は星4・無属性の汎用サポーターです。直前に味方が獲得した属性の刻印と同じ刻印を増やせるため、塗山小玉編成の風刻印役をはじめ幅広いパーティに組み込めます。以下は12月9日に確認したAppMedia攻略に基づく解説であり、当サイト独自の実測や総合順位の主張ではありません。"
+    },
+    "detailSections": {
+      "zh-hans": [
+        {
+          "id": "role",
+          "title": "核心机制与常见配队（含涂山小玉队）",
+          "paragraphs": [
+            "主人公的核心能力是“把上一次队友刚获取的属性刻印再加一份”。因此只要在切入主人公之前，先用队友或奇波打出你需要的属性刻印（如涂山小玉队的风刻印、火雷队的雷刻印），主人公就能连续补充该属性刻印，同时通过星響为全队提供防御穿透「輝映」，退场时提升全队攻击力。",
+            "日本攻略给出的两大例队为「塗山小玉＋メイプル＋主人公」（补足小玉缺口的风刻印）与「ルビーナ＋キャスベル＋主人公」（补充雷刻印）。"
+          ]
+        },
+        {
+          "id": "rotation",
+          "title": "实战循环要点：先印后人、星極命中与退场星閃",
+          "paragraphs": [
+            "直接空切主人公无法凭空生成指定属性刻印，必须严格遵守“先在场上打出目标属性刻印 → 切主人公放星響／星極 → 切回下一位”的顺序。",
+            "另外需要注意：星極技能必须让最后一段攻击命中敌人才会增加刻印；退场切换时的星閃技能（冷却 24 秒）同样能补 1 枚刻印，可用于微调循环。"
+          ],
+          "steps": [
+            "用队友或奇波技能先获得 1 枚目标属性刻印（例如风刻印）。",
+            "切至主人公：释放星極（确保末段命中）或星響（冷却 12 秒）复制刻印并触发防御穿透。",
+            "切换至下一名辅助或主C，借退场星閃顺带再补 1 枚刻印。"
+          ]
+        },
+        {
+          "id": "equipment",
+          "title": "推荐装备：「旅路の錬磨」套装与各阶段过渡",
+          "paragraphs": [
+            "AppMedia 在中级与上级阶段均推荐「旅路の錬磨」四件套：2件提升攻击力 10%，4件效果在佩戴者施放星響后使全队全属性伤害提升 25%（持续 30 秒），与主人公的短轴切人定位高度契合。",
+            "初期可先穿戴「斥候」系列凑齐部位，中期用「激流／未完／嵐追／渦巻く潮」组成旅路の錬磨，后期再替换为「波濤の壁／戦意の刻み／潮汐の聖典／旅風を肩に／天激の波浪」高阶组件。"
+          ]
+        },
+        {
+          "id": "anima-dupes",
+          "title": "专属灵子「星の意志」、替代灵子与突破材料",
+          "paragraphs": [
+            "灵子首选「星の意志」（获取刻印时回复 3.2 星極充能），可在芽吹の谷的探索等级奖励中免费获得，无需抽取卡池。若已有其他五星或四星辅助灵子，也可备选「夜に棲む梟の声」「熱気あふれる」「畑仕事の時間」「太古の鍵」。",
+            "主人公的调律（突破／命座）素材同样来自大世界「探索等级」与「星の律動」提交奖励，推进地图探索即可逐步解锁（其中 1 凸提升星極充能与倍率，4 凸放大全属性增伤与防御穿透）。"
+          ]
+        },
+        {
+          "id": "scope",
+          "title": "声优与版本边界说明",
+          "paragraphs": [
+            "AppMedia 记载女主人公日文配音为田村好（男主人公配音在该汇总页未单列，暂保留未核）。国服小玉队低配中也有将星临者作为枫糖替代或补位的写法，两者各自保留来源边界，不合并写成相同倍率。"
+          ]
+        }
+      ],
+      "ja": [
+        {
+          "id": "role",
+          "title": "役割とおすすめ編成（塗山小玉・ルビーナ軸）",
+          "paragraphs": [
+            "主人公（星臨者）は星4・無属性の汎用サポーターで、直前に味方が獲得した属性の刻印を増やせる点が最大の強みです。星響スキルでチーム全体に防御貫通「輝映」を付与し、退場時にも全体攻撃力UPを配れます。",
+            "AppMediaの代表編成は「塗山小玉＋メイプル＋主人公」（不足しやすい風の刻印を供給）と「ルビーナ＋キャスベル＋主人公」（雷の刻印を供給）です。特定の星5サポーターが揃う前の代役としても使いやすい枠になります。"
+          ]
+        },
+        {
+          "id": "rotation",
+          "title": "使い方のポイント：刻印を先に作って交代する",
+          "paragraphs": [
+            "主人公単体では増やしたい属性の刻印を指定できないため、必ず登場前に味方やキボスキルで目的の刻印を1つ獲得してから交代してください。",
+            "星響スキル（CT12秒）で刻印を増やすのが基本で、星極スキルが使える時は最終段を敵に当てるとさらに刻印を増やせます。退場時の星閃スキル（CT24秒）でも刻印を1つ増やせるため、キャラチェンのタイミングも意識すると安定します。"
+          ],
+          "steps": [
+            "交代前に味方またはキボスキルで欲しい属性の刻印（例：風の刻印）を獲得します。",
+            "主人公へ交代し、星極スキル（最終段命中が必要）や星響スキルで刻印とバフを付与します。",
+            "次のキャラへ交代し、クールタイムが空いていれば星閃スキルでも刻印を追加します。"
+          ]
+        },
+        {
+          "id": "equipment",
+          "title": "おすすめ装備：「旅路の錬磨」4セットが軸",
+          "paragraphs": [
+            "中級・上級ともにおすすめ装備は「旅路の錬磨」です。2セットで攻撃力+10%、4セットで装着者が星響スキルを発動した後、チーム全体の全属性ダメージを30秒間+25%できます。",
+            "序盤は「斥候」一式から始め、中級は「激流・未完の荒路・嵐追・未完の征途・渦巻く潮」、上級は「波濤の壁・戦意の刻み・潮汐の聖典・旅風を肩に・天激の波浪」で4セット効果を維持する流れが紹介されています。"
+          ]
+        },
+        {
+          "id": "anima-dupes",
+          "title": "アニマ「星の意志」と凸素材の入手方法",
+          "paragraphs": [
+            "アニマは芽吹の谷の探索レベル報酬で入手できる「星の意志」（刻印獲得時に星極チャージ+3.2）がおすすめされています。代用候補には「夜に棲む梟の声」「熱気あふれる」「畑仕事の時間」「太古の鍵」などが挙げられています。",
+            "凸（調律）素材は探索レベルと「星の律動」の提出で入手でき、ガチャに頼らず探索を進めて強化できます（1凸でチャージ回復・倍率UP、4凸で天賦の全属性増幅と輝映の防御貫通が強化）。"
+          ]
+        },
+        {
+          "id": "scope",
+          "title": "声優・確認範囲と未確認事項",
+          "paragraphs": [
+            "女主人公の声優は田村好（男主人公の声優表記は同表で未確認のため保留）。本ページのスキル回しや数値表記は12月9日確認の日本向けAppMedia攻略に基づいており、中国本土版の同一数値や英語クライアントの正式名は確認していません。"
+          ]
+        }
+      ]
+    },
+    "detailReview": {
+      "zh-hans": {
+        "status": "published",
+        "revision": 1,
+        "reviewer": "Codex (editorial and translation checks under standing authorization; no independent gameplay or human language review)",
+        "reviewedAt": "2026-12-09",
+        "sourceChecks": {
+          "cn-launch-benefits-2026-11-20": "2026-11-21",
+          "jp-appmedia-protagonist-2026-12-09": "2026-12-09",
+          "jp-appmedia-xiaoyu-2026-12-03": "2026-12-03",
+          "jp-appmedia-cv-2026-12-09": "2026-12-09"
+        }
+      },
+      "ja": {
+        "status": "published",
+        "revision": 1,
+        "reviewer": "Codex (editorial and translation checks under standing authorization; no independent gameplay or human language review)",
+        "reviewedAt": "2026-12-09",
+        "sourceChecks": {
+          "jp-public-launch-2026-11-26": "2026-12-06",
+          "jp-appmedia-protagonist-2026-12-09": "2026-12-09",
+          "jp-appmedia-xiaoyu-2026-12-03": "2026-12-03",
+          "jp-appmedia-cv-2026-12-09": "2026-12-09"
+        },
+        "translatedFromRevision": 1
+      }
+    }
+  },
+  {
+    "id": "lanko",
+    "kind": "character",
+    "order": 10,
+    "names": {
+      "zh-hans": "兰香子",
+      "ja": "蘭香子"
+    },
+    "romanized": "Lanko",
+    "aliases": {
+      "zh-hans": "兰香子 · 蘭香子 · Lanko · Ranko · 大白大黒",
+      "ja": "蘭香子 · 兰香子 · Lanko · Ranko · 大白大黒"
+    },
+    "summary": {
+      "zh-hans": "五星暗／冰属性「増幅」辅助角色，用星響召唤木棺并在强化后保留后台持续攻击与全队攻击力／全队增伤支援。",
+      "ja": "闇・氷属性の星5サポーター（増幅）。星響スキルで出した木棺を強化すると控えへ回った後も継続攻撃と全体バフを維持しやすく、星極で全体与ダメージを伸ばせます。"
+    },
+    "cv": {
+      "zh-hans": "工藤文音（日文配音，来源：AppMedia）",
+      "ja": "工藤文音（出典：AppMedia）"
+    },
+    "sourceRefs": {
+      "zh-hans": "cn-home-character-roster-2026-12-06",
+      "ja": "jp-home-character-roster-2026-12-06"
+    },
+    "image": "/images/feature/azur-promilia-character-ensemble.webp",
+    "imageWidth": 480,
+    "imageHeight": 270,
+    "imageAlt": {
+      "zh-hans": "蓝色星原多角色官方合集宣传图（兰香子尚无单独存档立绘）",
+      "ja": "アズールプロミリアのキャラクター集合公式ビジュアル（蘭香子単体画像は未収録）"
+    },
+    "imageSource": "official",
+    "revision": 1,
+    "catalogStatus": "verified",
+    "gameRegion": {
+      "zh-hans": "官网与常驻公示确认国服五星兰香子／日本官网蘭香子；后台支援与配装来自日本向第三方攻略",
+      "ja": "日本公式で蘭香子を確認。編成・装備（破陣の勇志）・アニマ・声優は日本向け第三者攻略に基づく"
+    },
+    "relatedEntities": [
+      "cathbelle",
+      "anais",
+      "xiaoyu"
+    ],
+    "detailSourceRefs": [
+      "jp-appmedia-lanko-2026-12-09",
+      "cn-standard-character-pool-2026-12-06",
+      "jp-appmedia-cv-2026-12-09"
+    ],
+    "detailTitle": {
+      "zh-hans": "兰香子（蘭香子 / Lanko）攻略：后台木棺、配队、装备与灵子",
+      "ja": "蘭香子（Lanko）の編成・装備「破陣の勇志」・アニマ「千朔の夢」と声優"
+    },
+    "detailDescription": {
+      "zh-hans": "兰香子（蘭香子）五星暗／冰增幅辅助攻略：木棺形态强化、蘭香子＋キャスベル＋アニス例队、反復の楽章／破陣の勇志、千朔の夢灵子与配音信息。",
+      "ja": "星5増幅サポーター「蘭香子」（CV：工藤文音）の木棺強化と控え支援、キャスベル＋アニス編成例、破陣の勇志・千朔の夢・ネビュリオンの選び方を解説。"
+    },
+    "detailContent": {
+      "zh-hans": "兰香子（日服同写作「蘭香子」，日文声优：工藤文音）在国服常驻五星名单与中日官网角色展示中均已公开。以下后台木棺机制、キャスベル＋アニス例队、装备「破陣の勇志」与灵子来自12月9日核对的日本向 AppMedia 攻略，并保留国服小玉队低配可选定位的边界说明。",
+      "ja": "蘭香子（中国本土表記：兰香子、CV：工藤文音）は、日中公式サイトおよび中国本土の恒常星5公示に掲載されています。以下は12月9日に確認したAppMedia攻略に基づく木棺の継続支援、編成・装備・アニマ・キボの整理であり、当サイトの実機検証や順位評価ではありません。"
+    },
+    "detailSections": {
+      "zh-hans": [
+        {
+          "id": "role",
+          "title": "定位：后台持续攻击木棺与全队攻击／增伤支援",
+          "paragraphs": [
+            "AppMedia 将蘭香子列为星5暗／冰属性「増幅」辅助，核心特点是使用星響召唤木棺，并通过普攻末段或其他技能强化木棺形态；强化后不仅木棺伤害上升，全队攻击力也会同步提升。",
+            "切换角色到后台后，木棺仍会留在场上继续攻击，因此非常适合先用星極开启全队增伤，再立即换主C上场打爆发。国服11月26日常驻公示亦将其列为十名常驻五星之一。"
+          ]
+        },
+        {
+          "id": "rotation",
+          "title": "配队案例与切人节奏",
+          "paragraphs": [
+            "日本攻略给出的例队为「蘭香子＋キャスベル＋アニス」（分别搭配ネビュリオン、獄鬼面、セレーシャ），通过艾妮丝提供治疗与重击支援、姬瑟贝露破韧、兰香子挂后台木棺与全队增幅。",
+            "站内中文公测小玉攻略也有作者将兰香子作为小玉＋枫糖队的第三人候选之一，建议先核对当前队伍是缺暗／冰辅助还是缺风／光刻印，再决定培养优先度。"
+          ],
+          "steps": [
+            "切出蘭香子释放星響召唤木棺，并接普攻末段或技能完成木棺形态强化。",
+            "开启星極为全队施加增伤效果。",
+            "切回主C或破韧位站场输出，由木棺在后台保持攻击与攻击力支援。"
+          ]
+        },
+        {
+          "id": "equipment",
+          "title": "装备「反復の楽章」「破陣の勇志」与灵子「千朔の夢」",
+          "paragraphs": [
+            "中级推荐「反復の楽章」四件套（登场与命中破韧敌人提升攻击），上级推荐「破陣の勇志」四件套（2件 EX强度 +120，4件在施放星極后使全队 EX伤害提高 20%，持续 30 秒）。",
+            "灵子首选「千朔の夢」（造成暗属性伤害后叠层提高全队攻击力，最多 5 层）；替代可选「闇に潜む者」「夜に棲む梟の声」「熱気あふれる」「畑仕事の時間」「太古の鍵」。"
+          ]
+        },
+        {
+          "id": "kibo",
+          "title": "推荐奇波与专属奇波线索",
+          "paragraphs": [
+            "AppMedia 列出的专属奇波名为「大白大黒」；通用推荐搭配偏向暗队与暴击辅助的「ネビュリオン」（概率挂异常并加暗伤／暗队攻击）或「黒白無安」（全队暴击率 +9.5% 与区域暴伤支援）。"
+          ]
+        },
+        {
+          "id": "scope",
+          "title": "声优与版本边界说明",
+          "paragraphs": [
+            "日文版声优为工藤文音。本页内容依据日本向第三方资料整理，不主张国服技能数值与日服完全一致，亦不含完整升级材料总表。"
+          ]
+        }
+      ],
+      "ja": [
+        {
+          "id": "role",
+          "title": "役割：木棺の継続攻撃と控えからの全体バフ",
+          "paragraphs": [
+            "蘭香子は星5・増幅・闇／氷属性のサポーターです。星響スキルで木棺を出し、通常攻撃の最終段やスキルで形態を強化すると、木棺の攻撃性能と味方全体の攻撃力が上がります。",
+            "キャラを切り替えた後も木棺が場に残って攻撃を続けるため、星極スキルの全体与ダメージアップに合わせてアタッカーへ交代しやすい点が強みです。中国本土の恒常星5名簿（兰香子）にも掲載されています。"
+          ]
+        },
+        {
+          "id": "rotation",
+          "title": "編成例（キャスベル＋アニス軸）と回し方",
+          "paragraphs": [
+            "AppMediaでは「蘭香子＋キャスベル＋アニス」（キボ例：ネビュリオン・獄鬼面・セレーシャ）が紹介されています。ブレイカーのキャスベルと回復・重撃支援のアニスを組み合わせ、全体の火力と安定感を底上げする構成です。",
+            "手持ちのアタッカーと組む場合は、自分の主力に必要な刻印やEX支援が噛み合うかを確認した上で起用してください。"
+          ],
+          "steps": [
+            "蘭香子で星響スキルを発動して木棺を召喚し、通常最終段などで形態を強化します。",
+            "星極スキルでチーム全体の与ダメージバフを付与します。",
+            "メインアタッカーまたはブレイカーへ交代し、木棺の継続攻撃を活かして攻撃します。"
+          ]
+        },
+        {
+          "id": "equipment",
+          "title": "装備「破陣の勇志」とアニマ「千朔の夢」",
+          "paragraphs": [
+            "中級装備は「反復の楽章」、上級装備は「破陣の勇志」4セット（2セットEX強度+120、4セット星極スキル発動後30秒間チーム全体のEXダメージ+20%）がおすすめされています。",
+            "アニマは闇属性ダメージ後に全体攻撃力を重ね掛けできる「千朔の夢」が最有力候補。代用には「闇に潜む者」「夜に棲む梟の声」「熱気あふれる」「畑仕事の時間」「太古の鍵」などが挙げられています。"
+          ]
+        },
+        {
+          "id": "kibo",
+          "title": "おすすめキボ（ネビュリオン・黒白無安）と専用キボ",
+          "paragraphs": [
+            "概要欄には専用キボとして「大白大黒」が記載されており、戦闘向けのおすすめキボには闇属性強化支援の「ネビュリオン」や、味方全体の会心率・会心ダメージを底上げする「黒白無安」が挙げられています。"
+          ]
+        },
+        {
+          "id": "scope",
+          "title": "声優・確認範囲と未確認事項",
+          "paragraphs": [
+            "声優は工藤文音。本ページは12月9日確認の日本向けAppMedia攻略に基づいており、中国本土版の同一数値・英語クライアント正式名・全育成素材の合計数は未確認です。"
+          ]
+        }
+      ]
+    },
+    "detailReview": {
+      "zh-hans": {
+        "status": "published",
+        "revision": 1,
+        "reviewer": "Codex (editorial and translation checks under standing authorization; no independent gameplay or human language review)",
+        "reviewedAt": "2026-12-09",
+        "sourceChecks": {
+          "cn-home-character-roster-2026-12-06": "2026-12-06",
+          "jp-appmedia-lanko-2026-12-09": "2026-12-09",
+          "cn-standard-character-pool-2026-12-06": "2026-12-06",
+          "jp-appmedia-cv-2026-12-09": "2026-12-09"
+        }
+      },
+      "ja": {
+        "status": "published",
+        "revision": 1,
+        "reviewer": "Codex (editorial and translation checks under standing authorization; no independent gameplay or human language review)",
+        "reviewedAt": "2026-12-09",
+        "sourceChecks": {
+          "jp-home-character-roster-2026-12-06": "2026-12-06",
+          "jp-appmedia-lanko-2026-12-09": "2026-12-09",
+          "cn-standard-character-pool-2026-12-06": "2026-12-06",
+          "jp-appmedia-cv-2026-12-09": "2026-12-09"
+        },
+        "translatedFromRevision": 1
+      }
+    }
+  },
+  {
+    "id": "chiyo",
+    "kind": "character",
+    "order": 11,
+    "names": {
+      "zh-hans": "源千代",
+      "ja": "源千代"
+    },
+    "romanized": "Minamoto Chiyo",
+    "aliases": {
+      "zh-hans": "Minamoto Chiyo · みなもとちよ · 焔心を秘めし刀 · 12/17卡池预告",
+      "ja": "みなもとちよ · Minamoto Chiyo · 焔心を秘めし刀 · 12/17予定"
+    },
+    "summary": {
+      "zh-hans": "官方首页已公开的五星暗属性「爆发」角色；日服第三方卡池日程将其列为12月17日「焔心を秘めし刀」UP对象（正式公告前定位事前备战指南）。",
+      "ja": "中国本土公式で暗属性・爆発（星5）、日本公式でも名称が公開されているキャラ。日本向け第三者日程で12月17日「焔心を秘めし刀」予定とされ、事前準備の目安を整理しています。"
+    },
+    "sourceRefs": {
+      "zh-hans": "cn-home-character-preview-2026-11-26",
+      "ja": "jp-home-character-roster-2026-12-06"
+    },
+    "image": "/images/feature/azur-promilia-character-ensemble.webp",
+    "imageWidth": 480,
+    "imageHeight": 270,
+    "imageAlt": {
+      "zh-hans": "蓝色星原多角色官方合集宣传图（源千代尚无单独存档立绘）",
+      "ja": "アズールプロミリアのキャラクター集合公式ビジュアル（源千代単体画像は未収録）"
+    },
+    "imageSource": "official",
+    "revision": 1,
+    "catalogStatus": "verified",
+    "gameRegion": {
+      "zh-hans": "国服与日本官网均已展示源千代；12/17「焔心を秘めし刀」日程及自选温存来自日本 AppMedia 12月9日整理，官方细节待补",
+      "ja": "日本公式の公開名簿と中国本土公式プレビューを確認。12月17日の日程「焔心を秘めし刀」と恒常温存の目安はAppMedia 12月9日記事に基づき、公式発表待ちです"
+    },
+    "relatedEntities": [
+      "lanko",
+      "cathbelle",
+      "xiaoyu"
+    ],
+    "detailSourceRefs": [
+      "cn-character-banner-2026-11-24",
+      "jp-public-launch-2026-11-26",
+      "jp-appmedia-banner-schedule-2026-12-09",
+      "jp-appmedia-standard-selector-2026-12-09",
+      "jp-appmedia-lanko-2026-12-09",
+      "jp-appmedia-cathbelle-2026-12-09"
+    ],
+    "detailTitle": {
+      "zh-hans": "源千代（Minamoto Chiyo）12/17 预备指南：暗属性爆发、保底继承与自选留存",
+      "ja": "源千代 12/17実装事前ガイド：暗属性・爆発・天井引き継ぎ・恒常交換温存"
+    },
+    "detailDescription": {
+      "zh-hans": "源千代事前准备攻略：核对官网暗/爆发五星定位、12月17日「焔心を秘めし刀」第三方日程、90抽限定保底继承及为暗队保留50抽常驻自选思路。",
+      "ja": "12月17日予定「焔心を秘めし刀」の源千代（暗・爆発）事前準備。90回限定天井の引き継ぎ、蘭香子・キャスベル候補、恒常星5交換温存、未確定項目を整理。"
+    },
+    "detailContent": {
+      "zh-hans": "源千代目前已在国服官网与日本官网角色名录中公开（国服主页标注「暗属性・爆发・五星角色」）。截至12月9日，官方尚未发布下期卡池单独公告，但日本 AppMedia 卡池日程将其列为12月17日开跑的下一期限定UP。本页提前整理已知官方口径、保底延续与暗队队友准备工作。",
+      "ja": "源千代（みなもとちよ）は日本公式のキャラ一覧および中国本土公式トップのプレビュー（暗属性・爆発・星5）で公開済みです。12月9日時点で公式の次回ガチャ告知はまだ出ていませんが、AppMedia日程では12月17日開始の「焔心を秘めし刀」対象として記載されています。本ページは事前準備の参照用です。"
+    },
+    "detailSections": {
+      "zh-hans": [
+        {
+          "id": "overview",
+          "title": "已知官方身份：暗属性・爆发定位（事前指南范围）",
+          "paragraphs": [
+            "国服官网角色预览明确写明「源千代：暗属性、爆发、五星角色」，日本官网 12 人轮播名录也已收录「源千代」。仅从官网展示还不能确认国服当下是否已入池，因此必须以实际客户端卡池为准。",
+            "日本 AppMedia 12月9日的恒常自选建议页同样将其描述为「闇属性の爆発キャラ（暗属性爆发角色）」。在正式技能文本与倍率发布前，本页不提前给出技能加点、精确连招表或同位输出排名。"
+          ]
+        },
+        {
+          "id": "schedule",
+          "title": "12月17日换池日程与90抽保底继承准备",
+          "paragraphs": [
+            "首期「桃笺为契」（涂山小玉）与日服「桃花の契り」将于 2026年12月17日 03:59 (UTC+8) / 04:59 (JST) 结束。AppMedia 日程将 2026年12月17日至2027年1月5日的下期档期列为角色池「焔心を秘めし刀」（PU：源千代）与伴生アニマ池「孤剣は鞘へ」。",
+            "如果你打算跨期抽取源千代，可先盘点当前限角「璀璨忆痕 / 煌めく痕跡」存量与已有同池垫抽次数：同类限定池 90 抽内必得当期五星、不会歪出常驻。详细倒计时与跨期差额试算请点击下方相关推荐中的「常青卡池日历与保底继承试算」。"
+          ],
+          "steps": [
+            "12月17日 03:59 (UTC+8) / 04:59 (JST) 前确认自己是否已在涂山小玉池垫抽，停手后的未出五星次数会自动带入下期限定角色池。",
+            "只用璀璨忆痕 / 煌めく痕跡计算源千代预算，不要把新手池用的纯粹忆痕 / 無垢な痕跡或限定灵子池次数算进去。",
+            "伴生池「孤剣は鞘へ」对应 80 抽限定灵子保底（当期 UP 未在第三方日程栏写明），建议等12月17日公告与实装文本明确后再决定是否补抽灵子。"
+          ]
+        },
+        {
+          "id": "selector-prep",
+          "title": "备战暗队与常驻五星自选留存思路",
+          "paragraphs": [
+            "AppMedia 12月9日常驻五星兑换页面专门提醒：计划抽源千代的玩家可考虑暂留常驻五星自选机会（不急于当下用掉），等源千代 12 月 17 日实装后再确认她是否与能获取暗刻印的五星增幅「兰香子／蘭香子」形成核心搭配。",
+            "站内现已上线的暗属性相关实用指南还包括五星暗／冰增幅辅助「兰香子」（破陣の勇志＋木棺后台增伤）与五星雷／暗破韧「姬瑟贝露」（鋒砕き 4 件套），均可在下方相关角色链接直达。此外，「佩佩／ペイペイ」可由活动「小小侠客养成记」免费获得，建议先领活动再规划自选。"
+          ]
+        },
+        {
+          "id": "pending",
+          "title": "12月17日上线后待核实清单（暂不虚构）",
+          "paragraphs": [
+            "以下条目在官方正式公告及实装资料公布前保持空缺，不在本页擅自补填：日文与中文声优署名（AppMedia 声优总览目前记为「ー」未公开）、国服正式卡池名称、精确维护时间、同期四星概率提升名单、「孤剣は鞘へ」限定五星灵子全名与技能倍率、以及源千代突破/养成材料明细。"
+          ]
+        }
+      ],
+      "ja": [
+        {
+          "id": "overview",
+          "title": "公式公開情報：暗属性・爆発の星5キャラ（事前ガイド範囲）",
+          "paragraphs": [
+            "中国本土公式サイトのプレビューでは「源千代：暗属性・爆発・星5」、日本公式サイトの12名紹介枠でも「源千代」の名義が公開されています。ただし公式サイト掲載のみでは現在の常設・限定どちらの排出対象かまでは確定しないため、実際のゲーム内ガチャ画面を優先してください。",
+            "AppMedia 12月9日の恒常交換解説でも「闇属性の爆発キャラ」と言及されています。正式なスキル説明や倍率・操作コンボは未実装のため、本ページでは確定数値や順位比較を扱いません。"
+          ]
+        },
+        {
+          "id": "schedule",
+          "title": "12月17日のガチャ切替予定と90回天井引き継ぎ",
+          "paragraphs": [
+            "現在開催中の「桃花の契り」（塗山小玉）は2026年12月17日 04:59（JST）に終了します。AppMediaのスケジュール一覧では、12月17日〜2027年1月5日の開催予定としてキャラガチャ「焔心を秘めし刀」（PU：源千代）とアニマガチャ「孤剣は鞘へ」が掲載されています。",
+            "源千代を狙って温存する場合は、現在の星弦の観測の経過回数（最大90回・すり抜けなし）がそのまま次回の限定キャラガチャに引き継がれる点を確認しましょう。日程比較と引き継ぎ試算は下部の関連リンク「ガチャスケジュールと天井引き継ぎ計算」から利用できます。"
+          ],
+          "steps": [
+            "12月17日 04:59（JST）までに塗山小玉ガチャを追い続けるか温存するかを決め、現在の星5未獲得カウントを控えます。",
+            "初心者向けの無垢な痕跡やアニマ用カウントは別枠のため、源千代用の予算は「煌めく痕跡」の所持数だけで計算します。",
+            "同時予定の「孤剣は鞘へ」（80回天井）のピックアップ星5アニマはAppMedia一覧上で空欄のため、公式告知・実機確認後に引くか判断するのが安全です。"
+          ]
+        },
+        {
+          "id": "selector-prep",
+          "title": "闇編成の準備と恒常星5交換の温存判断",
+          "paragraphs": [
+            "AppMedia 12月9日の恒常星5交換ガイドでは、源千代を引く予定のプレイヤーに向けて「実装されてから相性を確認できるよう、恒常交換枠を残しておく選択肢」が紹介されています。闇の刻印と控えバフを持つ「蘭香子」との組み合わせが有力候補として挙げられています。",
+            "すでにサイト内で公開している闇関連キャラガイドとして、星5闇・氷サポーターの「蘭香子」や星5雷・闇ブレイカーの「キャスベル」を下部の関連キャラ欄から参照できます。なお「ペイペイ」はイベント「小さな侠客育成」で入手できるため交換候補から外して考える注意も添えられています。"
+          ]
+        },
+        {
+          "id": "pending",
+          "title": "12月17日の正式公開後に追記予定の項目",
+          "paragraphs": [
+            "公式発表前のため、以下は推測で埋めずに未確定のまま保持します：声優名（AppMedia声優一覧では現在「ー」）、正確なメンテナンス時刻、ピックアップ星4ラインナップ、「孤剣は鞘へ」の対象星5アニマ詳細、源千代のスキル倍率および育成素材一式。"
+          ]
+        }
+      ]
+    },
+    "detailReview": {
+      "zh-hans": {
+        "status": "published",
+        "revision": 1,
+        "reviewer": "Codex (editorial and translation checks under standing authorization; no independent gameplay or human language review)",
+        "reviewedAt": "2026-12-09",
+        "sourceChecks": {
+          "cn-home-character-preview-2026-11-26": "2026-11-26",
+          "cn-character-banner-2026-11-24": "2026-12-06",
+          "jp-public-launch-2026-11-26": "2026-12-06",
+          "jp-appmedia-banner-schedule-2026-12-09": "2026-12-09",
+          "jp-appmedia-standard-selector-2026-12-09": "2026-12-09",
+          "jp-appmedia-lanko-2026-12-09": "2026-12-09",
+          "jp-appmedia-cathbelle-2026-12-09": "2026-12-09"
+        }
+      },
+      "ja": {
+        "status": "published",
+        "revision": 1,
+        "reviewer": "Codex (editorial and translation checks under standing authorization; no independent gameplay or human language review)",
+        "reviewedAt": "2026-12-09",
+        "sourceChecks": {
+          "jp-home-character-roster-2026-12-06": "2026-12-06",
+          "cn-character-banner-2026-11-24": "2026-12-06",
+          "jp-public-launch-2026-11-26": "2026-12-06",
+          "jp-appmedia-banner-schedule-2026-12-09": "2026-12-09",
+          "jp-appmedia-standard-selector-2026-12-09": "2026-12-09",
+          "jp-appmedia-lanko-2026-12-09": "2026-12-09",
+          "jp-appmedia-cathbelle-2026-12-09": "2026-12-09"
+        },
+        "translatedFromRevision": 1
+      }
+    }
+  },
+  {
+    "id": "amalthea",
+    "kind": "kibo",
+    "order": 10,
+    "names": {
+      "zh-hans": "阿玛尔蒂亚（アマルテイア）",
+      "ja": "アマルテイア"
+    },
+    "romanized": "No.197",
+    "identifierKind": "asset",
+    "aliases": {
+      "zh-hans": "阿玛尔蒂亚 · 阿瑪爾蒂亞 · アマルテイア · Amalthea · No.197 · 幻域兽 · 幻域獣",
+      "ja": "アマルテイア · 阿玛尔蒂亚 · Amalthea · No.197 · 幻域獣"
+    },
+    "summary": {
+      "zh-hans": "水／光属性完全体幻域兽（No.197），出现于弗利斯「メルトレイク東部」，与柯瑞夏／セレーシャ共用每周 1 体的捕获上限；也可通过日服选蛋交换获得。",
+      "ja": "水・光属性・完全体の幻域獣（No.197）。フリスの「メルトレイク東部」に出現し、セレーシャと合わせて週1体までの共通捕獲枠対象です。選択タマゴからの入手ルートもあります。"
+    },
+    "classification": {
+      "zh-hans": "幻域兽 · 水／光（No.197）",
+      "ja": "幻域獣・水／光（No.197）"
+    },
+    "feature": {
+      "zh-hans": "水／光全队增伤与回复 · 免疫裂伤与毒 · 浇水／耕作 40–60",
+      "ja": "水・光与ダメ支援と全体回復 · 裂傷・毒無効 · 水やり／畑仕事 40〜60"
+    },
+    "sourceRefs": {
+      "zh-hans": "cn-kibo-showcase-2026-12-06",
+      "ja": "jp-official-kibo-2026-11-14"
+    },
+    "image": "/images/feature/kibo-showcase.webp",
+    "imageWidth": 800,
+    "imageHeight": 449,
+    "imageAlt": {
+      "zh-hans": "蓝色星原奇波主题官方宣传图（阿玛尔蒂亚／アマルテイア尚无单独存档立绘）",
+      "ja": "アズールプロミリアのキボ紹介公式ビジュアル（アマルテイア単体画像は未収録）"
+    },
+    "imageSource": "official",
+    "revision": 1,
+    "catalogStatus": "verified",
+    "gameRegion": {
+      "zh-hans": "共周捕获机制已在站内幻域兽资料双向核对；位置细节、选蛋与水光技能来自日本向 AppMedia 攻略",
+      "ja": "メルトレイク東部の場所、週1体共通枠、選択タマゴ、水・光スキルは日本向けAppMedia攻略に基づく"
+    },
+    "relatedEntities": [
+      "krisha",
+      "charle"
+    ],
+    "detailSourceRefs": [
+      "jp-appmedia-amalthea-2026-12-09",
+      "jp-appmedia-phantom-2026-12-01"
+    ],
+    "detailTitle": {
+      "zh-hans": "阿玛尔蒂亚（アマルテイア / No.197）位置、选蛋与每周幻域兽二选一",
+      "ja": "アマルテイア（No.197）の出現場所・選択タマゴ・セレーシャとの週1枠比較"
+    },
+    "detailDescription": {
+      "zh-hans": "アマルテイア（No.197）获取攻略：弗利斯メルトレイク東部幻域兽挑战（与柯瑞夏共用每周1次星结）、恒光の甘露のタマゴ替代路线及水／光队支援。",
+      "ja": "幻域獣アマルテイア（No.197）のメルトレイク東部出現位置、セレーシャと共通の週1体捕獲制限、恒光の甘露のタマゴ入手、水・光支援と農園適性を解説。"
+    },
+    "detailContent": {
+      "zh-hans": "アマルテイア（中文常称阿玛尔蒂亚，No.197、水／光、完全体、不可骑乘）与柯瑞夏／セレーシャ同属幻域兽。以下日本向获取位置、恒光の甘露のタマゴ路径、技能与家园适性整理自12月1日及12月9日核对的 AppMedia 资料，保留日文地名与蛋名以防跨服混淆。",
+      "ja": "アマルテイア（No.197・水／光・完全体・マウント不可）は、セレーシャと並ぶ幻域獣の1体です。以下の出現場所、選択タマゴの入手ルート、水・光支援スキルと農園適性は、AppMediaの幻域獣一覧および個別ページ（12月9日確認）に基づきます。"
+    },
+    "detailSections": {
+      "zh-hans": [
+        {
+          "id": "location-weekly",
+          "title": "出现位置与每周幻域兽捕获限制",
+          "paragraphs": [
+            "AppMedia 将アマルテイア的野外位置标注在弗利斯地区的「メルトレイク東部」（幻域兽总览描述为メルトレイク右上），可在冒险地图开启幻域兽挑战标识前往。",
+            "它与柯瑞夏／セレーシャ共用每周 1 体的星结（捕获）额度：本周一旦先捕获任意一方，另一方就只能等下周刷新；讨伐或捕获后的重新出现等待时间为 1 分钟，讨伐冷却与捕获名额是两回事。"
+          ]
+        },
+        {
+          "id": "choice-egg",
+          "title": "日本向选蛋途径：「恒光の甘露のタマゴ」",
+          "paragraphs": [
+            "若不想用当周幻域兽捕获机会，日本资料还列出了孵化路线：在商店「資源交換 - 天道の余塵」兑换「恒光のタマゴ・選択」，在背包中使用并指定兑换「恒光の甘露のタマゴ」，放入农园孵化即可必出アマルテイア。",
+            "兑换前请核对当前的星識等级、余尘库存与剩余限购次数（相关兑换入口界面的共通门槛见绒心布里尼攻略）。"
+          ]
+        },
+        {
+          "id": "vs-krisha",
+          "title": "与柯瑞夏（セレーシャ）怎么选？先看主力属性",
+          "paragraphs": [
+            "因为每周野外只能捕获 1 只幻域兽，选择前先对照当前主C队伍：需要水／光属性全队增伤、群体治疗或免疫裂伤与毒时，优先看アマルテイア（例如夏儿／シャル队）；需要木／光或柯瑞夏的恢复协同，先核对柯瑞夏攻略再决定本周名额给谁。"
+          ]
+        },
+        {
+          "id": "combat",
+          "title": "水／光战斗支援与抗异常特性",
+          "paragraphs": [
+            "特性「太古の血脈」可使全队免疫「裂傷」与「毒」，在高压机制本中能减少异常压力；「重波」在每次造成伤害时提升水／光队友 0.7% 伤害（最高 7%）。",
+            "特殊技能「輝光の甘露」（18 秒冷却）依据自身基础 HP 上限为全队提供 2.7% 至最高 13.5% 的水／光增伤，并按自身 HP 上限的 3.5% 回复全队生命。"
+          ]
+        },
+        {
+          "id": "farm-scope",
+          "title": "家园适性、牧场产物与未核实项",
+          "paragraphs": [
+            "日本攻略列出「水やり 40〜60」「畑仕事 40〜60」两项农耕适性，牧场产物为「獣霊の角」与「ふわふわの綿毛」。",
+            "阿玛尔蒂亚尚无官方多语译名对照表与英文客户端正式名；国服对应幻域兽挑战任务名、具体掉落概率及选蛋库存限制仍以当前客户端显示为准。"
+          ]
+        }
+      ],
+      "ja": [
+        {
+          "id": "location-weekly",
+          "title": "出現場所とセレーシャ共通の週1体捕獲制限",
+          "paragraphs": [
+            "アマルテイアはフリスの「メルトレイク東部」（幻域獣まとめではメルトレイク右上）に出現します。冒険マップから幻域獣チャレンジの位置を確認して向かいましょう。",
+            "重要な注意点として、セレーシャと合わせてスターリンクできるのは週1体までです。討伐・捕獲後のリポップ自体は1分ですが、どちらかを先に捕獲した場合は翌週の更新まで捕獲枠が回復しません。"
+          ]
+        },
+        {
+          "id": "choice-egg",
+          "title": "別ルート：「恒光の甘露のタマゴ」からの確定孵化",
+          "paragraphs": [
+            "AppMediaでは、ショップ「資源交換 - 天道の余塵」で「恒光のタマゴ・選択」を入手し、バッグから「恒光の甘露のタマゴ」を選んで農園で孵化させる確定入手ルートも案内されています。",
+            "週1体の幻域獣枠をセレーシャへ使いたい場合や、個体厳選のために追加確保したい場合は、手持ちの余塵と現在の交換上限を確認して検討できます。"
+          ]
+        },
+        {
+          "id": "vs-krisha",
+          "title": "セレーシャとどちらを優先する？",
+          "paragraphs": [
+            "週の捕獲枠が共通のため、手持ちの主力に合わせて選ぶのが基準になります。シャルなどの水・光アタッカーと組ませたり裂傷・毒対策を入れたりしたい場合はアマルテイアが候補に挙がり、木・光支援を重視するならセレーシャの詳細ページと比較してから決めるのが安全です。"
+          ]
+        },
+        {
+          "id": "combat",
+          "title": "水・光属性の火力支援と状態異常無効特性",
+          "paragraphs": [
+            "特性「太古の血脈」は味方全員の「裂傷」「毒」を無効化し、「重波」は自身の攻撃ヒットごとに水・光属性の味方の与ダメージを0.7%（最大7%）伸ばします。",
+            "特殊スキル「輝光の甘露」（CT18秒）は、基礎HP上限に応じて味方全員の水・光与ダメージを2.7%〜最大13.5%増加させ、HP上限の3.5%分を全体回復します。"
+          ]
+        },
+        {
+          "id": "farm-scope",
+          "title": "農園適性・牧場産物と未確認事項",
+          "paragraphs": [
+            "作業適性は水やり40〜60・畑仕事40〜60、牧場の生産物は「獣霊の角」「ふわふわの綿毛」と記載されています。",
+            "本ページはAppMediaの記載に基づく整理であり、中国本土版での正確な訳名・入手条件の一致や英語クライアント正式名は未確認です。"
+          ]
+        }
+      ]
+    },
+    "detailReview": {
+      "zh-hans": {
+        "status": "published",
+        "revision": 1,
+        "reviewer": "Codex (editorial and translation checks under standing authorization; no independent gameplay or human language review)",
+        "reviewedAt": "2026-12-09",
+        "sourceChecks": {
+          "cn-kibo-showcase-2026-12-06": "2026-12-06",
+          "jp-appmedia-amalthea-2026-12-09": "2026-12-09",
+          "jp-appmedia-phantom-2026-12-01": "2026-12-01"
+        }
+      },
+      "ja": {
+        "status": "published",
+        "revision": 1,
+        "reviewer": "Codex (editorial and translation checks under standing authorization; no independent gameplay or human language review)",
+        "reviewedAt": "2026-12-09",
+        "sourceChecks": {
+          "jp-official-kibo-2026-11-14": "2026-11-14",
+          "jp-appmedia-amalthea-2026-12-09": "2026-12-09",
+          "jp-appmedia-phantom-2026-12-01": "2026-12-01"
+        },
+        "translatedFromRevision": 1
+      }
+    }
+  },
+  {
+    "id": "flunefy",
+    "kind": "kibo",
+    "order": 11,
+    "names": {
+      "zh-hans": "风音花（フルネフィ）",
+      "ja": "フルネフィ"
+    },
+    "romanized": "No.42",
+    "identifierKind": "asset",
+    "aliases": {
+      "zh-hans": "风音花 · 風音花 · フルネフィ · Flunefy · No.42 · フーモ · フリィフ",
+      "ja": "フルネフィ · 风音花 · Flunefy · No.42 · フーモ · フリィフ"
+    },
+    "summary": {
+      "zh-hans": "风属性成熟期奇波（No.42），第三方攻略将其列为涂山小玉的风／EX 支援搭档；日服可在芽吹の谷捕获或经二段进化获得，不可骑乘。",
+      "ja": "風属性・成熟期のキボ（No.42・マウント不可）。自身とパートナーのEX強度を伸ばす特性「リィフ」を持ち、芽吹の谷での捕獲やフーモからの2段階進化で入手できます。"
+    },
+    "classification": {
+      "zh-hans": "风属性 · 成熟期（No.42）",
+      "ja": "風属性・成熟期（No.42）"
+    },
+    "feature": {
+      "zh-hans": "伙伴 EX 强度 +13% · 风伤区域支援 · 手作业／照料 35–55",
+      "ja": "パートナーEX強度+13%・風ダメージエリア・手作業／世話 35〜55"
+    },
+    "sourceRefs": {
+      "zh-hans": "cn-kibo-showcase-2026-12-06",
+      "ja": "jp-official-kibo-2026-11-14"
+    },
+    "image": "/images/feature/kibo-showcase.webp",
+    "imageWidth": 800,
+    "imageHeight": 449,
+    "imageAlt": {
+      "zh-hans": "蓝色星原奇波主题官方宣传图（风音花／フルネフィ尚无单独存档立绘）",
+      "ja": "アズールプロミリアのキボ紹介公式ビジュアル（フルネフィ単体画像は未収録）"
+    },
+    "imageSource": "official",
+    "revision": 1,
+    "catalogStatus": "verified",
+    "gameRegion": {
+      "zh-hans": "No.42 中文“风音花”与日文フルネフィ为第三方编号对照；获取、进化与技能来自日本向 AppMedia 攻略",
+      "ja": "芽吹の谷の出現、進化条件、EX支援・作業適性は日本向けAppMedia攻略に基づく"
+    },
+    "relatedEntities": [
+      "xiaoyu",
+      "mokoon",
+      "phantomfly"
+    ],
+    "detailSourceRefs": [
+      "jp-appmedia-flunefy-2026-12-09",
+      "jp-appmedia-kibo-maps-2026-12-03",
+      "cn-community-xiaoyu-shicha-2026-11-26"
+    ],
+    "detailTitle": {
+      "zh-hans": "风音花／フルネフィ（No.42）获取、进化、EX支援与小玉配队用途",
+      "ja": "フルネフィ（No.42）の出現場所・進化（フーモ）・EX支援と作業適性"
+    },
+    "detailDescription": {
+      "zh-hans": "No.42 风音花／フルネフィ攻略：芽吹の谷分布图线索与二段进化（フーモ Lv.30→フリィフ Lv.60）、EX强度 +13% 特性与风伤支援，及手作业／照料用途。",
+      "ja": "フルネフィ（No.42）の芽吹の谷マップ分布、フーモ→フリィフの進化条件、EX強度+13%と風ダメージエリア、手作業・世話適性35〜55を整理。"
+    },
+    "detailContent": {
+      "zh-hans": "中文玩家常将 No.42 称为「风音花」，日本 AppMedia 图鉴同编号为「フルネフィ」（风属性、成熟期、不可骑乘）。以下获取、进化、EX 强度支援与工作适性依据12月3日及12月9日核对的 AppMedia 资料，并与中文公测小玉配装编号对照分别标注；不将旧二测“岚音花”视频混为正式服路线。",
+      "ja": "フルネフィ（No.42・風・成熟期・マウント不可）は、EX攻撃を主体とするパートナーの支援や農園の手作業・世話に向くキボです。以下は12月3日・9日に確認したAppMedia攻略に基づく入手・進化・スキル・適性の整理です。"
+    },
+    "detailSections": {
+      "zh-hans": [
+        {
+          "id": "acquisition",
+          "title": "获取与分布线索：先核对编号 No.42",
+          "paragraphs": [
+            "AppMedia 将フルネフィ的野外生息地标为「芽吹の谷」，且其原始分布图在芽吹の谷中央大型旋涡北侧标有三个昼夜共通分布点。",
+            "中文公测配装图（时差）也将「风音花 No.42」列为涂山小玉可用搭档。查找时请先在自己客户端的图鉴确认 No.42 解锁状态与地形，分布图不构成固定刷新时间或国服连续带跑保证。"
+          ]
+        },
+        {
+          "id": "evolution",
+          "title": "进化路线：从初阶前体两段升级",
+          "paragraphs": [
+            "除直接捕获成体外，AppMedia 还记载了二段进化路线，未在野外遇到成熟期时可从前体培养："
+          ],
+          "steps": [
+            "获取初阶个体「フーモ」并升至 Lv.30，进化为「フリィフ」。",
+            "将「フリィフ」培养至 Lv.60，即可进化为成熟期「フルネフィ」。"
+          ]
+        },
+        {
+          "id": "combat",
+          "title": "战斗用途：EX 强度 +13% 与风属性增伤区",
+          "paragraphs": [
+            "特性「リィフ」会降低自身 10% 暴击伤害，换取自身与搭档 EX 强度提高 13%；特殊技能「フルネフィの飛舞」（24 秒冷却）展开持续 8 秒的风域，每 2 秒使区域内友方风属性伤害提高 0.5%–2.5%（最多叠 3 层）。",
+            "因为能直接放大搭档 EX 强度与风伤，涂山小玉等吃 EX 强度与风伤的主C可将其作为功能候选；但须注意它自身不直接提供风刻印，需由队伍或其它技能补足风印记。AppMedia 奇波对战栏中的水属性模板未予采纳。"
+          ]
+        },
+        {
+          "id": "farm",
+          "title": "家园岗位适性与牧场产物",
+          "paragraphs": [
+            "日本攻略列出「手作業 35〜55」「世話 35〜55」两项工作适性，牧场产物为「凝結した晶核」与「秘文の円盤」。",
+            "在手头已有高分个体时，可兼顾工作台手作业或孵化／投食等照料岗位，仍以游戏内实际个体天赋为准。"
+          ]
+        },
+        {
+          "id": "scope",
+          "title": "名称对照与未核实边界",
+          "paragraphs": [
+            "「风音花」与「フルネフィ」目前依据第三方公测编号 No.42 进行跨服对照，尚无官方多语名称表；中文国服精确野外连续带跑录像、固定刷新机制及英文客户端正式名仍待独立核实。"
+          ]
+        }
+      ],
+      "ja": [
+        {
+          "id": "acquisition",
+          "title": "入手場所：芽吹の谷の分布と図鑑No.42の確認",
+          "paragraphs": [
+            "AppMediaでは芽吹の谷が出現エリアとして挙げられており、図鑑No.42の分布図では芽吹の谷中央にある大きな渦の北側に3か所のポイントが昼夜共通として示されています。",
+            "中国本土の公開編成図でもNo.42が塗山小玉向けの風支援候補に挙げられていますが、地域ごとに図鑑の開放条件と現在表示を照合してください。"
+          ]
+        },
+        {
+          "id": "evolution",
+          "title": "進化ルート：フーモ → フリィフ → フルネフィ",
+          "paragraphs": [
+            "芽吹の谷での直接捕獲に加えて、進化前から育成して入手するルートも記載されています。"
+          ],
+          "steps": [
+            "「フーモ」をLv.30まで育てて「フリィフ」へ進化させます。",
+            "「フリィフ」をLv.60まで育てると成熟期「フルネフィ」へ進化します。"
+          ]
+        },
+        {
+          "id": "combat",
+          "title": "戦闘スキル：EX強度+13%と風ダメージ増加エリア",
+          "paragraphs": [
+            "特性「リィフ」により自身の会心ダメージが10%下がる代わりに、自身とパートナーのEX強度が13%上昇します。特殊スキル「フルネフィの飛舞」（CT24秒）は8秒間の風エリアを展開し、2秒ごとに範囲内の味方の風属性ダメージを増加させます（最大3スタック）。",
+            "EX攻撃が主力の塗山小玉やモーレンなどと相性を見やすい一方、特殊スキル自体は風の刻印を直接供給しないため編成の刻印供給は別に確認しましょう。なお、参照元のキボファイト水属性欄は不整合のため採用していません。"
+          ]
+        },
+        {
+          "id": "farm",
+          "title": "農園の作業適性と牧場産物",
+          "paragraphs": [
+            "作業適性は手作業35〜55・世話35〜55、牧場の生産物は「凝結した晶核」「秘文の円盤」です。",
+            "個体ごとに適性値と特性が異なるため、手作業枠や世話枠に回す際は実際の所持個体を確認してから配置してください。"
+          ]
+        },
+        {
+          "id": "scope",
+          "title": "名称対応と未確認事項",
+          "paragraphs": [
+            "中国本土表記「风音花」との対応は第三者資料の図鑑番号No.42による照合であり、公式多言語対照表や英語クライアント正式名は未確認です。"
+          ]
+        }
+      ]
+    },
+    "detailReview": {
+      "zh-hans": {
+        "status": "published",
+        "revision": 1,
+        "reviewer": "Codex (editorial and translation checks under standing authorization; no independent gameplay or human language review)",
+        "reviewedAt": "2026-12-09",
+        "sourceChecks": {
+          "cn-kibo-showcase-2026-12-06": "2026-12-06",
+          "jp-appmedia-flunefy-2026-12-09": "2026-12-09",
+          "jp-appmedia-kibo-maps-2026-12-03": "2026-12-03",
+          "cn-community-xiaoyu-shicha-2026-11-26": "2026-11-28"
+        }
+      },
+      "ja": {
+        "status": "published",
+        "revision": 1,
+        "reviewer": "Codex (editorial and translation checks under standing authorization; no independent gameplay or human language review)",
+        "reviewedAt": "2026-12-09",
+        "sourceChecks": {
+          "jp-official-kibo-2026-11-14": "2026-11-14",
+          "jp-appmedia-flunefy-2026-12-09": "2026-12-09",
+          "jp-appmedia-kibo-maps-2026-12-03": "2026-12-03",
+          "cn-community-xiaoyu-shicha-2026-11-26": "2026-11-28"
+        },
+        "translatedFromRevision": 1
       }
     }
   }

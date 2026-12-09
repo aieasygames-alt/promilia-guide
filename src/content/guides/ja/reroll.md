@@ -7,7 +7,7 @@ title: "アズプロのリセマラ判断｜初心者ガチャ・特典と中国
 description: "日本版の初心者30回保証、チケットの必要数、巣穴特典と削除時の注意点を案内。中国本土の恒常星5選択と編成案は地域を分けて紹介します。"
 author: Promilia Guide 編集部
 publishedAt: "2026-11-15"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-09"
 gameVersion: 正式サービス版
 gameRegion: 中国本土・日本（地域別に記載）
 verification: editorial
@@ -26,7 +26,8 @@ sourceRefs:
   - jp-account-terms-2026-11-24
   - jp-public-launch-2026-11-26
   - cn-beginner-probability-2026-11-26
-sourceRevision: 10
+  - jp-appmedia-standard-selector-2026-12-09
+sourceRevision: 11
 translationStatus: published
 aliases:
   - アズールプロミリア リセマラ
@@ -35,6 +36,7 @@ aliases:
   - 初期化条件
   - Azur Promilia reroll
 related:
+  - banner-schedule
   - requirements
   - redeem-codes
   - getting-started
@@ -68,7 +70,7 @@ revisions:
     note: 正式サービス開始告知と出典を更新。プレイヤー投稿は個別報告として明記。責任者の開発・公開指示に基づき公開し、独立言語校閲・実機検証を完了したとは記録しません。
   - date: "2026-11-28"
     note: 読者向け表現・地域別の順序を修正。既存の公開指示に基づく編集更新であり、独立言語校閲やゲーム実機検証の記録ではありません。
-translatedFromRevision: 10
+translatedFromRevision: 11
 claimRefs:
   - cn-banner-rules-system
   - jp-banner-rules-system
@@ -88,8 +90,10 @@ claimRevisions:
   cn-preregister-mail-benefits: 1
   jp-account-deletion-terms: 1
 reviewer: 项目负责人（会话发布确认）
-reviewedAt: "2026-11-28"
+reviewedAt: "2026-12-09"
 readerUpdates:
+  - date: "2026-12-09"
+    note: "12月17日の源千代予定を見越した恒常星5温存の考え方と、ペイペイ配布に関する注意リンクを追加しました。"
   - date: "2026-11-28"
     note: "中国本土の手持ち別選択候補と素材配分の考え方を追加。日本版の規則・編成とは区別しました。"
   - date: "2026-11-28"
@@ -146,7 +150,7 @@ readerUpdates:
 
 末音の案は星5が1人ですが、ほかのメンバーも必要です。夏儿だけ所持している場合、1回の選択で3人組は完成しません。代役が同じ効果になる保証もありません。
 
-育成段階・装備・定弦・キボの必要条件は独立確認できていません。全10名の優劣を決める表ではなく、今の手持ちで組める範囲を比べるためのものです。**佩佩は中国本土の公式星5恒常表に含まれます。** 紹介記事に編成が載っていないことと、排出対象外であることは別です。源千代の公式紹介も、現在ガチャで入手できる証明にはなりません。
+育成段階・装備・定弦・キボの必要条件は独立確認できていません。全10名の優劣を決める表ではなく、今の手持ちで組める範囲を比べるためのものです。**佩佩は中国本土の公式星5恒常表に含まれます。** ただし[AppMediaの恒常星5交換記事](https://appmedia.jp/azurpromilia/80597518)では、イベント「小さな侠客育成」でペイペイと「修行中」を無料取得できるため交換非推奨とされ、12月17日予定の[源千代](/ja/characters/chiyo/)（闇・爆発）を狙う場合は[蘭香子](/ja/characters/lanko/)との相性確認後に決めるため交換枠を残す選択肢も紹介されています。スケジュール全体は[ガチャスケジュール](/ja/guides/banner-schedule/)で確認できます。
 
 ## 育成素材が少ないときの進め方
 

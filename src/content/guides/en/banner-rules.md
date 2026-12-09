@@ -26,12 +26,13 @@ aliases:
   - Azur Promilia rates
   - Azur Promilia gacha
 related:
+  - banner-schedule
   - resources
   - getting-started
   - global-release
 author: Promilia Guide
 publishedAt: "2026-11-27"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-09"
 gameVersion: Launch version
 gameRegion: Japan and mainland China, described separately
 verification: official
@@ -39,11 +40,11 @@ status: published
 claimRevisions:
   cn-banner-rules-system: 4
   jp-banner-rules-system: 2
-sourceRevision: 10
-translatedFromRevision: 10
+sourceRevision: 11
+translatedFromRevision: 11
 translationStatus: published
-reviewer: Project owner (publication authorized in conversation)
-reviewedAt: "2026-11-28"
+reviewer: "Codex (publication authorized December 9; no independent native-language review or gameplay test)"
+reviewedAt: "2026-12-09"
 minutes: 10
 revisions:
   - date: "2026-11-28"
@@ -57,6 +58,8 @@ revisions:
       authorized by the project owner’s current request and standing deployment
       instruction. No independent language review or gameplay test claimed.
 readerUpdates:
+  - date: "2026-12-09"
+    note: "Added links to the evergreen banner calendar and the Dec 17 Gen Chiyo prep page."
   - date: "2026-11-28"
     note: "Added China’s 50 / 250 / 450 standard-selector milestones and an example separating beginner from standard counts; kept these separate from Japan’s banner terms."
   - date: "2026-11-28"
@@ -121,6 +124,8 @@ China's first banners are [桃笺为契](https://azurpromilia.manjuu.com/home/ne
 China’s character banner also boosts four-star characters 枫糖 and 艾妮丝. Its anima banner boosts 折纸寄情, 未来之星 and 一点都不痛, with 折纸寄情 explicitly described as limited. China's disclosures say limited five-stars and their corresponding newly introduced limited four-star anima are not added to the character or anima permanent pools when the event ends. This does not make every boosted four-star a newly limited item. Exchange inventory and purchase limits refresh with the displayed shop countdown; the disclosures do not establish a universal daily reset time.
 
 Pity carryover does not prove that unused tickets last forever. Check the actual ticket expiry, conversion rules, regional account and remaining banner time separately.
+
+To check the Dec 17 transition window, Japan third-party schedule previews for Gen Chiyo (`焔心を秘めし刀`) and our interactive carryover calculator, see the [evergreen banner schedule](/en/guides/banner-schedule/) and [Gen Chiyo pre-banner prep](/en/characters/chiyo/).
 
 ## China standard five-star selector: 50, 250 and 450 pulls
 
