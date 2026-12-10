@@ -4,7 +4,8 @@ import { entities } from '../../../data/entities';
 import { sources } from '../../../lib/facts';
 import { isEntityDetailPublishable, entityDetailLocales, englishEntity } from '../../../lib/entity-publication.mjs';
 import { origin, languageTag } from '../../../lib/publication.mjs';
-import { entityImageSrcSet, entityDetailSizes } from '../../../lib/entity-images';
+import WikiInfobox from '../../../components/WikiInfobox.astro';
+import { entityWikiMeta } from '../../../data/entity-wiki-meta';
 export function getStaticPaths() {
   return entities.filter(entity => isEntityDetailPublishable(entity, 'en', sources)).map(entity => ({params:{kind:entity.kind === 'character' ? 'characters' : 'kibo', id:entity.id},props:{entity}}));
 }
@@ -22,9 +23,9 @@ const schema = [{ '@context':'https://schema.org', '@type':'Article', headline:e
 <Base locale="en" title={entry.title} description={entry.description} alternates={alternates} schema={schema} contentKind="practical-entity" publishedContent={true}>
 <div class="container">
   <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/en/">Home</a><span>/</span><a href={`/en/${kind}/`}>{kind === 'characters' ? 'Characters' : 'Kibo'}</a><span>/</span>{entry.name}</nav>
-  <header class="page-heading"><p class="eyebrow">REGIONAL PRACTICAL GUIDE</p><h1 data-pagefind-meta="title">{entry.title}</h1><p>{entry.description}</p>{entry.cv && <p class="entity-cv" data-entity-cv>Japanese voice (CV): <strong>{entry.cv}</strong></p>}</header>
+  <header class="page-heading"><p class="eyebrow">REGIONAL PRACTICAL GUIDE</p><h1 data-pagefind-meta="title">{entry.title}</h1><p>{entry.description}</p></header>
   <article class="prose english-entity" data-pagefind-body data-entity-detail data-detail-status="published">
-    <figure class="entity-media" data-image-source={entity.imageSource}><img class="entity-image" src={entity.image} srcset={entityImageSrcSet(entity.image)} sizes={entityDetailSizes} width={entity.imageWidth || 1200} height={entity.imageHeight || 1200} alt={imageAlt} fetchpriority="high" decoding="async"/><figcaption>{imageCaption}</figcaption></figure>
+    <WikiInfobox entity={entity} locale="en" meta={entityWikiMeta[entity.id]} imageAlt={imageAlt} imageCaption={imageCaption} cvText={entry.cv} updatedAt={entry.reviewedAt} showQuickCards={true} />
     <p class="notice" data-region-scope>{entry.scope}</p><p>English editorial update: <time datetime={entry.reviewedAt}>{entry.reviewedAt}</time>. Original source-check dates are listed below. AI-assisted translation and editorial review; independent native-language review and gameplay testing have not been completed.</p>
     <p>{entry.intro}</p><p>Names retain regional labels. See the <a href="/en/glossary/">three-language terminology and name-status notes</a> before treating a website identifier as an English client name.</p>
     <nav aria-label="On this page"><ul>{entry.sections.map(section => <li><a href={`#${section.id}`}>{section.title}</a></li>)}<li><a href="#gameplay-sources">Sources and check dates</a></li></ul></nav>

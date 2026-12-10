@@ -1,0 +1,369 @@
+---
+import type { Entity } from '../data/entities';
+import type { Locale } from '../lib/content';
+import type { WikiMeta } from '../data/entity-wiki-meta';
+import { entityImageSrcSet, entityDetailSizes } from '../lib/entity-images';
+import WikiBadges from './WikiBadges.astro';
+
+interface Props {
+  entity: Entity;
+  locale: Locale;
+  meta?: WikiMeta;
+  imageAlt: string;
+  imageCaption: string;
+  cvText?: string;
+  updatedAt?: string;
+  scopeText?: string;
+  showQuickCards?: boolean;
+}
+
+const {
+  entity,
+  locale,
+  meta,
+  imageAlt,
+  imageCaption,
+  cvText,
+  updatedAt,
+  scopeText,
+  showQuickCards = true,
+} = Astro.props;
+
+const labels = {
+  'zh-hans': {
+    cv: '日文配音（CV）',
+    pool: '卡池 / 入手',
+    origin: '所属地区',
+    classification: '官方分类',
+    mount: '坐骑形态',
+    speed: '移动速度',
+    updated: '资料更新',
+    workTitle: '家园作业适性（第三方范围）',
+    quickTitle: '30 秒速览与关键搭配',
+  },
+  ja: {
+    cv: '声優（CV）',
+    pool: '登場区分',
+    origin: '所属・地域',
+    classification: '公式分類',
+    mount: '騎乗タイプ',
+    speed: '移動速度',
+    updated: '更新日',
+    workTitle: '農園作業適性（第三者出典の範囲）',
+    quickTitle: '30秒クイック早見',
+  },
+  en: {
+    cv: 'Japanese CV',
+    pool: 'Pool / Availability',
+    origin: 'Affiliation / Region',
+    classification: 'Classification',
+    mount: 'Mount Type',
+    speed: 'Mount Speed',
+    updated: 'Updated',
+    workTitle: 'Farm Work Suitability (Range)',
+    quickTitle: '30-Second Quick Summary',
+  },
+}[locale];
+
+const originText = locale === 'en' ? undefined : entity.origin?.[locale];
+const classText = locale === 'en' ? undefined : entity.classification?.[locale];
+---
+<div class={`wiki-infobox ${locale === 'en' ? 'is-en' : ''}`} data-wiki-infobox>
+  <figure
+    class={`entity-media entity-media-${entity.kind}`}
+    style={entity.imageWidth && entity.imageHeight ? `aspect-ratio:${entity.imageWidth}/${entity.imageHeight}` : undefined}
+    data-image-source={entity.imageSource}
+  >
+    <img
+      class="entity-image"
+      src={entity.image}
+      srcset={entityImageSrcSet(entity.image)}
+      sizes={entityDetailSizes}
+      alt={imageAlt}
+      width={entity.imageWidth || 1200}
+      height={entity.imageHeight || 1200}
+      fetchpriority="high"
+      decoding="async"
+    />
+    <figcaption>{imageCaption}</figcaption>
+  </figure>
+
+  <div class="wiki-infobox-sheet">
+    <WikiBadges meta={meta} locale={locale} />
+
+    <dl class="wiki-spec-list">
+      {cvText && (
+        <div>
+          <dt>{labels.cv}</dt>
+          <dd data-entity-cv><b>{cvText}</b></dd>
+        </div>
+      )}
+      {meta?.pool && (
+        <div>
+          <dt>{labels.pool}</dt>
+          <dd>{meta.pool[locale]}</dd>
+        </div>
+      )}
+      {originText && (
+        <div>
+          <dt>{labels.origin}</dt>
+          <dd>{originText}</dd>
+        </div>
+      )}
+      {classText && (
+        <div>
+          <dt>{labels.classification}</dt>
+          <dd>{classText}</dd>
+        </div>
+      )}
+      {meta?.mount && (
+        <div>
+          <dt>{labels.mount}</dt>
+          <dd>{meta.mount.label[locale]}</dd>
+        </div>
+      )}
+      {meta?.mount?.speed && (
+        <div>
+          <dt>{labels.speed}</dt>
+          <dd class="tabular-num">{meta.mount.speed}</dd>
+        </div>
+      )}
+      {updatedAt && (
+        <div>
+          <dt>{labels.updated}</dt>
+          <dd class="tabular-num"><time datetime={updatedAt}>{updatedAt}</time></dd>
+        </div>
+      )}
+    </dl>
+
+    {meta?.workRatings && meta.workRatings.length > 0 && (
+      <div class="wiki-work-ratings" data-work-ratings>
+        <p class="wiki-sublabel">{labels.workTitle}</p>
+        {meta.workRatings.map(rating => {
+          const cap = rating.scaleMax || 80;
+          const left = Math.max(0, Math.min(100, (rating.min / cap) * 100));
+          const width = Math.max(6, Math.min(100 - left, ((rating.max - rating.min) / cap) * 100));
+          const maxFill = Math.min(100, (rating.max / cap) * 100);
+          return (
+            <div class="wiki-work-row" data-work-rating>
+              <div class="wiki-work-head">
+                <span>{rating.label[locale]}</span>
+                <b class="tabular-num">{rating.min === rating.max ? rating.max : `${rating.min}–${rating.max}`}</b>
+              </div>
+              <div class="wiki-work-track" aria-hidden="true">
+                <span class="wiki-work-base" style={`width:${maxFill}%`}></span>
+                <span class="wiki-work-range" style={`left:${left}%;width:${width}%`}></span>
+              </div>
+            </div>
+          );
+        })}
+      </div>
+    )}
+
+    {scopeText && <p class="wiki-scope-note">{scopeText}</p>}
+  </div>
+</div>
+
+{showQuickCards && meta?.quickCards && meta.quickCards.length > 0 && (
+  <section class="wiki-quick-build" data-wiki-quick-build aria-label={labels.quickTitle}>
+    <div class="wiki-quick-head">
+      <span class="wiki-sublabel">{labels.quickTitle}</span>
+    </div>
+    <div class="wiki-quick-grid">
+      {meta.quickCards.map(card => (
+        <div class="wiki-quick-card">
+          <span class="wiki-quick-kicker">{card.label[locale]}</span>
+          {card.href ? (
+            <a class="wiki-quick-link" href={card.href[locale]}>{card.value[locale]} →</a>
+          ) : (
+            <strong class="wiki-quick-value">{card.value[locale]}</strong>
+          )}
+        </div>
+      ))}
+    </div>
+  </section>
+)}
+
+<style>
+  .wiki-infobox {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+    gap: 1.4rem;
+    align-items: start;
+    padding: 1.25rem;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-top: 3px solid var(--green);
+    border-radius: var(--radius);
+    margin-bottom: 1.5rem;
+  }
+  .wiki-infobox .entity-media {
+    margin: 0 !important;
+    border-radius: 6px;
+    overflow: hidden;
+    background: #eef1e8;
+    border-bottom: none;
+  }
+  .wiki-infobox .entity-media-kibo {
+    padding: 12px;
+    background: #f0f2eb;
+  }
+  .wiki-infobox .entity-image {
+    width: 100%;
+    height: auto;
+    max-height: 380px;
+    object-fit: contain;
+    display: block;
+  }
+  .wiki-infobox.is-en .entity-media {
+    aspect-ratio: auto !important;
+  }
+  .wiki-infobox.is-en .entity-media figcaption {
+    position: static;
+    padding: 0.65rem 0.75rem;
+    font-size: 0.78rem;
+    color: var(--muted);
+    background: transparent;
+    letter-spacing: normal;
+    line-height: 1.55;
+  }
+  .wiki-infobox-sheet {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.9rem;
+  }
+  .wiki-spec-list {
+    margin: 0;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.65rem 0.9rem;
+    border-top: 1px solid var(--line);
+    padding-top: 0.85rem;
+  }
+  .wiki-spec-list > div {
+    min-width: 0;
+  }
+  .wiki-spec-list dt {
+    font-size: 0.75rem;
+    color: var(--muted);
+    margin: 0 0 0.15rem;
+  }
+  .wiki-spec-list dd {
+    margin: 0;
+    font-size: 0.9rem;
+    color: var(--ink);
+    overflow-wrap: anywhere;
+  }
+  .wiki-sublabel {
+    font-size: 0.74rem;
+    letter-spacing: 0.06em;
+    color: var(--green);
+    font-weight: 700;
+    margin: 0 0 0.45rem;
+    text-transform: uppercase;
+  }
+  .wiki-work-ratings {
+    border-top: 1px solid var(--line);
+    padding-top: 0.75rem;
+    display: grid;
+    gap: 0.5rem;
+  }
+  .wiki-work-head {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.84rem;
+    margin-bottom: 0.2rem;
+  }
+  .wiki-work-track {
+    position: relative;
+    height: 7px;
+    background: #ebede4;
+    border-radius: 999px;
+    overflow: hidden;
+  }
+  .wiki-work-base {
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    background: #c8dacb;
+    border-radius: 999px;
+  }
+  .wiki-work-range {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    background: var(--green);
+    border-radius: 999px;
+  }
+  .wiki-scope-note {
+    margin: 0;
+    font-size: 0.8rem;
+    color: var(--muted);
+    line-height: 1.65;
+    border-top: 1px solid var(--line);
+    padding-top: 0.65rem;
+  }
+  .wiki-quick-build {
+    margin: 0 0 1.8rem;
+    padding: 1rem 1.15rem;
+    background: #f4f6ef;
+    border: 1px solid #d5dcd0;
+    border-radius: var(--radius);
+  }
+  .wiki-quick-head {
+    margin-bottom: 0.55rem;
+  }
+  .wiki-quick-head .wiki-sublabel {
+    margin-bottom: 0;
+  }
+  .wiki-quick-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0.75rem;
+  }
+  .wiki-quick-card {
+    min-width: 0;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 0.75rem 0.85rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.28rem;
+  }
+  .wiki-quick-kicker {
+    font-size: 0.74rem;
+    color: var(--muted);
+  }
+  .wiki-quick-value,
+  .wiki-quick-link {
+    font-size: 0.88rem;
+    line-height: 1.45;
+    font-weight: 600;
+    overflow-wrap: anywhere;
+  }
+  .wiki-quick-link {
+    color: var(--green);
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+  @media (max-width: 900px) {
+    .wiki-infobox {
+      grid-template-columns: 1fr;
+    }
+    .wiki-quick-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  @media (max-width: 560px) {
+    .wiki-infobox {
+      padding: 0.9rem;
+    }
+    .wiki-spec-list,
+    .wiki-quick-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

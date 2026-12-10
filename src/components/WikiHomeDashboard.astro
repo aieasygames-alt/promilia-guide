@@ -1,0 +1,477 @@
+---
+import type { Locale } from '../lib/content';
+import { entities } from '../data/entities';
+import { sources } from '../lib/facts';
+import { isEntityDetailPublishable, englishEntity } from '../lib/entity-publication.mjs';
+import { entityWikiMeta } from '../data/entity-wiki-meta';
+import WikiBadges from './WikiBadges.astro';
+import Icon from './Icon.astro';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+
+const copy = {
+  'zh-hans': {
+    ariaLabel: '星原 Wiki 快捷面板',
+    searchPlaceholder: '站内直搜角色、奇波、No.197、源千代、兑换码或料理…',
+    searchSubmit: '搜索',
+    hotLabel: '热搜词：',
+    hotQueries: [
+      { label: '涂山小玉', q: '涂山小玉' },
+      { label: '12/17 源千代', q: '源千代' },
+      { label: 'ロイレー', q: 'ロイレー' },
+      { label: '阿玛尔蒂亚', q: '阿玛尔蒂亚' },
+      { label: 'ポカポカポトフ', q: 'ポカポカポトフ' },
+    ],
+    tickerKicker: '版本与卡池速报',
+    tickers: [
+      {
+        id: 'banner',
+        badge: '12/17 换池',
+        tone: 'warn',
+        title: '涂山小玉／花之舞 12/17 03:59 截止',
+        meta: '日服第三方日程：12/17「焔心を秘めし刀」源千代 · 附 90/80 抽跨期试算',
+        href: '/zh-hans/guides/banner-schedule/',
+      },
+      {
+        id: 'deadlines',
+        badge: '近期截止',
+        tone: 'info',
+        title: '奇波侦查队 12/17 · 游记/感谢礼 1/5',
+        meta: '对照国服游记周常刷新、十连感谢礼与各活动独立倒计时',
+        href: '/zh-hans/guides/resources/',
+      },
+      {
+        id: 'codes-selector',
+        badge: '兑码 · 自选',
+        tone: 'ok',
+        title: '日服公开码 AZPR1126 与 50 抽自选判断',
+        meta: '查有效兑换范围、先领免费活动佩佩、以及为源千代暂留自选',
+        href: '/zh-hans/guides/redeem-codes/',
+      },
+    ],
+    rosterTitle: '热门角色与奇波快捷档案',
+    allChars: '全部角色图鉴',
+    allKibo: '全部奇波图鉴',
+  },
+  ja: {
+    ariaLabel: 'アズプロ Wiki クイックボード',
+    searchPlaceholder: 'キャラ・キボ・図鑑No・源千代・ポトフ・コードを検索…',
+    searchSubmit: '検索',
+    hotLabel: '注目ワード：',
+    hotQueries: [
+      { label: '塗山小玉', q: '塗山小玉' },
+      { label: '12/17 源千代', q: '源千代' },
+      { label: 'ロイレー', q: 'ロイレー' },
+      { label: 'アマルテイア', q: 'アマルテイア' },
+      { label: 'ポカポカポトフ', q: 'ポカポカポトフ' },
+    ],
+    tickerKicker: 'ガチャ・イベント期限',
+    tickers: [
+      {
+        id: 'banner',
+        badge: '12/17 切替',
+        tone: 'warn',
+        title: '塗山小玉・花ノ舞 12/17 04:59 終了',
+        meta: '第三者予定：12/17〜「焔心を秘めし刀」源千代 · 天井引き継ぎ試算有',
+        href: '/ja/guides/banner-schedule/',
+      },
+      {
+        id: 'deadlines',
+        badge: '12月期限',
+        tone: 'info',
+        title: 'キボ偵察隊 12/17 · 感謝10連・花逢ひ 1/5',
+        meta: 'イベント報酬・交換所・メール受取の残り時間と条件をまとめて確認',
+        href: '/ja/guides/resources/',
+      },
+      {
+        id: 'codes-selector',
+        badge: 'コード・交換',
+        tone: 'ok',
+        title: '公式コード AZPR1126 ／ 恒常星5温存の目安',
+        meta: 'コード入力手順・配布ペイペイ注意・源千代を見越した選択判断',
+        href: '/ja/guides/redeem-codes/',
+      },
+    ],
+    rosterTitle: '人気キャラ・キボ クイックアクセス',
+    allChars: 'キャラ図鑑へ',
+    allKibo: 'キボ図鑑へ',
+  },
+  en: {
+    ariaLabel: 'Azur Promilia Wiki dashboard',
+    searchPlaceholder: 'Search characters, Kibo, No.197, Gen Chiyo, Pot-au-feu, codes…',
+    searchSubmit: 'Search',
+    hotLabel: 'Quick lookups:',
+    hotQueries: [
+      { label: 'Xiaoyu', q: 'Xiaoyu' },
+      { label: 'Dec 17 Gen Chiyo', q: 'Chiyo' },
+      { label: 'Royle', q: 'Royle' },
+      { label: 'Amalthea', q: 'Amalthea' },
+      { label: 'AZPR1126', q: 'AZPR1126' },
+    ],
+    tickerKicker: 'Current Version & Banner Watch',
+    tickers: [
+      {
+        id: 'banner',
+        badge: 'Dec 17',
+        tone: 'warn',
+        title: 'Xiaoyu / 花ノ舞 close Dec 17 04:59 JST',
+        meta: 'Japan preview lists Gen Chiyo (焔心を秘めし刀) Dec 17–Jan 5 + Carryover Calculator',
+        href: '/en/guides/banner-schedule/',
+      },
+      {
+        id: 'deadlines',
+        badge: 'Deadlines',
+        tone: 'info',
+        title: 'Kibo Scout Dec 17 · Story / 10-Pull Mail Jan 5',
+        meta: 'Track regional event claim steps, shop timers and travel-pass resets',
+        href: '/en/guides/resources/',
+      },
+      {
+        id: 'codes-selector',
+        badge: 'Codes & Pulls',
+        tone: 'ok',
+        title: 'JP code AZPR1126 & 50-pull selector timing',
+        meta: 'Check verified redemption rules and selector hold notes for Dec 17',
+        href: '/en/guides/redeem-codes/',
+      },
+    ],
+    rosterTitle: 'Popular Characters & Kibo Quick Index',
+    allChars: 'All characters',
+    allKibo: 'All Kibo',
+  },
+}[locale];
+
+const featuredIds = ['xiaoyu', 'chiyo', 'charle', 'lanko', 'anais', 'royle', 'amalthea', 'flunefy'] as const;
+
+const rosterCards = featuredIds.flatMap((id) => {
+  const entity = entities.find((e) => e.id === id);
+  if (!entity || !isEntityDetailPublishable(entity, locale, sources)) return [];
+  const enEntry = locale === 'en' ? englishEntity(id) : undefined;
+  const kindPath = entity.kind === 'character' ? 'characters' : 'kibo';
+  return [{
+    id,
+    kind: entity.kind,
+    href: `/${locale}/${kindPath}/${id}/`,
+    name: locale === 'en' ? (enEntry?.name || entity.romanized) : entity.names[locale],
+    image: entity.image,
+    imageWidth: entity.imageWidth || 1200,
+    imageHeight: entity.imageHeight || 1200,
+    alt: locale === 'en' ? (enEntry?.imageAlt || enEntry?.name || entity.romanized) : entity.imageAlt[locale],
+    meta: entityWikiMeta[id],
+  }];
+});
+---
+<section class="wiki-dashboard" data-wiki-dashboard aria-label={copy.ariaLabel}>
+  <div class="wiki-search-box">
+    <form class="wiki-search-form" data-home-search action={`/${locale}/search/`} method="get" role="search">
+      <Icon name="search" size={18} />
+      <label class="sr-only" for={`home-search-input-${locale}`}>{copy.searchPlaceholder}</label>
+      <input
+        id={`home-search-input-${locale}`}
+        name="q"
+        type="search"
+        autocomplete="off"
+        maxlength="160"
+        placeholder={copy.searchPlaceholder}
+      />
+      <button type="submit">{copy.searchSubmit}</button>
+    </form>
+    <div class="wiki-hot-queries">
+      <span>{copy.hotLabel}</span>
+      {copy.hotQueries.map((item) => (
+        <a href={`/${locale}/search/?q=${encodeURIComponent(item.q)}`}>{item.label}</a>
+      ))}
+    </div>
+  </div>
+
+  <div class="wiki-ticker-wrap">
+    <p class="wiki-board-kicker">{copy.tickerKicker}</p>
+    <div class="wiki-ticker-grid" data-wiki-ticker>
+      {copy.tickers.map((item) => (
+        <a class={`wiki-ticker-card tone-${item.tone}`} href={item.href}>
+          <div class="ticker-top">
+            <span class="ticker-badge">{item.badge}</span>
+            <Icon name="arrow" size={14} />
+          </div>
+          <strong>{item.title}</strong>
+          <span>{item.meta}</span>
+        </a>
+      ))}
+    </div>
+  </div>
+
+  <div class="wiki-roster-wrap" data-wiki-roster-strip>
+    <div class="wiki-roster-head">
+      <h2>{copy.rosterTitle}</h2>
+      <div class="wiki-roster-links">
+        <a href={`/${locale}/characters/`}>{copy.allChars} →</a>
+        <a href={`/${locale}/kibo/`}>{copy.allKibo} →</a>
+      </div>
+    </div>
+    <div class="wiki-roster-grid">
+      {rosterCards.map((card) => (
+        <a class="wiki-roster-card" href={card.href} data-roster-card={card.id}>
+          <img
+            class={`wiki-roster-thumb is-${card.kind}`}
+            src={card.image}
+            width={card.imageWidth}
+            height={card.imageHeight}
+            alt={card.alt}
+            loading="lazy"
+            decoding="async"
+          />
+          <div class="wiki-roster-info">
+            <strong>{card.name}</strong>
+            <WikiBadges meta={card.meta} locale={locale} compact />
+          </div>
+        </a>
+      ))}
+    </div>
+  </div>
+</section>
+
+<style>
+  .wiki-dashboard {
+    margin: 18px 0 26px;
+    padding: 20px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-top: 3px solid var(--green);
+    border-radius: var(--radius);
+    display: grid;
+    gap: 20px;
+  }
+  .wiki-search-box {
+    display: grid;
+    gap: 10px;
+  }
+  .wiki-search-form {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 6px 6px 6px 14px;
+    background: #fff;
+    border: 1px solid #c5cec0;
+    border-radius: 6px;
+  }
+  .wiki-search-form:focus-within {
+    border-color: var(--green);
+    box-shadow: 0 0 0 3px #2454471a;
+  }
+  .wiki-search-form input {
+    flex: 1;
+    min-width: 0;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    color: var(--ink);
+    font-size: 14px;
+    padding: 6px 0;
+  }
+  .wiki-search-form button {
+    border: 1px solid var(--green);
+    background: var(--green);
+    color: #fff;
+    border-radius: 4px;
+    padding: 9px 18px;
+    font-size: 13px;
+    font-weight: 600;
+    flex-shrink: 0;
+  }
+  .wiki-search-form button:hover {
+    background: var(--deep);
+  }
+  .wiki-hot-queries {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px 8px;
+    font-size: 12px;
+    color: var(--muted);
+  }
+  .wiki-hot-queries a {
+    padding: 2px 9px;
+    border-radius: 999px;
+    background: #f1f4ec;
+    border: 1px solid #d5ddd0;
+    color: var(--green);
+    font-weight: 500;
+  }
+  .wiki-hot-queries a:hover {
+    background: var(--mint);
+    border-color: var(--green);
+  }
+  .wiki-board-kicker {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    color: var(--green);
+    margin: 0 0 8px;
+  }
+  .wiki-ticker-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 12px;
+  }
+  .wiki-ticker-card {
+    min-width: 0;
+    padding: 13px 15px;
+    border: 1px solid var(--line);
+    border-left: 3px solid var(--green);
+    border-radius: 6px;
+    background: #fbfcf8;
+    display: grid;
+    gap: 5px;
+    align-content: start;
+    color: var(--ink);
+  }
+  .wiki-ticker-card.tone-warn {
+    border-left-color: #b56c18;
+    background: #fdfaf2;
+  }
+  .wiki-ticker-card.tone-info {
+    border-left-color: #2f6c78;
+    background: #f6fbfc;
+  }
+  .wiki-ticker-card:hover {
+    border-color: var(--green);
+    transform: translateY(-2px);
+  }
+  .ticker-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: var(--muted);
+  }
+  .ticker-badge {
+    font-size: 10px;
+    font-weight: 700;
+    padding: 2px 7px;
+    border-radius: 4px;
+    background: var(--mint);
+    color: var(--green);
+  }
+  .tone-warn .ticker-badge {
+    background: #f9ebd2;
+    color: #7d4a0d;
+  }
+  .tone-info .ticker-badge {
+    background: #e1f1f4;
+    color: #1f535d;
+  }
+  .wiki-ticker-card strong {
+    font-size: 13px;
+    line-height: 1.45;
+  }
+  .wiki-ticker-card span:last-child {
+    font-size: 11px;
+    color: var(--muted);
+    line-height: 1.5;
+  }
+  .wiki-roster-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px 16px;
+    margin-bottom: 10px;
+  }
+  .wiki-roster-head h2 {
+    font-size: 15px;
+    font-weight: 600;
+    margin: 0;
+  }
+  .wiki-roster-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    font-size: 12px;
+    color: var(--green);
+  }
+  .wiki-roster-links a {
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+  .wiki-roster-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 10px;
+  }
+  .wiki-roster-card {
+    min-width: 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 9px 10px;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    background: #fff;
+  }
+  .wiki-roster-card:hover {
+    border-color: var(--green);
+    background: #f5f7f0;
+  }
+  .wiki-roster-thumb {
+    width: 48px;
+    height: 48px;
+    border-radius: 6px;
+    flex-shrink: 0;
+    background: #eef1e8;
+    object-fit: cover;
+    object-position: top center;
+  }
+  .wiki-roster-thumb.is-kibo {
+    object-fit: contain;
+    padding: 3px;
+  }
+  .wiki-roster-info {
+    min-width: 0;
+    display: grid;
+    gap: 4px;
+  }
+  .wiki-roster-info strong {
+    font-size: 13px;
+    line-height: 1.3;
+    overflow-wrap: anywhere;
+  }
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+  @media (max-width: 960px) {
+    .wiki-roster-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .wiki-ticker-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+  @media (max-width: 540px) {
+    .wiki-dashboard {
+      padding: 14px;
+      gap: 16px;
+    }
+    .wiki-search-form {
+      padding-left: 10px;
+      gap: 6px;
+    }
+    .wiki-search-form button {
+      padding: 8px 12px;
+      font-size: 12px;
+    }
+    .wiki-roster-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

@@ -5,6 +5,7 @@ import { visuals, visualSrcSet } from '../../lib/visuals';
 import Icon from '../../components/Icon.astro';
 import GuideCard from '../../components/GuideCard.astro';
 import LaunchActions from '../../components/LaunchActions.astro';
+import WikiHomeDashboard from '../../components/WikiHomeDashboard.astro';
 import { visibleGuides, articlePath, type ReferenceLocale as Locale } from '../../lib/content';
 import { t } from '../../lib/i18n';
 import { origin, locales, referenceLocales, languageTag } from '../../lib/publication.mjs';
@@ -33,6 +34,7 @@ const tools = [{ icon: 'person', path: 'characters/' }, { icon: 'leaf', path: 'k
     <div class="hero-visual"><img src="/images/feature/home-world.webp" srcset={visualSrcSet('home-world')} sizes="(max-width: 900px) 100vw, 55vw" width="1500" height="843" alt={visuals['home-world'].alt[locale]} fetchpriority="high" loading="eager" decoding="async"/><div class="visual-coordinate" aria-hidden="true">PROMILIA FIELD NOTES<br/>VOL. 01 — A NEW JOURNEY</div><div class="visual-compass" aria-hidden="true"><span>N</span><Icon name="compass" size={50}/></div><div class="visual-caption"><span class="caption-symbol">✧</span><span><small>THE JOURNEY STARTS HERE</small><strong>{c.fieldnotesSub}</strong></span><span class="caption-index">01 / ∞</span></div></div>
   </section>
   <div class="container">
+    <WikiHomeDashboard locale={locale}/>
     <nav class="launch-answers" aria-label={locale === 'ja' ? 'サービス開始の疑問から探す' : '公测问题快速查找'}><strong>{locale === 'ja' ? 'いま知りたいこと' : '公测先查这些'}</strong><div>{launchLinks.map(link => <a href={link.href}>{link.label}<Icon name="arrow" size={14}/></a>)}</div></nav>
     {releases.map((release) => <section class="status-strip" aria-label={release.label} data-release-claim={release.claimId} data-release-revision={release.revision} data-release-verified={String(release.verified)}><span class="status-title"><span class="status-dot"></span>{release.label}</span><p>{release.detail}</p>{release.source?.url ? <a href={release.source.url} target="_blank" rel="noopener noreferrer">{locale === 'ja' ? '公式告知' : '官方原文'}<Icon name="arrow" size={15}/></a> : <a href={guideLink('global-release')}>{locale === 'ja' ? '配信状況' : '发行状态'}<Icon name="arrow" size={15}/></a>}</section>)}
     <LaunchActions locale={locale}/>

@@ -10,6 +10,18 @@
   --mint: #e8eee5;
   --gold: #b19a61;
   --line: #dedfd5;
+  --el-wind-bg: #e4f2eb; --el-wind-fg: #1b5c43; --el-wind-bd: #b5dac6;
+  --el-light-bg: #fbf3db; --el-light-fg: #7a580e; --el-light-bd: #e6d19a;
+  --el-dark-bg: #eeeaf6; --el-dark-fg: #4a3575; --el-dark-bd: #cfc3e6;
+  --el-water-bg: #e5eff8; --el-water-fg: #1c5582; --el-water-bd: #bdd3e9;
+  --el-fire-bg: #fbe9e4; --el-fire-fg: #8c341d; --el-fire-bd: #ecc3b7;
+  --el-lightning-bg: #eceef9; --el-lightning-fg: #3b468c; --el-lightning-bd: #c6cceb;
+  --el-wood-bg: #e7f1df; --el-wood-fg: #2f5b24; --el-wood-bd: #c2d9b2;
+  --el-earth-bg: #f3ece2; --el-earth-fg: #6b4c26; --el-earth-bd: #dac8b0;
+  --el-ice-bg: #e6f4f6; --el-ice-fg: #1b5c69; --el-ice-bd: #b8dde3;
+  --el-none-bg: #eeefe9; --el-none-fg: #4a554e; --el-none-bd: #d1d5cb;
+  --rarity-5-bg: #f9f0d7; --rarity-5-fg: #73500b; --rarity-5-bd: #d4b468;
+  --rarity-4-bg: #eeebf6; --rarity-4-fg: #4e3b77; --rarity-4-bd: #cdc2e3;
   --serif: Georgia, "Songti SC", "Noto Serif CJK SC", "Yu Mincho", serif;
   --sans:
     "PingFang SC", "Hiragino Sans", "Microsoft YaHei", "Yu Gothic", sans-serif;
@@ -318,6 +330,59 @@ a:hover {
   background: transparent;
   color: #63734f;
 }
+.tabular-num {
+  font-variant-numeric: tabular-nums;
+}
+.wiki-badges {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+.wiki-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.3;
+  padding: 3px 8px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: var(--ink);
+  white-space: nowrap;
+}
+.wiki-badge-rarity[data-rarity="5"] {
+  background: var(--rarity-5-bg);
+  color: var(--rarity-5-fg);
+  border-color: var(--rarity-5-bd);
+}
+.wiki-badge-rarity[data-rarity="4"] {
+  background: var(--rarity-4-bg);
+  color: var(--rarity-4-fg);
+  border-color: var(--rarity-4-bd);
+}
+.wiki-badge-el[data-element="wind"] { background: var(--el-wind-bg); color: var(--el-wind-fg); border-color: var(--el-wind-bd); }
+.wiki-badge-el[data-element="light"] { background: var(--el-light-bg); color: var(--el-light-fg); border-color: var(--el-light-bd); }
+.wiki-badge-el[data-element="dark"] { background: var(--el-dark-bg); color: var(--el-dark-fg); border-color: var(--el-dark-bd); }
+.wiki-badge-el[data-element="water"] { background: var(--el-water-bg); color: var(--el-water-fg); border-color: var(--el-water-bd); }
+.wiki-badge-el[data-element="fire"] { background: var(--el-fire-bg); color: var(--el-fire-fg); border-color: var(--el-fire-bd); }
+.wiki-badge-el[data-element="lightning"] { background: var(--el-lightning-bg); color: var(--el-lightning-fg); border-color: var(--el-lightning-bd); }
+.wiki-badge-el[data-element="wood"] { background: var(--el-wood-bg); color: var(--el-wood-fg); border-color: var(--el-wood-bd); }
+.wiki-badge-el[data-element="earth"] { background: var(--el-earth-bg); color: var(--el-earth-fg); border-color: var(--el-earth-bd); }
+.wiki-badge-el[data-element="ice"] { background: var(--el-ice-bg); color: var(--el-ice-fg); border-color: var(--el-ice-bd); }
+.wiki-badge-el[data-element="none"] { background: var(--el-none-bg); color: var(--el-none-fg); border-color: var(--el-none-bd); }
+.wiki-badge-role {
+  background: var(--mint);
+  color: var(--green);
+  border-color: #c8d9ca;
+}
+.wiki-badge-meta {
+  background: #f3f2eb;
+  color: #53615a;
+  border-color: #d6dacd;
+}
 .empty-state {
   padding: 45px 30px;
   border: 1px dashed #bfcaba;
@@ -475,8 +540,12 @@ a:hover {
   width: 100%;
   border-collapse: collapse;
   font-size: 13px;
+  font-variant-numeric: tabular-nums;
   display: block;
   overflow-x: auto;
+}
+.prose tbody tr:nth-child(even) td {
+  background: #fbfaf6;
 }
 .prose td,
 .prose th {
@@ -669,28 +738,35 @@ a:hover {
 }
 @media (max-width: 520px) {
   .header-inner {
-    padding: 16px;
+    padding: 12px 12px;
+    gap: 8px;
   }
   .brand-logo {
-    width: 128px;
+    width: 104px;
   }
   .brand-identity {
-    gap: 3px;
+    gap: 2px;
   }
   .brand small {
-    max-width: 175px;
+    max-width: 112px;
     font-size: 7px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
   .header-actions {
-    gap: 8px;
+    gap: 5px;
   }
   .language-button {
     font-size: 10px;
-    padding-left: 10px;
+    padding-left: 6px;
     gap: 4px;
   }
   .language-button svg {
     display: none;
+  }
+  .mobile-menu summary {
+    padding: 6px 4px;
   }
   .container {
     padding: 0 20px;
@@ -768,4 +844,95 @@ html[lang="en"] .prose table { overflow-wrap: normal; }
 
 .brand-local-name { display:block; font:600 19px var(--serif); color:var(--green); line-height:1.4; max-width:190px; overflow-wrap:anywhere; }
 .brand-local-name[hidden] { display:none; }
-@media(max-width:380px){.brand-local-name{font-size:15px;max-width:145px}}
+@media(max-width:380px){.brand-local-name{font-size:13px;max-width:108px}}
+
+/* Theme toggle & Starlight Dark Mode */
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--card);
+  color: var(--ink);
+  flex-shrink: 0;
+}
+.theme-toggle[hidden] { display: none; }
+.theme-toggle:hover { border-color: var(--green); color: var(--green); }
+.theme-toggle .icon-sun { display: none; }
+:root[data-theme="dark"] .theme-toggle .icon-moon { display: none; }
+:root[data-theme="dark"] .theme-toggle .icon-sun { display: block; }
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #0f1918;
+  --card: #162322;
+  --ink: #e5ede9;
+  --muted: #9eb0a7;
+  --green: #6ec4a0;
+  --deep: #0b1312;
+  --mint: #1d312e;
+  --gold: #d8be7a;
+  --line: #283c39;
+  --el-wind-bg: #173129; --el-wind-fg: #7de0b6; --el-wind-bd: #2a5b4a;
+  --el-light-bg: #312915; --el-light-fg: #f0cf78; --el-light-bd: #5e4b22;
+  --el-dark-bg: #261f38; --el-dark-fg: #cab8f5; --el-dark-bd: #483a69;
+  --el-water-bg: #162a3a; --el-water-fg: #82c4f8; --el-water-bd: #284e6e;
+  --el-fire-bg: #361d17; --el-fire-fg: #f39d85; --el-fire-bd: #633428;
+  --el-lightning-bg: #1f233b; --el-lightning-fg: #aab5f8; --el-lightning-bd: #394170;
+  --el-wood-bg: #1b2e19; --el-wood-fg: #98dc88; --el-wood-bd: #32592c;
+  --el-earth-bg: #2e2418; --el-earth-fg: #dcb884; --el-earth-bd: #57432a;
+  --el-ice-bg: #162e33; --el-ice-fg: #82d9e6; --el-ice-bd: #285761;
+  --el-none-bg: #1e2724; --el-none-fg: #b8c7c0; --el-none-bd: #34443f;
+  --rarity-5-bg: #352a14; --rarity-5-fg: #f3d27d; --rarity-5-bd: #6b5322;
+  --rarity-4-bg: #272038; --rarity-4-fg: #cbbcf2; --rarity-4-bd: #4c3d6e;
+}
+:root[data-theme="dark"] .site-header { background: rgba(15, 25, 24, 0.94); }
+:root[data-theme="dark"] .site-footer { background: #0c1413; }
+:root[data-theme="dark"] .brand-logo,
+:root[data-theme="dark"] .footer-logo { filter: brightness(0) invert(0.92); }
+:root[data-theme="dark"] .language-selector nav { background: var(--card); }
+:root[data-theme="dark"] .prose tbody tr:nth-child(even) td { background: #131f1e; }
+:root[data-theme="dark"] .prose blockquote,
+:root[data-theme="dark"] .entity-card blockquote { background: #192927; color: #b7c9c0; border-left-color: var(--gold); }
+:root[data-theme="dark"] .status-strip { background: #162422; border-color: var(--line); }
+:root[data-theme="dark"] .status-strip p { color: var(--muted); border-left-color: var(--line); }
+:root[data-theme="dark"] .visual-caption { background: rgba(15, 25, 24, 0.9); border-color: var(--line); color: var(--ink); }
+:root[data-theme="dark"] .empty-state { background: #152220; border-color: var(--line); }
+:root[data-theme="dark"] .callout-tip { background: #142621; border-left-color: var(--green); }
+:root[data-theme="dark"] .callout-tip .callout-title { color: var(--green); }
+:root[data-theme="dark"] .callout-warning { background: #291f14; border-left-color: #d9913b; }
+:root[data-theme="dark"] .callout-warning .callout-title { color: #f0b164; }
+:root[data-theme="dark"] .callout-info { background: #13222b; border-left-color: #4aa3c7; }
+:root[data-theme="dark"] .callout-info .callout-title { color: #7ec7e6; }
+:root[data-theme="dark"] .entity-media,
+:root[data-theme="dark"] .entity-media-kibo { background: #1b2b29 !important; }
+:root[data-theme="dark"] .wiki-search-form,
+:root[data-theme="dark"] .wiki-roster-card,
+:root[data-theme="dark"] .wiki-quick-card,
+:root[data-theme="dark"] .schedule-card,
+:root[data-theme="dark"] .quick-search-bar,
+:root[data-theme="dark"] .quick-search-shortcuts a,
+:root[data-theme="dark"] .quick-search-results a,
+:root[data-theme="dark"] input,
+:root[data-theme="dark"] select { background: #111c1b; color: var(--ink); border-color: var(--line); }
+:root[data-theme="dark"] .wiki-ticker-card { background: #142220; border-color: var(--line); }
+:root[data-theme="dark"] .wiki-ticker-card.tone-warn { background: #221d14; }
+:root[data-theme="dark"] .wiki-ticker-card.tone-info { background: #132126; }
+:root[data-theme="dark"] .wiki-quick-build,
+:root[data-theme="dark"] .wiki-hot-queries a,
+:root[data-theme="dark"] .banner-calendar,
+:root[data-theme="dark"] .planning-tool { background: #14211f; border-color: var(--line); }
+:root[data-theme="dark"] .wiki-work-track { background: #223532; }
+:root[data-theme="dark"] .wiki-work-base { background: #2c4a43; }
+:root[data-theme="dark"] .badge-hot { background: #361c17; color: #f59c87; border-color: #633429; }
+:root[data-theme="dark"] .badge-new { background: #172e1e; color: #84dca0; border-color: #2b5938; }
+:root[data-theme="dark"] .badge-tier { background: #312814; color: #edd07e; border-color: #5d4b21; }
+:root[data-theme="dark"] .badge-db { background: #172936; color: #84c5f5; border-color: #2c4f69; }
+:root[data-theme="dark"] .button { color: #0b1614; font-weight: 700; }
+:root[data-theme="dark"] .button.secondary { color: var(--ink); border-color: var(--line); }
+:root[data-theme="dark"] .wiki-view-switch button[aria-pressed="true"],
+:root[data-theme="dark"] .region-focus-buttons button[aria-pressed="true"] { color: #0b1614; }

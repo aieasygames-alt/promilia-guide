@@ -7,8 +7,9 @@ import { t } from '../../../lib/i18n';
 import { sources } from '../../../lib/facts';
 import { preview, visibleEntitiesFor } from '../../../lib/content';
 import { isEntityDetailPublishable, entityDetailLocales } from '../../../lib/entity-publication.mjs';
-import { entityImageSrcSet, entityDetailSizes } from '../../../lib/entity-images';
 import FeatureVisual from '../../../components/FeatureVisual.astro';
+import WikiInfobox from '../../../components/WikiInfobox.astro';
+import { entityWikiMeta } from '../../../data/entity-wiki-meta';
 
 export function getStaticPaths() {
   return ['zh-hans', 'ja'].flatMap((locale) =>
@@ -106,27 +107,23 @@ const relatedEntities = entities.filter(e => entity.relatedEntities?.includes(e.
       </div>
       <h1 data-pagefind-meta="title">{entity.names[locale]}</h1>
       <p class="entity-romanized" data-pagefind-meta="description">{entity.romanized}</p>
-      {entity.cv && <p class="entity-cv" data-entity-cv>{ja ? '声優（CV）：' : '日文配音（CV）：'}<strong>{entity.cv[locale]}</strong></p>}
     </header>
 
     {!detailPublished && <p class="notice" data-entity-review-note>{ja ? '公式の人物・生態紹介をまとめたページです。スキルや育成の詳細ガイドは含みません。' : '本页提供官方名称与介绍，暂不含完整技能、培养和实战攻略。'}</p>}
     <article class:list={['article-grid', { 'character-guide': detailSections.length > 0 }]} data-pagefind-body={detailPublished || undefined}>
       <div>
         <div class="entity-card entity-card-character" style="margin-bottom: 2rem;">
-          <figure class="entity-media entity-media-character" style={entity.imageWidth && entity.imageHeight ? `aspect-ratio:${entity.imageWidth}/${entity.imageHeight}` : undefined} data-image-source={entity.imageSource}>
-            <img
-              class="entity-image"
-              src={entity.image}
-              srcset={entityImageSrcSet(entity.image)}
-              sizes={entityDetailSizes}
-              alt={entity.imageAlt[locale]}
-              width={entity.imageWidth || 1200}
-              height={entity.imageHeight || 1200}
-              fetchpriority="high"
-              decoding="async"
-            />
-            <figcaption>{entity.imageSource === 'official' ? (ja ? '公式画像' : '官方图片') : (ja ? '第三者画像' : '第三方图片')}</figcaption>
-          </figure>
+          <WikiInfobox
+            entity={entity}
+            locale={locale}
+            meta={entityWikiMeta[entity.id]}
+            imageAlt={entity.imageAlt[locale]}
+            imageCaption={entity.imageSource === 'official' ? (ja ? '公式画像' : '官方图片') : (ja ? '第三者画像' : '第三方图片')}
+            cvText={entity.cv?.[locale]}
+            updatedAt={detailPublished ? entity.detailReview[locale]?.reviewedAt : undefined}
+            scopeText={detailPublished && entity.gameRegion ? entity.gameRegion[locale] : undefined}
+            showQuickCards={showDetail}
+          />
 
           <div class="entity-card-topline">
             <span class="pill">{ja ? 'キャラクター資料' : '角色档案'}</span>
@@ -135,7 +132,6 @@ const relatedEntities = entities.filter(e => entity.relatedEntities?.includes(e.
           <div class="prose" style="padding: 1.5rem 0;">
             {entity.quote && <blockquote>{entity.quote[locale]}</blockquote>}
             <p>{entity.summary[locale]}</p>
-            {detailPublished && entity.gameRegion && <p class="notice">{entity.gameRegion[locale]} · {ja ? '更新' : '更新'}：<time datetime={entity.detailReview[locale]!.reviewedAt}>{entity.detailReview[locale]!.reviewedAt}</time></p>}
             {showDetail && <section data-entity-detail data-detail-status={detailPublished ? 'published' : 'draft'}><h2>{ja ? '人物紹介とゲーム内情報' : '人物介绍与游戏信息'}</h2>{entity.detailContent![locale]!.split(/\n{2,}/).map((paragraph) => <p>{paragraph}</p>)}</section>}
             {detailSections.length > 0 && <nav aria-label={ja ? '攻略の目次' : '攻略目录'}><ul>{detailSections.map(section => <li><a href={`#${section.id}`}>{section.title}</a></li>)}</ul></nav>}
             {detailSections.map(section => <section id={section.id} data-entity-guide-section><h2>{section.title}</h2>{section.paragraphs.map(paragraph => <p>{paragraph}</p>)}{section.steps && <ol>{section.steps.map(step => <li>{step}</li>)}</ol>}{entity.id === 'metsa' && section.id === 'kibo' && <FeatureVisual id="kibo-companions" locale={locale} sizes="(max-width: 650px) calc(100vw - 72px), (max-width: 1100px) calc(100vw - 112px), 739px"/>}</section>)}
@@ -143,7 +139,6 @@ const relatedEntities = entities.filter(e => entity.relatedEntities?.includes(e.
           </div>
 
           <dl class="entity-facts">
-            {entity.cv && <div><dt>{ja ? '声優（CV）' : '声优（CV）'}</dt><dd><b>{entity.cv[locale]}</b></dd></div>}
             {entity.origin && <div><dt>{ja ? '所属・ゆかりの地' : '所属与相关地区'}</dt><dd>{entity.origin[locale]}</dd></div>}
             <div><dt>{ja ? '英語表記' : '英文标识'}</dt><dd>{entity.romanized}</dd></div>
             <div><dt>{ja ? '検索表記' : '别名索引'}</dt><dd>{entity.aliases[locale]}</dd></div>

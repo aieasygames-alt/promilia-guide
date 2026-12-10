@@ -3,14 +3,58 @@ import { entities } from '../data/entities';
 import { sources } from '../lib/facts';
 import { isEntityDetailPublishable } from '../lib/entity-publication.mjs';
 import type { Locale } from '../lib/content';
+import WikiBadges from './WikiBadges.astro';
+import { entityWikiMeta, elementLabels, type ElementId } from '../data/entity-wiki-meta';
+
 interface Props { locale: Locale }
 const { locale } = Astro.props;
+
 const c = {
-  'zh-hans': { title:'配队与治疗：按当前队伍查攻略', intro:'先看缺少刻印、治疗还是重击支援，再选择已有队友、奇波和装备。国服配队与日本技能说明分别标注。', read:'查看配队与使用', note:'已有辅助时，先核对回复、刻印与触发条件，再决定如何投入装备材料。' },
-  ja: { title:'編成と回復：今のチームから使い方を探す', intro:'刻印・回復・重撃支援の不足を確認し、手持ちのキャラ・キボ・装備を選びます。日本向け技能と中国本土の編成例は区別しています。', read:'編成・使い方を読む', note:'支援役を持っている場合は、回復・刻印・発動条件を確認してから装備素材の使い道を決めましょう。' },
-  en: { title:'Team support and healing choices', intro:'Start with missing marks, healing or charged-attack support, then compare available teammates, Kibo and equipment. Japan mechanics and China team examples stay separate; regional names are retained.', read:'Read the character guide in English', note:'Individual English guides include regional skill conditions and equipment suggestions. These references are attributed suggestions, without a controlled damage comparison.' },
+  'zh-hans': {
+    title: '配队与治疗：按当前队伍查攻略',
+    intro: '先看缺少刻印、治疗还是重击支援，再选择已有队友、奇波和装备。国服配队与日本技能说明分别标注。',
+    read: '查看配队与使用',
+    note: '已有辅助时，先核对回复、刻印与触发条件，再决定如何投入装备材料。',
+    elLabel: '属性筛选',
+    rarityLabel: '星级',
+    allEl: '全部属性',
+    allRarity: '全部星级',
+    viewCards: '卡片视图',
+    viewTable: '数据表视图',
+    countSuffix: '名角色',
+    cols: { name: '角色', rarity: '星级', elements: '属性', role: '定位', cv: '日文CV', pool: '卡池 / 获取' },
+  },
+  ja: {
+    title: '編成と回復：今のチームから使い方を探す',
+    intro: '刻印・回復・重撃支援の不足を確認し、手持ちのキャラ・キボ・装備を選びます。日本向け技能と中国本土の編成例は区別しています。',
+    read: '編成・使い方を読む',
+    note: '支援役を持っている場合は、回復・刻印・発動条件を確認してから装備素材の使い道を決めましょう。',
+    elLabel: '属性',
+    rarityLabel: 'レア度',
+    allEl: '全属性',
+    allRarity: 'すべて',
+    viewCards: 'カード表示',
+    viewTable: '一覧表',
+    countSuffix: '名',
+    cols: { name: 'キャラ', rarity: '星数', elements: '属性', role: '役割', cv: '声優(CV)', pool: '登場区分' },
+  },
+  en: {
+    title: 'Team support and healing choices',
+    intro: 'Start with missing marks, healing or charged-attack support, then compare available teammates, Kibo and equipment. Japan mechanics and China team examples stay separate; regional names are retained.',
+    read: 'Read the character guide in English',
+    note: 'Individual English guides include regional skill conditions and equipment suggestions. These references are attributed suggestions, without a controlled damage comparison.',
+    elLabel: 'Element',
+    rarityLabel: 'Rarity',
+    allEl: 'All elements',
+    allRarity: 'All',
+    viewCards: 'Cards',
+    viewTable: 'Table',
+    countSuffix: 'characters',
+    cols: { name: 'Character', rarity: 'Rarity', elements: 'Elements', role: 'Role', cv: 'JP CV', pool: 'Availability' },
+  },
 }[locale];
-const rows = [
+
+const rawRows = [
  { id:'xiaoyu', anchor:'xiaoyu-build', name:{ 'zh-hans':'涂山小玉', ja:'塗山小玉', en:'Xiaoyu (塗山小玉 / 涂山小玉)' }, text:{ 'zh-hans':'三人队与替代、縁結び操作、风／光印记、灵子触发和装备获取入口。', ja:'3人編成と代役、縁結び、風・光の刻印、アニマの発動条件と装備の入手先。', en:'Three-person teams, alternatives, wind/light marks, anima triggers and equipment acquisition.' } },
  { id:'maple', anchor:'maple-support', name:{ 'zh-hans':'枫糖／メイプル', ja:'メイプル／枫糖', en:'メイプル / 枫糖 (Maple on the regional websites)' }, text:{ 'zh-hans':'先取得状态，再接星響→星極→星響二段；补光印记与全队支援。具体机制来自日本攻略。', ja:'状態を準備して星響→星極→星響2段目へ。光の刻印と全体支援の発動条件を確認。', en:'Japan guide: prepare the character state before the two-part skill sequence, light marks and team buffs.' } },
  { id:'metsa', anchor:'metsa-support', name:{ 'zh-hans':'メーツァ（Metsa）', ja:'メーツァ（メッツァ）', en:'Metsa (メーツァ)' }, text:{ 'zh-hans':'日本版种子治疗与星极充能、回收排查、木风刻印奇波和已有灵子触发。', ja:'メッツァ表記でも検索できる攻略。種の回復と星極チャージ、回収の確認、木・風のキボと手持ちアニマの発動条件。', en:'Japan support setup: collect healing and charge seeds, compare wood/wind Kibo and activate an owned Anima.' } },
@@ -20,24 +64,165 @@ const rows = [
  { id:'cathbelle', anchor:'cathbelle-break', name:{ 'zh-hans':'姬瑟贝露／キャスベル', ja:'キャスベル／姬瑟贝露', en:'Cathbelle (キャスベル / 姬瑟贝露)' }, text:{ 'zh-hans':'五星雷／暗破韧角色：星響攒印与特殊蓄力二段削韧，配鋒砕き 4 件套与徹底掃除！／破壊大王。', ja:'星5雷・闇ブレイカー：体勢削り・星極後ブレイク全体攻撃バフ、鋒砕きと破壊大王代用。', en:'5-star lightning/dark breaker: stagger loop, post-break attack buff, 鋒砕き gear and 破壊大王 anima.' } },
  { id:'lanko', anchor:'lanko-support', name:{ 'zh-hans':'兰香子／蘭香子', ja:'蘭香子／兰香子', en:'Lanko (蘭香子 / 兰香子)' }, text:{ 'zh-hans':'五星暗／冰「増幅」辅助：星響召唤强化木棺后台攻击，接星極与破陣の勇志全队增伤。', ja:'星5闇・氷サポーター：強化木棺による控え継続攻撃、破陣の勇志4セットと千朔の夢の選び方。', en:'5-star dark/ice amplifier: off-field coffin damage and buffs, 破陣の勇志 gear and 千朔の夢 anima.' } },
  { id:'chiyo', anchor:'chiyo-prep', name:{ 'zh-hans':'源千代（12/17 预告）', ja:'源千代（12/17 予定）', en:'Minamoto Chiyo (源千代 · Dec 17)' }, text:{ 'zh-hans':'官网暗／爆发五星：12/17 第三方「焔心を秘めし刀」日程、90抽保底继承及为暗队留自选建议。', ja:'暗・爆発の星5キャラ：12/17予定「焔心を秘めし刀」向け90回引き継ぎ、蘭香子候補・恒常温存の事前案内。', en:'Official Dark/Burst 5★ preview: Dec 17 banner schedule, 90-pull carryover and standard selector hold prep.' } },
-].filter(row => {
- const entity = entities.find(entity => entity.id === row.id)!;
- return isEntityDetailPublishable(entity, locale, sources);
+];
+
+const rows = rawRows.flatMap(row => {
+  const entity = entities.find(e => e.id === row.id);
+  if (!entity || !isEntityDetailPublishable(entity, locale, sources)) return [];
+  const meta = entityWikiMeta[row.id];
+  return [{
+    ...row,
+    entity,
+    meta,
+    elements: meta?.elements || [],
+    rarity: meta?.rarity ? String(meta.rarity) : '',
+    cv: locale === 'en' ? (entity.cv?.ja || '—') : (entity.cv?.[locale] || '—'),
+  }];
 });
+
+const elementOptions: ElementId[] = ['wind', 'light', 'dark', 'water', 'lightning', 'wood', 'earth', 'ice', 'none'];
 ---
 {rows.length > 0 && <section class="character-guides" aria-labelledby="character-guides-title" data-character-practical-index data-pagefind-body>
-  <h2 id="character-guides-title">{c.title}</h2><p>{c.intro}</p>
-  <div class="guide-grid">{rows.map(row => <article data-character-guide={row.id}>
-    <h3>{row.name[locale]}</h3><p>{row.text[locale]}</p>
-    <a href={`/${locale}/characters/${row.id}/`}>{c.read} →</a>
-    {locale === 'en' && <p class="languages"><a href={`/zh-hans/characters/${row.id}/`} lang="zh-Hans">简体中文详情</a> · <a href={`/ja/characters/${row.id}/`} lang="ja">日本語の詳細</a></p>}
-  </article>)}</div><p>{c.note}</p>
+  <h2 id="character-guides-title">{c.title}</h2>
+  <p>{c.intro}</p>
+
+  <div class="wiki-toolbar" data-character-wiki-controls hidden>
+    <label class="wiki-ctrl">
+      <span>{c.elLabel}</span>
+      <select data-char-element-filter>
+        <option value="all">{c.allEl}</option>
+        {elementOptions.map(el => <option value={el}>{elementLabels[el][locale]}</option>)}
+      </select>
+    </label>
+    <label class="wiki-ctrl">
+      <span>{c.rarityLabel}</span>
+      <select data-char-rarity-filter>
+        <option value="all">{c.allRarity}</option>
+        <option value="5">5★</option>
+        <option value="4">4★</option>
+      </select>
+    </label>
+    <div class="wiki-view-switch" role="group" aria-label={locale === 'en' ? 'View mode' : '表示切替'}>
+      <button type="button" data-view-btn="cards" aria-pressed="true">{c.viewCards}</button>
+      <button type="button" data-view-btn="table" aria-pressed="false">{c.viewTable}</button>
+    </div>
+    <span class="wiki-ctrl-status tabular-num" role="status" data-char-filter-status data-suffix={c.countSuffix}>{rows.length} {c.countSuffix}</span>
+  </div>
+
+  <div class="guide-grid" data-character-wiki-cards>
+    {rows.map(row => (
+      <article data-character-guide={row.id} data-elements={row.elements.join(' ')} data-rarity={row.rarity}>
+        <div style="margin-bottom:.45rem"><WikiBadges meta={row.meta} locale={locale} compact/></div>
+        <h3>{row.name[locale]}</h3>
+        <p>{row.text[locale]}</p>
+        <a href={`/${locale}/characters/${row.id}/`}>{c.read} →</a>
+        {locale === 'en' && <p class="languages"><a href={`/zh-hans/characters/${row.id}/`} lang="zh-Hans">简体中文详情</a> · <a href={`/ja/characters/${row.id}/`} lang="ja">日本語の詳細</a></p>}
+      </article>
+    ))}
+  </div>
+
+  <div class="wiki-table-wrap" data-character-wiki-table hidden>
+    <table class="wiki-comp-table">
+      <thead>
+        <tr>
+          <th>{c.cols.name}</th>
+          <th>{c.cols.rarity}</th>
+          <th>{c.cols.elements}</th>
+          <th>{c.cols.role}</th>
+          <th>{c.cols.cv}</th>
+          <th>{c.cols.pool}</th>
+        </tr>
+      </thead>
+      <tbody>
+        {rows.map(row => (
+          <tr data-char-row={row.id} data-elements={row.elements.join(' ')} data-rarity={row.rarity}>
+            <td><a href={`/${locale}/characters/${row.id}/`}><strong>{row.name[locale]}</strong></a></td>
+            <td class="tabular-num">{row.rarity ? `${row.rarity}★` : '—'}</td>
+            <td><WikiBadges meta={row.meta ? { elements: row.meta.elements, quickCards: [] } : undefined} locale={locale} compact /></td>
+            <td>{row.meta?.role?.[locale] || '—'}</td>
+            <td>{row.cv}</td>
+            <td>{row.meta?.pool?.[locale] || '—'}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
+  <p>{c.note}</p>
 </section>}
+
+<script>
+  for (const root of document.querySelectorAll<HTMLElement>('[data-character-practical-index]')) {
+    const controls = root.querySelector<HTMLElement>('[data-character-wiki-controls]');
+    const elSelect = root.querySelector<HTMLSelectElement>('[data-char-element-filter]');
+    const raritySelect = root.querySelector<HTMLSelectElement>('[data-char-rarity-filter]');
+    const status = root.querySelector<HTMLElement>('[data-char-filter-status]');
+    const cardsGrid = root.querySelector<HTMLElement>('[data-character-wiki-cards]');
+    const tableWrap = root.querySelector<HTMLElement>('[data-character-wiki-table]');
+    const viewBtns = [...root.querySelectorAll<HTMLButtonElement>('[data-view-btn]')];
+    const cards = [...root.querySelectorAll<HTMLElement>('[data-character-guide]')];
+    const tableRows = [...root.querySelectorAll<HTMLElement>('[data-char-row]')];
+
+    if (!controls || !elSelect || !raritySelect || !status || !cardsGrid || !tableWrap) continue;
+    controls.hidden = false;
+
+    const applyFilter = () => {
+      const elVal = elSelect.value;
+      const rarVal = raritySelect.value;
+      let count = 0;
+      const matches = (node: HTMLElement) => {
+        const els = (node.dataset.elements || '').split(' ').filter(Boolean);
+        const rar = node.dataset.rarity || '';
+        const okEl = elVal === 'all' || els.includes(elVal);
+        const okRar = rarVal === 'all' || rar === rarVal;
+        return okEl && okRar;
+      };
+      for (const card of cards) {
+        const show = matches(card);
+        card.hidden = !show;
+        if (show) count++;
+      }
+      for (const tr of tableRows) {
+        tr.hidden = !matches(tr);
+      }
+      status.textContent = `${count} ${status.dataset.suffix || ''}`;
+    };
+
+    const setView = (mode: string) => {
+      const isTable = mode === 'table';
+      cardsGrid.hidden = isTable;
+      tableWrap.hidden = !isTable;
+      for (const btn of viewBtns) {
+        btn.setAttribute('aria-pressed', String(btn.dataset.viewBtn === mode));
+      }
+    };
+
+    elSelect.addEventListener('change', applyFilter);
+    raritySelect.addEventListener('change', applyFilter);
+    viewBtns.forEach(btn => btn.addEventListener('click', () => setView(btn.dataset.viewBtn || 'cards')));
+    applyFilter();
+  }
+</script>
+
 <style>
 .character-guides { border-top:2px solid var(--green); padding-top:1.5rem; margin-bottom:2.5rem; line-height:1.9; }
 h2 { font-size:1.4rem; } h3 { font-size:1.1rem; margin:0; } p { color:var(--muted); }
+.wiki-toolbar { display:flex; flex-wrap:wrap; gap:.65rem 1rem; align-items:center; margin:1rem 0 1.1rem; padding:.75rem .9rem; background:var(--mint); border:1px solid var(--line); border-radius:var(--radius); font-size:.86rem; }
+.wiki-ctrl { display:inline-flex; align-items:center; gap:.45rem; }
+.wiki-ctrl span { color:var(--muted); font-size:.82rem; white-space:nowrap; }
+.wiki-ctrl select { max-width:100%; padding:.35rem .55rem; border:1px solid var(--line); border-radius:5px; background:var(--card, #fff); color:var(--ink); font:inherit; }
+.wiki-view-switch { display:inline-flex; border:1px solid var(--line); border-radius:5px; overflow:hidden; background:var(--card, #fff); }
+.wiki-view-switch button { border:0; background:transparent; color:var(--muted); padding:.35rem .7rem; font-size:.82rem; font-weight:600; }
+.wiki-view-switch button[aria-pressed="true"] { background:var(--green); color:#fff; }
+.wiki-ctrl-status { margin-left:auto; font-size:.82rem; color:var(--green); font-weight:600; }
 .guide-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; }
-article { min-width:0; border:1px solid var(--line); border-radius:var(--radius); padding:1.2rem; }
+article { min-width:0; border:1px solid var(--line); border-radius:var(--radius); padding:1.2rem; background:var(--card); }
+.wiki-table-wrap { overflow-x:auto; border:1px solid var(--line); border-radius:var(--radius); background:var(--card); margin-bottom:1rem; }
+.wiki-comp-table { width:100%; border-collapse:collapse; font-size:.85rem; }
+.wiki-comp-table th, .wiki-comp-table td { padding:.65rem .8rem; border-bottom:1px solid var(--line); text-align:left; vertical-align:middle; }
+.wiki-comp-table th { background:var(--mint); font-weight:600; white-space:nowrap; }
+.wiki-comp-table td { min-width:95px; }
 a { color:var(--green); text-decoration:underline; text-underline-offset:.2em; }.languages { font-size:.85rem; }
-@media(max-width:650px) { .guide-grid { grid-template-columns:1fr; } }
+[hidden] { display:none !important; }
+@media(max-width:650px) { .guide-grid { grid-template-columns:1fr; } .wiki-ctrl-status { margin-left:0; width:100%; } }
 </style>

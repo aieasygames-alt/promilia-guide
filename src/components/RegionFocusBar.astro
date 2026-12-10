@@ -1,0 +1,187 @@
+---
+import type { Locale } from '../lib/content';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+
+const copy = {
+  'zh-hans': {
+    label: '地区视角',
+    all: '全部地区',
+    cn: '仅看国服',
+    jp: '仅看日服',
+    statusAll: '显示全部地区章节（页面完整保留双服与通用说明）。',
+    statusFolded: '已折叠非选定地区的单服章节，通用说明与总表仍保留展开；共隐藏 {n} 节。',
+  },
+  ja: {
+    label: '地域表示',
+    all: 'すべて表示',
+    cn: '中国本土のみ',
+    jp: '日本版を優先',
+    statusAll: '全地域のセクションを表示しています。',
+    statusFolded: '対象外地域の単独セクション（{n}件）を折りたたみ、共通の解説・比較表は表示したままにしています。',
+  },
+  en: {
+    label: 'Region focus',
+    all: 'All regions',
+    cn: 'Mainland China',
+    jp: 'Japan focus',
+    statusAll: 'Showing all regional and shared sections.',
+    statusFolded: 'Folded {n} opposite-region section(s); shared comparisons remain visible.',
+  },
+}[locale];
+---
+<div
+  class="region-focus-bar"
+  data-region-focus
+  data-locale={locale}
+  data-status-all={copy.statusAll}
+  data-status-folded={copy.statusFolded}
+  role="region"
+  aria-label={copy.label}
+  hidden
+  data-pagefind-ignore
+>
+  <span class="region-focus-label">{copy.label}：</span>
+  <div class="region-focus-buttons" role="group" aria-label={copy.label}>
+    <button type="button" data-region-btn="all" aria-pressed="true">{copy.all}</button>
+    <button type="button" data-region-btn="jp" aria-pressed="false">{copy.jp}</button>
+    <button type="button" data-region-btn="cn" aria-pressed="false">{copy.cn}</button>
+  </div>
+  <span class="region-focus-status" data-region-focus-status role="status" aria-live="polite"></span>
+</div>
+
+<script>
+  for (const bar of document.querySelectorAll<HTMLElement>('[data-region-focus]')) {
+    const article = bar.closest('article');
+    const prose = article?.querySelector<HTMLElement>('.prose');
+    if (!prose) continue;
+
+    const children = [...prose.children] as HTMLElement[];
+    const cnRe = /国服|中国大陆|中国本土|Mainland China|\bChina\b/i;
+    const jpRe = /日服|日本|Japan|キボ偵察隊|始源の観測|花逢ひ/i;
+
+    type Group = { region: 'cn' | 'jp' | 'both'; nodes: HTMLElement[] };
+    const groups: Group[] = [];
+    let current: Group = { region: 'both', nodes: [] };
+
+    const isAnchorWrapper = (el: HTMLElement) =>
+      el.tagName === 'SPAN' ||
+      (el.tagName === 'P' && el.textContent?.trim() === '' && Boolean(el.querySelector('span[id]')));
+
+    for (const child of children) {
+      if (child.tagName === 'H2') {
+        if (current.nodes.length && isAnchorWrapper(current.nodes[current.nodes.length - 1])) {
+          const anchor = current.nodes.pop()!;
+          if (current.nodes.length) groups.push(current);
+          const headingText = child.textContent || '';
+          const isCn = cnRe.test(headingText);
+          const isJp = jpRe.test(headingText);
+          const region: Group['region'] = isCn && !isJp ? 'cn' : isJp && !isCn ? 'jp' : 'both';
+          current = { region, nodes: [anchor, child] };
+        } else {
+          if (current.nodes.length) groups.push(current);
+          const headingText = child.textContent || '';
+          const isCn = cnRe.test(headingText);
+          const isJp = jpRe.test(headingText);
+          const region: Group['region'] = isCn && !isJp ? 'cn' : isJp && !isCn ? 'jp' : 'both';
+          current = { region, nodes: [child] };
+        }
+      } else {
+        current.nodes.push(child);
+      }
+    }
+    if (current.nodes.length) groups.push(current);
+
+    const hasRegionalSplit = groups.some((g) => g.region === 'cn' || g.region === 'jp');
+    if (!hasRegionalSplit) continue;
+
+    bar.hidden = false;
+    const buttons = [...bar.querySelectorAll<HTMLButtonElement>('[data-region-btn]')];
+    const status = bar.querySelector<HTMLElement>('[data-region-focus-status]');
+    const allText = bar.dataset.statusAll || '';
+    const foldedTpl = bar.dataset.statusFolded || '';
+
+    const applyRegion = (mode: string) => {
+      let folded = 0;
+      for (const group of groups) {
+        const hide = mode !== 'all' && group.region !== 'both' && group.region !== mode;
+        if (hide) folded++;
+        for (const node of group.nodes) {
+          node.hidden = hide;
+        }
+      }
+      for (const btn of buttons) {
+        btn.setAttribute('aria-pressed', String(btn.dataset.regionBtn === mode));
+      }
+      if (status) {
+        status.textContent = folded > 0 ? foldedTpl.replace('{n}', String(folded)) : (mode === 'all' ? '' : allText);
+      }
+    };
+
+    buttons.forEach((btn) => {
+      btn.addEventListener('click', () => applyRegion(btn.dataset.regionBtn || 'all'));
+    });
+
+    window.addEventListener('hashchange', () => {
+      const targetId = decodeURIComponent(location.hash.slice(1));
+      if (!targetId) return;
+      const target = document.getElementById(targetId);
+      if (target && target.closest('[hidden], .prose > [hidden]')) {
+        applyRegion('all');
+      }
+    });
+  }
+</script>
+
+<style>
+  .region-focus-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 12px;
+    padding: 10px 14px;
+    margin: 0 0 18px;
+    background: var(--mint);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    font-size: 12px;
+  }
+  .region-focus-label {
+    font-weight: 700;
+    color: var(--green);
+  }
+  .region-focus-buttons {
+    display: inline-flex;
+    flex-wrap: wrap;
+    border: 1px solid var(--line);
+    border-radius: 5px;
+    overflow: hidden;
+    background: var(--card);
+  }
+  .region-focus-buttons button {
+    border: 0;
+    background: transparent;
+    color: var(--muted);
+    padding: 5px 11px;
+    font-size: 12px;
+    font-weight: 600;
+  }
+  .region-focus-buttons button + button {
+    border-left: 1px solid var(--line);
+  }
+  .region-focus-buttons button[aria-pressed="true"] {
+    background: var(--green);
+    color: #fff;
+  }
+  .region-focus-status {
+    font-size: 11px;
+    color: var(--muted);
+  }
+  [hidden] {
+    display: none !important;
+  }
+</style>

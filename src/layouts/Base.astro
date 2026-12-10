@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
 import Icon from '../components/Icon.astro';
+import QuickSearchModal from '../components/QuickSearchModal.astro';
 import { t } from '../lib/i18n';
 import { preview, type Locale } from '../lib/content';
 import { origin, locales, languageTag } from '../lib/publication.mjs';
@@ -29,6 +30,7 @@ const languageOptions = locales.map((lang) => {
   const exact = alternates.find(alt => alt.lang === languageTag[lang]);
   return { locale: lang, name: languageNames[lang], href: exact ? new URL(exact.href).pathname : `/${lang}/`, fallback: !exact && Astro.url.pathname !== `/${lang}/` };
 });
+const themeLabel = locale === 'en' ? 'Toggle dark mode' : locale === 'ja' ? 'ダークモード切替' : '切换星夜暗色模式';
 const active = (href: string) => href === '' ? Astro.url.pathname === root : Astro.url.pathname.startsWith(root + href);
 const indexable = !noindex && !preview;
 const adPolicy = advertisingPolicy({ kind: Astro.props.contentKind, published: Astro.props.publishedContent, noindex, preview });
@@ -55,6 +57,15 @@ const metadata = Array.isArray(schema) ? schema.map(item => item['@type'] === 'A
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="theme-color" content="#193e3c" />
+    <script is:inline>
+      try {
+        if (localStorage.getItem('promilia:theme') === 'dark') {
+          document.documentElement.dataset.theme = 'dark';
+          var m = document.querySelector('meta[name="theme-color"]');
+          if (m) m.setAttribute('content', '#0f1918');
+        }
+      } catch {}
+    </script>
     <title>{documentTitle}</title>
     <meta name="description" content={description} />
     <meta name="robots" content={indexable ? 'index,follow,max-image-preview:large' : 'noindex,follow'} />
@@ -93,6 +104,10 @@ const metadata = Array.isArray(schema) ? schema.map(item => item['@type'] === 'A
         </nav>
         <div class="header-actions">
           <a class="search-shortcut" href={root + 'search/'} aria-label={c.searchLabel}><Icon name="search" size={19}/><span>{c.searchButton}</span><kbd>/</kbd></a>
+          <button type="button" class="theme-toggle" data-theme-toggle aria-pressed="false" aria-label={themeLabel} title={themeLabel} hidden>
+            <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+            <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          </button>
           {locale !== 'en' && <div class="language-wrap">
             <a class="language-button" href={languageTarget || `/${other}/`} lang={languageTag[other]} aria-label={missingTranslation ? c.noTranslation + ' · ' + c.targetHome : c.language} data-language-choice={other}><Icon name="globe" size={17}/>{locale === 'zh-hans' ? '日本語' : '简中'}<span aria-hidden="true">↗</span></a>
             {missingTranslation && <span class="language-note">{c.noTranslation} · {c.targetHome}</span>}
@@ -111,18 +126,28 @@ const metadata = Array.isArray(schema) ? schema.map(item => item['@type'] === 'A
       <div class="footer-bottom"><span>© 2026 Promilia Guide</span><span>MADE FOR THE JOURNEY <span aria-hidden="true">✧</span></span></div>
     </footer>
     <script>
-      document.addEventListener('keydown', (event) => {
-        const el = event.target as HTMLElement;
-        if (event.key === '/' && !event.metaKey && !event.ctrlKey && !el.matches('input, textarea, select, [contenteditable="true"]')) {
-          event.preventDefault();
-          const search = document.querySelector<HTMLInputElement>('#search-input');
-          if (search) search.focus();
-          else (document.querySelector('.search-shortcut') as HTMLAnchorElement)?.click();
-        }
-      });
       document.querySelectorAll<HTMLAnchorElement>('[data-language-choice]').forEach((link) => link.addEventListener('click', () => {
         try { localStorage.setItem('promilia:language', link.dataset.languageChoice!); } catch { /* Language navigation remains available. */ }
       }));
+      const themeBtn = document.querySelector<HTMLButtonElement>('[data-theme-toggle]');
+      const metaTheme = document.querySelector<HTMLMetaElement>('meta[name="theme-color"]');
+      const syncThemeBtn = () => {
+        const isDark = document.documentElement.dataset.theme === 'dark';
+        if (themeBtn) themeBtn.setAttribute('aria-pressed', String(isDark));
+        if (metaTheme) metaTheme.content = isDark ? '#0f1918' : '#193e3c';
+      };
+      if (themeBtn) {
+        themeBtn.hidden = false;
+        syncThemeBtn();
+        themeBtn.addEventListener('click', () => {
+          const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+          if (next === 'dark') document.documentElement.dataset.theme = 'dark';
+          else delete document.documentElement.dataset.theme;
+          try { localStorage.setItem('promilia:theme', next); } catch { /* Ignore storage quota. */ }
+          syncThemeBtn();
+        });
+      }
     </script>
+    <QuickSearchModal locale={locale} />
   </body>
 </html>

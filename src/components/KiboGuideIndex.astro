@@ -3,13 +3,38 @@ import { entities } from '../data/entities';
 import { sources } from '../lib/facts';
 import { isEntityDetailPublishable, englishEntity } from '../lib/entity-publication.mjs';
 import type { Locale } from '../lib/content';
+import WikiBadges from './WikiBadges.astro';
+import { entityWikiMeta, elementLabels, type ElementId } from '../data/entity-wiki-meta';
+
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const extraLabels = {
-  'zh-hans': { filter:'按主要用途筛选', all:'全部用途', travel:'探索移动', support:'战斗支援', farm:'家园生产与照料', acquired:'获取方式', checked:'攻略核对', count:'份实用资料' },
-  ja: { filter:'主な用途で絞り込む', all:'すべての用途', travel:'探索・移動', support:'戦闘支援', farm:'農園の生産・世話', acquired:'入手方法', checked:'ガイド確認', count:'件の実用ガイド' },
-  en: { filter:'Filter by main use', all:'All uses', travel:'Travel', support:'Combat support', farm:'Farm production and care', acquired:'Acquisition', checked:'Guide checked', count:'practical guides' },
+  'zh-hans': {
+    filter: '按主要用途筛选', all: '全部用途', travel: '探索移动', support: '战斗支援', farm: '家园生产与照料',
+    acquired: '获取方式', checked: '攻略核对', count: '份实用资料',
+    elLabel: '属性', allEl: '全部属性', typeLabel: '类型', allTypes: '全部类型',
+    typeMount: '可骑乘坐骑', typePhantom: '幻域兽', typeWork: '有作业评分',
+    viewCards: '卡片视图', viewTable: '数据表',
+    cols: { no: '编号', name: '奇波', elements: '属性', mount: '坐骑 / 速度', work: '作业适性', route: '获取途径' },
+  },
+  ja: {
+    filter: '主な用途で絞り込む', all: 'すべての用途', travel: '探索・移動', support: '戦闘支援', farm: '農園の生産・世話',
+    acquired: '入手方法', checked: 'ガイド確認', count: '件の実用ガイド',
+    elLabel: '属性', allEl: '全属性', typeLabel: '分類', allTypes: 'すべて',
+    typeMount: '騎乗マウント', typePhantom: '幻域獣', typeWork: '作業適性あり',
+    viewCards: 'カード表示', viewTable: '一覧表',
+    cols: { no: 'No.', name: 'キボ', elements: '属性', mount: '騎乗・速度', work: '作業適性', route: '入手先' },
+  },
+  en: {
+    filter: 'Filter by main use', all: 'All uses', travel: 'Travel', support: 'Combat support', farm: 'Farm production and care',
+    acquired: 'Acquisition', checked: 'Guide checked', count: 'practical guides',
+    elLabel: 'Element', allEl: 'All elements', typeLabel: 'Category', allTypes: 'All types',
+    typeMount: 'Mounts', typePhantom: 'Phantom beasts', typeWork: 'Has farm ratings',
+    viewCards: 'Cards', viewTable: 'Table',
+    cols: { no: 'No.', name: 'Kibo', elements: 'Elements', mount: 'Mount / Speed', work: 'Farm ratings', route: 'Acquisition' },
+  },
 }[locale];
+
 const c = {
   'zh-hans': {
     title: '先按获取方式与用途找奇波',
@@ -33,7 +58,8 @@ const c = {
     home: 'Farm jobs, dispatch and food',
   },
 }[locale];
-const rows = [
+
+const rawRows = [
   {
     id: 'phantomfly',
     uses: ['travel', 'support'],
@@ -115,10 +141,28 @@ const rows = [
     route: { 'zh-hans':'先核对图鉴 No.42 编号；适合涂山小玉风／EX 支援，不可骑乘，兼顾手作业与照料。', ja:'No.42の分布図・進化条件・EX強度支援と手作業／世話35〜55を確認（風の刻印供給は別）。', en:'Check No.42 map spawns, Lv.30/60 evolution, +13% EX trait and craft/care suitability.' },
     scope: { 'zh-hans':'No.42 第三方编号对照；国服连续路线待核', ja:'日本向け第三者攻略（No.42）に基づく整理', en:'Japan No.42 guide; China route matched by ID only' },
   },
-].filter(row => {
-  const entity = entities.find(entity => entity.id === row.id)!;
-  return isEntityDetailPublishable(entity, locale, sources);
+];
+
+const rows = rawRows.flatMap(row => {
+  const entity = entities.find(e => e.id === row.id);
+  if (!entity || !isEntityDetailPublishable(entity, locale, sources)) return [];
+  const meta = entityWikiMeta[row.id];
+  const types: string[] = [];
+  if (meta?.mount?.type && meta.mount.type !== 'none') types.push('mount');
+  if (['krisha', 'amalthea'].includes(row.id)) types.push('phantom');
+  if (meta?.workRatings?.length) types.push('work');
+  const workSummary = meta?.workRatings?.map(r => `${r.label[locale]} ${r.min === r.max ? r.max : `${r.min}–${r.max}`}`).join(' / ') || '—';
+  return [{
+    ...row,
+    entity,
+    meta,
+    elements: meta?.elements || [],
+    types,
+    workSummary,
+  }];
 });
+
+const elementOptions: ElementId[] = ['wind', 'light', 'dark', 'water', 'wood'];
 ---
 <section class="practical-kibo" aria-labelledby="practical-kibo-title" data-kibo-practical-index data-pagefind-body>
   <h2 id="practical-kibo-title">{c.title}</h2>
@@ -126,11 +170,33 @@ const rows = [
   <div class="purpose-filter" data-kibo-purpose-controls hidden>
     <label for="kibo-purpose-filter">{extraLabels.filter}</label>
     <select id="kibo-purpose-filter" data-kibo-purpose-filter>{['all', 'travel', 'support', 'farm'].map(value => <option value={value}>{extraLabels[value as 'all' | 'travel' | 'support' | 'farm']}</option>)}</select>
+
+    <label for="kibo-element-filter">{extraLabels.elLabel}</label>
+    <select id="kibo-element-filter" data-kibo-element-filter>
+      <option value="all">{extraLabels.allEl}</option>
+      {elementOptions.map(el => <option value={el}>{elementLabels[el][locale]}</option>)}
+    </select>
+
+    <label for="kibo-type-filter">{extraLabels.typeLabel}</label>
+    <select id="kibo-type-filter" data-kibo-type-filter>
+      <option value="all">{extraLabels.allTypes}</option>
+      <option value="mount">{extraLabels.typeMount}</option>
+      <option value="phantom">{extraLabels.typePhantom}</option>
+      <option value="work">{extraLabels.typeWork}</option>
+    </select>
+
+    <div class="wiki-view-switch" role="group" aria-label={locale === 'en' ? 'View mode' : '表示切替'}>
+      <button type="button" data-view-btn="cards" aria-pressed="true">{extraLabels.viewCards}</button>
+      <button type="button" data-view-btn="table" aria-pressed="false">{extraLabels.viewTable}</button>
+    </div>
+
     <span role="status" data-kibo-purpose-status data-count-label={extraLabels.count}>{rows.length} {extraLabels.count}</span>
   </div>
-  <div class="route-grid">
-    {rows.map(row => <article data-kibo-guide={row.id} data-kibo-uses={row.uses.join(' ')}>
+
+  <div class="route-grid" data-kibo-wiki-cards>
+    {rows.map(row => <article data-kibo-guide={row.id} data-kibo-uses={row.uses.join(' ')} data-kibo-elements={row.elements.join(' ')} data-kibo-types={row.types.join(' ')}>
       <p class="purpose">{row.purpose[locale]}</p>
+      <div style="margin:.35rem 0"><WikiBadges meta={entityWikiMeta[row.id]} locale={locale} compact/></div>
       <h3>{row.name}</h3>
       <p>{row.route[locale]}</p>
       <p class="scope">{extraLabels.acquired}：{row.acquisition[locale]}</p>
@@ -140,21 +206,84 @@ const rows = [
       {locale === 'en' && <p class="languages"><a href={`/zh-hans/kibo/${row.id}/`} lang="zh-Hans">简体中文详情</a> · <a href={`/ja/kibo/${row.id}/`} lang="ja">日本語の詳細</a></p>}
     </article>)}
   </div>
+
+  <div class="wiki-table-wrap" data-kibo-wiki-table hidden>
+    <table class="wiki-comp-table">
+      <thead>
+        <tr>
+          <th>{extraLabels.cols.no}</th>
+          <th>{extraLabels.cols.name}</th>
+          <th>{extraLabels.cols.elements}</th>
+          <th>{extraLabels.cols.mount}</th>
+          <th>{extraLabels.cols.work}</th>
+          <th>{extraLabels.cols.route}</th>
+        </tr>
+      </thead>
+      <tbody>
+        {rows.map(row => (
+          <tr data-kibo-row={row.id} data-kibo-uses={row.uses.join(' ')} data-kibo-elements={row.elements.join(' ')} data-kibo-types={row.types.join(' ')}>
+            <td class="tabular-num">{row.meta?.catalogNo || '—'}</td>
+            <td><a href={`/${locale}/kibo/${row.id}/`}><strong>{row.name}</strong></a></td>
+            <td><WikiBadges meta={row.meta ? { elements: row.meta.elements, quickCards: [] } : undefined} locale={locale} compact /></td>
+            <td class="tabular-num">{row.meta?.mount?.speed ? `${row.meta.mount.label[locale]} (${row.meta.mount.speed})` : (row.meta?.mount?.label[locale] || '—')}</td>
+            <td class="tabular-num">{row.workSummary}</td>
+            <td>{row.acquisition[locale]}</td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+
   <p>{c.foot} <a href={`/${locale}/systems/home/`}>{c.home} →</a></p>
 </section>
 <script>
   for (const root of document.querySelectorAll<HTMLElement>('[data-kibo-practical-index]')) {
     const controls = root.querySelector<HTMLElement>('[data-kibo-purpose-controls]');
     const select = root.querySelector<HTMLSelectElement>('[data-kibo-purpose-filter]');
+    const elSelect = root.querySelector<HTMLSelectElement>('[data-kibo-element-filter]');
+    const typeSelect = root.querySelector<HTMLSelectElement>('[data-kibo-type-filter]');
     const status = root.querySelector<HTMLElement>('[data-kibo-purpose-status]');
+    const cardsGrid = root.querySelector<HTMLElement>('[data-kibo-wiki-cards]');
+    const tableWrap = root.querySelector<HTMLElement>('[data-kibo-wiki-table]');
+    const viewBtns = [...root.querySelectorAll<HTMLButtonElement>('[data-view-btn]')];
     const cards = [...root.querySelectorAll<HTMLElement>('[data-kibo-guide]')];
+    const tableRows = [...root.querySelectorAll<HTMLElement>('[data-kibo-row]')];
     if (!controls || !select || !status) continue;
     controls.hidden = false;
-    const update = () => {
-      for (const card of cards) card.hidden = select.value !== 'all' && !card.dataset.kiboUses?.split(' ').includes(select.value);
-      status.textContent = `${cards.filter(card => !card.hidden).length} ${status.dataset.countLabel}`;
+
+    const matches = (node: HTMLElement) => {
+      const okPurpose = select.value === 'all' || Boolean(node.dataset.kiboUses?.split(' ').includes(select.value));
+      const okEl = !elSelect || elSelect.value === 'all' || Boolean(node.dataset.kiboElements?.split(' ').includes(elSelect.value));
+      const okType = !typeSelect || typeSelect.value === 'all' || Boolean(node.dataset.kiboTypes?.split(' ').includes(typeSelect.value));
+      return okPurpose && okEl && okType;
     };
+
+    const update = () => {
+      let visibleCount = 0;
+      for (const card of cards) {
+        const show = matches(card);
+        card.hidden = !show;
+        if (show) visibleCount++;
+      }
+      for (const tr of tableRows) {
+        tr.hidden = !matches(tr);
+      }
+      status.textContent = `${visibleCount} ${status.dataset.countLabel}`;
+    };
+
+    const setView = (mode: string) => {
+      const isTable = mode === 'table';
+      if (cardsGrid) cardsGrid.hidden = isTable;
+      if (tableWrap) tableWrap.hidden = !isTable;
+      for (const btn of viewBtns) {
+        btn.setAttribute('aria-pressed', String(btn.dataset.viewBtn === mode));
+      }
+    };
+
     select.addEventListener('change', update);
+    elSelect?.addEventListener('change', update);
+    typeSelect?.addEventListener('change', update);
+    viewBtns.forEach(btn => btn.addEventListener('click', () => setView(btn.dataset.viewBtn || 'cards')));
     update();
   }
 </script>
@@ -162,10 +291,18 @@ const rows = [
   .practical-kibo { margin:0 0 3rem; border-top:2px solid var(--green); padding-top:1.5rem; line-height:1.9; }
   h2 { font-size:1.4rem; } h3 { margin:.3rem 0; font-size:1.1rem; } p { color:var(--muted); }
   .route-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; }
-  article { min-width:0; border:1px solid var(--line); border-radius:var(--radius); padding:1.2rem; }
+  article { min-width:0; border:1px solid var(--line); border-radius:var(--radius); padding:1.2rem; background:var(--card); }
   [hidden] { display:none !important; }
-  .purpose-filter { display:flex; flex-wrap:wrap; gap:.6rem 1rem; align-items:center; margin:1rem 0; font-size:.9rem; }
-  select { max-width:100%; padding:.5rem; border:1px solid var(--line); border-radius:var(--radius); background:var(--paper, #fff); color:var(--ink); font:inherit; }
+  .purpose-filter { display:flex; flex-wrap:wrap; gap:.6rem .9rem; align-items:center; margin:1rem 0; font-size:.86rem; padding:.75rem .9rem; background:var(--mint); border:1px solid var(--line); border-radius:var(--radius); }
+  select { max-width:100%; padding:.35rem .55rem; border:1px solid var(--line); border-radius:5px; background:var(--card, #fff); color:var(--ink); font:inherit; }
+  .wiki-view-switch { display:inline-flex; border:1px solid var(--line); border-radius:5px; overflow:hidden; background:var(--card, #fff); }
+  .wiki-view-switch button { border:0; background:transparent; color:var(--muted); padding:.35rem .7rem; font-size:.82rem; font-weight:600; }
+  .wiki-view-switch button[aria-pressed="true"] { background:var(--green); color:#fff; }
+  .wiki-table-wrap { overflow-x:auto; border:1px solid var(--line); border-radius:var(--radius); background:var(--card); margin-bottom:1rem; }
+  .wiki-comp-table { width:100%; border-collapse:collapse; font-size:.84rem; }
+  .wiki-comp-table th, .wiki-comp-table td { padding:.65rem .8rem; border-bottom:1px solid var(--line); text-align:left; vertical-align:middle; }
+  .wiki-comp-table th { background:var(--mint); font-weight:600; white-space:nowrap; }
+  .wiki-comp-table td { min-width:95px; }
   .purpose { color:var(--green); font-size:.85rem; margin:0; font-weight:700; }
   .scope,.languages { font-size:.85rem; } a { color:var(--green); text-decoration:underline; text-underline-offset:.2em; }
   @media(max-width:850px) { .route-grid { grid-template-columns:1fr; } }

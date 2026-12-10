@@ -1,0 +1,54 @@
+---
+import type { Locale } from '../lib/content';
+import { elementLabels, type WikiMeta, type ElementId } from '../data/entity-wiki-meta';
+
+interface Props {
+  meta?: WikiMeta;
+  locale: Locale;
+  compact?: boolean;
+}
+
+const { meta, locale, compact = false } = Astro.props;
+
+const glyphPaths: Record<ElementId, string> = {
+  wind: 'M3 8h9.5a2 2 0 1 0-2-2M2 12h11.5a2 2 0 1 1-2 2',
+  light: 'M8 2v2M8 12v2M2 8h2M12 8h2M4 4l1.5 1.5M10.5 10.5L12 12M12 4l-1.5 1.5M5.5 10.5L4 12M8 5.5A2.5 2.5 0 1 1 8 10.5a2.5 2.5 0 0 1 0-5z',
+  dark: 'M10.8 2.8A5.5 5.5 0 1 0 13.2 10.8 4.4 4.4 0 0 1 10.8 2.8z',
+  water: 'M8 2.3C6 5.2 4 7.6 4 10a4 4 0 0 0 8 0c0-2.4-2-4.8-4-7.7z',
+  fire: 'M8.4 2c.2 2.2-1.4 3.4-1.4 5.2 0 .9.6 1.6 1.4 1.8-.3-1 .3-1.8 1-2.3 1.4 1.1 2.2 2.6 2.2 4.1a3.6 3.6 0 1 1-7.2 0c0-2.5 1.7-4.8 4-6.8z',
+  lightning: 'M9 2L4.2 8.7H8L7 14l4.8-6.7H8L9 2z',
+  wood: 'M12.8 3.2C8.2 3.4 4.4 6.2 4 11.8c5.6-.4 8.4-4.2 8.8-8.6zM4 11.8L8.8 7',
+  earth: 'M2.5 12L6.8 4.8 10 9.6l1.7-2.4L13.5 12H2.5z',
+  ice: 'M8 2v12M2.8 5l10.4 6M13.2 5L2.8 11',
+  none: 'M8 2.5L13.5 8 8 13.5 2.5 8 8 2.5z',
+};
+---
+{meta && (
+  <div class="wiki-badges">
+    {meta.rarity && (
+      <span class="wiki-badge wiki-badge-rarity tabular-num" data-rarity-badge={meta.rarity} data-rarity={meta.rarity}>
+        {meta.rarity}★
+      </span>
+    )}
+    {meta.elements?.map(el => (
+      <span class="wiki-badge wiki-badge-el" data-element-badge={el} data-element={el}>
+        <svg width="13" height="13" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d={glyphPaths[el]} />
+        </svg>
+        {elementLabels[el][locale]}
+      </span>
+    ))}
+    {meta.catalogNo && (
+      <span class="wiki-badge wiki-badge-meta tabular-num" data-catalog-no>{meta.catalogNo}</span>
+    )}
+    {!compact && meta.role && (
+      <span class="wiki-badge wiki-badge-role">{meta.role[locale]}</span>
+    )}
+    {meta.mount && meta.mount.type !== 'none' && (
+      <span class="wiki-badge wiki-badge-meta">{meta.mount.label[locale]}</span>
+    )}
+    {!compact && meta.specialTag && (
+      <span class="wiki-badge wiki-badge-meta">{meta.specialTag[locale]}</span>
+    )}
+  </div>
+)}

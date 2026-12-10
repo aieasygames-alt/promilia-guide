@@ -7,6 +7,8 @@ import { entityImageSrcSet, entityCardSizes } from '../lib/entity-images';
 import { preview } from '../lib/content';
 import { sources } from '../lib/facts';
 import { isEntityDetailPublishable } from '../lib/entity-publication.mjs';
+import WikiBadges from './WikiBadges.astro';
+import { entityWikiMeta } from '../data/entity-wiki-meta';
 
 interface Props {
   entity: Entity;
@@ -54,6 +56,7 @@ const category = entityCategory(entity);
     </div>
     <span class="entity-mark" aria-hidden="true"><Icon name={entity.kind === 'character' ? 'person' : 'leaf'} size={24}/></span>
   </header>
+  {entityWikiMeta[entity.id] && <div style="margin-bottom:.65rem"><WikiBadges meta={entityWikiMeta[entity.id]} locale={locale} compact/></div>}
   <p class="entity-aliases" data-pagefind-weight="0.4">{entity.aliases[locale]}</p>
   <p class="entity-summary">{entity.summary[locale]}</p>
   {entity.kind === 'character' && <p class="entity-aliases">{isEntityDetailPublishable(entity, locale, sources) ? (ja ? '編成・使い方ガイドあり' : '已有配队与使用攻略') : (ja ? '名前・人物の基礎紹介' : '名称与人物基础介绍')}</p>}

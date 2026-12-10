@@ -1,0 +1,489 @@
+---
+import Icon from './Icon.astro';
+import type { Locale } from '../lib/content';
+import { t } from '../lib/i18n';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const c = t(locale);
+
+const copy = {
+  'zh-hans': {
+    dialogLabel: '全站快捷搜索',
+    placeholder: '搜索角色、奇波、编号（如 No.197）、12/17 源千代、兑换码…',
+    close: '关闭',
+    shortcutsTitle: '高频直达入口',
+    allResults: '前往完整搜索页查看全部',
+    hint: '↑↓ 选择 · Enter 打开 · Esc 关闭 · 支持中／日／英站内检索',
+    cats: {
+      character: '角色',
+      kibo: '奇波',
+      systems: '系统',
+      guides: '攻略',
+      other: '资料',
+    },
+    shortcuts: [
+      { label: '12/17 源千代与常青卡池日历', href: '/zh-hans/guides/banner-schedule/', cat: '攻略' },
+      { label: '源千代 12/17 预备指南', href: '/zh-hans/characters/chiyo/', cat: '角色' },
+      { label: '涂山小玉配队与刻印', href: '/zh-hans/characters/xiaoyu/', cat: '角色' },
+      { label: '夏儿 & 羁绊 Lv.6 ロイレー', href: '/zh-hans/characters/charle/', cat: '角色' },
+      { label: '阿玛尔蒂亚（No.197 幻域兽）', href: '/zh-hans/kibo/amalthea/', cat: '奇波' },
+      { label: '家园料理「ポカポカポトフ」', href: '/zh-hans/systems/home/#japan-cooking-potaufeu', cat: '系统' },
+    ],
+  },
+  ja: {
+    dialogLabel: 'サイト内クイック検索',
+    placeholder: 'キャラ・キボ・図鑑No・源千代・ポトフ・コード等を検索…',
+    close: '閉じる',
+    shortcutsTitle: 'よく見られているページ',
+    allResults: '検索ページで全件を見る',
+    hint: '↑↓ 移動 · Enter 開く · Esc 閉じる · 日本語ページ内検索',
+    cats: {
+      character: 'キャラ',
+      kibo: 'キボ',
+      systems: 'システム',
+      guides: 'ガイド',
+      other: '資料',
+    },
+    shortcuts: [
+      { label: '12/17 源千代予定＆ガチャスケジュール', href: '/ja/guides/banner-schedule/', cat: 'ガイド' },
+      { label: '源千代 事前準備ガイド', href: '/ja/characters/chiyo/', cat: 'キャラ' },
+      { label: '塗山小玉 編成・刻印・アニマ', href: '/ja/characters/xiaoyu/', cat: 'キャラ' },
+      { label: 'シャル＆絆Lv.6専用ロイレー', href: '/ja/characters/charle/', cat: 'キャラ' },
+      { label: 'アマルテイア（No.197 幻域獣）', href: '/ja/kibo/amalthea/', cat: 'キボ' },
+      { label: '調理場・ポカポカポトフ案内', href: '/ja/systems/home/#japan-cooking-potaufeu', cat: 'システム' },
+    ],
+  },
+  en: {
+    dialogLabel: 'Quick site search',
+    placeholder: 'Search characters, Kibo, No.197, Gen Chiyo, Pot-au-feu, codes…',
+    close: 'Close',
+    shortcutsTitle: 'Popular shortcuts',
+    allResults: 'View all matches on Search page',
+    hint: '↑↓ Select · Enter Open · Esc Close · Searches all English pages',
+    cats: {
+      character: 'Character',
+      kibo: 'Kibo',
+      systems: 'Systems',
+      guides: 'Guide',
+      other: 'Reference',
+    },
+    shortcuts: [
+      { label: 'Dec 17 Gen Chiyo & Banner Schedule', href: '/en/guides/banner-schedule/', cat: 'Guide' },
+      { label: 'Gen Chiyo (源千代) Pre-Banner Prep', href: '/en/characters/chiyo/', cat: 'Character' },
+      { label: 'Xiaoyu Teams, Marks & Anima', href: '/en/characters/xiaoyu/', cat: 'Character' },
+      { label: 'Charle & Bond Lv.6 Royle', href: '/en/characters/charle/', cat: 'Character' },
+      { label: 'Amalthea (No.197) Phantom Beast', href: '/en/kibo/amalthea/', cat: 'Kibo' },
+      { label: 'Farm Jobs, Cooking & Pot-au-feu', href: '/en/systems/home/#japan-cooking-potaufeu', cat: 'Systems' },
+    ],
+  },
+}[locale];
+---
+<dialog
+  class="quick-search-dialog"
+  id="quick-search-dialog"
+  data-quick-search
+  data-locale={locale}
+  data-empty={c.searchEmpty}
+  data-unavailable={c.searchUnavailable}
+  data-loading={c.loading}
+  data-count={c.resultCount}
+  data-cats={JSON.stringify(copy.cats)}
+  aria-label={copy.dialogLabel}
+  data-pagefind-ignore
+>
+  <div class="quick-search-panel">
+    <form class="quick-search-bar" action={`/${locale}/search/`} method="get" role="search">
+      <Icon name="search" size={18} />
+      <label class="sr-only" for="quick-search-input">{copy.dialogLabel}</label>
+      <input
+        id="quick-search-input"
+        data-quick-search-input
+        name="q"
+        type="search"
+        autocomplete="off"
+        maxlength="160"
+        placeholder={copy.placeholder}
+      />
+      <button type="button" class="quick-search-close" data-quick-search-close aria-label={copy.close}>
+        Esc
+      </button>
+    </form>
+
+    <div class="quick-search-body">
+      <div class="quick-search-shortcuts" data-quick-search-shortcuts>
+        <p class="quick-search-kicker">{copy.shortcutsTitle}</p>
+        <ul>
+          {copy.shortcuts.map((item) => (
+            <li>
+              <a href={item.href}>
+                <span class="qs-cat">{item.cat}</span>
+                <span>{item.label}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+
+      <p class="quick-search-status" data-quick-search-status role="status" aria-live="polite" hidden></p>
+      <ul class="quick-search-results" data-quick-search-results hidden></ul>
+    </div>
+
+    <div class="quick-search-footer">
+      <span class="quick-search-hint">{copy.hint}</span>
+      <a class="quick-search-all" data-quick-search-all href={`/${locale}/search/`}>{copy.allResults} →</a>
+    </div>
+  </div>
+</dialog>
+
+<script>
+  const dialogEl = document.querySelector<HTMLDialogElement>('[data-quick-search]');
+  if (dialogEl && typeof dialogEl.showModal === 'function') {
+    const dialog = dialogEl;
+    const input = dialog.querySelector<HTMLInputElement>('[data-quick-search-input]')!;
+    const form = dialog.querySelector<HTMLFormElement>('form')!;
+    const closeBtn = dialog.querySelector<HTMLButtonElement>('[data-quick-search-close]')!;
+    const shortcuts = dialog.querySelector<HTMLElement>('[data-quick-search-shortcuts]')!;
+    const status = dialog.querySelector<HTMLElement>('[data-quick-search-status]')!;
+    const resultsList = dialog.querySelector<HTMLUListElement>('[data-quick-search-results]')!;
+    const allLink = dialog.querySelector<HTMLAnchorElement>('[data-quick-search-all]')!;
+    const locale = dialog.dataset.locale || 'zh-hans';
+    const cats = JSON.parse(dialog.dataset.cats || '{}') as Record<string, string>;
+
+    let activeIndex = -1;
+    let sequence = 0;
+    let engine: Promise<any> | undefined;
+    const loadEngine = () => engine ||= (async () => {
+      const path = '/pagefind/pagefind.js';
+      return await import(/* @vite-ignore */ path);
+    })();
+
+    const classify = (pathname: string) => {
+      if (pathname.includes('/characters/')) return cats.character || 'Character';
+      if (pathname.includes('/kibo/')) return cats.kibo || 'Kibo';
+      if (pathname.includes('/systems/')) return cats.systems || 'Systems';
+      if (pathname.includes('/guides/')) return cats.guides || 'Guide';
+      return cats.other || 'Reference';
+    };
+
+    const setActive = (next: number) => {
+      const links = [...resultsList.querySelectorAll<HTMLAnchorElement>('a')];
+      links.forEach((a, idx) => a.classList.toggle('is-active', idx === next));
+      activeIndex = next;
+      if (next >= 0 && links[next]) links[next].scrollIntoView({ block: 'nearest' });
+    };
+
+    const openPalette = () => {
+      if (!dialog.open) {
+        dialog.showModal();
+      }
+      input.focus();
+      input.select();
+    };
+
+    const closePalette = () => {
+      if (dialog.open) dialog.close();
+    };
+
+    document.querySelectorAll<HTMLAnchorElement>('.search-shortcut').forEach((trigger) => {
+      trigger.addEventListener('click', (event) => {
+        if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0) return;
+        event.preventDefault();
+        openPalette();
+      });
+    });
+
+    document.addEventListener('keydown', (event) => {
+      const target = event.target as HTMLElement | null;
+      if (event.key === 'Escape' && dialog.open) {
+        event.preventDefault();
+        closePalette();
+        return;
+      }
+      const isModifierK = (event.metaKey || event.ctrlKey) && event.key.toLowerCase() === 'k';
+      if (isModifierK) {
+        event.preventDefault();
+        if (dialog.open) closePalette(); else openPalette();
+        return;
+      }
+      if (event.key === '/' && !event.metaKey && !event.ctrlKey && !event.altKey && !target?.matches('input, textarea, select, [contenteditable="true"]')) {
+        event.preventDefault();
+        const pageSearchInput = document.querySelector<HTMLInputElement>('#search-input');
+        if (pageSearchInput) {
+          pageSearchInput.focus();
+        } else {
+          openPalette();
+        }
+      }
+    });
+
+    closeBtn.addEventListener('click', closePalette);
+    dialog.addEventListener('click', (event) => {
+      if (event.target === dialog) closePalette();
+    });
+
+    async function runSearch() {
+      const current = ++sequence;
+      const term = input.value.trim();
+      allLink.href = term ? `/${locale}/search/?q=${encodeURIComponent(term)}` : `/${locale}/search/`;
+      activeIndex = -1;
+      resultsList.replaceChildren();
+
+      if (!term) {
+        shortcuts.hidden = false;
+        status.hidden = true;
+        resultsList.hidden = true;
+        status.textContent = '';
+        return;
+      }
+
+      shortcuts.hidden = true;
+      resultsList.hidden = true;
+      status.hidden = false;
+      status.textContent = dialog.dataset.loading || 'Loading...';
+
+      try {
+        const pagefind = await loadEngine();
+        const gameName = locale === 'ja' ? 'アズールプロミリア' : locale === 'en' ? 'Azur Promilia' : '蓝色星原';
+        const query = term.replace(/\b(?:azure?\s*promill?ia)\b|藍色星原/gi, gameName);
+        const response = await pagefind.search(query);
+        const raw = await Promise.all(response.results.slice(0, 24).map((r: { data: () => Promise<any> }) => r.data()));
+        if (current !== sequence) return;
+        const local = raw.filter((item) => new URL(item.url, location.origin).pathname.startsWith(`/${locale}/`)).slice(0, 8);
+        if (!local.length) {
+          status.textContent = dialog.dataset.empty || 'No matches';
+          resultsList.hidden = true;
+          return;
+        }
+        status.textContent = `${local.length} ${dialog.dataset.count || ''}`;
+        local.forEach((item) => {
+          const pathname = new URL(item.url, location.origin).pathname;
+          const li = document.createElement('li');
+          const link = document.createElement('a');
+          link.href = pathname;
+          const head = document.createElement('div');
+          head.className = 'qs-res-head';
+          const cat = document.createElement('span');
+          cat.className = 'qs-cat';
+          cat.textContent = classify(pathname);
+          const title = document.createElement('strong');
+          title.textContent = item.meta.title || pathname;
+          head.append(cat, title);
+          const excerpt = document.createElement('p');
+          excerpt.textContent = new DOMParser().parseFromString(item.excerpt || item.meta.description || '', 'text/html').body.textContent || '';
+          link.append(head, excerpt);
+          li.append(link);
+          resultsList.append(li);
+        });
+        resultsList.hidden = false;
+      } catch {
+        if (current === sequence) {
+          status.textContent = dialog.dataset.unavailable || 'Search unavailable';
+          resultsList.hidden = true;
+        }
+      }
+    }
+
+    let timer: ReturnType<typeof setTimeout>;
+    input.addEventListener('input', () => {
+      clearTimeout(timer);
+      ++sequence;
+      timer = setTimeout(runSearch, 150);
+    });
+
+    input.addEventListener('keydown', (event) => {
+      const links = [...resultsList.querySelectorAll<HTMLAnchorElement>('a')];
+      if (!links.length) return;
+      if (event.key === 'ArrowDown') {
+        event.preventDefault();
+        setActive((activeIndex + 1) % links.length);
+      } else if (event.key === 'ArrowUp') {
+        event.preventDefault();
+        setActive((activeIndex - 1 + links.length) % links.length);
+      } else if (event.key === 'Enter' && activeIndex >= 0 && links[activeIndex]) {
+        event.preventDefault();
+        links[activeIndex].click();
+      }
+    });
+
+    form.addEventListener('submit', (event) => {
+      const links = [...resultsList.querySelectorAll<HTMLAnchorElement>('a')];
+      if (activeIndex >= 0 && links[activeIndex]) {
+        event.preventDefault();
+        links[activeIndex].click();
+        return;
+      }
+      if (!input.value.trim()) {
+        event.preventDefault();
+      }
+    });
+  }
+</script>
+
+<style>
+  .quick-search-dialog {
+    margin: min(10vh, 72px) auto auto;
+    padding: 0;
+    width: min(680px, calc(100vw - 24px));
+    max-width: 100%;
+    border: 1px solid var(--line);
+    border-top: 3px solid var(--green);
+    border-radius: 10px;
+    background: var(--card, #fffefa);
+    color: var(--ink);
+    box-shadow: 0 22px 54px rgba(25, 62, 60, 0.22);
+    overflow: hidden;
+  }
+  .quick-search-dialog::backdrop {
+    background: rgba(25, 62, 60, 0.45);
+    backdrop-filter: blur(3px);
+  }
+  .quick-search-panel {
+    display: flex;
+    flex-direction: column;
+    max-height: min(76vh, 620px);
+  }
+  .quick-search-bar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 14px;
+    border-bottom: 1px solid var(--line);
+    background: #fff;
+  }
+  .quick-search-bar input {
+    flex: 1;
+    min-width: 0;
+    border: 0;
+    outline: 0;
+    background: transparent;
+    color: var(--ink);
+    font-size: 15px;
+    padding: 4px 0;
+  }
+  .quick-search-close {
+    border: 1px solid var(--line);
+    background: var(--paper);
+    color: var(--muted);
+    font-size: 11px;
+    border-radius: 4px;
+    padding: 4px 8px;
+    flex-shrink: 0;
+  }
+  .quick-search-body {
+    overflow-y: auto;
+    padding: 12px 14px;
+    display: grid;
+    gap: 10px;
+  }
+  .quick-search-kicker {
+    font-size: 11px;
+    color: var(--green);
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    margin: 0 0 8px;
+  }
+  .quick-search-shortcuts ul,
+  .quick-search-results {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    gap: 6px;
+  }
+  .quick-search-shortcuts a,
+  .quick-search-results a {
+    display: grid;
+    gap: 4px;
+    padding: 9px 11px;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    background: #fff;
+    text-decoration: none;
+    color: var(--ink);
+  }
+  .quick-search-shortcuts a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 13px;
+  }
+  .quick-search-shortcuts a:hover,
+  .quick-search-results a:hover,
+  .quick-search-results a.is-active {
+    background: #f1f5ec;
+    border-color: var(--green);
+  }
+  .qs-cat {
+    font-size: 10px;
+    font-weight: 700;
+    padding: 2px 6px;
+    border-radius: 4px;
+    background: var(--mint);
+    color: var(--green);
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+  .qs-res-head {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+  }
+  .qs-res-head strong {
+    font-size: 14px;
+    overflow-wrap: anywhere;
+  }
+  .quick-search-results p {
+    margin: 0;
+    font-size: 12px;
+    color: var(--muted);
+    line-height: 1.5;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .quick-search-status {
+    margin: 0;
+    font-size: 12px;
+    color: var(--muted);
+  }
+  .quick-search-footer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 10px 14px;
+    border-top: 1px solid var(--line);
+    background: var(--paper);
+    font-size: 11px;
+  }
+  .quick-search-hint {
+    color: var(--muted);
+  }
+  .quick-search-all {
+    color: var(--green);
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+  [hidden] {
+    display: none !important;
+  }
+</style>

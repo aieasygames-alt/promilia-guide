@@ -1,0 +1,529 @@
+import type { Locale } from '../lib/content';
+
+export type ElementId =
+  | 'wind'
+  | 'light'
+  | 'dark'
+  | 'water'
+  | 'fire'
+  | 'lightning'
+  | 'wood'
+  | 'earth'
+  | 'ice'
+  | 'none';
+
+export const elementLabels: Record<ElementId, Record<Locale, string>> = {
+  wind: { 'zh-hans': '风', ja: '風', en: 'Wind' },
+  light: { 'zh-hans': '光', ja: '光', en: 'Light' },
+  dark: { 'zh-hans': '暗', ja: '暗', en: 'Dark' },
+  water: { 'zh-hans': '水', ja: '水', en: 'Water' },
+  fire: { 'zh-hans': '火', ja: '火', en: 'Fire' },
+  lightning: { 'zh-hans': '雷', ja: '雷', en: 'Lightning' },
+  wood: { 'zh-hans': '木', ja: '木', en: 'Wood' },
+  earth: { 'zh-hans': '地', ja: '地', en: 'Earth' },
+  ice: { 'zh-hans': '冰', ja: '氷', en: 'Ice' },
+  none: { 'zh-hans': '无属性', ja: '無属性', en: 'Non-elemental' },
+};
+
+export interface QuickCard {
+  label: Record<Locale, string>;
+  value: Record<Locale, string>;
+  href?: Record<Locale, string>;
+}
+
+export interface WorkRating {
+  label: Record<Locale, string>;
+  min: number;
+  max: number;
+  scaleMax?: number;
+}
+
+export interface WikiMeta {
+  rarity?: 4 | 5;
+  elements?: ElementId[];
+  catalogNo?: string;
+  role?: Record<Locale, string>;
+  pool?: Record<Locale, string>;
+  mount?: {
+    type: 'flight' | 'hybrid' | 'none';
+    label: Record<Locale, string>;
+    speed?: string;
+  };
+  specialTag?: Record<Locale, string>;
+  workRatings?: WorkRating[];
+  quickCards: QuickCard[];
+}
+
+export const entityWikiMeta: Record<string, WikiMeta> = {
+  xiaoyu: {
+    rarity: 5,
+    elements: ['wind', 'light'],
+    role: { 'zh-hans': '猛攻（EX输出）', ja: '猛攻（EXアタッカー）', en: 'Assailant / EX DPS' },
+    pool: { 'zh-hans': '首期限定（12/17 03:59 截止）', ja: '初回限定（12/17 04:59 終了）', en: 'First Limited (Ends Dec 17)' },
+    quickCards: [
+      {
+        label: { 'zh-hans': '推荐队伍', ja: '推奨編成例', en: 'Starter team' },
+        value: { 'zh-hans': '涂山小玉 ＋ 枫糖 ＋ 主角／米砂／兰香子', ja: '塗山小玉 ＋ 主人公 ＋ メイプル', en: 'Xiaoyu + Protagonist + Maple' },
+      },
+      {
+        label: { 'zh-hans': '搭档奇波', ja: '相性キボ候補', en: 'Kibo candidates' },
+        value: { 'zh-hans': '风音花 No.42 ／ 摩空球 ／ 森彩灵蝶', ja: 'モルフォーレ ／ モフリーネ ／ フルネフィ', en: 'Morphore / Flunefy / Downybrinny' },
+        href: { 'zh-hans': '/zh-hans/kibo/flunefy/', ja: '/ja/kibo/flunefy/', en: '/en/kibo/flunefy/' },
+      },
+      {
+        label: { 'zh-hans': '机制关键', ja: '運用の軸', en: 'Core trigger' },
+        value: { 'zh-hans': '蓄力／星極攒满100縁結び并消耗风光刻印', ja: '縁結び100到達と風・光の刻印消費', en: '100 縁結び & wind/light marks' },
+      },
+      {
+        label: { 'zh-hans': '下期对比', ja: '次回比較', en: 'Dec 17 check' },
+        value: { 'zh-hans': '对比 12/17 源千代与90抽保底继承', ja: '12/17 源千代予定と90回引き継ぎ確認', en: 'Compare with Dec 17 Gen Chiyo' },
+        href: { 'zh-hans': '/zh-hans/guides/banner-schedule/', ja: '/ja/guides/banner-schedule/', en: '/en/guides/banner-schedule/' },
+      },
+    ],
+  },
+  maple: {
+    rarity: 4,
+    elements: ['light', 'wood'],
+    role: { 'zh-hans': '增幅（辅助）', ja: '増幅（サポート）', en: 'Amplifier / Support' },
+    pool: { 'zh-hans': '当期限定四星概率提升', ja: 'ピックアップ対象・星4', en: 'Boosted 4★ (Launch Banner)' },
+    quickCards: [
+      {
+        label: { 'zh-hans': '核心连招', ja: '基本スキル順', en: 'Skill sequence' },
+        value: { 'zh-hans': '先取ニャンニャンラッシュ，再接星響二段', ja: '状態獲得後に星響1→星極→星響2段', en: 'State first, then two-part 星響' },
+      },
+      {
+        label: { 'zh-hans': '上级装备', ja: '上級装備候補', en: 'Endgame gear' },
+        value: { 'zh-hans': '破陣の勇志 4件（星極后全队EX伤+20%）', ja: '破陣の勇志4セット（星極後EX+20%）', en: '破陣の勇志 (4-pc EX buff)' },
+      },
+      {
+        label: { 'zh-hans': '灵子选择', ja: '推奨アニマ', en: 'Anima pick' },
+        value: { 'zh-hans': '未来のスター（星響触发全队攻击）', ja: '未来のスター（星響で全体攻撃バフ）', en: '未来のスター (team ATK buff)' },
+      },
+      {
+        label: { 'zh-hans': '缺枫糖过渡', ja: '未所持の代用', en: 'Alternative' },
+        value: { 'zh-hans': '可暂用免费4星主人公补刻印', ja: '無料配布の主人公で印供給を代用', en: 'Protagonist (free 4★ stand-in)' },
+        href: { 'zh-hans': '/zh-hans/characters/protagonist/', ja: '/ja/characters/protagonist/', en: '/en/characters/protagonist/' },
+      },
+    ],
+  },
+  metsa: {
+    rarity: 5,
+    elements: ['wood', 'wind'],
+    role: { 'zh-hans': '治疗 · 充能辅助', ja: '回復・チャージ支援', en: 'Healer & Charge Support' },
+    pool: { 'zh-hans': '五星角色（日本例队整理）', ja: '星5（日本Game8解説対象）', en: '5★ (Japan guide coverage)' },
+    quickCards: [
+      {
+        label: { 'zh-hans': '核心循环', ja: '回復と充能', en: 'Seed loop' },
+        value: { 'zh-hans': '普攻3段产回复种 · 星響产充能种 · 蓄力回收', ja: '通常3段で回復種・星響で充能種を生成', en: 'Generate seeds, pull with charge' },
+      },
+      {
+        label: { 'zh-hans': '配合灵子', ja: 'アニマ候補', en: 'Anima check' },
+        value: { 'zh-hans': '新生（获木/风刻印6秒内蓄力触发）', ja: '新生（木・風刻印獲得6秒以内の重撃）', en: '新生 (within 6s of mark gain)' },
+      },
+      {
+        label: { 'zh-hans': '搭档奇波', ja: 'キボ候補', en: 'Kibo candidates' },
+        value: { 'zh-hans': 'リーフォ ／ ブラウディ ／ フログレーミ', ja: 'リーフォ ／ ブラウディ ／ フログレーミ', en: 'リーフォ / ブラウディ / フログレーミ' },
+      },
+      {
+        label: { 'zh-hans': '主要适用', ja: '主な組み先', en: 'Team pairing' },
+        value: { 'zh-hans': '需持续回复与木/风刻印的队伍', ja: '木・風刻印と回復が欲しい編成', en: 'Wood/Wind teams needing sustain' },
+      },
+    ],
+  },
+  anais: {
+    rarity: 4,
+    elements: ['light', 'earth'],
+    role: { 'zh-hans': '治疗 · 重击支援', ja: '回復・重撃支援', en: 'Healer & Charged Support' },
+    pool: { 'zh-hans': '预约解锁 ＋ 当期四星UP', ja: '事前登録配布 ＋ 当期PU星4', en: 'Preregister Reward + Boosted 4★' },
+    quickCards: [
+      {
+        label: { 'zh-hans': '重击派生', ja: '重撃の分岐', en: 'Charged branch' },
+        value: { 'zh-hans': '基础需普攻3段后长按；2凸才可星響直接派生', ja: '通常3段後長押し（星響後派生は2凸）', en: '3rd normal hold (2-dupe for skill)' },
+      },
+      {
+        label: { 'zh-hans': '装备候选', ja: '装備候補', en: 'Gear options' },
+        value: { 'zh-hans': '中期 旅路の錬磨 ／ 后期 慈悲の光', ja: '中期 旅路の錬磨 ／ 後期 慈悲の光', en: '旅路の錬磨 / 慈悲の光' },
+      },
+      {
+        label: { 'zh-hans': '灵子备选', ja: 'アニマ比較', en: 'Anima options' },
+        value: { 'zh-hans': 'ごちそうまであと少し ／ 水境の霊', ja: 'ごちそうまであと少し ／ 水境の霊', en: 'ごちそうまであと少し / 水境の霊' },
+      },
+      {
+        label: { 'zh-hans': '参考搭档', ja: '編成例・キボ', en: 'Example team' },
+        value: { 'zh-hans': '蘭香子＋キャスベル＋アニス；キボ柯瑞夏', ja: '蘭香子＋キャスベル＋アニス；セレーシャ', en: 'Lanko + Cathbelle + Anais' },
+        href: { 'zh-hans': '/zh-hans/characters/lanko/', ja: '/ja/characters/lanko/', en: '/en/characters/lanko/' },
+      },
+    ],
+  },
+  protagonist: {
+    rarity: 4,
+    elements: ['none'],
+    role: { 'zh-hans': '増幅（通用刻印复制）', ja: '増幅（直前刻印コピー）', en: 'Amplifier (Mark Copy)' },
+    pool: { 'zh-hans': '免费初始主角（不需抽卡）', ja: '初期配布（ガチャ不要）', en: 'Free Starter (No Gacha)' },
+    quickCards: [
+      {
+        label: { 'zh-hans': '核心机制', ja: '強み', en: 'Signature hook' },
+        value: { 'zh-hans': '复制上一名队友属性刻印 ＋ 退场加攻', ja: '直前の属性刻印コピー ＋ 退場攻撃バフ', en: 'Copies prior ally mark + exit ATK' },
+      },
+      {
+        label: { 'zh-hans': '推荐装备', ja: '推奨装備', en: 'Recommended gear' },
+        value: { 'zh-hans': '旅路の錬磨 4件（全队全属性+25%）', ja: '旅路の錬磨4セット（全属性+25%）', en: '旅路の錬磨 (4-pc +25% elem)' },
+      },
+      {
+        label: { 'zh-hans': '免费灵子', ja: '推奨アニマ', en: 'Exploration anima' },
+        value: { 'zh-hans': '星の意志（探索免费获取）', ja: '星の意志（探索報酬で入手可能）', en: '星の意志 (exploration reward)' },
+      },
+      {
+        label: { 'zh-hans': '切人顺序', ja: '基本ローテ', en: 'Team slot order' },
+        value: { 'zh-hans': '队友先上目标刻印 → 切主角放星響/星極', ja: '味方で刻印付与 → 主人公で星響・星極', en: 'Apply target mark before swap' },
+      },
+    ],
+  },
+  charle: {
+    rarity: 5,
+    elements: ['water', 'light'],
+    role: { 'zh-hans': '爆発（蓄力投枪主C）', ja: '爆発（水・光アタッカー）', en: 'Burst Attacker' },
+    pool: { 'zh-hans': '国服常驻五星名单', ja: '星5キャラ（中国本土恒常表掲載）', en: '5★ (CN Standard Pool)' },
+    quickCards: [
+      {
+        label: { 'zh-hans': '代表阵容', ja: '代表編成例', en: 'Sample squad' },
+        value: { 'zh-hans': 'シャル ＋ アビィ ＋ ルルカ', ja: 'シャル ＋ アビィ ＋ ルルカ', en: 'Charle + Aibi + Luluka' },
+      },
+      {
+        label: { 'zh-hans': '毕业配装', ja: '装備候補', en: 'Gear build' },
+        value: { 'zh-hans': '中期 反復の楽章 ／ 上级 秘刃の破勢', ja: '中期 反復の楽章 ／ 上級 秘刃の破勢', en: '秘刃の破勢 (crit stacking)' },
+      },
+      {
+        label: { 'zh-hans': '专属／替代灵子', ja: 'アニマ候補', en: 'Anima pick' },
+        value: { 'zh-hans': '夜に羽ばたく想い（备选：寄り添う思い出）', ja: '夜に羽ばたく想い（碧水の激浪 等）', en: '夜に羽ばたく想い' },
+      },
+      {
+        label: { 'zh-hans': '羁绊 Lv.6 专属', ja: '絆Lv.6 専用キボ', en: 'Bond Lv.6 Kibo' },
+        value: { 'zh-hans': '解锁极速坐骑 ロイレー (No.165A)', ja: '専用キボ「ロイレー」解放（爆速移動）', en: 'Unlocks Royle (fast mount)' },
+        href: { 'zh-hans': '/zh-hans/kibo/royle/', ja: '/ja/kibo/royle/', en: '/en/kibo/royle/' },
+      },
+    ],
+  },
+  cathbelle: {
+    rarity: 5,
+    elements: ['lightning', 'dark'],
+    role: { 'zh-hans': '破壊（破韧位）', ja: '破壊（ブレイカー）', en: 'Breaker' },
+    pool: { 'zh-hans': '国服常驻五星名单', ja: '星5キャラ（中国本土恒常表掲載）', en: '5★ (CN Standard Pool)' },
+    quickCards: [
+      {
+        label: { 'zh-hans': '例队搭配', ja: '参考編成', en: 'Team examples' },
+        value: { 'zh-hans': 'ルビーナ＋主角＋姬瑟贝露 / 暗雷队', ja: 'ルビーナ＋主人公＋キャスベル 他', en: 'Rubina + Protag + Cathbelle' },
+      },
+      {
+        label: { 'zh-hans': '推荐装备', ja: '推奨装備', en: 'Recommended gear' },
+        value: { 'zh-hans': '鋒砕き 4件（破韧效率+15%与叠层增伤）', ja: '鋒砕き4セット（ブレイク効率+15%）', en: '鋒砕き 4-pc (+15% break)' },
+      },
+      {
+        label: { 'zh-hans': '灵子选择', ja: 'アニマ候補', en: 'Anima options' },
+        value: { 'zh-hans': '徹底掃除！ ／ 可兑换「破壊大王」', ja: '徹底掃除！ ／ 交換「破壊大王」', en: '徹底掃除！ / 破壊大王' },
+      },
+      {
+        label: { 'zh-hans': '奇波配合', ja: '推奨キボ', en: 'Recommended Kibo' },
+        value: { 'zh-hans': '獄鬼面 ／ 蒜鳥（破韧与输出）', ja: '獄鬼面 ／ 蒜鳥', en: '獄鬼面 / 蒜鳥' },
+      },
+    ],
+  },
+  lanko: {
+    rarity: 5,
+    elements: ['dark', 'ice'],
+    role: { 'zh-hans': '増幅（后台木棺辅助）', ja: '増幅（控え木棺支援）', en: 'Amplifier (Off-Field Coffin)' },
+    pool: { 'zh-hans': '国服常驻五星名单', ja: '星5キャラ（中国本土恒常表掲載）', en: '5★ (CN Standard Pool)' },
+    quickCards: [
+      {
+        label: { 'zh-hans': '后台核心', ja: '運用の核', en: 'Core mechanic' },
+        value: { 'zh-hans': '星響召木棺强化后切人仍持续攻击加攻', ja: '木棺強化後は控えからも攻撃＆全体バフ', en: 'Enhanced coffin stays off-field' },
+      },
+      {
+        label: { 'zh-hans': '上级装备', ja: '推奨装備', en: 'Endgame gear' },
+        value: { 'zh-hans': '破陣の勇志 4件 ／ 中级 反復の楽章', ja: '破陣の勇志4セット ／ 反復の楽章', en: '破陣の勇志 4-pc' },
+      },
+      {
+        label: { 'zh-hans': '首选灵子', ja: '推奨アニマ', en: 'Best anima' },
+        value: { 'zh-hans': '千朔の夢（暗伤叠层加全队攻击）', ja: '千朔の夢（闇攻撃で全体攻撃力上昇）', en: '千朔の夢 (team ATK on Dark)' },
+      },
+      {
+        label: { 'zh-hans': '12/17 关注点', ja: '12/17 注目点', en: 'Dec 17 synergy' },
+        value: { 'zh-hans': 'AppMedia 提示可作为 12/17 源千代暗队拼图', ja: '12/17 源千代（闇）候補として注目', en: 'Noted for Dec 17 Gen Chiyo prep' },
+        href: { 'zh-hans': '/zh-hans/characters/chiyo/', ja: '/ja/characters/chiyo/', en: '/en/characters/chiyo/' },
+      },
+    ],
+  },
+  chiyo: {
+    rarity: 5,
+    elements: ['dark'],
+    role: { 'zh-hans': '爆発（官网暗属性展示）', ja: '爆発（中国本土公式表示）', en: 'Burst (Official CN Preview)' },
+    pool: { 'zh-hans': '12/17 预告「焔心を秘めし刀」（待官宣）', ja: '12/17予定「焔心を秘めし刀」（公式待ち）', en: 'Dec 17 Preview Schedule (Pending)' },
+    specialTag: { 'zh-hans': '12/17 下期前瞻', ja: '12/17 次回予定', en: 'Dec 17 Pre-Banner' },
+    quickCards: [
+      {
+        label: { 'zh-hans': '第三方日程', ja: '予定期間', en: 'Preview schedule' },
+        value: { 'zh-hans': '12/17～1/5（官宣维护时间前待核实）', ja: '12/17〜1/5（メンテ時刻は公式待ち）', en: 'Dec 17 – Jan 5 (Third-party)' },
+        href: { 'zh-hans': '/zh-hans/guides/banner-schedule/', ja: '/ja/guides/banner-schedule/', en: '/en/guides/banner-schedule/' },
+      },
+      {
+        label: { 'zh-hans': '限定保底规则', ja: '天井引き継ぎ', en: 'Banner carryover' },
+        value: { 'zh-hans': '限定角色90抽内必出当期UP，继承同类垫抽', ja: '星弦の観測90回上限・同種カウント引継', en: '90-pull max · 100% featured carryover' },
+      },
+      {
+        label: { 'zh-hans': '常驻自选思路', ja: '恒常交換判断', en: 'Standard selector' },
+        value: { 'zh-hans': '可暂留50抽自选，实装后核对兰香子搭配', ja: '実装後の蘭香子相性待ちで温存も選択肢', en: 'Hold 50-pull selector for Lanko check' },
+        href: { 'zh-hans': '/zh-hans/characters/lanko/', ja: '/ja/characters/lanko/', en: '/en/characters/lanko/' },
+      },
+      {
+        label: { 'zh-hans': '尚待官方公布', ja: '未発表項目', en: 'Pending launch' },
+        value: { 'zh-hans': 'CV、技能倍率、突破材料与「孤剣は鞘へ」UP', ja: '声優(CV)・倍率・育成素材・限定アニマ名', en: 'CV, multipliers, mats & 5★ Anima' },
+      },
+    ],
+  },
+  downybrinny: {
+    elements: ['light'],
+    catalogNo: 'No.194',
+    mount: { type: 'none', label: { 'zh-hans': '珍稀奇波（非坐骑）', ja: '珍種（非マウント）', en: 'Rare / Non-Mount' } },
+    specialTag: { 'zh-hans': '珍稀标记 + 选蛋', ja: '珍種 + 選択タマゴ', en: 'Rare Spawn & Egg' },
+    quickCards: [
+      {
+        label: { 'zh-hans': '日服图鉴编号', ja: '図鑑番号', en: 'Catalog ID' },
+        value: { 'zh-hans': 'No.194 · 光属性 · 异生类兽形族', ja: 'No.194 · 光属性（珍種のキボ）', en: 'No.194 · Light (Rare Spawn)' },
+      },
+      {
+        label: { 'zh-hans': '商店选蛋路线', ja: '交換入手ルート', en: 'Choice egg shop' },
+        value: { 'zh-hans': '星識 Lv.30 ＋ 晦冥の星砂 ×180', ja: '星識Lv.30 ＋ 晦冥の星砂×180', en: '星識 Lv.30 + 180 晦冥の星砂' },
+      },
+      {
+        label: { 'zh-hans': '野外候选点', ja: '出現候補エリア', en: 'Wild candidates' },
+        value: { 'zh-hans': '伐木场 / 大风车 / 采矿场周边随机', ja: '伐採場 / 大風車 / 採鉱場周辺（ランダム）', en: 'Lumberyard / Windmill / Mine areas' },
+      },
+      {
+        label: { 'zh-hans': '核心战斗技能', ja: '固有スキル', en: 'Combat skill' },
+        value: { 'zh-hans': 'もふもふ爆弾提供 2 枚光刻印', ja: 'もふもふ爆弾で光刻印×2供給', en: 'Provides 2 Light marks' },
+      },
+    ],
+  },
+  cabbird: {
+    elements: ['wood'],
+    catalogNo: 'No.13',
+    mount: { type: 'none', label: { 'zh-hans': '工作 / 牧场型', ja: '作業・牧場向け', en: 'Ranch / Work' } },
+    workRatings: [
+      { label: { 'zh-hans': '耕作 / 畑仕事', ja: '畑仕事', en: 'Fieldwork' }, min: 15, max: 30, scaleMax: 80 },
+      { label: { 'zh-hans': '照料 / 世話', ja: '世話', en: 'Care' }, min: 15, max: 30, scaleMax: 80 },
+    ],
+    quickCards: [
+      {
+        label: { 'zh-hans': '编号与前缀区分', ja: '図鑑番号の区別', en: 'Catalog IDs' },
+        value: { 'zh-hans': '成体 No.13（与前体キャベッコ No.12 分开）', ja: '成体 No.13（前体キャベッコは No.12）', en: 'No.13 (China tool splits No.13A)' },
+      },
+      {
+        label: { 'zh-hans': '牧场主要产物', ja: '牧場産物', en: 'Ranch output' },
+        value: { 'zh-hans': '新鲜的蛋（新鲜な卵）、喙与羽毛', ja: '新鮮な卵・くちばし・羽毛', en: 'Fresh Eggs, beaks & feathers' },
+      },
+      {
+        label: { 'zh-hans': '日本进化门槛', ja: '進化条件(日本)', en: 'JP evolution' },
+        value: { 'zh-hans': 'キャベッコ Lv.40 进化成菜鸡', ja: 'キャベッコ Lv.40 で進化', en: 'キャベッコ evolves at Lv.40' },
+      },
+      {
+        label: { 'zh-hans': '战斗刻印作用', ja: '戦闘スキル', en: 'Combat utility' },
+        value: { 'zh-hans': '葉ばたき乱舞可赋予木刻印', ja: '葉ばたき乱舞で木刻印を付与', en: 'Supplies Wood mark' },
+      },
+    ],
+  },
+  phantomfly: {
+    elements: ['wind', 'light'],
+    catalogNo: 'No.171',
+    mount: { type: 'flight', label: { 'zh-hans': '飞行坐骑（需制鞍）', ja: '飛行マウント（鞍必要）', en: 'Flight Mount (Saddle Req.)' } },
+    specialTag: { 'zh-hans': '主线后首领捕获', ja: 'ボス捕獲 ＋ 鞍具', en: 'Boss Capture & Saddle' },
+    quickCards: [
+      {
+        label: { 'zh-hans': '日本前置任务', ja: '出現条件(日本)', en: 'JP unlock quest' },
+        value: { 'zh-hans': '「迫り来る影」后现于芽吹の谷东北', ja: '「迫り来る影」クリア後に芽吹の谷北東', en: 'After 迫り来る影 (NE 芽吹の谷)' },
+      },
+      {
+        label: { 'zh-hans': '捕获时机', ja: '捕獲のポイント', en: 'Capture tip' },
+        value: { 'zh-hans': '等 FURY 暴走结束再压低末条血投卡', ja: 'FURY解除後、最終ゲージを削って投カード', en: 'Wait out FURY, lower final HP' },
+      },
+      {
+        label: { 'zh-hans': '日本鞍具配方', ja: '鞍具レシピ(日本)', en: 'JP saddle recipe' },
+        value: { 'zh-hans': '工作台冒険栏：軟らかい木 ×10 ＋ 繊維 ×20', ja: '作業台「冒険」：軟らかい木×10・繊維×20', en: '軟らかい木 ×10 + 繊維 ×20' },
+      },
+      {
+        label: { 'zh-hans': '骑乘与 EX 支援', ja: '移動・戦闘特性', en: 'Flight & EX buff' },
+        value: { 'zh-hans': '骑乘每10秒+5%移速（3层）＋ 风刻印EX', ja: '10秒毎+5%速度(最大3重)＋風刻印支援', en: 'Mount speed stacks + Wind marks' },
+      },
+    ],
+  },
+  krisha: {
+    elements: ['wood', 'light'],
+    catalogNo: 'No.196',
+    mount: { type: 'none', label: { 'zh-hans': '幻域兽（非坐骑）', ja: '幻域獣（週1体共有）', en: 'Phantom Beast (Weekly)' } },
+    specialTag: { 'zh-hans': '每周与阿玛尔蒂亚共享', ja: '週1回・アマルテイア共有', en: 'Shared Weekly Cap' },
+    quickCards: [
+      {
+        label: { 'zh-hans': '编号与官方名', ja: '番号・公式表記', en: 'ID & Official JP' },
+        value: { 'zh-hans': 'No.196 · 柯瑞夏 / セレーシャ / KRISHA', ja: 'No.196 · セレーシャ / KRISHA', en: 'No.196 · セレーシャ / KRISHA' },
+      },
+      {
+        label: { 'zh-hans': '周上限互斥', ja: '週間捕獲制限', en: 'Weekly shared cap' },
+        value: { 'zh-hans': '与 No.197 阿玛尔蒂亚共用每周 1 只星结机会', ja: 'アマルテイアと週1回の捕獲枠を共有', en: 'Shares 1/week cap with Amalthea' },
+        href: { 'zh-hans': '/zh-hans/kibo/amalthea/', ja: '/ja/kibo/amalthea/', en: '/en/kibo/amalthea/' },
+      },
+      {
+        label: { 'zh-hans': '固有支援能力', ja: '主な支援スキル', en: 'Core support' },
+        value: { 'zh-hans': '豊穣領域全队持续回复并加攻防', ja: '豊穣領域で継続回復＆攻防アップ', en: 'Healing zone + ATK/DEF buff' },
+      },
+      {
+        label: { 'zh-hans': '特殊形态提醒', ja: '色違い注意', en: 'Variant rule' },
+        value: { 'zh-hans': '国服实机提示野外幻域兽不出异色/闪光', ja: '野生幻域獣は星彩・色違いが出ない表示', en: 'Wild phantom beasts: no shiny spawn' },
+      },
+    ],
+  },
+  mokoon: {
+    elements: ['wind'],
+    catalogNo: 'No.86',
+    mount: { type: 'none', label: { 'zh-hans': '不可骑乘（照料/回复）', ja: '騎乗不可（世話・回復）', en: 'Non-Mount (Care / Heal)' } },
+    workRatings: [
+      { label: { 'zh-hans': '照料 / 世話', ja: '世話適性', en: 'Care' }, min: 50, max: 70, scaleMax: 80 },
+    ],
+    quickCards: [
+      {
+        label: { 'zh-hans': '编号与栖息', ja: '番号・生息域', en: 'ID & Habitat' },
+        value: { 'zh-hans': 'No.86 · 成熟期风属性 · 弗利斯分布', ja: 'No.86 · 成熟期・風 · フリス分布', en: 'No.86 · Wind · Mature · Frith' },
+      },
+      {
+        label: { 'zh-hans': '家园岗位强项', ja: '農園の強み', en: 'Farm specialty' },
+        value: { 'zh-hans': '投食点照料候选 · 日本攻略世話 50–70', ja: 'エサやり・世話適性 50〜70', en: 'Feeding care (50–70 Care rating)' },
+      },
+      {
+        label: { 'zh-hans': '牧场产物(日本)', ja: '牧場産物', en: 'Ranch items' },
+        value: { 'zh-hans': '鋭いくちばし / まだらの風切り羽', ja: '鋭いくちばし / まだらの風切り羽', en: '鋭いくちばし & まだらの風切り羽' },
+      },
+      {
+        label: { 'zh-hans': '战斗支援重点', ja: '戦闘スキル', en: 'Combat role' },
+        value: { 'zh-hans': '全队回复与 EX 强度支援（不产风印记）', ja: '全体回復＆EX強度支援（風印供給は別）', en: 'Team heal + EX buff (no wind mark)' },
+      },
+    ],
+  },
+  vespervamp: {
+    elements: ['dark', 'wind'],
+    catalogNo: 'No.175',
+    mount: {
+      type: 'flight',
+      label: { 'zh-hans': '飞行坐骑', ja: '飛行マウント', en: 'Flight Mount' },
+      speed: '690–825 (Lv.60 +10%: 759–907)',
+    },
+    workRatings: [
+      { label: { 'zh-hans': '手作业 / 手作業', ja: '手作業', en: 'Crafting' }, min: 30, max: 45, scaleMax: 80 },
+      { label: { 'zh-hans': '锻造 / 鍛造', ja: '鍛造', en: 'Forging' }, min: 30, max: 45, scaleMax: 80 },
+    ],
+    quickCards: [
+      {
+        label: { 'zh-hans': '图鉴与获取', ja: '図鑑・入手', en: 'ID & Capture' },
+        value: { 'zh-hans': 'No.175 暗／风完全体 · 芽吹の谷捕获或进化', ja: 'No.175 闇・風完全体（芽吹の谷／進化）', en: 'No.175 · 芽吹の谷 or 3-stage evo' },
+      },
+      {
+        label: { 'zh-hans': '飞行速度区间', ja: '飛行速度', en: 'Flight speed' },
+        value: { 'zh-hans': '基础 690–825 · 满心得 759–907', ja: '基礎 690–825 ／ +10%心得 759–907', en: '690–825 base (759–907 +10%)' },
+      },
+      {
+        label: { 'zh-hans': '暗队战斗特性', ja: '闇編成支援', en: 'Dark team buff' },
+        value: { 'zh-hans': '裂伤增爆伤 +22%；特殊技加暗伴暴击与回复', ja: '裂傷時会心ダメ+22%＆闇味方会心率UP', en: 'Bleed crit DMG + dark crit buff' },
+      },
+      {
+        label: { 'zh-hans': '牧场产物', ja: '牧場産物', en: 'Ranch products' },
+        value: { 'zh-hans': '凝結した晶核 · 秘文の円盤', ja: '凝結した晶核・秘文の円盤', en: '凝結した晶核 & 秘文の円盤' },
+      },
+    ],
+  },
+  royle: {
+    elements: ['light'],
+    catalogNo: 'No.165A',
+    mount: {
+      type: 'hybrid',
+      label: { 'zh-hans': '陆空两用高速坐骑', ja: '陸・空 高速マウント', en: 'Land & Air Fast Mount' },
+      speed: '850 (Skill: 977 / +10%: 1074)',
+    },
+    specialTag: { 'zh-hans': '夏儿羁绊 Lv.6 解锁', ja: 'シャル絆Lv.6専用', en: 'Charle Bond Lv.6' },
+    workRatings: [
+      { label: { 'zh-hans': '元素 / 元素', ja: '元素適性', en: 'Elemental' }, min: 40, max: 40, scaleMax: 80 },
+    ],
+    quickCards: [
+      {
+        label: { 'zh-hans': '唯一解锁途径', ja: '解放条件', en: 'How to unlock' },
+        value: { 'zh-hans': '获得夏儿／シャル并升至羁绊 Lv.6（非野生）', ja: 'シャルを仲間にし絆Lv.6で獲得（野生なし）', en: 'Charle Bond Lv.6 (no wild spawn)' },
+        href: { 'zh-hans': '/zh-hans/characters/charle/', ja: '/ja/characters/charle/', en: '/en/characters/charle/' },
+      },
+      {
+        label: { 'zh-hans': '陆空极速跑图', ja: '移動速度', en: 'Mount speed' },
+        value: { 'zh-hans': '基础 850 · 加速 977 · 满心得 1074', ja: '基礎850 · スキル977 · +10%で1074', en: '850 base / 977 skill / 1074 max' },
+      },
+      {
+        label: { 'zh-hans': '光属性易伤', ja: '戦闘特性', en: 'Combat trait' },
+        value: { 'zh-hans': '特殊技命中叠至多10层光易伤(+1.4%/层)', ja: '特殊スキル命中で光被ダメ+1.4%(最大10重)', en: 'Up to 10 stacks of Light vuln' },
+      },
+      {
+        label: { 'zh-hans': '工作与牧场', ja: '適性・産物', en: 'Work & ranch' },
+        value: { 'zh-hans': '元素 40–40 · 獣霊の角 / ふわふわの綿毛', ja: '元素40・獣霊の角・ふわふわの綿毛', en: 'Elemental 40 · horns & fluff' },
+      },
+    ],
+  },
+  amalthea: {
+    elements: ['water', 'light'],
+    catalogNo: 'No.197',
+    mount: { type: 'none', label: { 'zh-hans': '幻域兽（非坐骑）', ja: '幻域獣（非マウント）', en: 'Phantom Beast / Non-Mount' } },
+    specialTag: { 'zh-hans': '每周共享 1 体 ＋ 天道の余塵选蛋', ja: '週1枠共有 ＋ 選択タマゴ有', en: 'Weekly Cap + Choice Egg' },
+    workRatings: [
+      { label: { 'zh-hans': '浇水 / 水やり', ja: '水やり', en: 'Watering' }, min: 40, max: 60, scaleMax: 80 },
+      { label: { 'zh-hans': '耕作 / 畑仕事', ja: '畑仕事', en: 'Fieldwork' }, min: 40, max: 60, scaleMax: 80 },
+    ],
+    quickCards: [
+      {
+        label: { 'zh-hans': '位置与周限制', ja: '場所・週間制限', en: 'Spot & weekly cap' },
+        value: { 'zh-hans': 'メルトレイク東部 · 与柯瑞夏共占每周1次', ja: 'メルトレイク東部・セレーシャと週1枠共有', en: 'E. Melt Lake · Shares cap w/ Krisha' },
+        href: { 'zh-hans': '/zh-hans/kibo/krisha/', ja: '/ja/kibo/krisha/', en: '/en/kibo/krisha/' },
+      },
+      {
+        label: { 'zh-hans': '稳定选蛋途径', ja: '確定タマゴ経路', en: 'Egg exchange' },
+        value: { 'zh-hans': '天道の余塵 → 恒光のタマゴ・選択 → 甘露', ja: '天道の余塵で恒光の甘露のタマゴを選択', en: '天道の余塵 → 恒光の甘露のタマゴ' },
+      },
+      {
+        label: { 'zh-hans': '水光增伤与治疗', ja: '水・光支援', en: 'Water/Light buff' },
+        value: { 'zh-hans': '全队免疫裂伤/毒 + 最高13.5%增伤与回血', ja: '裂傷・毒無効 ＋ 最大13.5%バフ＆回復', en: 'Bleed/poison immune + team heal' },
+      },
+      {
+        label: { 'zh-hans': '牧场与搭档', ja: '適性・相性', en: 'Ranch & pairing' },
+        value: { 'zh-hans': '浇水/耕作 40–60；契合夏儿水/光队', ja: '水やり・畑40–60；シャル編成候補', en: 'Water/Farm 40–60 · Fits Charle' },
+        href: { 'zh-hans': '/zh-hans/characters/charle/', ja: '/ja/characters/charle/', en: '/en/characters/charle/' },
+      },
+    ],
+  },
+  flunefy: {
+    elements: ['wind'],
+    catalogNo: 'No.42',
+    mount: { type: 'none', label: { 'zh-hans': '风音花 / 成熟期（非坐骑）', ja: '成熟期・非マウント', en: 'Mature / Non-Mount' } },
+    workRatings: [
+      { label: { 'zh-hans': '手作业 / 手作業', ja: '手作業', en: 'Crafting' }, min: 35, max: 55, scaleMax: 80 },
+      { label: { 'zh-hans': '照料 / 世話', ja: '世話', en: 'Care' }, min: 35, max: 55, scaleMax: 80 },
+    ],
+    quickCards: [
+      {
+        label: { 'zh-hans': '生息与分布点', ja: '分布(芽吹の谷)', en: 'Wild habitat' },
+        value: { 'zh-hans': '芽吹の谷旋涡北侧3处（昼夜共通图）', ja: '芽吹の谷中央渦の北3か所（昼夜共通）', en: '3 spots north of 芽吹の谷 vortex' },
+      },
+      {
+        label: { 'zh-hans': '二段进化链', ja: '二段階進化', en: 'Evolution path' },
+        value: { 'zh-hans': 'フーモ Lv.30 → フリィフ Lv.60 → フルネフィ', ja: 'フーモ Lv.30→フリィフ Lv.60→フルネフィ', en: 'フーモ Lv.30 → フリィフ Lv.60' },
+      },
+      {
+        label: { 'zh-hans': 'EX 强度支援', ja: 'EX支援効果', en: 'Combat buff' },
+        value: { 'zh-hans': '特性 +13% 搭档EX强度 ＋ 8秒风域3层增伤', ja: '特性EX強度+13% ＋ 8秒風エリア(3重)', en: '+13% partner EX + 8s wind field' },
+      },
+      {
+        label: { 'zh-hans': '作业与牧场', ja: '適性・産物', en: 'Farm & drops' },
+        value: { 'zh-hans': '手作业/照料 35–55 · 凝結した晶核/円盤', ja: '手作業・世話35〜55 · 晶核・円盤', en: 'Craft/Care 35–55 · 晶核 & 円盤' },
+      },
+    ],
+  },
+};
