@@ -3917,5 +3917,83 @@
         "publisher": "AppMedia編集部"
       }
     }
+  },
+  {
+    "id": "jp-game8-chiyo-2026-12-10",
+    "title": "Game8：源千代 12/17 卡池、伴生灵子「妖影斬り」、声优与直播机制预览",
+    "url": "https://game8.jp/azurpromilia/851705",
+    "kind": "community",
+    "publisher": "Game8編集部",
+    "publishedAt": null,
+    "checkedAt": "2026-12-10",
+    "gameVersion": "正式服务 / 2026-12-10网页核对（引用11/20官方直播开发中展示）",
+    "gameRegion": "日本向正式服第三方资料",
+    "status": "verified",
+    "excerpt": "源千代（みなもとちよ）、星5・闇・爆発、太刀・鬼人族、CV：M・A・O。2026年12月17日メンテナンス後〜2027年1月5日4:59、星弦の観測「焔心を秘めし刀」で実装予定。同時開催の絆心の観測「孤剣は鞘へ」で限定アニマ「妖影斬り」PU、イベント「刃鳴散る！狩猟の祭典」・衣装「緋夜の潜行」も予定。11月20日公式生放送の開発中情報として、通常攻撃「乱刀・断界」（3〜5段追撃・回避でコンボ継続）、スキル（星響「刹那百連斬」闇刻印+1／星極「朧影抜刀」闇刻印+2）と最大チャージ（被ダメ軽減）で「業火」を溜め、鬼手で闇属性連携追撃を行う仕様を紹介（倍率等は未公開・変更可能性あり）。予想編成例：キャスベル＋蘭香子（代用ノノ・主人公）、アビィ＋ルルカ、ノノ＋カタル。",
+    "note": "读取12/17日程「焔心を秘めし刀」、限定アニマ「孤剣は鞘へ（妖影斬り）」、活动「刃鳴散る！狩猟の祭典」、新衣装「緋夜の潜行」、声优 M・A・O、11/20直播开发中技能名称与鬼手/業火机制及上线前配队假设；严守倍率未公开、开发中可能变更及国服正式命名/时间待12/17官宣边界。",
+    "evidenceFile": "plans/MILESTONE-2026-12-17-AND-GSC-REVIEW.md",
+    "localized": {
+      "ja": {
+        "title": "Game8：源千代の実装予定・限定アニマ「妖影斬り」・CV（M・A・O）・開発中性能概要",
+        "note": "2026年12月10日確認。11月20日公式生放送の開発中情報に基づく記載を含み、スキル倍率・実戦数値・中国本土側の正式名称およびメンテナンス時刻は12月17日実装後に確定します。"
+      },
+      "en": {
+        "title": "Game8: 源千代 (Minamoto Chiyo) Dec 17 banner, signature anima 妖影斬り, CV M・A・O and preview kit",
+        "note": "Source checked December 10, 2026. Summarizes 12/17 preview banner dates, companion anima 妖影斬り, event/skin titles, CV M・A・O and Nov 20 broadcast kit preview; skill multipliers, materials and China equivalents remain unverified until Dec 17 launch.",
+        "publisher": "Game8編集部"
+      }
+    }
+  },
+  {
+    "id": "jp-appmedia-terara-2026-12-10",
+    "title": "AppMedia：テララ（忒拉拉）定位、炎舞循环、配队、装备、灵子与声优",
+    "url": "https://appmedia.jp/azurpromilia/80593501",
+    "kind": "community",
+    "publisher": "AppMedia編集部",
+    "publishedAt": null,
+    "checkedAt": "2026-12-10",
+    "gameVersion": "正式服务 / 2026-12-10网页核对",
+    "gameRegion": "日本向正式服第三方资料",
+    "status": "verified",
+    "excerpt": "星4、猛攻、火／風、専用キボ：ウル、出身：シャルル村、種族：獣人、誕生日：8月2日、声優：ファイルーズあい。登場時や星響スキル・ジャストパリィ等で「炎舞」を獲得し、派生重撃で中断耐性と毎段HP回復・防御アップ・星極エネルギー補充を行う持続火力型。編成例：テララ（ドラグブレイズ）＋寒悠悠（クリムゾル）＋メーツァ（セレーシャ）。装備：中級「流光／鉄火／望月／青流の華」、上級「大空の調べ」4セット（EX強度+120・刻印消費でEXダメ+8%×3）。アニマ：第一候補「狩りの心得」（代用：待ちきれなくて・キッチンの秘密・一進一退の攻防！・疑心）。",
+    "note": "读取四星火/风猛攻定位、炎舞派生重击与恢复机制、寒悠悠＋メーツァ例队、大空の調べ4件套、狩りの心得及替代灵子、ドラグブレイズ等奇波与声优ファイルーズあい；省略综合评级字母且不推定国服同数值实测。",
+    "evidenceFile": "plans/CURRENT-STATUS.md",
+    "localized": {
+      "ja": {
+        "title": "AppMedia：テララの編成・装備・アニマ・キボと声優",
+        "note": "2026年12月10日確認の日本向け第三者攻略。評価ランクは採用せず、中国本土版との数値一致は保証しません。"
+      },
+      "en": {
+        "title": "AppMedia: テララ (Terara) 炎舞 rotation, teams, gear, anima and CV",
+        "note": "Source checked December 10, 2026. Japan-oriented third-party launch guide; tier ratings are omitted and China numerical parity remains unverified.",
+        "publisher": "AppMedia編集部"
+      }
+    }
+  },
+  {
+    "id": "jp-game8-bluda-2026-12-10",
+    "title": "Game8：ブルーダ（布鲁达 No.137）栖息地、水伤特性、浇水定位与进化路线",
+    "url": "https://game8.jp/azurpromilia/848502",
+    "kind": "community",
+    "publisher": "Game8編集部",
+    "publishedAt": "2026-12-04",
+    "checkedAt": "2026-12-10",
+    "gameVersion": "正式服务 / 2026-12-10网页核对",
+    "gameRegion": "日本向正式服第三方资料",
+    "status": "verified",
+    "excerpt": "図鑑No.137、属性：水、タイプ：一撃、職種：水やり、マウント：無し。特性「飛び散る水しぶき」：キボ特殊スキル発動後、味方全員の水属性ダメージ+2.9%（最大29%）。主な生息地：ハーベストバレー、メルトレイク。進化：ブルーダ→ブルーシィグナ（レベルアップで進化）。ドロップ素材：まだらの風切り羽、鋭いくちばし。戦闘スキル／キボファイトスキル：準備中。",
+    "note": "读取图鉴No.137、水属性一击、水やり作业岗位、无骑乘、飛び散る水しぶき全队水伤叠层（最大29%）、ハーベストバレー／メルトレイク栖息地、进化至ブルーシィグナ及掉落素材；明确标注战斗与キボファイト主动技能栏为「準備中」（未补全）。",
+    "evidenceFile": "plans/CURRENT-STATUS.md",
+    "localized": {
+      "ja": {
+        "title": "Game8：ブルーダ（No.137）の出現場所・進化・特性・素材",
+        "note": "2026年12月10日確認。出現エリア、水やり適性、進化先ブルーシィグナ、特性「飛び散る水しぶき」を記載。戦闘／キボファイトスキルは出典側で「準備中」です。"
+      },
+      "en": {
+        "title": "Game8: ブルーダ (Bluda, No.137) habitats, evolution, Water trait & watering role",
+        "note": "Source checked December 10, 2026. Records No.137 habitats, Water team buff trait (up to 29%), watering job, evolution and drops; active combat/Kibo-fight skills are marked 準備中 on the source page.",
+        "publisher": "Game8編集部"
+      }
+    }
   }
 ]

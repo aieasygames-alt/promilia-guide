@@ -972,51 +972,52 @@
   {
     "id": "chiyo",
     "name": "Minamoto Chiyo (源千代)",
-    "title": "Gen Chiyo (源千代) Dec 17 Prep: Dark Burst & Selector Hold",
-    "description": "Pre-banner guide for 源千代: official Dark/Burst five-star preview, Japan third-party Dec 17 schedule 焔心を秘めし刀, 90-pull carryover and standard selector timing.",
-    "scope": "Official CN/JP homepage listings checked November 26 and December 6; Dec 17 banner schedule and selector-saving notes come from Japan-oriented AppMedia pages checked December 9 and await official regional notices.",
-    "intro": "Gen Chiyo (源千代 / Minamoto Chiyo) appears on both the mainland China and Japan official homepages (China labels her five-star Dark / Burst). While official December 17 maintenance notices are not live yet, AppMedia lists her as the featured unit on 焔心を秘めし刀 starting December 17. Use this pre-banner guide to prepare tickets, pity carryover and dark-team candidates.",
+    "title": "Gen Chiyo (源千代) Dec 17 Prep: Kit Preview, 妖影斬り & Pity",
+    "description": "Pre-banner guide for 源千代: official Dark/Burst 5★ preview, CV M・A・O, Dec 17 banner & companion anima 妖影斬り, Nov 20 broadcast kit preview, and 90-pull carryover.",
+    "scope": "Official CN/JP homepage listings checked Nov 26 and Dec 6; Dec 17 schedule, companion anima 妖影斬り, CV M・A・O, and Nov 20 broadcast kit preview come from AppMedia (Dec 9) and Game8 (Dec 10) and await official Dec 17 regional notices.",
+    "intro": "Gen Chiyo (源千代 / Minamoto Chiyo) appears on both the mainland China and Japan official homepages (China labels her five-star Dark / Burst). While official Dec 17 maintenance hours are not posted yet, AppMedia and Game8 list her Dec 17 banner 焔心を秘めし刀, companion anima 妖影斬り, CV M・A・O, and Nov 20 broadcast combat preview.",
     "imageAlt": "Azur Promilia official character ensemble visual (standalone official artwork for 源千代 is not archived here).",
     "imageCaption": "Official character ensemble illustration; standalone official portrait for 源千代 is not archived here.",
+    "cv": "M・A・O (JP voice, per Game8)",
     "sections": [
       {
         "id": "overview",
-        "title": "Officially confirmed role: Dark / Burst five-star",
+        "title": "Official role & Nov 20 broadcast combat preview (CV: M・A・O)",
         "paragraphs": [
-          "Mainland China’s official website preview displays 源千代 with Dark element and Burst role labels alongside five-star status, and Japan’s 12-character roster includes 源千代. Homepage previews do not confirm current summon pool availability on their own.",
-          "AppMedia’s December 9 standard-selector commentary also describes her as a Dark Burst character. Exact skill multipliers, rotation strings and live damage comparisons stay unverified until her banner goes live."
+          "Mainland China’s official website preview displays 源千代 as five-star Dark / Burst, and Japan’s 12-character roster includes 源千代. Game8’s Dec 10 profile also lists Japanese voice actor M・A・O, katana weapon and Oni (鬼人族) lineage, though live summon eligibility always depends on Dec 17 in-game banners.",
+          "Citing the Nov 20 official Japan livestream development preview (multipliers unannounced and subject to change), Game8 summarizes a multi-hit style that summons a spectral hand (鬼手) alongside her blade: normal chain 乱刀・断界 triggers extra hits on steps 3–5 and preserves combo progress through dodges, while skills (including 星響 刹那百連斬 +1 Dark mark and 星極 朧影抜刀 +2 Dark marks) and max charged attacks build 業火 stacks to spend for Dark follow-up strikes."
         ]
       },
       {
         "id": "schedule",
-        "title": "Dec 17 transition schedule and 90-pull pity carryover",
+        "title": "Dec 17 banner, companion anima 妖影斬り & 90-pull carryover",
         "paragraphs": [
-          "The launch banners for Xiaoyu close on December 17, 2026 at 04:59 JST / 03:59 UTC+8. AppMedia schedules 焔心を秘めし刀 (源千代) and companion anima banner 孤剣は鞘へ (featured anima blank) for December 17 through January 5.",
-          "Because limited character banners enforce a 90-pull hard guarantee with 100% featured rate-up and cross-banner carryover within the same category, any leftover non-five-star count from Xiaoyu moves directly into Gen Chiyo’s banner. Use the evergreen banner calendar and carryover calculator linked below to tally saved limited tickets."
+          "Launch banners for Xiaoyu close on December 17, 2026 at 04:59 JST / 03:59 UTC+8. AppMedia and Game8 list 焔心を秘めし刀 (源千代) and companion anima banner 孤剣は鞘へ (featuring limited five-star anima 妖影斬り per Game8), alongside story event 刃鳴散る！狩猟の祭典 and skin 緋夜の潜行 for Dec 17–Jan 5 04:59 JST.",
+          "Limited character banners guarantee the featured 5★ within 90 pulls and carry non-five-star pity forward within the same category, while limited anima banners carry separately up to 80 pulls. Wait for live Dec 17 stats and localized mainland China titles before finalizing anima pulls."
         ]
       },
       {
         "id": "selector-prep",
-        "title": "Holding the standard 5★ selector and dark teammates",
+        "title": "Pre-release dark squad hypotheses & standard 5★ selector",
         "paragraphs": [
-          "AppMedia advises players who plan to summon 源千代 to consider holding their standard five-star selector (no expiry is listed on that page, though you should verify your in-game screen) until December 17 reveals her synergy with 蘭香子 (Lanko), a dark mark amplifier.",
-          "Published dark-related character guides on this site include Lanko and lightning/dark breaker Cathbelle, linked directly below. Also claim ペイペイ (Peipei) and her anima 修行中 from the 小さな侠客育成 event before touching any standard selector."
+          "AppMedia advises players targeting 源千代 to consider holding their standard five-star selector (checking in-game expiry rules) until Dec 17 confirms synergy with 蘭香子 (Lanko), while avoiding free event Peipei (ペイペイ) from 小さな侠客育成.",
+          "Because her 鬼手 follow-ups are previewed as non-EX Dark hits, Game8’s pre-release team hypotheses focus on pairing Break 追い打ち teammates: Cathbelle (キャスベル) + Lanko (蘭香子) as the primary pair, 4★ Nono + Protagonist/Katal as F2P substitutes, or Abby + Luluka for break and healing. Verify all hypotheses after Dec 17 launch."
         ]
       },
       {
         "id": "pending",
         "title": "Unverified items reserved for Dec 17 launch",
         "paragraphs": [
-          "The following details are intentionally left open pending official Dec 17 notices and live release: confirmed voice actor (listed as blank on AppMedia’s CV page), exact maintenance hours, boosted four-star lineup, China banner titles, featured five-star anima on 孤剣は鞘へ, ascension materials and official English client names."
+          "The following details stay open until regional maintenance notices and live release arrive: exact Dec 17 downtime hours, official mainland China banner/anima titles and CN voice credit, boosted four-star lineup, live skill multipliers for 源千代 and 妖影斬り, ascension materials, and official English client terminology."
         ]
       }
     ],
     "sourceLocale": "ja",
     "status": "published",
-    "revision": 1,
-    "translatedFromRevision": 1,
+    "revision": 2,
+    "translatedFromRevision": 2,
     "reviewer": "Codex: source-bounded English editorial and translation check; no independent native-language or gameplay review",
-    "reviewedAt": "2026-12-09",
+    "reviewedAt": "2026-12-10",
     "sourceChecks": {
       "jp-home-character-roster-2026-12-06": "2026-12-06",
       "cn-character-banner-2026-11-24": "2026-12-06",
@@ -1024,7 +1025,8 @@
       "jp-appmedia-banner-schedule-2026-12-09": "2026-12-09",
       "jp-appmedia-standard-selector-2026-12-09": "2026-12-09",
       "jp-appmedia-lanko-2026-12-09": "2026-12-09",
-      "jp-appmedia-cathbelle-2026-12-09": "2026-12-09"
+      "jp-appmedia-cathbelle-2026-12-09": "2026-12-09",
+      "jp-game8-chiyo-2026-12-10": "2026-12-10"
     }
   },
   {
@@ -1147,6 +1149,121 @@
       "jp-appmedia-flunefy-2026-12-09": "2026-12-09",
       "jp-appmedia-kibo-maps-2026-12-03": "2026-12-03",
       "cn-community-xiaoyu-shicha-2026-11-26": "2026-11-28"
+    }
+  },
+  {
+    "id": "terara",
+    "name": "Terara (テララ / 忒拉拉)",
+    "title": "Terara (テララ): 炎舞 Loop, Teams & Gear",
+    "description": "4-star Fire/Wind Onslaught guide for テララ (CV: Fairouz Ai): 炎舞 interruption resistance and charged self-healing, 大空の調べ gear, 狩りの心得 anima, and teams.",
+    "scope": "Official CN/JP profile details checked November 14; 炎舞 combat loop, 大空の調べ gear, 狩りの心得 anima, team pairing and Japanese CV come from Japan-oriented AppMedia launch guide checked December 10, 2026.",
+    "intro": "Terara (テララ / 忒拉拉) is a 4-star Fire and Wind Onslaught (猛攻) attacker from Charle Village (CV: Fairouz Ai, dedicated Kibo ウル). She builds 炎舞 on entry, skills, or parries to fuel interruption-resistant charged follow-ups that heal per hit.",
+    "imageAlt": "Official character illustration of Terara (テララ / 忒拉拉).",
+    "imageCaption": "Official character illustration from the regional websites.",
+    "cv": "Fairouz Ai (ファイルーズあい, per AppMedia)",
+    "sections": [
+      {
+        "id": "overview",
+        "title": "Role, dedicated Kibo and official profile",
+        "paragraphs": [
+          "AppMedia lists テララ as a 4-star Onslaught (猛攻) attacker with Fire and Wind coverage, dedicated Kibo ウル, Beastfolk lineage from シャルル村, birthday August 2, and Japanese voice actor ファイルーズあい (Fairouz Ai).",
+          "Her kit emphasizes sustained pressure by pairing interruption resistance, defense boosts and Star Polar energy recovery with per-hit HP healing."
+        ]
+      },
+      {
+        "id": "rotation",
+        "title": "Combat loop: gaining 炎舞 and charged healing follow-ups",
+        "paragraphs": [
+          "Trigger 炎舞 upon entering the field, casting 星響 skills, or landing a just parry (ジャストパリィ). Each 炎舞 trigger raises defense and refills 星極 energy.",
+          "After gaining 炎舞, branch into her follow-up charged attack to keep attacking with strong interruption resistance while recovering HP on each hit."
+        ]
+      },
+      {
+        "id": "teams",
+        "title": "Example Japan team and partner Kibo",
+        "paragraphs": [
+          "AppMedia pairs テララ (with ドラグブレイズ) alongside 寒悠悠 (with クリムゾル) and メーツァ (with セレーシャ / Krisha). メーツァ provides seed healing and charge support while ドラグブレイズ triggers 燎炎 to boost crit rate (+8%) and crit DMG (+15%) for Fire partners.",
+          "If your roster is still incomplete, existing site guides for Metsa and free 4-star Protagonist provide mark and sustain options while avoiding unverified tier comparisons."
+        ]
+      },
+      {
+        "id": "equipment",
+        "title": "Recommended gear sets and anima options",
+        "paragraphs": [
+          "Mid-game pieces mix 望月の香り / 流光の響き / 鉄火の響き / 流光の音色 / 青流の華, moving to 4-piece 大空の調べ (+120 EX strength on 2-pc; +8% EX damage up to 3 stacks on mark consumption).",
+          "AppMedia recommends 狩りの心得 as primary anima (+205 EX strength; +30% Fire damage after Fire/Wind EX hits), with 待ちきれなくて, キッチンの秘密, 一進一退の攻防！, and 疑心 listed as alternatives."
+        ]
+      },
+      {
+        "id": "scope",
+        "title": "Source scope and unverified items",
+        "paragraphs": [
+          "Profile origins match bilingual official listings; 炎舞 mechanics, team picks, gear, anima and CV come from AppMedia (December 10, 2026). Third-party letter grades are omitted and China numerical parity remains unverified."
+        ]
+      }
+    ],
+    "sourceLocale": "ja",
+    "status": "published",
+    "revision": 2,
+    "translatedFromRevision": 2,
+    "reviewer": "Codex: source-bounded English editorial and translation check; no independent native-language or gameplay review",
+    "reviewedAt": "2026-12-10",
+    "sourceChecks": {
+      "jp-official-character-2026-11-14": "2026-11-14",
+      "jp-appmedia-terara-2026-12-10": "2026-12-10"
+    }
+  },
+  {
+    "id": "bluda",
+    "name": "Bluda (ブルーダ / 布鲁达 · No.137)",
+    "title": "Bluda (No.137): Habitats, Water Buff & Evolution",
+    "description": "Acquisition and utility guide for ブルーダ (No.137, Water / One-Hit): ハーベストバレー and メルトレイク habitats, 29% Water buff trait, watering role and ブルーシィグナ evolution.",
+    "scope": "Official bilingual Kibo ecology visual checked November 14; catalog No.137, habitats, watering job, ブルーシィグナ evolution and drops come from Japan-oriented Game8 page checked December 10, 2026.",
+    "intro": "Bluda (ブルーダ / 布鲁达, Catalog No.137, Water, One-Hit, non-mount) spawns in wild areas and evolves by leveling into ブルーシィグナ. Beyond farm watering duties, its trait boosts party-wide Water damage up to 29%.",
+    "imageAlt": "Official Kibo illustration of Bluda (ブルーダ / 布鲁达).",
+    "imageCaption": "Official Kibo visual from the regional websites.",
+    "sections": [
+      {
+        "id": "location-evolution",
+        "title": "Wild habitats and evolution to ブルーシィグナ",
+        "paragraphs": [
+          "Game8 (checked December 10, 2026) lists ブルーダ in wild fields at ハーベストバレー (Harvest Valley) and メルトレイク (Melt Lake), with mount status set to none.",
+          "Leveling ブルーダ evolves it directly into ブルーシィグナ, making it easy to farm extra copies for traits or progression."
+        ]
+      },
+      {
+        "id": "water-buff",
+        "title": "Combat trait: party Water damage up to +29%",
+        "paragraphs": [
+          "Its trait 飛び散る水しぶき increases all allies’ Water damage by 2.9% each time Bluda activates its Kibo special skill, stacking up to 29%.",
+          "While active combat and Kibo-fight skill tables remain marked 準備中 (pending) on Game8, the trait fits Water attacker teams such as Charle setups."
+        ]
+      },
+      {
+        "id": "farm-drops",
+        "title": "Farm watering job and wild drops",
+        "paragraphs": [
+          "Its farm role is Watering (水やり), helping cover crop irrigation early on despite having no mount travel capability.",
+          "Defeating wild Bluda drops まだらの風切り羽 and 鋭いくちばし."
+        ]
+      },
+      {
+        "id": "scope",
+        "title": "Source boundaries and pending skill listings",
+        "paragraphs": [
+          "Exact active combat and Kibo-fight skill numbers remain unverified because Game8 currently marks both sections as 準備中. Regional China spawn translations and official English client terminology remain unconfirmed."
+        ]
+      }
+    ],
+    "sourceLocale": "ja",
+    "status": "published",
+    "revision": 2,
+    "translatedFromRevision": 2,
+    "reviewer": "Codex: source-bounded English editorial and translation check; no independent native-language or gameplay review",
+    "reviewedAt": "2026-12-10",
+    "sourceChecks": {
+      "jp-official-kibo-2026-11-14": "2026-11-14",
+      "jp-game8-bluda-2026-12-10": "2026-12-10"
     }
   }
 ]

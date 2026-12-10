@@ -30,6 +30,10 @@ test('evergreen banner schedule separates official closing times from Dec 17 Gen
     await expect(board.locator('[data-banner-id="xiaoyu-char-1"]')).toContainText(locale === 'zh-hans' ? '涂山小玉' : '塗山小玉');
     await expect(board.locator('[data-banner-id="chiyo-char-1"]')).toContainText('源千代');
     await expect(board.locator('[data-banner-id="chiyo-char-1"]')).toContainText('焔心を秘めし刀');
+    await expect(board.locator('[data-banner-id="chiyo-anima-1"]')).toContainText('妖影斬り');
+    await expect(board.locator('[data-deadline-strip] [data-deadline-id="kibo-scout"]')).toBeVisible();
+    await expect(board.locator('[data-banner-countdown]').first()).toBeVisible();
+    await expect(board.locator('[data-banner-countdown]').first()).not.toBeEmpty();
     await expect(board.locator(`a[href="/${locale}/characters/xiaoyu/"]`)).toBeVisible();
     await expect(board.locator(`a[href="/${locale}/characters/chiyo/"]`)).toBeVisible();
 
@@ -51,5 +55,26 @@ test('evergreen banner schedule separates official closing times from Dec 17 Gen
     await expect(calc.locator('[data-pity-result="surplus"]')).toHaveText('20');
 
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+
+    await page.goto(`/${locale}/characters/chiyo/`);
+    await expect(page.locator('[data-entity-cv]')).toContainText('M・A・O');
+    await expect(page.locator('#schedule')).toContainText('妖影斬り');
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+
+    await page.goto(`/${locale}/`);
+    await expect(page.locator('[data-wiki-dashboard] [data-banner-countdown]').first()).toBeVisible();
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
+  }
+});
+
+test('countdown badges stay hidden without JavaScript while schedule deadlines remain readable', async ({ browser, baseURL }) => {
+  const context = await browser.newContext({ javaScriptEnabled: false, baseURL });
+  try {
+    const page = await context.newPage();
+    await page.goto('/zh-hans/guides/banner-schedule/');
+    await expect(page.locator('[data-banner-countdown]').first()).toBeHidden();
+    await expect(page.locator('[data-deadline-strip]')).toContainText('奇波侦查队');
+  } finally {
+    await context.close();
   }
 });

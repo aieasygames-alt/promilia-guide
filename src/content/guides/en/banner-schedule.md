@@ -7,7 +7,7 @@ title: "Azur Promilia Banner Schedule: Dec 17 Gen Chiyo"
 description: "Evergreen Azur Promilia banner calendar: official Dec 17 Xiaoyu close times, Japan third-party schedule for Gen Chiyo, 90/80 pity carryover calculator, and standard selector timing."
 author: Promilia Guide
 publishedAt: "2026-12-09"
-updatedAt: "2026-12-09"
+updatedAt: "2026-12-10"
 gameVersion: Launch version
 gameRegion: Japan and mainland China, described separately
 verification: editorial
@@ -27,8 +27,9 @@ sourceRefs:
   - jp-home-character-roster-2026-12-06
   - jp-appmedia-banner-schedule-2026-12-09
   - jp-appmedia-standard-selector-2026-12-09
-sourceRevision: 1
-translatedFromRevision: 1
+  - jp-game8-chiyo-2026-12-10
+sourceRevision: 2
+translatedFromRevision: 2
 translationStatus: published
 aliases:
   - Azur Promilia banner schedule
@@ -44,12 +45,16 @@ related:
   - combat
 order: 10
 minutes: 8
-reviewer: "Codex (publication authorized December 9; no independent native-language review or gameplay test)"
-reviewedAt: "2026-12-09"
+reviewer: "Codex (publication authorized December 10; no independent native-language review or gameplay test)"
+reviewedAt: "2026-12-10"
 revisions:
+  - date: "2026-12-10"
+    note: "Added Dec 10 Game8 verification details for companion anima 妖影斬り, Japanese CV M・A・O, story event 刃鳴散る！狩猟の祭典, skin 緋夜の潜行, plus live deadline countdowns."
   - date: "2026-12-09"
     note: "Added evergreen banner calendar and pity carryover calculator covering the December 17 transition from Xiaoyu to Japan third-party schedule previews for Gen Chiyo."
 readerUpdates:
+  - date: "2026-12-10"
+    note: "Added Dec 17 companion anima 妖影斬り, CV M・A・O, event preview notes, and live banner/event countdown badges."
   - date: "2026-12-09"
     note: "Published evergreen banner schedule and carryover calculator, distinguishing official Dec 17 end times from Japan third-party Gen Chiyo previews and standard selector timing."
 ---
@@ -58,7 +63,7 @@ readerUpdates:
 
 **The closing time for the launch banners is verified by official announcements in both mainland China and Japan, while the December 17 follow-up lineup currently comes from a third-party Japanese schedule.** According to the [Japan official launch notice](https://azurpromilia.jp/news/5225) and mainland China banner announcements, the first limited character and anima banners end simultaneously on **December 17, 2026 at 04:59 JST / 03:59 UTC+8**. Do not assume the banners remain active until the evening of December 17.
 
-For the next rotation, [AppMedia's December 9 banner schedule](https://appmedia.jp/azurpromilia/80590888) lists **焔心を秘めし刀** featuring **源千代 (Minamoto Chiyo)** and the companion anima banner **孤剣は鞘へ** (featured anima name currently left blank on that page) running **December 17, 2026 through January 5, 2027**. Official regional maintenance notices still have to confirm exact server downtime hours, China's banner titles, boosted four-star units, and the featured five-star anima.
+For the next rotation, [AppMedia's December 9 banner schedule](https://appmedia.jp/azurpromilia/80590888) and [Game8's December 10 profile](https://game8.jp/azurpromilia/851705) list **焔心を秘めし刀** featuring **源千代 (Minamoto Chiyo, CV: M・A・O)** and the companion anima banner **孤剣は鞘へ** featuring limited 5★ anima **妖影斬り** running **December 17, 2026 (post-maintenance) through January 5, 2027 04:59 JST**, alongside story event **刃鳴散る！狩猟の祭典** and outfit **緋夜の潜行**. Official regional maintenance notices still have to confirm exact server downtime hours, mainland China's localized banner and anima titles, and boosted four-star units.
 
 This English page retains original regional banner and ticket names so you can verify the exact prompt inside your Japanese or mainland China client. Official global English launch plans target summer 2027, subject to change, and are tracked separately from these active regional schedules.
 
@@ -95,7 +100,7 @@ Banner turnover is not the only timer closing around this window:
 
 To keep third-party schedules strictly separate from official facts, the items below remain pending until regional maintenance and banner disclosures go live:
 
-- Official mainland China banner names and exact maintenance start/end hours on December 17;
-- The featured five-star anima name, stats and passive text for `孤剣は鞘へ`;
+- Official mainland China banner/anima titles, CN voice credit, and exact maintenance start/end hours on December 17;
+- Verified stats and passive text for limited five-star anima `妖影斬り`;
 - The boosted four-star character and four-star anima lineups on both December 17 banners;
-- Confirmed voice actor credit, skill multipliers, ascension materials and post-release team benchmarks for 源千代.
+- Live skill multipliers, ascension materials and post-release team benchmarks for 源千代.

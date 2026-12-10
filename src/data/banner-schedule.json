@@ -60,9 +60,9 @@
         "en": "焔心を秘めし刀 (Japan third-party schedule; CN title pending)"
       },
       "featured": {
-        "zh-hans": "五星角色：源千代（官网已公开：暗属性／爆发）",
-        "ja": "星5キャラ：源千代（中国本土公式表示：暗属性・爆発）",
-        "en": "5★ Character: 源千代 (Minamoto Chiyo — CN preview: Dark / Burst)"
+        "zh-hans": "五星角色：源千代（官网：暗属性／爆发 · 日服预览 CV：M・A・O）",
+        "ja": "星5キャラ：源千代（暗属性・爆発 ／ 紹介CV：M・A・O）",
+        "en": "5★ Character: 源千代 (Minamoto Chiyo · Dark/Burst · JP CV: M・A・O)"
       },
       "window": {
         "zh-hans": "预计 2026-12-17 ～ 2027-01-05（具体维护与开池时分待官方公告）",
@@ -83,9 +83,9 @@
         "en": "孤剣は鞘へ (Japan third-party schedule; CN title pending)"
       },
       "featured": {
-        "zh-hans": "限定五星灵子／アニマ（日服攻略页未填名称，待官方公布）",
-        "ja": "限定星5アニマ（AppMedia一覧ではPU名未記載・公式発表待ち）",
-        "en": "Featured 5★ Anima (blank in AppMedia schedule; pending official notice)"
+        "zh-hans": "限定五星灵子／アニマ：妖影斬り（日服 Game8 预览；国服译名与倍率待官宣）",
+        "ja": "限定星5アニマ：妖影斬り（Game8紹介・正式性能は公式発表待ち）",
+        "en": "Featured 5★ Anima: 妖影斬り (JP third-party preview; live stats & CN title pending)"
       },
       "window": {
         "zh-hans": "预计 2026-12-17 ～ 2027-01-05（与角色卡池同档期，待官宣）",
@@ -99,6 +99,7 @@
     {
       "id": "kibo-scout",
       "date": "2026-12-17",
+      "endIso": "2026-12-17T03:59:00+08:00",
       "title": {
         "zh-hans": "奇波侦查队 / キボ偵察隊",
         "ja": "キボ偵察隊 / 奇波侦查队",
@@ -113,6 +114,7 @@
     {
       "id": "phase-one-long",
       "date": "2027-01-05",
+      "endIso": "2027-01-05T03:59:00+08:00",
       "title": {
         "zh-hans": "普罗米利亚游记（国服）、花逢ひの縁契りて（日服）与三地感谢礼十连",
         "ja": "花逢ひの縁契りて・各地域の感謝10連メール・中国本土游记",

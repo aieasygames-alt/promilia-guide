@@ -5,8 +5,8 @@ for (const locale of ['zh-hans', 'ja', 'en']) {
     await page.setViewportSize({ width: 320, height: 850 });
     await page.goto(`/${locale}/kibo/`);
     const index = page.locator('[data-kibo-practical-index]');
-    await expect(index.locator('[data-kibo-guide]')).toHaveCount(9);
-    for (const id of ['phantomfly', 'krisha', 'downybrinny', 'vespervamp', 'royle', 'amalthea', 'flunefy']) {
+    await expect(index.locator('[data-kibo-guide]')).toHaveCount(10);
+    for (const id of ['phantomfly', 'krisha', 'downybrinny', 'vespervamp', 'royle', 'amalthea', 'flunefy', 'bluda']) {
       const href = `/${locale}/kibo/${id}/`;
       if (['phantomfly', 'krisha', 'downybrinny'].includes(id)) {
         await expect(page.locator(`[data-kibo-introduction="${id}"] a[href="${href}"]`)).toBeVisible();
@@ -20,6 +20,7 @@ for (const locale of ['zh-hans', 'ja', 'en']) {
         if (id === 'royle') await expect(page.locator('#unlock')).toBeVisible();
         if (id === 'amalthea') await expect(page.locator('#location-weekly')).toBeVisible();
         if (id === 'flunefy') await expect(page.locator('#evolution')).toBeVisible();
+        if (id === 'bluda') await expect(page.locator('#water-buff')).toBeVisible();
       } else {
         await expect(page.locator('[data-entity-detail]')).toHaveAttribute('data-detail-status', 'published');
         await expect(page.locator('#gameplay-sources a').first()).toBeVisible();
@@ -35,6 +36,7 @@ for (const locale of ['zh-hans', 'ja', 'en']) {
         if (id === 'royle') await expect(page.locator('#unlock')).toContainText('Lv.6');
         if (id === 'amalthea') await expect(page.locator('#location-weekly')).toContainText('メルトレイク');
         if (id === 'flunefy') await expect(page.locator('#evolution')).toContainText('Lv.60');
+        if (id === 'bluda') { await expect(page.locator('#location-evolution')).toContainText('ハーベストバレー'); await expect(page.locator('#water-buff')).toContainText('29%'); }
       }
       expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
       await page.goto(`/${locale}/kibo/`);

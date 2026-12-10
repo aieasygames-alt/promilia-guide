@@ -5,8 +5,8 @@ for (const locale of ['zh-hans', 'ja', 'en']) {
     await page.setViewportSize({ width: 320, height: 850 });
     await page.goto(`/${locale}/characters/`);
     const index = page.locator('[data-character-practical-index]');
-    await expect(index.locator('[data-character-guide]')).toHaveCount(9);
-    for (const id of ['xiaoyu', 'maple', 'protagonist', 'charle', 'cathbelle', 'lanko', 'chiyo']) {
+    await expect(index.locator('[data-character-guide]')).toHaveCount(10);
+    for (const id of ['xiaoyu', 'maple', 'protagonist', 'charle', 'cathbelle', 'lanko', 'chiyo', 'terara']) {
       const href = `/${locale}/characters/${id}/`;
       await index.locator(`[data-character-guide="${id}"] a[href="${href}"]`).click();
       if (locale === 'en') {
@@ -17,6 +17,7 @@ for (const locale of ['zh-hans', 'ja', 'en']) {
         if (id === 'cathbelle') await expect(page.locator('#equipment')).toBeVisible();
         if (id === 'lanko') await expect(page.locator('#rotation')).toBeVisible();
         if (id === 'chiyo') { await expect(page.locator('#schedule')).toBeVisible(); await expect(page.locator('#selector-prep')).toBeVisible(); }
+        if (id === 'terara') { await expect(page.locator('#rotation')).toBeVisible(); await expect(page.locator('#equipment')).toBeVisible(); }
         await page.locator('.language-selector summary').click();
         await expect(page.locator(`.language-selector a[href="/ja/characters/${id}/"]`)).toBeVisible();
       } else {
@@ -27,6 +28,7 @@ for (const locale of ['zh-hans', 'ja', 'en']) {
         if (id === 'cathbelle') await expect(page.locator('#equipment')).toContainText('鋒砕き');
         if (id === 'lanko') await expect(page.locator('#rotation')).toContainText('木棺');
         if (id === 'chiyo') { await expect(page.locator('#schedule')).toContainText('焔心を秘めし刀'); await expect(page.locator('#selector-prep')).toContainText('蘭香子'); }
+        if (id === 'terara') { await expect(page.locator('#rotation')).toContainText('炎舞'); await expect(page.locator('#equipment')).toContainText('大空の調べ'); await expect(page.locator('[data-entity-cv]')).toContainText('ファイルーズあい'); }
         const img = page.locator('.entity-image');
         await expect.poll(() => img.evaluate((i: HTMLImageElement) => i.complete && i.naturalWidth > 0)).toBe(true);
         if (id === 'xiaoyu' || id === 'maple') {

@@ -64,6 +64,7 @@ const rawRows = [
  { id:'cathbelle', anchor:'cathbelle-break', name:{ 'zh-hans':'姬瑟贝露／キャスベル', ja:'キャスベル／姬瑟贝露', en:'Cathbelle (キャスベル / 姬瑟贝露)' }, text:{ 'zh-hans':'五星雷／暗破韧角色：星響攒印与特殊蓄力二段削韧，配鋒砕き 4 件套与徹底掃除！／破壊大王。', ja:'星5雷・闇ブレイカー：体勢削り・星極後ブレイク全体攻撃バフ、鋒砕きと破壊大王代用。', en:'5-star lightning/dark breaker: stagger loop, post-break attack buff, 鋒砕き gear and 破壊大王 anima.' } },
  { id:'lanko', anchor:'lanko-support', name:{ 'zh-hans':'兰香子／蘭香子', ja:'蘭香子／兰香子', en:'Lanko (蘭香子 / 兰香子)' }, text:{ 'zh-hans':'五星暗／冰「増幅」辅助：星響召唤强化木棺后台攻击，接星極与破陣の勇志全队增伤。', ja:'星5闇・氷サポーター：強化木棺による控え継続攻撃、破陣の勇志4セットと千朔の夢の選び方。', en:'5-star dark/ice amplifier: off-field coffin damage and buffs, 破陣の勇志 gear and 千朔の夢 anima.' } },
  { id:'chiyo', anchor:'chiyo-prep', name:{ 'zh-hans':'源千代（12/17 预告）', ja:'源千代（12/17 予定）', en:'Minamoto Chiyo (源千代 · Dec 17)' }, text:{ 'zh-hans':'官网暗／爆发五星：12/17 第三方「焔心を秘めし刀」日程、90抽保底继承及为暗队留自选建议。', ja:'暗・爆発の星5キャラ：12/17予定「焔心を秘めし刀」向け90回引き継ぎ、蘭香子候補・恒常温存の事前案内。', en:'Official Dark/Burst 5★ preview: Dec 17 banner schedule, 90-pull carryover and standard selector hold prep.' } },
+ { id:'terara', anchor:'terara-dps', name:{ 'zh-hans':'忒拉拉／テララ', ja:'テララ／忒拉拉', en:'Terara (テララ / 忒拉拉)' }, text:{ 'zh-hans':'四星火／风「猛攻」输出：炎舞霸体与派生重击回血循环，大空の調べ 4 件套与狩りの心得。', ja:'星4火・風「猛攻」アタッカー：炎舞獲得からの派生重撃回復、大空の調べ4セットと狩りの心得。', en:'4-star Fire/Wind Onslaught attacker: 炎舞 healing follow-ups, 大空の調べ gear and 狩りの心得 anima.' } },
 ];
 
 const rows = rawRows.flatMap(row => {
@@ -80,7 +81,7 @@ const rows = rawRows.flatMap(row => {
   }];
 });
 
-const elementOptions: ElementId[] = ['wind', 'light', 'dark', 'water', 'lightning', 'wood', 'earth', 'ice', 'none'];
+const elementOptions: ElementId[] = ['fire', 'wind', 'light', 'dark', 'water', 'lightning', 'wood', 'earth', 'ice', 'none'];
 ---
 {rows.length > 0 && <section class="character-guides" aria-labelledby="character-guides-title" data-character-practical-index data-pagefind-body>
   <h2 id="character-guides-title">{c.title}</h2>

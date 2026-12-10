@@ -258,25 +258,25 @@ export const entityWikiMeta: Record<string, WikiMeta> = {
     elements: ['dark'],
     role: { 'zh-hans': '爆発（官网暗属性展示）', ja: '爆発（中国本土公式表示）', en: 'Burst (Official CN Preview)' },
     pool: { 'zh-hans': '12/17 预告「焔心を秘めし刀」（待官宣）', ja: '12/17予定「焔心を秘めし刀」（公式待ち）', en: 'Dec 17 Preview Schedule (Pending)' },
-    specialTag: { 'zh-hans': '12/17 下期前瞻', ja: '12/17 次回予定', en: 'Dec 17 Pre-Banner' },
+    specialTag: { 'zh-hans': '12/17 伴生「妖影斬り」', ja: '12/17 限定アニマ「妖影斬り」', en: 'Dec 17 + 妖影斬り' },
     quickCards: [
       {
-        label: { 'zh-hans': '第三方日程', ja: '予定期間', en: 'Preview schedule' },
-        value: { 'zh-hans': '12/17～1/5（官宣维护时间前待核实）', ja: '12/17〜1/5（メンテ時刻は公式待ち）', en: 'Dec 17 – Jan 5 (Third-party)' },
+        label: { 'zh-hans': '预告档期与灵子', ja: '予定期間・アニマ', en: 'Preview banner & anima' },
+        value: { 'zh-hans': '12/17～1/5 · 伴生限定「妖影斬り」（80保底）', ja: '12/17〜1/5 · 限定アニマ「妖影斬り」（80天井）', en: 'Dec 17–Jan 5 · Companion 妖影斬り' },
         href: { 'zh-hans': '/zh-hans/guides/banner-schedule/', ja: '/ja/guides/banner-schedule/', en: '/en/guides/banner-schedule/' },
       },
       {
-        label: { 'zh-hans': '限定保底规则', ja: '天井引き継ぎ', en: 'Banner carryover' },
-        value: { 'zh-hans': '限定角色90抽内必出当期UP，继承同类垫抽', ja: '星弦の観測90回上限・同種カウント引継', en: '90-pull max · 100% featured carryover' },
+        label: { 'zh-hans': '11/20 直播机制预览', ja: '11/20生放送仕様', en: 'Nov 20 kit preview' },
+        value: { 'zh-hans': '鬼手协同・攒業火追击・闪避不断普攻连段', ja: '鬼手追撃・業火消費・回避でコンボ継続', en: '鬼手 + 業火 follow-ups, dodge keeps combo' },
       },
       {
-        label: { 'zh-hans': '常驻自选思路', ja: '恒常交換判断', en: 'Standard selector' },
-        value: { 'zh-hans': '可暂留50抽自选，实装后核对兰香子搭配', ja: '実装後の蘭香子相性待ちで温存も選択肢', en: 'Hold 50-pull selector for Lanko check' },
+        label: { 'zh-hans': '常驻自选与配队', ja: '恒常交換・予想編成', en: 'Selector & team pairs' },
+        value: { 'zh-hans': '暂留50抽自选观望兰香子 / 姬瑟贝露', ja: '実装後の蘭香子・キャスベル相性待ち温存', en: 'Hold selector for Lanko / Cathbelle check' },
         href: { 'zh-hans': '/zh-hans/characters/lanko/', ja: '/ja/characters/lanko/', en: '/en/characters/lanko/' },
       },
       {
-        label: { 'zh-hans': '尚待官方公布', ja: '未発表項目', en: 'Pending launch' },
-        value: { 'zh-hans': 'CV、技能倍率、突破材料与「孤剣は鞘へ」UP', ja: '声優(CV)・倍率・育成素材・限定アニマ名', en: 'CV, multipliers, mats & 5★ Anima' },
+        label: { 'zh-hans': '尚待 12/17 核实', ja: '12/17 確認待ち', en: 'Pending Dec 17' },
+        value: { 'zh-hans': '技能倍率、维护时刻、国服池名与突破材料', ja: 'スキル倍率・メンテ時刻・育成素材・実戦評価', en: 'Multipliers, downtime hours & CN titles' },
       },
     ],
   },
@@ -523,6 +523,56 @@ export const entityWikiMeta: Record<string, WikiMeta> = {
       {
         label: { 'zh-hans': '作业与牧场', ja: '適性・産物', en: 'Farm & drops' },
         value: { 'zh-hans': '手作业/照料 35–55 · 凝結した晶核/円盤', ja: '手作業・世話35〜55 · 晶核・円盤', en: 'Craft/Care 35–55 · 晶核 & 円盤' },
+      },
+    ],
+  },
+  terara: {
+    rarity: 4,
+    elements: ['fire', 'wind'],
+    role: { 'zh-hans': '猛攻（站场自愈）', ja: '猛攻（自己回復アタッカー）', en: 'Onslaught (Self-Heal)' },
+    pool: { 'zh-hans': '四星角色（日本正式服攻略）', ja: '星4キャラ（AppMedia解説）', en: '4★ Character (JP Guide)' },
+    specialTag: { 'zh-hans': '炎舞霸体回血', ja: '炎舞・派生重撃回復', en: '炎舞 Heal Loop' },
+    quickCards: [
+      {
+        label: { 'zh-hans': '核心状态', ja: '戦闘メカニズム', en: 'Core mechanic' },
+        value: { 'zh-hans': '登场/星響/格挡取「炎舞」，派生重击减打断且回血', ja: '炎舞獲得→派生重撃で強靭＆毎段HP回復', en: 'Gain 炎舞 → interrupt-resist healing heavy' },
+      },
+      {
+        label: { 'zh-hans': '推荐套装', ja: '上級装備候補', en: 'Endgame gear' },
+        value: { 'zh-hans': '大空の調べ 4件（EX强度+120 / 耗印增伤8%×3）', ja: '大空の調べ4セット（EX強度+120・EX+8%×3）', en: '大空の調べ (4-pc EX strength & DMG)' },
+      },
+      {
+        label: { 'zh-hans': '灵子与搭档', ja: 'アニマ・キボ', en: 'Anima & Kibo' },
+        value: { 'zh-hans': '狩りの心得 ＋ ドラグブレイズ（火暴击增益）', ja: '狩りの心得 ＋ ドラグブレイズ（火会心バフ）', en: '狩りの心得 + ドラグブレイズ (Fire crit)' },
+      },
+      {
+        label: { 'zh-hans': '示例配队', ja: '参考編成', en: 'Example team' },
+        value: { 'zh-hans': 'テララ ＋ 寒悠悠 ＋ メーツァ（可用主人公过渡）', ja: 'テララ ＋ 寒悠悠 ＋ メーツァ（治療支援）', en: 'Terara + Han Youyou + Metsa' },
+        href: { 'zh-hans': '/zh-hans/characters/metsa/', ja: '/ja/characters/metsa/', en: '/en/characters/metsa/' },
+      },
+    ],
+  },
+  bluda: {
+    elements: ['water'],
+    catalogNo: 'No.137',
+    mount: { type: 'none', label: { 'zh-hans': '一击型 / 浇水（非坐骑）', ja: '一撃・水やり（非マウント）', en: 'One-Hit · Watering (Non-Mount)' } },
+    specialTag: { 'zh-hans': '全队水伤 +29%', ja: '味方水ダメ最大+29%', en: 'Water Buff +29%' },
+    quickCards: [
+      {
+        label: { 'zh-hans': '图鉴与栖息地', ja: '図鑑・生息地', en: 'ID & habitats' },
+        value: { 'zh-hans': 'No.137 · ハーベストバレー / メルトレイク野外', ja: 'No.137 · ハーベストバレー / メルトレイク', en: 'No.137 · Harvest Valley & Melt Lake' },
+      },
+      {
+        label: { 'zh-hans': '进化与掉落', ja: '進化・ドロップ', en: 'Evolution & drops' },
+        value: { 'zh-hans': '升级进化ブルーシィグナ；掉風切り羽/くちばし', ja: 'レベルアップでブルーシィグナへ進化', en: 'Evolves into ブルーシィグナ by leveling' },
+      },
+      {
+        label: { 'zh-hans': '战斗特性增益', ja: '固有特性', en: 'Combat trait' },
+        value: { 'zh-hans': '飛び散る水しぶき：特殊技叠全队水伤至+29%', ja: '飛び散る水しぶき（水ダメ+2.9%×最大10）', en: '+2.9% party Water DMG per stack (max 29%)' },
+      },
+      {
+        label: { 'zh-hans': '家园工种与待补', ja: '職種・準備中', en: 'Job & pending' },
+        value: { 'zh-hans': '水やり（浇水）；主动战斗技能在来源页尚为準備中', ja: '農園：水やり（戦闘・ファイト技は準備中）', en: 'Watering job · active skills pending' },
       },
     ],
   },

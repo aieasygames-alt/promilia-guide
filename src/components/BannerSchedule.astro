@@ -17,6 +17,9 @@ const copy = {
     officialBadge: '官方公告已核',
     pendingBadge: '第三方预告 · 待官宣',
     pityPrefix: '保底上限：',
+    countdownPrefix: '距截止 ',
+    countdownExpired: '已达截止时刻（以实机为准）',
+    deadlinesHeading: '12月与1月重点活动截止',
     charProfile: '查看角色前瞻与攻略',
     calcTitle: '12/17 跨期保底与票券试算',
     calcIntro: '输入当前同类限定池已垫抽数与手里存票，计算跨入下期后至多还需补足的抽数。',
@@ -45,6 +48,9 @@ const copy = {
     officialBadge: '公式告知',
     pendingBadge: '第三者予定 · 公式待ち',
     pityPrefix: '天井上限：',
+    countdownPrefix: '終了まで ',
+    countdownExpired: '終了時刻到達（ゲーム内で確認）',
+    deadlinesHeading: '12月・1月の主なイベント期限',
     charProfile: 'キャラ事前準備・ガイドを見る',
     calcTitle: '次回ガチャ天井引き継ぎ計算機',
     calcIntro: '現在の同種限定ガチャの経過回数と手持ち限定チケットを入力し、12/17 以降に天井まで最大あと何連必要か試算します。',
@@ -73,6 +79,9 @@ const copy = {
     officialBadge: 'Official notice',
     pendingBadge: 'Third-party schedule · Pending',
     pityPrefix: 'Hard pity: ',
+    countdownPrefix: 'Ends in ',
+    countdownExpired: 'Cutoff reached (verify in-game)',
+    deadlinesHeading: 'Upcoming Dec & Jan Deadlines',
     charProfile: 'View character guide & prep',
     calcTitle: 'Carryover & Ticket Shortfall Calculator',
     calcIntro: 'Enter your current pulls without a five-star in that same limited category and your saved limited tickets for that pool.',
@@ -115,6 +124,17 @@ const allBanners = [
                 {section.isOfficial ? copy.officialBadge : copy.pendingBadge}
               </span>
               <span class="badge badge-pity">{copy.pityPrefix}{item.pityCap}</span>
+              {section.isOfficial && 'endIso' in item && item.endIso && (
+                <span
+                  class="badge badge-countdown tabular-num"
+                  data-banner-countdown
+                  data-end-iso={item.endIso}
+                  data-prefix={copy.countdownPrefix}
+                  data-expired={copy.countdownExpired}
+                  data-locale={locale}
+                  hidden
+                ></span>
+              )}
             </div>
             <h4>{item.bannerName[locale]}</h4>
             <p class="featured-line">{item.featured[locale]}</p>
@@ -133,6 +153,31 @@ const allBanners = [
       </div>
     </div>
   ))}
+
+  <div class="deadline-strip" data-deadline-strip>
+    <h3>{copy.deadlinesHeading}</h3>
+    <div class="deadline-grid">
+      {scheduleData.decemberDeadlines.map(item => (
+        <div class="deadline-card" data-deadline-id={item.id}>
+          <div class="deadline-head">
+            <strong>{item.title[locale]}</strong>
+            {item.endIso && (
+              <span
+                class="badge badge-countdown tabular-num"
+                data-banner-countdown
+                data-end-iso={item.endIso}
+                data-prefix={copy.countdownPrefix}
+                data-expired={copy.countdownExpired}
+                data-locale={locale}
+                hidden
+              ></span>
+            )}
+          </div>
+          <time datetime={item.endIso}>{item.deadline[locale]}</time>
+        </div>
+      ))}
+    </div>
+  </div>
 
   <div class="pity-box" data-pity-calculator data-blank={copy.blank} data-invalid={copy.invalid} data-success={copy.success}>
     <h3>{copy.calcTitle}</h3>
@@ -229,6 +274,40 @@ const allBanners = [
       results.hidden = false;
     });
   });
+
+  const renderCountdowns = () => {
+    const now = Date.now();
+    document.querySelectorAll<HTMLElement>('[data-banner-countdown]').forEach((el) => {
+      el.dataset.countdownInit = '1';
+      const endMs = Date.parse(el.dataset.endIso || '');
+      if (Number.isNaN(endMs)) return;
+      const diffMs = endMs - now;
+      if (diffMs <= 0) {
+        el.textContent = el.dataset.expired || '';
+        el.classList.add('is-expired');
+        el.hidden = false;
+        return;
+      }
+      const totalMins = Math.floor(diffMs / 60000);
+      const days = Math.floor(totalMins / 1440);
+      const hours = Math.floor((totalMins % 1440) / 60);
+      const mins = totalMins % 60;
+      const prefix = el.dataset.prefix || '';
+      const loc = el.dataset.locale || 'zh-hans';
+      let spanText = '';
+      if (loc === 'ja') {
+        spanText = days > 0 ? `${prefix}${days}日${hours}時間` : `${prefix}${hours}時間${mins}分`;
+      } else if (loc === 'en') {
+        spanText = days > 0 ? `${prefix}${days}d ${hours}h` : `${prefix}${hours}h ${mins}m`;
+      } else {
+        spanText = days > 0 ? `${prefix}${days}天${hours}小时` : `${prefix}${hours}小时${mins}分`;
+      }
+      el.textContent = spanText;
+      el.hidden = false;
+    });
+  };
+  renderCountdowns();
+  setInterval(renderCountdowns, 60000);
 </script>
 
 <style>
@@ -307,6 +386,59 @@ const allBanners = [
   }
   .badge-pity {
     color: var(--muted);
+  }
+  .badge-countdown {
+    color: #1e4b3d;
+    background: var(--mint);
+    border-color: #9ec0ae;
+    font-weight: 600;
+  }
+  .badge-countdown.is-expired {
+    color: #7d4a0d;
+    background: #fcf6eb;
+    border-color: #d6b685;
+  }
+  .deadline-strip {
+    margin-top: 1.5rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid var(--line);
+  }
+  .deadline-strip h3 {
+    font-size: 1.05rem;
+    margin: 0 0 .75rem;
+  }
+  .deadline-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: .85rem;
+  }
+  .deadline-card {
+    min-width: 0;
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: .85rem 1rem;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: .4rem;
+    align-content: start;
+  }
+  .deadline-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: .45rem;
+  }
+  .deadline-head strong {
+    font-size: .92rem;
+    line-height: 1.45;
+    overflow-wrap: anywhere;
+  }
+  .deadline-card time {
+    font-size: .84rem;
+    color: var(--muted);
+    overflow-wrap: anywhere;
   }
   .schedule-card h4 {
     font-size: 1rem;
@@ -400,9 +532,10 @@ const allBanners = [
   }
   @media (max-width: 720px) {
     .schedule-grid,
+    .deadline-grid,
     .pity-fields,
     .pity-results {
-      grid-template-columns: 1fr;
+      grid-template-columns: minmax(0, 1fr);
     }
     .pity-actions .button {
       width: 100%;

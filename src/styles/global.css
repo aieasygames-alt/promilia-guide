@@ -914,6 +914,7 @@ html[lang="en"] .prose table { overflow-wrap: normal; }
 :root[data-theme="dark"] .wiki-roster-card,
 :root[data-theme="dark"] .wiki-quick-card,
 :root[data-theme="dark"] .schedule-card,
+:root[data-theme="dark"] .deadline-card,
 :root[data-theme="dark"] .quick-search-bar,
 :root[data-theme="dark"] .quick-search-shortcuts a,
 :root[data-theme="dark"] .quick-search-results a,
@@ -932,6 +933,8 @@ html[lang="en"] .prose table { overflow-wrap: normal; }
 :root[data-theme="dark"] .badge-new { background: #172e1e; color: #84dca0; border-color: #2b5938; }
 :root[data-theme="dark"] .badge-tier { background: #312814; color: #edd07e; border-color: #5d4b21; }
 :root[data-theme="dark"] .badge-db { background: #172936; color: #84c5f5; border-color: #2c4f69; }
+:root[data-theme="dark"] .badge-countdown { background: #173129; color: #7de0b6; border-color: #2a5b4a; }
+:root[data-theme="dark"] .badge-countdown.is-expired { background: #312515; color: #f0cf78; border-color: #5e4b22; }
 :root[data-theme="dark"] .button { color: #0b1614; font-weight: 700; }
 :root[data-theme="dark"] .button.secondary { color: var(--ink); border-color: var(--line); }
 :root[data-theme="dark"] .wiki-view-switch button[aria-pressed="true"],
