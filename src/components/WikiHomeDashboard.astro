@@ -243,16 +243,25 @@ const rosterCards = featuredIds.flatMap((id) => {
     border-top: 3px solid var(--green);
     border-radius: var(--radius);
     display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    min-width: 0;
+    max-width: 100%;
     gap: 20px;
+  }
+  .wiki-dashboard > * {
+    min-width: 0;
   }
   .wiki-search-box {
     display: grid;
+    grid-template-columns: minmax(0, 1fr);
     gap: 10px;
   }
   .wiki-search-form {
     display: flex;
     align-items: center;
     gap: 10px;
+    min-width: 0;
+    max-width: 100%;
     padding: 6px 6px 6px 14px;
     background: #fff;
     border: 1px solid #c5cec0;
@@ -263,7 +272,8 @@ const rosterCards = featuredIds.flatMap((id) => {
     box-shadow: 0 0 0 3px #2454471a;
   }
   .wiki-search-form input {
-    flex: 1;
+    flex: 1 1 0;
+    width: 0;
     min-width: 0;
     border: 0;
     outline: 0;
@@ -325,6 +335,7 @@ const rosterCards = featuredIds.flatMap((id) => {
     border-radius: 6px;
     background: #fbfcf8;
     display: grid;
+    grid-template-columns: minmax(0, 1fr);
     gap: 5px;
     align-content: start;
     color: var(--ink);
@@ -366,11 +377,13 @@ const rosterCards = featuredIds.flatMap((id) => {
   .wiki-ticker-card strong {
     font-size: 13px;
     line-height: 1.45;
+    overflow-wrap: anywhere;
   }
   .wiki-ticker-card span:last-child {
     font-size: 11px;
     color: var(--muted);
     line-height: 1.5;
+    overflow-wrap: anywhere;
   }
   .wiki-roster-head {
     display: flex;
@@ -431,6 +444,7 @@ const rosterCards = featuredIds.flatMap((id) => {
   .wiki-roster-info {
     min-width: 0;
     display: grid;
+    grid-template-columns: minmax(0, 1fr);
     gap: 4px;
   }
   .wiki-roster-info strong {
@@ -454,7 +468,7 @@ const rosterCards = featuredIds.flatMap((id) => {
       grid-template-columns: repeat(2, minmax(0, 1fr));
     }
     .wiki-ticker-grid {
-      grid-template-columns: 1fr;
+      grid-template-columns: minmax(0, 1fr);
     }
   }
   @media (max-width: 540px) {
@@ -471,7 +485,7 @@ const rosterCards = featuredIds.flatMap((id) => {
       font-size: 12px;
     }
     .wiki-roster-grid {
-      grid-template-columns: 1fr;
+      grid-template-columns: minmax(0, 1fr);
     }
   }
 </style>
