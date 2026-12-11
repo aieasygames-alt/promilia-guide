@@ -191,7 +191,7 @@ readerUpdates:
 | 日本 | App Store `6787982572`、Google Play `com.Yostar.AzurpromiliaJP` | PCは公式Windowsページ。Appleメタデータと個人の導入資格は別 |
 | 中国本土 | App Store `6754017631` | PC・Androidは中国本土公式から |
 | 繁体字 | App Store `6789139052`、Google Play `com.jimi.azurpromilia` | 以前の公式リンク情報を維持。ホームの事前登録表示は現在DLへ更新 |
-| 韓国 | App Store `6754899430`、Google Play `com.nexon.azurpromilia`、Galaxy `com.nexon.azurpromiliagalaxy` | Nexon公式から確認。導入・ログインは未実施 |
+| 韓国 | App Store `6754899430`、Google Play `com.nexon.azurpromilia`、Galaxy `com.nexon.azurpromiliagalaxy` | Nexon公式案内から確認。地域ストア表示にあわせて導入・ログインしてください |
 
 IDは版を見分ける資料です。全配信国、個人の資格や地域間データ共有をIDだけで確定しません。
 

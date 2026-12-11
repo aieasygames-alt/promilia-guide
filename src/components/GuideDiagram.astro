@@ -1,0 +1,176 @@
+---
+import type { Locale } from '../lib/content';
+
+export type DiagramKind = 'banner' | 'regions' | 'home' | 'combat' | 'support';
+
+interface Props {
+  locale: Locale;
+  kind: DiagramKind;
+}
+
+const { locale, kind } = Astro.props;
+const ja = locale === 'ja';
+const en = locale === 'en';
+
+const copy: Record<DiagramKind, {
+  kicker: string;
+  title: string;
+  caption: string;
+  nodes: string[];
+}> = {
+  banner: {
+    kicker: 'BANNER & PITY FLOW',
+    title: en ? 'Separate ticket types and pity counters' : ja ? 'チケット種別と天井カウントの切り分け' : '三类卡池票券与保底继承关系图',
+    caption: en
+      ? 'Original schematic: Limited Character (90), Limited Anima (80) and Beginner/Standard pools never share pity or tickets.'
+      : ja
+        ? 'オリジナル図解：限定キャラ（90回）・限定アニマ（80回）・始源/常設はチケットと天井カウントを合算しません。'
+        : '原创结构图解：限定角色（90抽）、限定灵子（80抽）与新手/常驻池的票券与保底计数彼此独立、互不合并。',
+    nodes: en
+      ? ['Limited Character\n90-pull guarantee · Carries over', 'Limited Anima\n80-pull guarantee · Carries over', 'Beginner / Standard\n8 for 10 (30 max) · Separate']
+      : ja
+        ? ['限定キャラ観測\n最大90回天井・同種へ引継', '限定アニマ観測\n最大80回天井・同種へ引継', '始源・常設観測\n8枚10連(30回)・独立計算']
+        : ['限定角色池（璀璨/煌）\n90抽保底 · 同类池继承', '限定灵子池（析光）\n80抽保底 · 同类池继承', '新手 / 常驻池（纯粹/無垢）\n8张十连(30上限) · 独立计数'],
+  },
+  regions: {
+    kicker: 'REGIONAL EDITIONS & CROSS-SAVE',
+    title: en ? 'Server regions and account boundaries' : ja ? '地域別サーバーとアカウント・クロスセーブ境界' : '各地区服务器、账号体系与跨端同步边界',
+    caption: en
+      ? 'Original schematic: Cross-save applies within the same regional edition and publisher account, not across different server regions.'
+      : ja
+        ? 'オリジナル図解：クロスセーブは同一地域・同一アカウント内のみ有効で、地域をまたいだデータ共有はできません。'
+        : '原创结构图解：跨端进度共享仅限同一发行地区与同一平台/官方账号内生效，不同地区服务器之间账号与数据不互通。',
+    nodes: en
+      ? ['China / Japan / KR / TW\nLaunched Nov 26 · Separate IDs', 'Same-Region Cross-Save\nPC ↔ Android / iOS / Harmony', 'SEA & English Target\nPlayPark SEA · EN Summer 2027']
+      : ja
+        ? ['中国本土・日本・韓国・繁中\n11/26公開 · 各地域で別アカウント', '同一地域内のクロスセーブ\nPC ↔ Android / iOS 共有', 'SEA・英語版（別枠）\nPlayPark SEA / 英語2027夏目標']
+        : ['国服 / 日服 / 韩服 / 繁中\n11/26上线 · 各区账号独立', '同区同账号跨端同步\nPC ↔ 手机官方端互通', '东南亚 & 英语版（独立）\nPlayPark SEA / 英语目标2027夏'],
+  },
+  home: {
+    kicker: 'FARM ORDER & RANCH LOOP',
+    title: en ? 'From order demand to production and ranch upkeep' : ja ? '注文要求から生産ライン・牧場管理までの循環' : '家园订单生产、原料倒推与牧场分工闭环',
+    caption: en
+      ? 'Original schematic: Verify recipe unlocks and field plots first, assign grazing producers separately from care workers, and track food supply.'
+      : ja
+        ? 'オリジナル図解：レシピ開放と耕作地を先に確認し、生産個体と世話担当を分けて食料残量を維持します。'
+        : '原创结构图解：先看订单需求与心得解锁，再确认开地与种子顺序；放养产出奇波与牧场照料监工分开指派并留意餐桌耗粮。',
+    nodes: en
+      ? ['1. Order & Market\nCheck demand & unlocks', '2. Fields & Recipes\nPlot, seed order & batch calc', '3. Ranch & Food\nProducer vs. Care · Table stock']
+      : ja
+        ? ['1. 注文・相場確認\n必要数と心得開放を先に確認', '2. 畑・加工ライン\n耕作・種順・必要バッチ試算', '3. 牧場・食料維持\n産出役と世話役を分けて管理']
+        : ['1. 订单与行商行情\n先核对需求数与心得解锁', '2. 田地与加工台\n开地、排种与批数用量试算', '3. 牧场分工与餐桌\n产出与照料分开 · 保障食物库存'],
+  },
+  combat: {
+    kicker: 'COMBAT & MARK ROTATION',
+    title: en ? 'Elemental mark setup, burst window and troubleshooting' : ja ? '刻印供給・主力バースト・詰まり切り分けの順序' : '战斗配队循环、印记供给与卡点排查顺序',
+    caption: en
+      ? 'Original schematic: Prepare matching elemental marks and survival support before switching to your main attacker, and resolve activation bugs before farming gear.'
+      : ja
+        ? 'オリジナル図解：支援とキボで刻印・耐久を整えてから主力へ交代し、発動条件と命中を確認した上で装備を比較します。'
+        : '原创结构图解：先由辅助与奇波铺好对应元素印记并稳住生存，再切主力打爆发；卡关时先排查触发与命中条件，再投入装备素材。',
+    nodes: en
+      ? ['1. Marks & Break\nSupport / Kibo supply marks', '2. Buff & Window\nVerify trigger conditions & CD', '3. Attacker Burst\nSpend marks for EX / Charged']
+      : ja
+        ? ['1. 刻印・ブレイク\n支援・キボで必要刻印を用意', '2. バフ発動確認\n発動条件とクールタイム確認', '3. 主力バースト\n刻印を消費してEX・強化攻撃']
+        : ['1. 辅助铺印与破韧\n队友与奇波提供所需元素印记', '2. 确认套装/灵子触发\n核对技能条件、冷却与生存', '3. 主力进场爆发\n消耗印记触发 EX 与派生重击'],
+  },
+  support: {
+    kicker: 'FOUR-STAGE TROUBLESHOOTING',
+    title: en ? 'Isolate the stage before reinstalling or reporting' : ja ? '再インストールや問い合わせ前の4段階切り分け' : '登录、安装与闪退四阶段排查路径图',
+    caption: en
+      ? 'Original schematic: Separate server status, account verification, launcher/resource checks and runtime crashes so each fix targets the actual cause.'
+      : ja
+        ? 'オリジナル図解：メンテナンス・認証・ファイル検証・実行時クラッシュのどの段階かを切り分けて対処します。'
+        : '原创结构图解：依次区分开服维护、账号实名、启动器文件校验与游玩闪退，避免盲目重装或错配官方客服入口。',
+    nodes: en
+      ? ['1. Service & Region\nCheck official server notices', '2. Account & Storage\nVerify ID, channel & free space', '3. Files & Runtime\nRepair files vs. crash report']
+      : ja
+        ? ['1. 配信・メンテ確認\n対象地域の公式告知を確認', '2. 認証・空き容量\nアカウント種別と推奨容量確認', '3. 検証・クラッシュ\n再検証と公式サポート窓口へ']
+        : ['1. 核对维护与地区\n先看所玩服官方公告与入口', '2. 检查账号与空间\n确认实名/渠道与目标盘余量', '3. 校验或闪退记录\n重验文件 vs. 附截图联系客服'],
+  },
+};
+
+const data = copy[kind];
+---
+<figure class="guide-diagram" data-guide-diagram={kind}>
+  <div class="diagram-head">
+    <span class="diagram-kicker">{data.kicker}</span>
+    <strong class="diagram-title">{data.title}</strong>
+  </div>
+  <svg viewBox="0 0 820 156" role="img" aria-label={data.title} class="diagram-svg">
+    <defs>
+      <marker id={`arrow-${kind}`} viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+        <path d="M 0 1 L 10 5 L 0 9 z" fill="currentColor" />
+      </marker>
+    </defs>
+    {data.nodes.map((node, i) => {
+      const x = 14 + i * 272;
+      const lines = node.split('\n');
+      return (
+        <g>
+          <rect x={x} y="16" width="248" height="120" rx="8" class="diagram-box" />
+          <text x={x + 124} y="62" text-anchor="middle" class="diagram-node-title">{lines[0]}</text>
+          <text x={x + 124} y="94" text-anchor="middle" class="diagram-node-sub">{lines[1]}</text>
+          {i < 2 && <line x1={x + 252} y1="76" x2={x + 268} y2="76" class="diagram-arrow" marker-end={`url(#arrow-${kind})`} />}
+        </g>
+      );
+    })}
+  </svg>
+  <figcaption>{data.caption}</figcaption>
+</figure>
+<style>
+  .guide-diagram {
+    margin: 1.75rem 0;
+    padding: 1.25rem;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+  }
+  .diagram-head {
+    display: grid;
+    gap: .25rem;
+    margin-bottom: .9rem;
+  }
+  .diagram-kicker {
+    font-size: .72rem;
+    letter-spacing: .12em;
+    color: var(--green);
+    font-weight: 700;
+  }
+  .diagram-title {
+    font-size: 1.02rem;
+    color: var(--ink);
+  }
+  .diagram-svg {
+    width: 100%;
+    height: auto;
+    display: block;
+    color: var(--green);
+  }
+  .diagram-box {
+    fill: var(--paper);
+    stroke: var(--line);
+    stroke-width: 1.5;
+  }
+  .diagram-node-title {
+    fill: var(--green);
+    font-size: 12.5px;
+    font-weight: 700;
+    font-family: var(--sans);
+  }
+  .diagram-node-sub {
+    fill: var(--muted);
+    font-size: 10.5px;
+    font-family: var(--sans);
+  }
+  .diagram-arrow {
+    stroke: var(--green);
+    stroke-width: 2;
+  }
+  .guide-diagram figcaption {
+    margin-top: .8rem;
+    font-size: .84rem;
+    color: var(--muted);
+    line-height: 1.65;
+  }
+</style>

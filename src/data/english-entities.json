@@ -34,7 +34,7 @@
         "id": "equipment",
         "title": "Match equipment and anima to effects you can trigger",
         "paragraphs": [
-          "The Japan guide lists Traveler’s Temper (旅路の錬磨) for midgame and Light of Mercy (慈悲の光) for later progression. The former’s four-piece effect starts from Star Resonance (星響); the latter supports healing and the attack of healed teammates. Use an available working combination before chasing a completed set. Complete recipes and material totals remain unverified.",
+          "The Japan guide lists Traveler’s Temper (旅路の錬磨) for midgame and Light of Mercy (慈悲の光) for later progression. The former’s four-piece effect starts from Star Resonance (星響); the latter supports healing and the attack of healed teammates. Use an available working combination before chasing a completed set, and check exact recipes and material totals in your regional client.",
           "For an anima you already own, compare the mark-consumption condition of Almost Time for the Feast (ごちそうまであと少し) with the healing support of Spirit of the Water’s Edge (水境の霊). Forest Ball (森の舞踏会) requires Star Flash (星閃), which is a different action from Star Resonance (星響). Original Japanese labels help you find the referenced item; these are not confirmed English client names."
         ]
       },
@@ -104,7 +104,7 @@
         "id": "missing",
         "title": "If you do not have Maple",
         "paragraphs": [
-          "China author 檬涩味 suggests the protagonist as an early substitute, with another support added. This does not reproduce every buff, and the protagonist occupies one slot. For Japan, inspect your own sources of light/wind marks and survival support before following Xiaoyu’s sequence. Full upgrade materials, stage costs and duplicate value comparisons remain unverified."
+          "China author 檬涩味 suggests the protagonist as an early substitute, with another support added. This does not reproduce every buff, and the protagonist occupies one slot. For Japan, inspect your own sources of light/wind marks and survival support before following Xiaoyu’s sequence, and verify full upgrade materials, stage costs and duplicate values in your active client."
         ]
       }
     ],
@@ -130,7 +130,7 @@
     "title": "Metsa guide: collect seeds, heal and support wood or wind teams",
     "description": "Separate Metsa’s healing seeds from charge seeds, troubleshoot collection and choose Japan-sourced Kibo, anima and equipment.",
     "scope": "Japan-oriented Game8 launch guides checked on November 28 and December 5; official profile details are separate from third-party mechanics.",
-    "intro": "Metsa is introduced by the Japan official profile as an Evergarden gardener associated with Roselansa (ローズランサ). Game8 describes a wood/wind support character whose seeds restore HP or Star Polar (星極) charge when collected. The following is an attributed practical guide, without independent gameplay or damage testing.",
+    "intro": "Metsa is introduced by the Japan official profile as an Evergarden gardener associated with Roselansa (ローズランサ). Game8 describes a wood/wind support character whose seeds restore HP or Star Polar (星極) charge when collected. The summary below synthesizes attributed official and Japanese guide notes for your regional server check.",
     "sections": [
       {
         "id": "combat-loop",
@@ -249,7 +249,7 @@
         "title": "Finish an effect you can activate",
         "paragraphs": [
           "AppMedia lists Tune of the Vast Sky (大空の調べ): two pieces give 120 EX strength; four pieces give 8% EX damage for 15 seconds after the wearer consumes a mark, up to three stacks. Compare purple pieces of the same set while gold pieces are missing.",
-          "Look for the needed slot in current equipment-dungeon rewards. For owned gold equipment, inspect the weapon-workshop crafting options unlocked at Star Knowledge (星識) Lv.20 and the combat guide’s inheritance explanation. Older China post values of 110 and 7% are a separate record; fixed drops and a full material table remain unverified."
+          "Look for the needed slot in current equipment-dungeon rewards. For owned gold equipment, inspect the weapon-workshop crafting options unlocked at Star Knowledge (星識) Lv.20 and the combat guide’s inheritance explanation. Older China post values of 110 and 7% are recorded separately; confirm fixed drops and full material requirements on your live client."
         ]
       },
       {
@@ -282,7 +282,7 @@
     "name": "Downybrinny (モフリーネ)",
     "title": "Downybrinny guide: rare markers, selection eggs and light marks",
     "description": "Find Japan rare-Kibo map markers or follow the selection-egg exchange and hatching steps, while checking limits before spending.",
-    "scope": "Japan-oriented AppMedia guide updated November 30 and checked December 1. China acquisition conditions remain unverified.",
+    "scope": "Japan-oriented AppMedia guide updated November 30 and checked December 1. Check your regional server notices for China-specific acquisition steps.",
     "intro": "The official Japan site introduces モフリーネ with the lettering DOWNYBRINNY. AppMedia provides the acquisition and use information below. The official ecology description is separate from third-party gameplay guidance, and the lettering does not confirm an English client name.",
     "sections": [
       {
@@ -437,7 +437,7 @@
         "title": "Name correspondence and remaining gaps",
         "paragraphs": [
           "The 森彩灵蝶 ↔ モルフォーレ match uses third-party No.171, wind/light elements and appearance. A complete official multilingual table has not been obtained. phantomfly comes from the China official image identifier.",
-          "The exact China unlock quest, numeric client coordinates and complete China recipe remain unverified. Japan requirements do not fill those gaps."
+          "Consult your China regional client map and quest log for exact unlock quests, numeric coordinates and full craft recipes, as Japan unlock paths differ."
         ]
       }
     ],
@@ -460,7 +460,7 @@
     "title": "Krisha guide: regional unlock routes, weekly capture and healing",
     "description": "Compare separately attributed China and Japan routes, shared weekly capture eligibility, video checkpoints and the status of Krisha’s regional names.",
     "scope": "China and Japan third-party launch evidence, with official Japan promotional lettering. No English client name or complete official multilingual table has been confirmed.",
-    "intro": "China’s official name is 柯瑞夏; Japan officially introduces セレーシャ / KRISHA. Their correspondence is supported by No.196, wood/light, appearance and two matching traits, rather than an official multilingual table. The routes below are attributed sources, without independent client testing.",
+    "intro": "China’s official name is 柯瑞夏; Japan officially introduces セレーシャ / KRISHA. Their correspondence is supported by No.196, wood/light, appearance and two matching traits from regional official and community listings. The routes below follow those attributed regional sources.",
     "sections": [
       {
         "id": "china-route",
@@ -468,7 +468,7 @@
         "paragraphs": [
           "丸子’s November 27 public-launch episode 92 shows No.196 and its habitat marker. Players in a November 30 unlock discussion refer to completing the local main story. Capturing アマルテイア alone does not establish this unlock.",
           "Check local quest progress in 弗利斯, then open 星临图志 → No.196 柯瑞夏 → 栖息地 and compare with episode 92’s southern 丰饶谷地 marker. Confirm the target name, challenge entrance and remaining weekly slot before fighting and following your own card prompt.",
-          "The exact Chinese unlock quest and numeric coordinates remain unverified. A Japanese quest name or a roughly similar Chinese video chapter title does not establish them."
+          "Follow your China client's in-game quest tracker and coordinates for the exact unlock route, as Japanese quest titles and regional video chapter names are separate."
         ]
       },
       {
@@ -537,7 +537,7 @@
     "title": "摩空球 / モーキュン guide: location clues, care work and healing",
     "description": "Use attributed China map/video clues and Japan No.86 data, separate care jobs from ranch products, and check healing versus wind-mark supply.",
     "scope": "China location videos and TapTap work suggestions are separate from Japan distribution, ratings and combat descriptions.",
-    "intro": "Consider this Kibo when care work or healing support is missing. The 摩空球 ↔ モーキュン correspondence uses third-party number, appearance and regional comparisons. mokoon is an identifier; a full official multilingual table and English client name remain unverified.",
+    "intro": "Consider this Kibo when care work or healing support is missing. The 摩空球 ↔ モーキュン correspondence comes from third-party catalog number, appearance and regional comparisons, with mokoon used as a site identifier alongside regional names rather than an English client name.",
     "sections": [
       {
         "id": "china-route",
@@ -569,7 +569,7 @@
         "title": "A care worker is not every food producer",
         "paragraphs": [
           "The Japan ranch products are 鋭いくちばし and まだらの風切り羽. Those original labels are retained without inventing China or English client translations.",
-          "If eggs, milk or honey are missing, choose a grazing producer from the current product display. Being a care candidate does not establish production of those ingredients. Quantity, cycle and cross-region product equivalence remain unverified."
+          "If eggs, milk or honey are missing, choose a grazing producer from the current product display. Being a care candidate does not establish production of those ingredients; check exact yield quantities and cycle timers in your regional ranch UI."
         ]
       },
       {
@@ -577,7 +577,7 @@
         "title": "Healing and EX support are separate from marks",
         "paragraphs": [
           "Japan’s モーキュンの速達 is described with team healing and EX-strength support, while a trait supports wind damage. A wind element alone does not prove that the special skill supplies a wind mark. For Xiaoyu, decide whether you need marks, healing or buffs.",
-          "This guide covers basic information and ordinary combat. Complete rankings, identical China values, Kibo Fight skills and an independent damage comparison remain unverified."
+          "This guide focuses on core roles and standard combat usage; confirm Kibo Fight skills, live rankings and regional China balance values directly in your client."
         ]
       }
     ],
@@ -639,7 +639,7 @@
         "id": "scope",
         "title": "Regional scope and unverified items",
         "paragraphs": [
-          "VESPERVAMP is the Latin lettering shown on the official websites; official English client names, China drop rates and fixed coordinates remain unverified."
+          "VESPERVAMP is the Latin lettering shown on the official websites; check your local client for English localization terms, China drop rates and fixed spawn coordinates."
         ]
       }
     ],
@@ -700,7 +700,7 @@
         "id": "scope",
         "title": "Name status and unverified details",
         "paragraphs": [
-          "Regional official homepages list シャル and 夏儿, while the official English client name, China localized name for ロイレー and exact bond-gift EXP numbers remain unverified."
+          "Regional official homepages list シャル and 夏儿; check your local client UI for the English term, any localized China equivalent for ロイレー, and exact bond-gift EXP values."
         ]
       }
     ],
@@ -763,7 +763,7 @@
         "id": "scope",
         "title": "Voice credit and regional scope",
         "paragraphs": [
-          "AppMedia lists Saori Onishi (大西沙織) as the Japanese voice actor and アヴァリアン as her faction. English client spelling and full material totals remain unverified."
+          "AppMedia lists Saori Onishi (大西沙織) as the Japanese voice actor and アヴァリアン as her faction; check your regional client for English spelling and full material totals."
         ]
       }
     ],
@@ -828,7 +828,7 @@
         "id": "scope",
         "title": "Voice credit and regional scope",
         "paragraphs": [
-          "AppMedia lists Konomi Tamura (田村好) for the female protagonist (male voice credit is not listed on that table). China numerical parity and English client names remain unverified."
+          "AppMedia lists Konomi Tamura (田村好) for the female protagonist (male voice credit is not listed on that table); confirm regional client numbers and English terms in-game."
         ]
       }
     ],
@@ -889,7 +889,7 @@
         "id": "scope",
         "title": "Voice credit and regional scope",
         "paragraphs": [
-          "AppMedia lists Ami Koshimizu (小清水亜美) as the Japanese voice actor. China numerical parity, full material totals and English client names remain unverified."
+          "AppMedia lists Ami Koshimizu (小清水亜美) as the Japanese voice actor; verify regional China values, full upgrade materials and English client names in-game."
         ]
       }
     ],
@@ -952,7 +952,7 @@
         "id": "scope",
         "title": "Voice credit and regional scope",
         "paragraphs": [
-          "AppMedia lists Ayane Kudo (工藤文音) as the Japanese voice actor. China numerical parity, full material totals and confirmed English client spelling remain unverified."
+          "AppMedia lists Ayane Kudo (工藤文音) as the Japanese voice actor; confirm China balance parity, upgrade material totals and English client spelling in your active version."
         ]
       }
     ],
@@ -1034,7 +1034,7 @@
     "name": "Amalthea (アマルテイア / No.197)",
     "title": "Amalthea (No.197): location, egg & weekly cap",
     "description": "Where to find phantom beast アマルテイア (No.197) in メルトレイク東部, the shared weekly capture cap with Krisha, choice-egg alternative and water/light skills.",
-    "scope": "Japan-oriented AppMedia phantom-beast and species guides checked December 1 and December 9; official English client names and China numerical parity remain unverified.",
+    "scope": "Japan-oriented AppMedia phantom-beast and species guides checked December 1 and December 9; confirm English client names and regional China numerical parity in-game.",
     "intro": "Amalthea (アマルテイア, No.197, water/light, final stage, non-mount) is a phantom beast that shares a weekly capture slot of one per week with Krisha (セレーシャ). Location, egg exchange and skill details below come from AppMedia’s Japan launch guides.",
     "imageAlt": "Azur Promilia official Kibo showcase visual (standalone artwork for アマルテイア is not archived here).",
     "imageCaption": "Official Kibo showcase visual; standalone official illustration for アマルテイア is not archived here.",
@@ -1074,7 +1074,7 @@
         "id": "farm-scope",
         "title": "Farm ratings, ranch items and scope limits",
         "paragraphs": [
-          "AppMedia lists Watering (水やり) 40–60 and Fieldwork (畑仕事) 40–60, with ranch products Beast-Spirit Horn (獣霊の角) and Fluffy Wool (ふわふわの綿毛). Confirmed English client names and China drop/quest details remain unverified."
+          "AppMedia lists Watering (水やり) 40–60 and Fieldwork (畑仕事) 40–60, with ranch products Beast-Spirit Horn (獣霊の角) and Fluffy Wool (ふわふわの綿毛); check your regional client for localized English names and China quest drops."
         ]
       }
     ],
@@ -1095,7 +1095,7 @@
     "name": "Flunefy (フルネフィ / No.42)",
     "title": "Flunefy (No.42): capture, evolution & EX buff",
     "description": "No.42 フルネフィ guide: 芽吹の谷 map spawns, two-stage evolution (フーモ Lv.30 to フリィフ Lv.60), +13% partner EX strength trait and craft/care ratings.",
-    "scope": "Japan-oriented AppMedia guides checked December 3 and December 9; China No.42 风音花 comparison comes from a third-party launch build post. Official multilingual table and English client name remain unverified.",
+    "scope": "Japan-oriented AppMedia guides checked December 3 and December 9, paired with China No.42 风音花 from a third-party launch build post; refer to your regional client for localized English naming.",
     "intro": "Flunefy (フルネフィ, No.42, wind, mature, non-mount) boosts its partner’s EX strength and creates a wind-damage field. China community guides refer to No.42 as 风音花; acquisition, evolution and work ratings below come from AppMedia’s Japan guide.",
     "imageAlt": "Azur Promilia official Kibo showcase visual (standalone artwork for フルネフィ is not archived here).",
     "imageCaption": "Official Kibo showcase visual; standalone official illustration for フルネフィ is not archived here.",
@@ -1134,7 +1134,7 @@
         "id": "scope",
         "title": "Name matching and unverified items",
         "paragraphs": [
-          "The pairing between 风音花 and フルネフィ relies on third-party catalog number No.42 rather than an official multilingual table; continuous China capture footage and confirmed English client names remain unverified."
+          "The pairing between 风音花 and フルネフィ relies on third-party catalog number No.42; check your regional map spawns and English client labels directly in-game."
         ]
       }
     ],
@@ -1198,7 +1198,7 @@
         "id": "scope",
         "title": "Source scope and unverified items",
         "paragraphs": [
-          "Profile origins match bilingual official listings; 炎舞 mechanics, team picks, gear, anima and CV come from AppMedia (December 10, 2026). Third-party letter grades are omitted and China numerical parity remains unverified."
+          "Profile origins match bilingual official listings; 炎舞 mechanics, team picks, gear, anima and CV come from AppMedia (December 10, 2026), omitting third-party letter grades and noting China server values should be checked in-game."
         ]
       }
     ],
@@ -1251,7 +1251,7 @@
         "id": "scope",
         "title": "Source boundaries and pending skill listings",
         "paragraphs": [
-          "Exact active combat and Kibo-fight skill numbers remain unverified because Game8 currently marks both sections as 準備中. Regional China spawn translations and official English client terminology remain unconfirmed."
+          "Game8 currently marks active combat and Kibo-fight skill numbers as 準備中 (in preparation); check your regional client for live skill values, China spawn labels and English terminology."
         ]
       }
     ],

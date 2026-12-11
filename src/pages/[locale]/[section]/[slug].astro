@@ -21,6 +21,7 @@ import { sources, claims } from '../../../lib/facts';
 import { effectiveSourceRefs, publicationIssues } from '../../../lib/editorial.mjs';
 import RelatedQuestions from '../../../components/RelatedQuestions.astro';
 import PlanningTools from '../../../components/PlanningTools.astro';
+import GuideDiagram, { type DiagramKind } from '../../../components/GuideDiagram.astro';
 import BannerSchedule from '../../../components/BannerSchedule.astro';
 import RegionFocusBar from '../../../components/RegionFocusBar.astro';
 import HomeWorkforce from '../../../components/HomeWorkforce.astro';
@@ -54,6 +55,13 @@ const isRedeemCodes = !en && data.contentId === 'redeem-codes';
 const compactFacts = !en && data.claimRefs.length > 0;
 const [featureVisual, ...additionalVisuals] = pageVisuals(articlePath(data));
 const planningKind = data.contentId === 'home' ? 'home' : data.contentId === 'combat' ? 'combat' : data.contentId === 'kibo-guide' ? 'capture' : undefined;
+const diagramKind: DiagramKind | undefined =
+  ['banner-rules', 'banner-schedule'].includes(data.contentId) ? 'banner'
+  : ['global-release', 'platforms'].includes(data.contentId) ? 'regions'
+  : ['download', 'support'].includes(data.contentId) ? 'support'
+  : data.contentId === 'home' ? 'home'
+  : data.contentId === 'combat' ? 'combat'
+  : undefined;
 const toc = [
   ...(en && data.contentId === 'global-release' ? [{ id: 'english-release-answer', text: 'Global English release date' }] : []),
   ...(data.contentId === 'global-release' ? [{ id: 'regional-gateway-title', text: en ? 'Official regional entries' : locale === 'ja' ? '地域別の公式入口' : '各地区官方入口' }] : []),
@@ -83,6 +91,7 @@ const schema = [
       {en && data.contentId === 'redeem-codes' && <EnglishCodeStatus/>}
       {data.contentId === 'banner-schedule' && <BannerSchedule locale={locale}/>}
       {planningKind && <PlanningTools locale={locale} kind={planningKind}/>}
+      {diagramKind && <GuideDiagram locale={locale} kind={diagramKind}/>}
       {['banner-rules', 'banner-schedule', 'resources', 'reroll', 'home', 'kibo-guide'].includes(data.contentId) && <RegionFocusBar locale={locale}/>}
       <div class="prose"><Content/></div>
       {data.contentId === 'home' && <HomeWorkforce locale={locale}/>}
