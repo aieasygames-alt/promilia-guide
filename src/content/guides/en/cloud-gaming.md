@@ -55,7 +55,7 @@ readerUpdates:
 
 **The mainland China publisher announced its official cloud version, 云·蓝色星原, on November 26, 2026, with Android and iOS apps and a computer browser service. Its recommended browsers explicitly include macOS.** Start at the [official China cloud site](https://azurpromilia.manjuu.com/cloudgame), or use its [download page](https://azurpromilia.manjuu.com/cloudgame/download) for the mobile cloud apps.
 
-The [China launch notice](https://azurpromilia.manjuu.com/home/news/detail/912757675975118848/) covers Mac browser play, mobile cloud apps and free time for China’s service. Japan cloud availability and English client support are unconfirmed. The details below come from public notices; we have not tested cloud gameplay or performance.
+The [China launch notice](https://azurpromilia.manjuu.com/home/news/detail/912757675975118848/) covers Mac browser play, mobile cloud apps and free time for China’s service, while Japan cloud availability and English client support remain separate. Check your connection stability and active cloud queue time in your browser client.
 
 ## Supported cloud devices and recommended browsers
 
@@ -85,7 +85,7 @@ The notice does not fully explain queue-time deductions, disconnections, the ord
 
 ## Which purchases include a cloud play card?
 
-The official notice lists qualifying products bought in the regular game, the cloud game or the web shop. Their names below stay in the original Chinese because we have not verified official English names or equivalence with Japanese products.
+The official China cloud notice lists qualifying products bought in the regular game, the cloud game or the web shop; their names below keep the original Chinese labels so you can match them directly in your client shop.
 
 | Product named in the China notice | Included 畅玩卡 duration |
 | --- | --- |

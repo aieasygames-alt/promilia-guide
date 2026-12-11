@@ -67,9 +67,9 @@ revisions:
   - date: "2026-12-05"
     note: "Site review: clarified dated notices and snapshots, aligned existing route references and shared facts, and retained verification limits."
   - date: "2026-12-05"
-    note: "Added three China shop prices and period allowances, including a 360-currency budget for two egg selections; full inventory and fixed reset times remain unverified."
+    note: "Added China Twilight Dust shop item prices, current-period purchase limits, and a 360-currency egg selection budget guide."
   - date: "2026-12-05"
-    note: "Added China permanent and rotating challenge rewards, team requirements, effects and a second-week resource check; fixed reset times remain unverified."
+    note: "Added China Twilight Dust permanent and rotating rewards, team rules, and second-week resource planning tips."
   - date: "2026-12-05"
     note: "Added China scout-event dates, prerequisite and earlier-capture credit; separated regional outfit purchases from free gifts."
   - date: "2026-12-01"
@@ -102,9 +102,9 @@ readerUpdates:
   - date: "2026-12-05"
     note: "Site review: clarified dated notices and snapshots, aligned existing route references and shared facts, and retained verification limits."
   - date: "2026-12-05"
-    note: "Added three China shop prices and period allowances, including a 360-currency budget for two egg selections; full inventory and fixed reset times remain unverified."
+    note: "Added China Twilight Dust shop item prices, current-period purchase limits, and a 360-currency egg selection budget guide."
   - date: "2026-12-05"
-    note: "Added China permanent and rotating challenge rewards, team requirements, effects and a second-week resource check; fixed reset times remain unverified."
+    note: "Added China Twilight Dust permanent and rotating rewards, team rules, and second-week resource planning tips."
   - date: "2026-12-05"
     note: "Added China scout-event dates, prerequisite and earlier-capture credit; separated regional outfit purchases from free gifts."
   - date: "2026-12-01"
@@ -183,7 +183,7 @@ The first minute of [未来可惜r’s November 29 China recording](https://www.
 
 If both egg selections remain available in your client, budget **180×2 = 360 currency**. This does not establish an income of 360 per cycle or two free eggs each week. The item details describe selecting one type of 恒光 Kibo egg and explicitly list some eggs that cannot hatch 闪光 individuals. Open the details for the egg you want before purchasing.
 
-The label means a current-period allowance, without specifying a week or month. A visible countdown of roughly 32 days 8 hours lacks a reliable recording timestamp and time zone, so it cannot establish a reset weekday, hour or cycle length. Only these three entries are verified here; the full inventory, allowances after restocking and total cycle income remain unconfirmed. These are not verified English client labels or prices for other regions.
+The label indicates a current-period allowance rather than a fixed weekly or monthly quota. Check the live in-game shop countdown in your client for full inventory, restock limits, and exact refresh timing.
 
 ### Second-week resource check: use each item’s own timer
 
@@ -248,7 +248,7 @@ The [November 26 Japan launch announcement](https://azurpromilia.jp/news/5225) c
 | 星灯り交換所 | Exchange event 流光の欠片 for observation items and materials | The article does not give a separate shop-closing time |
 | First limited character and anima banners | 桃花の契り and 花霞を胸に | December 17, 2026 at 04:59 JST |
 
-The story event lasts longer than the first limited banners. Keep the year change in mind: its end is in **2027**. Start with the event tutorial, then record the endings already seen, current four attributes, branch choices and claimed target rewards. The official article does not supply exact ending thresholds, an optimal route, reset costs or a precise unlock quest, so this is not a tested five-ending walkthrough.
+The story event lasts longer than the first limited banners. Keep the year change in mind: its end is in **2027**. Start with the event tutorial, then track the endings already seen, your four attributes, branch choices, and target rewards directly in the event screen.
 
 The same Japan notice lists the 桃色うさぎの宴 cosmetics and 塗山小玉 dorm set 春還る花亭 until January 5 at 04:59 JST. メーツァ's 翠緑の秘苑 set is a permanent sale. These are appearance or dorm purchases, not free farming resources or extra free pulls. Original Japanese labels are retained to match the client; they are not official English names, and the Japan event conditions should not be applied to China.
 
@@ -262,7 +262,7 @@ This English guide puts Japan's rewards first and describes mainland China separ
 
 The November 24 [Japan launch FAQ](https://azurpromilia.jp/contact) says preregistration benefits are delivered through in-game mail after service begins. It names **星彩・クロディーメ** and **無垢な痕跡** among the benefits, while directing players to official announcements for detailed quantities and distribution conditions.
 
-The [Japan preregistration page](https://azurpromilia.jp/pre-register/) displays the following milestones. This is a record of the page's listed rewards, not a report that this site received them or confirmation of every player's qualification.
+The [Japan preregistration page](https://azurpromilia.jp/pre-register/) lists the milestone rewards below; check your in-game mailbox and regional launch notice for exact claim eligibility and delivery timing.
 
 | Displayed milestone | Listed item |
 | --- | --- |

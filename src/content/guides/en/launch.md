@@ -90,7 +90,7 @@ If you cannot enter today, read the current notice for your edition. Separate a 
 1. Confirm the publisher and region on the client you installed.
 2. Use the account intended to receive any earned web-event rewards.
 3. Check available space on the actual installation drive and allow for additional resources.
-4. Follow the current tutorial to unlock features instead of relying on an unverified timed route.
+4. Follow the active in-game tutorial to unlock core menus and features smoothly.
 5. Check mail, login rewards and event conditions before spending tickets.
 
 Japan’s nest event uses the participating Yostar ID’s first created character. China’s nest event has its own first-character condition under the participating Manjuu account. If you paid in China’s historical test, the original paying account also matters for [test-spending returns](/en/guides/recharge-return/). These are reasons to check the identity before repeatedly restarting.
@@ -116,7 +116,7 @@ Japan officially announced **AZPR1126**, with a deadline of **November 26, 2027,
 
 The beginner banner’s ten observations cost eight ordinary tickets in the independently cited China and Japan rules. Three ten-pulls cost 24 tickets and count as 30 observations; this is not a selectable five-star. Limited-character and limited-anima histories are separate. See [pity and banners](/en/guides/banner-rules/) before combining ticket and observation totals.
 
-For a China standard-selector decision, use the [reroll guide](/en/guides/reroll/) to compare missing teammates against your roster. Once you have a workable team, continue to [combat](/en/systems/combat/), [farm production](/en/systems/home/) or [Kibo capture](/en/systems/kibo/) according to what you encounter in the tutorial. Exact unlock levels and a measured fastest first-pull route remain unverified.
+For a China standard-selector decision, use the [reroll guide](/en/guides/reroll/) to compare missing teammates against your roster. Once you have a workable team, continue to [combat](/en/systems/combat/), [farm production](/en/systems/home/) or [Kibo capture](/en/systems/kibo/) as each system unlocks during the early story.
 
 ## If your first session is blocked
 

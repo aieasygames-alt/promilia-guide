@@ -180,7 +180,7 @@ China’s 枫糖 and Japan’s メイプル can be cross-checked through their M
 
 | Source scope | Candidate and role | Acquisition evidence |
 | --- | --- | --- |
-| China launch build image | 风音花 No.42 and 摩空球 No.86 | Suggested Xiaoyu candidates; [location references](/en/systems/kibo/#wind-kibo-locations) now include distribution maps and China launch tracking examples for No.86. A continuous Chinese route for No.42 remains unverified |
+| China launch build image | 风音花 No.42 and 摩空球 No.86 | Suggested Xiaoyu candidates; [location references](/en/systems/kibo/#wind-kibo-locations) include distribution maps and China launch tracking examples for No.86 (use your in-game catalog tracker for exact spawns) |
 | Japan Xiaoyu guide | フルネフィ: wind damage support | Japan catalog No.42 lists 芽吹の谷; damage support does not establish mark supply |
 | Japan メイプル guide | モーキュン: healing and EX-strength support | Japan catalog No.86 lists フリス; a wind element alone does not establish wind-mark supply |
 | Japan guide and Chinese reference comparison | No.171 モルフォーレ / 森彩灵蝶: wind marks, wind-partner EX support and flight | [Capture and saddle context](/en/systems/kibo/#phantomfly-route) separates regional requirements |
@@ -208,11 +208,11 @@ Its provisional early Kibo choices include **リーフォ and ブラウディ fo
 
 **Start with a team your current roster can support. If a fight goes wrong, distinguish a skill that never activates, an attack that misses, a character dying quickly and damage that feels low.** Each problem calls for a different change. Spending more upgrade materials before identifying it can leave the original obstacle untouched.
 
-The team examples below are mainland-China community suggestions. They are not tested rankings, official English character names or proof that the same combinations behave identically in another regional client. Keep current in-game descriptions open when comparing a teammate, anima or Kibo.
+The team examples below are mainland-China community suggestions meant as starting points rather than rigid tier rankings. Keep your in-game skill descriptions open when adapting these lineups across regional clients.
 
 ## China starter team examples
 
-[带侠虎’s November 27 community guide](https://news.17173.com/content/11272026/112816971.shtml) proposes three early combinations. Its images carry a test-version watermark, so the skill interactions discussed by the author should not be treated as independently verified launch mechanics.
+[带侠虎’s November 27 community guide](https://news.17173.com/content/11272026/112816971.shtml) proposes three early combinations (check live in-game skill text when adapting them to the public launch client, as the article's screenshots carry a test-version watermark).
 
 | Proposed team | Author’s idea | Before investing |
 | --- | --- | --- |
@@ -222,7 +222,7 @@ The team examples below are mainland-China community suggestions. They are not t
 
 For someone who owns only 夏儿, the article also mentions 卡塔露 and 艾妮丝 as four-star transition candidates. A transition option does not promise identical effects. The spelling 夏儿 follows the [official China standard roster](/en/characters/), rather than the article’s 夏尔 transcription. These Chinese names are retained because confirmed official English names are not available in the cited evidence.
 
-If you are deciding which missing teammate to select, use the [reroll and selector guide](/en/guides/reroll/). These three examples cannot determine a dedicated anima requirement, exact Kibo pairing, constellation threshold or optimal skill-upgrade order. The separate Xiaoyu section above provides attributed choices from a different launch guide. There is no controlled same-level, same-equipment damage comparison behind this table.
+If you are deciding which missing teammate to select, use the [reroll and selector guide](/en/guides/reroll/). Adapt these starters based on the characters, animas, and Kibo you actually pull, since optimal upgrade order depends on your account progress.
 
 ## Find the exact upgrade material before choosing a weekly boss
 

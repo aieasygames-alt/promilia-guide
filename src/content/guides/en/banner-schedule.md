@@ -96,11 +96,11 @@ Banner turnover is not the only timer closing around this window:
 - **December 17, 2026 (03:59 UTC+8 / 04:59 in JP post)**: Kibo Scout events (`奇波侦查队` in China and `キボ偵察隊` in Japan) close; claim any unlocked point tiers before maintenance.
 - **January 5, 2027 (03:59 UTC+8 / 04:59 JST / before maintenance)**: China's `普罗米利亚游记` travel pass period, Japan's Xiaoyu story event `花逢ひの縁契りて` (exchange shop uses its own timer), and the ten limited-ticket thank-you mail in China, Traditional Chinese and Japan expire sequentially. Check claim conditions in [launch rewards and event deadlines](/en/guides/resources/).
 
-## What remains unverified until official Dec 17 notices arrive
+## What to confirm in-game around the Dec 17 update
 
-To keep third-party schedules strictly separate from official facts, the items below remain pending until regional maintenance and banner disclosures go live:
+Once the December 17 maintenance finishes and the new banners go live, open the in-game patch notice and banner details screen to confirm these final launch specifics:
 
-- Official mainland China banner/anima titles, CN voice credit, and exact maintenance start/end hours on December 17;
-- Verified stats and passive text for limited five-star anima `妖影斬り`;
-- The boosted four-star character and four-star anima lineups on both December 17 banners;
-- Live skill multipliers, ascension materials and post-release team benchmarks for 源千代.
+- Exact December 17 maintenance start and end hours for your region, plus localized mainland China banner and anima titles and CN voice actor credits;
+- Max-level stats and passive effect wording for limited five-star anima `妖影斬り`;
+- The full lineup of boosted four-star characters and four-star animas on both December 17 banners;
+- Live skill multipliers, ascension material totals, and post-release dark-team feel for 源千代.

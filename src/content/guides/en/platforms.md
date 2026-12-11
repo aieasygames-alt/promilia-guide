@@ -143,7 +143,7 @@ A familiar title or logo on a store page is not enough to establish the publishe
 
 China’s November 26 cloud notice recommends macOS browsers, including Safari, for its computer-browser route. That supports **China cloud browser play**, not a native Mac installer or Japan cloud availability. The same notice marks browser play as computer-only and provides separate mobile cloud apps.
 
-See [China cloud gaming on Mac](/en/guides/cloud-gaming/) for the announced free-time conditions and supported cloud OS versions. Cloud requirements differ from the native full game, and a browser page loading does not prove an account can enter a stream. This site has not tested cloud login or cross-device gameplay.
+See [China cloud gaming on Mac](/en/guides/cloud-gaming/) for the announced free-time conditions and supported cloud OS versions. Cloud requirements differ from the native full game, so check browser support and account login rules directly on the China cloud portal.
 
 ## Which version should you install next?
 

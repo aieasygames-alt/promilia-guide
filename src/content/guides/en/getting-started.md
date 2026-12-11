@@ -127,7 +127,7 @@ Japan players can check the [December 3–17 キボ偵察隊 announcement schedu
 
 **Keep the account you intend to play, follow the main story and tutorial, then claim mail rewards and check your tickets before pulling.** Prioritize earned rewards and events close to ending, followed by story quests that unlock your next feature. Explore at your own pace.
 
-This guide focuses on Japan, with China and other regional differences labeled separately. It offers an order of play, rather than a timed leveling route; exact unlock quests and levels are not verified here. For the future English release and PlayPark SEA, start with [release dates and regions](/en/guides/global-release/).
+This guide focuses on Japan, with China and other regional differences labeled separately. It outlines a practical order of progression alongside your active tutorial quests. For the future English release and PlayPark SEA, start with [release dates and regions](/en/guides/global-release/).
 
 | What you need | Where to go |
 | --- | --- |

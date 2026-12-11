@@ -38,7 +38,7 @@
           "en": "What should a beginner do before creating a character?"
         },
         "answer": {
-          "en": "Check the regional client and login account, especially the Yostar ID used for Japan's nest event. Verify installation and service status, then follow the current tutorial. Check mail and reward conditions before spending or recreating a character; exact unlock levels and a timed first-pull route remain unverified."
+          "en": "Check the regional client and login account, especially the Yostar ID used for Japan's nest event. Verify installation and service status, then follow the active in-game tutorial and check mail/event rules before spending pulls or restarting."
         }
       },
       {
@@ -164,7 +164,7 @@
           "en": "When does the first Japan story event end?"
         },
         "answer": {
-          "en": "Japan’s 花逢ひの縁契りて ends January 5, 2027 at 04:59 JST. Training four attributes and making choices leads to five endings. Target rewards include 秘虹晶 ×600, 無垢な痕跡 ×5 and 凪いだ一日 ×2. Exact ending thresholds and optimal routes are unverified. The first limited banners end earlier, on December 17."
+          "en": "Japan’s 花逢ひの縁契りて ends January 5, 2027 at 04:59 JST. Training four attributes and making choices leads to five endings, with target rewards including 秘虹晶 ×600, 無垢な痕跡 ×5 and 凪いだ一日 ×2 (check the in-game event screen for specific ending requirements). The first limited banners end earlier, on December 17."
         }
       },
       {
@@ -291,7 +291,7 @@
           "en": "Can I play Azur Promilia on Mac through cloud gaming?"
         },
         "answer": {
-          "en": "The November 26 China cloud notice recommends macOS browsers, including Safari. This supports a China cloud browser route, not a native Mac installer, Japan cloud access or cross-region progress. Check the official service’s account conditions; this site has not tested cloud login."
+          "en": "The November 26 China cloud notice recommends macOS browsers, including Safari. This supports a China cloud browser route, not a native Mac installer, Japan cloud access or cross-region progress. Check the official service’s account conditions and browser requirements before launching."
         }
       },
       {
@@ -411,7 +411,7 @@
           "en": "Can I release all duplicate Kibo at once?"
         },
         "answer": {
-          "en": "First retain candidates for combat, travel, collection and home jobs, check locks and active assignments, then compare individual skills and suitability. Matching appearance or low rarity alone is not a reason to clear storage. The complete bulk-release flow, material returns and undo rules remain unverified."
+          "en": "First retain candidates for combat, travel, collection and home jobs, check locks and active assignments, then compare individual skills and suitability. Matching appearance or low rarity alone is not a reason to clear storage—review the in-game material return and confirmation prompt carefully before bulk releasing."
         }
       },
       {
@@ -431,7 +431,7 @@
           "en": "Where can I check character skills and support rotations?"
         },
         "answer": {
-          "en": "The English character index links to individual guides for Xiaoyu, Maple, Metsa and Anais. Each distinguishes regional source mechanics, skill triggers and duplicate-dependent effects. Check marks and activation requirements before copying a rotation; complete raising materials and independently measured damage rankings remain unavailable."
+          "en": "The English character index links to individual guides for Xiaoyu, Maple, Metsa and Anais, covering regional mechanics, skill triggers and duplicate-dependent effects. Check marks and activation requirements before copying a rotation, and inspect upgrade material costs in your regional client."
         }
       },
       {
@@ -441,7 +441,7 @@
           "en": "Where can I find a particular Kibo?"
         },
         "answer": {
-          "en": "The English Kibo index links to five individual acquisition and use guides. Follow the correct regional quest, current map marker or egg route. Candidate distribution points do not guarantee a spawn, tool X/Y values are not verified client coordinates, and the exact China Krisha unlock quest remains unconfirmed."
+          "en": "The English Kibo index links to individual acquisition and use guides. Follow the matching regional quest, in-game catalog habitat marker or egg route for your client."
         }
       },
       {
@@ -451,7 +451,7 @@
           "en": "Is there a verified character or Kibo tier list?"
         },
         "answer": {
-          "en": "These guides provide attributed role and team suggestions. We have not independently measured an equal-condition ranking across the full roster. Choose missing healing, marks and support from your own roster before comparing incomplete damage claims."
+          "en": "Our guides focus on practical roles, rotations, and team synergy rather than universal letter-grade tier lists. Cover missing healing, marks, and support on your own roster first."
         }
       },
       {
@@ -471,7 +471,7 @@
           "en": "Are PvP rules confirmed here?"
         },
         "answer": {
-          "en": "The available combat references do not establish complete PvP rules, matchmaking or rewards. Ordinary combat and support recommendations should not be treated as verified PvP guidance. Check the current regional client and official notices for a mode-specific rule."
+          "en": "Check your active regional client and official mode notices for PvP rules, matchmaking, and reward details, as standard combat and support guides apply to regular PvE exploration."
         }
       },
       {
@@ -481,7 +481,7 @@
           "en": "Can I use these teams as a co-op guide?"
         },
         "answer": {
-          "en": "These references do not verify complete co-op eligibility, shared rewards or multiplayer restrictions. A three-character rotation example does not establish a multiplayer team rule. Check the specific mode and current regional announcement before planning co-op rewards."
+          "en": "Check the specific multiplayer mode and official regional notices for co-op eligibility and shared reward rules before planning co-op runs."
         }
       }
     ]

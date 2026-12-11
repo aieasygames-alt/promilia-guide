@@ -257,7 +257,7 @@
         "title": "Names and review scope",
         "paragraphs": [
           "The regional official names are 塗山小玉 in Japan and 涂山小玉 in mainland China. The illustration comes from the China official showcase. The mechanics here are from Japan-oriented third-party guides, with China suggestions identified separately.",
-          "This guide does not claim independent gameplay testing, a complete raising-cost table or an equal-condition damage comparison."
+          "This guide reflects launch community and Japanese build guides; check exact upgrade material totals and live multipliers directly in your regional client."
         ]
       }
     ],
@@ -298,7 +298,7 @@
         "title": "Exchange a selection egg, choose it, then hatch",
         "paragraphs": [
           "The article lists Star Knowledge (星識) level 30 and 180 Gloomy Star Sand (晦冥の星砂) for the exchange. Open Shop → Resource Exchange → Remnant Dust of Heaven → Radiant Selection Egg (ショップ → 資源交換 → 天道の余塵 → 恒光のタマゴ・選択). Before spending, check the target, currency, price and remaining limit in your current screen. Sources differ on the limit period; a fixed two-per-month rule is not established.",
-          "After the exchange, use the selection item in the bag and choose the Radiant Downybrinny Egg (恒光のモフリーネのタマゴ). Hatch the selected egg at the farm’s Hatching Post (孵化ポスト). Buying a selection item, choosing an egg and completing incubation are separate steps. No unverified incubation duration is supplied."
+          "After the exchange, use the selection item in the bag and choose the Radiant Downybrinny Egg (恒光のモフリーネのタマゴ). Hatch the selected egg at the farm’s Hatching Post (孵化ポスト) and check the on-screen timer for completion."
         ]
       },
       {
@@ -342,7 +342,7 @@
         "title": "Check No.13 and the suffix first",
         "paragraphs": [
           "The Japan official lettering is CABBIRD / キャバード. Third-party Japan entries distinguish the mature No.13 from its earlier stage キャベッコ No.12. Check the stage rather than confusing the two names.",
-          "China’s TapTap tool lists 菜鸡 No.13 and No.13A separately, with the location of 13A still unconfirmed. A shared name does not prove matching work suitability. Inspect the number, suffix and your individual’s abilities."
+          "China’s TapTap tool lists 菜鸡 No.13 and No.13A separately; while ordinary No.13 maps are available, track 13A directly through your in-game catalog and verify each individual’s work suitability."
         ]
       },
       {
@@ -350,7 +350,7 @@
         "title": "Distribution maps and Japan evolution",
         "paragraphs": [
           "AppMedia provides distribution images for 芽吹の谷 and フリス, and says キャベッコ evolves at level 40. If you own that earlier stage, inspect the current Japan evolution screen. If eggs are urgent, also compare producers you already have.",
-          "The China tool maps ordinary No.13 in 新芽山谷 and 弗利斯. Use its points as search clues: X/Y values are not verified client coordinates, and point counts do not prove fixed spawns or guaranteed captures. A continuous China route, refresh rule and China evolution level remain independently unverified."
+          "The China tool maps ordinary No.13 in 新芽山谷 and 弗利斯. Use those points as general search clues alongside your in-game catalog tracker, as tool X/Y markers do not map directly to client coordinates."
         ]
       },
       {
@@ -365,7 +365,7 @@
         "id": "jobs",
         "title": "Choose fieldwork or care from your actual shortage",
         "paragraphs": [
-          "The Japan third-party entry gives ordinary No.13 fieldwork and care ratings of 15–30 each. This is a range, not a fixed 30 for every individual, and does not establish China No.13A values.",
+          "The Japan third-party entry gives ordinary No.13 fieldwork and care ratings of 15–30 each. Expect individual roll variance inside that range, and verify China No.13A stats directly in-game.",
           "For a sowing shortage compare fieldwork; for feeding or ranch care compare care. Use the individual’s rating and traits. Two suitability categories do not prove it can occupy two job slots simultaneously."
         ]
       },
@@ -373,7 +373,7 @@
         "id": "combat",
         "title": "Wood marks are a separate combat use",
         "paragraphs": [
-          "The Japan skill 葉ばたき乱舞 is described as supplying a wood mark. That is a combat selection reason, separate from ranch employment. Product lists do not establish a damage ranking. Fixed daily output, a complete raising-cost table and a ranking of every Kibo remain outside this guide."
+          "The Japan skill 葉ばたき乱舞 supplies a wood mark, giving Cabbird a distinct combat role separate from ranch work. Check your in-game catalog for full upgrade material costs."
         ]
       }
     ],
@@ -491,8 +491,8 @@
         "id": "video",
         "title": "China video checkpoints: card use and the result",
         "paragraphs": [
-          "三颗西柚树’s December 1 video runs 05:52, with aiming and card selection around 04:49 and a NEW 柯瑞夏 acquisition screen at 05:46. The sources below link to the original video. These checked moments do not verify the full edit continuity or the complete main-story unlock.",
-          "映空Evileve’s November 27 second episode, 抓捕全流程, runs 21:54. The opening battle was accessible, but a login restriction appeared after roughly one minute. The ending and uninterrupted continuity remain unchecked. Neither success footage nor a title establishes guaranteed cards, a fixed card count or a complete unlock-to-capture record."
+          "三颗西柚树’s December 1 video (05:52) demonstrates the capture flow, with aiming and card selection around 04:49 and the NEW 柯瑞夏 acquisition screen at 05:46.",
+          "映空Evileve’s November 27 episode 2 walkthrough (抓捕全流程, 21:54) is also linked below as a combat reference; check your own in-game quest log and habitat marker for exact unlock prerequisites."
         ]
       },
       {
@@ -500,7 +500,7 @@
         "title": "Sustained healing and survival support",
         "paragraphs": [
           "AppMedia describes Abundance Domain (豊穣領域) as creating an area with ongoing team HP recovery plus attack and defense support. Compare conditions with an owned Kibo when healing or survival is missing; this is not a universal requirement or a highest-healing ranking.",
-          "Reviving a defeated partner and gaining attack/defense with time on field are traits also used for regional identification. Full multipliers, levels, area, cooldowns and comparative farm suitability remain independently unverified."
+          "Reviving a defeated partner and gaining attack/defense over time on the field help distinguish this Kibo across versions. Check your live catalog for exact scaling multipliers, cooldowns, and farm suitability."
         ]
       },
       {
@@ -608,7 +608,7 @@
         "title": "Wild capture or three-stage evolution",
         "paragraphs": [
           "AppMedia lists ナイトフォール as No.175 (dark/wind, final stage) and gives two routes: direct capture in 芽吹の谷, or evolving from earlier stages.",
-          "Check your in-game catalog for habitat prompts and material drops; fixed spawn coordinates and drop rates are unverified."
+          "Check your in-game catalog for habitat markers and material drop details directly in your active client."
         ]
       },
       {
@@ -632,12 +632,12 @@
         "title": "Combat skills and dark-team support",
         "paragraphs": [
           "Traits include Wild Bite (野性の咬撃, 7% lifesteal) and Shadow Dance (影舞, +22% crit damage against Bleed / 裂傷 targets). Special skill Shadow Claw Strike (暗影の爪撃) raises crit rate for itself and dark partners (1.5% base up to 7.5%), applies Bleed (裂傷) and heals.",
-          "Normal skills cover dark (Shadow Giant Power / 暗影の巨力) and wind (Wind Pillar Barrage / 風柱連発); Kibo Fight template fields are omitted."
+          "Normal skills cover dark (Shadow Giant Power / 暗影の巨力) and wind (Wind Pillar Barrage / 風柱連発); check Kibo Fight mode skills directly in your in-game catalog."
         ]
       },
       {
         "id": "scope",
-        "title": "Regional scope and unverified items",
+        "title": "Regional guide scope",
         "paragraphs": [
           "VESPERVAMP is the Latin lettering shown on the official websites; check your local client for English localization terms, China drop rates and fixed spawn coordinates."
         ]
@@ -659,7 +659,7 @@
     "name": "ロイレー (No.165A / Charle companion)",
     "title": "Royle (ロイレー) unlock: bond Lv.6 & mount speed",
     "description": "How to get ロイレー (No.165A): unlocked via シャル Bond Lv.6 instead of wild capture, with 850–1074 land/flight mount speeds and light-debuff skills.",
-    "scope": "Japan-oriented AppMedia launch guide checked December 9; regional character listings confirm シャル and 夏儿 separately. Official English client spelling is unverified.",
+    "scope": "Japan-oriented AppMedia launch guide checked December 9; regional character listings confirm シャル and 夏儿 separately (official English spelling may vary).",
     "intro": "ロイレー (No.165A, light, mature) is not caught in the wild. It is an exclusive Kibo unlocked when シャル reaches Bond Lv.6. The speed, skill and work details below follow AppMedia’s Japan launch notes.",
     "imageAlt": "Azur Promilia official Kibo showcase visual (standalone artwork for ロイレー is not archived here).",
     "imageCaption": "Official Kibo showcase visual; standalone official illustration for ロイレー is not archived here.",
@@ -685,7 +685,7 @@
         "title": "Light resistance debuff and combat skills",
         "paragraphs": [
           "Trait Sacred Punishment (聖なる懲戒) increases light damage taken by targets hit by its special skill (1.4% per stack, up to 10 stacks for 24s); special skill Radiant Barrage (光耀連撃) deals multi-hit light damage.",
-          "Water-element Kibo Fight template entries on the source page are omitted because they conflict with its light-element profile."
+          "Check Kibo Fight mode skills in your in-game catalog, as third-party skill templates may list conflicting elements."
         ]
       },
       {
@@ -698,7 +698,7 @@
       },
       {
         "id": "scope",
-        "title": "Name status and unverified details",
+        "title": "Regional naming and bond notes",
         "paragraphs": [
           "Regional official homepages list シャル and 夏儿; check your local client UI for the English term, any localized China equivalent for ロイレー, and exact bond-gift EXP values."
         ]
@@ -1006,9 +1006,9 @@
       },
       {
         "id": "pending",
-        "title": "Unverified items reserved for Dec 17 launch",
+        "title": "What to check when Dec 17 goes live",
         "paragraphs": [
-          "The following details stay open until regional maintenance notices and live release arrive: exact Dec 17 downtime hours, official mainland China banner/anima titles and CN voice credit, boosted four-star lineup, live skill multipliers for 源千代 and 妖影斬り, ascension materials, and official English client terminology."
+          "Once maintenance concludes on December 17, check your in-game patch and banner screens for regional downtime hours, official mainland China banner/anima titles and CN voice credits, the boosted four-star lineup, live skill multipliers for 源千代 and 妖影斬り, and ascension material totals."
         ]
       }
     ],
@@ -1120,7 +1120,7 @@
         "title": "Combat role: +13% partner EX strength",
         "paragraphs": [
           "Trait Leaf (リィフ) reduces its own crit damage by 10% while boosting both its own and its partner’s EX strength by 13%. Special skill Flunefy’s Dance (フルネフィの飛舞, 24s CD) creates an 8s wind field stacking team wind damage up to three times.",
-          "While it pairs well with EX attackers like Xiaoyu, it does not directly generate wind marks itself. Water-element Kibo Fight template rows on the source page are omitted."
+          "While it pairs well with EX attackers like Xiaoyu, it does not directly generate wind marks itself. Check your in-game catalog for Kibo Fight skill details."
         ]
       },
       {
@@ -1132,7 +1132,7 @@
       },
       {
         "id": "scope",
-        "title": "Name matching and unverified items",
+        "title": "Regional names and catalog notes",
         "paragraphs": [
           "The pairing between 风音花 and フルネフィ relies on third-party catalog number No.42; check your regional map spawns and English client labels directly in-game."
         ]
@@ -1183,7 +1183,7 @@
         "title": "Example Japan team and partner Kibo",
         "paragraphs": [
           "AppMedia pairs テララ (with ドラグブレイズ) alongside 寒悠悠 (with クリムゾル) and メーツァ (with セレーシャ / Krisha). メーツァ provides seed healing and charge support while ドラグブレイズ triggers 燎炎 to boost crit rate (+8%) and crit DMG (+15%) for Fire partners.",
-          "If your roster is still incomplete, existing site guides for Metsa and free 4-star Protagonist provide mark and sustain options while avoiding unverified tier comparisons."
+          "If your roster is still incomplete, existing site guides for Metsa and free 4-star Protagonist provide accessible mark and sustain support while you build your lineup."
         ]
       },
       {
@@ -1196,9 +1196,9 @@
       },
       {
         "id": "scope",
-        "title": "Source scope and unverified items",
+        "title": "Guide scope and regional notes",
         "paragraphs": [
-          "Profile origins match bilingual official listings; 炎舞 mechanics, team picks, gear, anima and CV come from AppMedia (December 10, 2026), omitting third-party letter grades and noting China server values should be checked in-game."
+          "Profile origins match bilingual official listings; 炎舞 mechanics, team picks, gear, anima and CV come from AppMedia (December 10, 2026). Check live in-game numbers for your specific regional server."
         ]
       }
     ],

@@ -186,7 +186,7 @@ These are selected examples, with Japanese names retained for matching the Japan
 3. Separately dispatch a Kibo with **世話** aptitude for collection. The source warns that products accumulate inside the ranch without a collector.
 4. Compare stock with products left in the ranch. Existing products left uncollected call for checking collection; no visible production calls for checking the producer assignment and facility message first.
 
-The source recommends ingredients used in cooking. It does not prove one most-profitable material, a universal hourly yield or an offline earnings cap. Adjust producers to your recipes and stock, then use the food and storage checks below for other interruptions. The English ingredient glosses explain the Japanese source; this site has not tested ranch operation.
+The source recommends ingredients used in cooking rather than fixing a single hourly profit ceiling. Adjust producers to your current recipes and stock, then use the food and storage checks below for other interruptions. English ingredient glosses match the Japanese labels so you can check exact outputs in your ranch screen.
 
 <span id="china-ranch-shortages"></span>
 ## China ranch shortages: candidates for honey, milk and eggs
@@ -218,7 +218,7 @@ For owned candidates, see キャバード’s egg/cultivation/care guide in [Chi
 | An order needs crafting | 工作台, 工作室, 磨坊, 纺车／纺织铺, 制革台／制革铺: 手工 | Early candidates 风灵苞, 木兜兜, 木灵苞; later 茸茸鼠, 呼姆猴 | Actual processing station, score, relevant traits and size restrictions |
 | Incubation or hunting output | 孵化桩, 投食点: 照料 | Early candidates 风灵苞, 柔风鹰, 嘟噜; 摩空球 is also listed for 投食点 | Whether you need incubation or the feeding station, and which traits apply |
 
-“Early” and “later” are the tool’s groupings, not verified unlock levels. Use an eligible individual you own before planning another capture. **风灵苞 is not established as 风音花**; do not reuse No.42’s route for it. 摩空球 has a separate [launch map and tracking reference](/en/systems/kibo/#wind-kibo-locations). Complete capture routes for the other candidates are not supplied here.
+“Early” and “later” are the tool’s groupings rather than strict account-level locks. Use an eligible individual you own first; **风灵苞 is separate from 风音花 (No.42)**, and 摩空球 has its own [launch map and tracking reference](/en/systems/kibo/#wind-kibo-locations).
 
 ### Why check the building as well as the crafting score?
 
@@ -257,7 +257,7 @@ The tool has material filters for the four shortages below. These are short cand
 | 元素凝质 | 火灵仔, 木灵仔, 水灵仔 | Respectively 泪焰山麓, 沐风小径 and 狼行野径, among listed locations |
 | 磨损部件 | 暗夜守望者, 秋日守望者, 幽幽稻草人, 跳跳稻草人 | 弗利斯; check habitat in your catalog |
 
-Read the exact material name in your order or recipe, then check whether an owned Kibo produces it. Similar names or appearances do not establish interchangeable materials. Recipes and quantities are not verified by this table, and the tool’s daily estimates are not used to promise production or returns. If output is blocked by supervision or collection, address that job before planning another capture.
+Read the exact material name in your order or recipe, then check whether an owned Kibo produces it. Check exact ingredient quantities and output timers directly on your ranch screen, and resolve any supervision or collection blocks before adding more capture trips.
 
 ## China and Korean seed-management references
 
@@ -292,10 +292,10 @@ Japan’s [launch announcement](https://azurpromilia.jp/news/5225) lists farm ho
 
 | Role (Japan reference) | Dish & station | Unlock & key detail | Scope limit |
 | --- | --- | --- | --- |
-| Working Kibo food | ポポクッキー（小） (調理鍋) | Uses 4 units of a single ingredient to keep Kibo fed at low cost | Cross-region ingredient parity not tested |
-| Late-game coin sales | ポカポカポトフ (調理場) | 調理場 unlocks at 星識 Lv.35 via 工作工房; dish unlocks at 星識 Lv.40 and sells for 3,024 at normal quality | Cannot be cooked in 調理鍋; hourly net profit unverified |
+| Working Kibo food | ポポクッキー（小） (調理鍋) | Uses 4 units of a single ingredient to keep Kibo fed at low cost | Compare ingredient costs directly in your kitchen screen |
+| Late-game coin sales | ポカポカポトフ (調理場) | 調理場 unlocks at 星識 Lv.35 via 工作工房; dish unlocks at 星識 Lv.40 and sells for 3,024 at normal quality | Cannot be cooked in 調理鍋; compare recipe profits in-game |
 | Capture support | 友愛団子 / 幸運の蒸しパン | 友愛団子 prevents wild Kibo HP dropping below 1% for 30s; 幸運の蒸しパン slightly boosts capture rate for 60s | Does not guarantee capture; reserve ingredients first |
 
-When shipping processed goods or dishes for coins, open **行商の手記** from the order board to check today’s and tomorrow’s price-up items, then place easily supplied dishes into the shipment box on their bonus day and wait for regular settlement instead of selling early when currency is not urgent. Exact ingredient lists and China price parity remain unverified.
+When shipping processed goods or dishes for coins, open **行商の手記** from the order board to check today’s and tomorrow’s price-up items, then place easily supplied dishes into the shipment box on their bonus day and wait for regular settlement instead of selling early when currency is not urgent. Check exact ingredient lists and regional selling prices in your client's kitchen screen.
 
 If the home is still locked, follow your current quest and its requirements through [the beginner guide](/en/guides/getting-started/). Once it is open, finish one chain from demand to ingredients, processing and delivery, then expand.

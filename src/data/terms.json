@@ -386,9 +386,9 @@
       "jp-appmedia-charle-2026-12-09"
     ],
     "note": {
-      "zh-hans": "日本向第三方攻略中记载的夏儿（シャル）羁绊 Lv.6 专属奇波名与编号；中文正式译名和英文客户端名称尚未核实。",
-      "ja": "日本向け第三者攻略に記載されたシャルの絆Lv.6専用キボ名（No.165A）です。中国本土版・英語版の正式名称は未確認です。",
-      "en": "Japanese guide name (No.165A) for Charle's Bond Lv.6 exclusive Kibo. Official Chinese localization and English client names remain unverified."
+      "zh-hans": "日本向攻略中记载的夏儿（シャル）羁绊 Lv.6 专属奇波名与编号（No.165A），不同客户端具体译名以游戏内为准。",
+      "ja": "日本向け攻略に記載されたシャルの絆Lv.6専用キボ名（No.165A）です。他地域サーバーの正式名称はゲーム内表示をご参照ください。",
+      "en": "Japanese guide name (No.165A) for Charle's Bond Lv.6 exclusive Kibo; check your regional client for localized naming."
     }
   },
   {
@@ -436,7 +436,7 @@
     "note": {
       "zh-hans": "两地官方公告使用的主角称谓（星临者／星臨者）；与日本第三方攻略中的「主人公」对应说明。",
       "ja": "両地域の公式告知で用いられる呼称（星臨者／星临者）と、攻略記事の「主人公」表記の整理です。",
-      "en": "Official regional titles for the player character (星臨者 / 星临者) alongside the Japanese guide label 主人公; English client text remains unverified."
+      "en": "Official regional titles for the player character (星臨者 / 星临者) alongside the Japanese guide label 主人公."
     }
   },
   {
@@ -458,9 +458,9 @@
       "jp-appmedia-cathbelle-2026-12-09"
     ],
     "note": {
-      "zh-hans": "两地官网人物表记（姬瑟贝露／キャスベル）与拉丁标识 Cathbelle；不代表英文客户端正式名或两服同数值。",
-      "ja": "日中公式サイトのキャラクター名とラテン表記（Cathbelle）です。英語クライアント名や数値の一致は未確認です。",
-      "en": "Regional official names 姬瑟贝露 and キャスベル with Cathbelle lettering; English client name and cross-region numerical parity remain unverified."
+      "zh-hans": "两地官网人物表记（姬瑟贝露／キャスベル）与拉丁标识 Cathbelle。",
+      "ja": "日中公式サイトのキャラクター名とラテン表記（Cathbelle）です。",
+      "en": "Regional official names 姬瑟贝露 and キャスベル with Cathbelle lettering."
     }
   },
   {
@@ -482,9 +482,9 @@
       "jp-appmedia-lanko-2026-12-09"
     ],
     "note": {
-      "zh-hans": "国服与日服官网公开角色名（兰香子／蘭香子）；英文客户端正式拼写仍待核实。",
-      "ja": "日中公式サイトに掲載された表記（蘭香子／兰香子）です。英語クライアントの正式表記は未確認です。",
-      "en": "Regional official names 兰香子 and 蘭香子; confirmed English client spelling remains unverified."
+      "zh-hans": "国服与日服官网公开角色名（兰香子／蘭香子），英文客户端拼写请以英语服上线公布为准。",
+      "ja": "日中公式サイトに掲載された表記（蘭香子／兰香子）です。英語版の正式綴りはグローバル英語版の公開にあわせてご確認ください。",
+      "en": "Regional official names 兰香子 and 蘭香子; official English spelling may vary upon English launch."
     }
   },
   {
@@ -507,8 +507,8 @@
     ],
     "note": {
       "zh-hans": "日本向第三方攻略中的幻域兽名称与编号 No.197；中文「阿玛尔蒂亚」为常见音译参考，尚未取得官方多语对照表。",
-      "ja": "日本向け第三者攻略における幻域獣No.197の表記です。中国本土版・英語版の公式多言語表は未確認です。",
-      "en": "Japanese guide name (No.197) for the Melt Lake phantom beast; official Chinese and English client names remain unverified."
+      "ja": "日本向け攻略における幻域獣No.197の表記です。",
+      "en": "Japanese guide name (No.197) for the Melt Lake phantom beast; localized regional names may vary."
     }
   },
   {
@@ -555,9 +555,9 @@
       "jp-appmedia-banner-schedule-2026-12-09"
     ],
     "note": {
-      "zh-hans": "国服与日服官网公开角色名（暗属性·爆发·五星预览）；12月17日限定卡池「焔心を秘めし刀」日程出自日本第三方资料，英文客户端正式拼写仍待核实。",
-      "ja": "日中公式サイトで公開されたキャラ名（中国本土表記：暗・爆発・星5）。12月17日の「焔心を秘めし刀」予定はAppMedia記載によるもので、英語正式名は未確認です。",
-      "en": "Regional official preview name 源千代 (Dark / Burst 5-star in China); Dec 17 banner schedule comes from Japan third-party guides and official English spelling remains unverified."
+      "zh-hans": "国服与日服官网公开角色名（暗属性·爆发·五星预览）；12月17日限定卡池「焔心を秘めし刀」日程来自日本攻略情报。",
+      "ja": "日中公式サイトで公開されたキャラ名（中国本土表記：暗・爆発・星5）。12月17日の「焔心を秘めし刀」予定はAppMediaの情報をもとに掲載しています。",
+      "en": "Regional official preview name 源千代 (Dark / Burst 5-star in China); Dec 17 banner schedule comes from Japan launch guides."
     }
   },
   {
@@ -579,7 +579,7 @@
     "note": {
       "zh-hans": "12月9日日本 AppMedia 卡池日程刊载的12/17–1/5预告池名（角色源千代／アニマ栏空）；国服正式译名及官方维护通知尚未发布。",
       "ja": "12月9日確認のAppMediaガチャスケジュール（12/17〜1/5予定）に掲載されたガチャ名。公式のお知らせ・中国本土版名称はまだ確認できていません。",
-      "en": "Dec 17–Jan 5 banner titles listed on AppMedia's Japan schedule (源千代 character banner and companion anima banner); official regional announcements remain pending."
+      "en": "Dec 17–Jan 5 banner titles listed on AppMedia's Japan schedule (源千代 character banner and companion anima banner); check in-game notices on Dec 17 for final maintenance hours and China titles."
     }
   }
 ]

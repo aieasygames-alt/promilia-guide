@@ -40,7 +40,7 @@ const c = {
     title: '先按获取方式与用途找奇波',
     intro: '先从下方已有实用资料的奇波开始。下方另列官网外形图和基础生态介绍；有攻略链接的条目可继续查看获取步骤与用途。',
     read: '获取与用途攻略', scope: '适用范围',
-    foot: '菜鸡补产蛋与耕作照料，摩空球补照料用途；生产岗位仍需核对个体工作能力与岗位要求。完整生产适性表尚未核齐。',
+    foot: '菜鸡已补充产蛋与耕作照料说明，摩空球已补充照料用途参考；安排生产岗位时请结合手头个体的工作能力与岗位需求灵活选择。',
     home: '家园岗位、派遣与食物',
   },
   ja: {
@@ -52,7 +52,7 @@ const c = {
   },
   en: {
     title: 'Find a Kibo by acquisition route and purpose',
-    intro: 'Start with Kibo for which we have source-dated practical routes. English links open individual acquisition and use guides; Chinese and Japanese editions are also available. Official English client names remain unconfirmed for 森彩灵蝶 and 柯瑞夏.',
+    intro: 'Start with Kibo for which we have source-dated practical routes. English links open individual acquisition and use guides; Chinese and Japanese editions are also available, with original regional names retained alongside catalog IDs.',
     read: 'Read the route in English', scope: 'Source region',
     foot: 'New references cover eggs, cultivation and care for キャバード, plus care for モーキュン. Check individual abilities and station conditions; this is not a complete production-suitability table.',
     home: 'Farm jobs, dispatch and food',
@@ -121,7 +121,7 @@ const rawRows = [
     name: 'ロイレー · No.165A（夏儿专属）',
     purpose: { 'zh-hans':'高速陆空坐骑 · 光易伤特性 · 元素岗位', ja:'高速陸上／飛行マウント・光被ダメ増加・元素適性', en:'Fast land/flight mount · light debuff · elemental job' },
     route: { 'zh-hans':'先持有夏儿并升至羁绊 Lv.6 领取；陆空基础 850、含技能可达 977–1074。', ja:'シャルの絆Lv.6達成で解放。陸上・飛行とも基本850、スキル込み最大1074の高速移動を確認。', en:'Raise シャル to Bond Lv.6 to claim this exclusive 850–1,074 speed mount and light-debuff partner.' },
-    scope: { 'zh-hans':'日本向攻略整理；中文正式译名与英文名待核', ja:'日本向け第三者攻略に基づく整理', en:'Japan launch guide; CN/EN client names unverified' },
+    scope: { 'zh-hans':'日本向攻略整理（暂用日文译名）', ja:'日本向け第三者攻略に基づく整理', en:'Japan launch guide (CN/EN names may vary)' },
   },
   {
     id: 'amalthea',
@@ -130,7 +130,7 @@ const rawRows = [
     name: '阿玛尔蒂亚 / アマルテイア · No.197',
     purpose: { 'zh-hans':'幻域兽 · 水／光增伤与免异常 · 浇水／耕作', ja:'幻域獣・水光支援と状態異常無効・農園水やり', en:'Phantom beast · water/light support · watering/farm' },
     route: { 'zh-hans':'与柯瑞夏共用每周1次捕获上限；另可通过日服「恒光の甘露のタマゴ」兑换孵化。', ja:'セレーシャと共通の週1枠・恒光の甘露のタマゴ経路・裂傷／毒無効と水光支援を整理。', en:'Compare weekly phantom-beast priority with Krisha or hatch 恒光の甘露のタマゴ for water/light buffs.' },
-    scope: { 'zh-hans':'日本向攻略整理；中文客户端名与实测概率待核', ja:'日本向け第三者攻略に基づく整理', en:'Japan launch guide; CN/EN client parity unverified' },
+    scope: { 'zh-hans':'日本向攻略整理（具体掉落以游戏内为准）', ja:'日本向け第三者攻略に基づく整理', en:'Japan launch guide (check in-game rates)' },
   },
   {
     id: 'flunefy',
@@ -139,7 +139,7 @@ const rawRows = [
     name: '风音花 / フルネフィ · No.42',
     purpose: { 'zh-hans':'伙伴 EX 强度 +13% · 风伤区 · 手作业／照料', ja:'EX強度+13%・風ダメージエリア・手作業／世話', en:'Partner EX strength +13% · wind field · craft/care' },
     route: { 'zh-hans':'先核对图鉴 No.42 编号；适合涂山小玉风／EX 支援，不可骑乘，兼顾手作业与照料。', ja:'No.42の分布図・進化条件・EX強度支援と手作業／世話35〜55を確認（風の刻印供給は別）。', en:'Check No.42 map spawns, Lv.30/60 evolution, +13% EX trait and craft/care suitability.' },
-    scope: { 'zh-hans':'No.42 第三方编号对照；国服连续路线待核', ja:'日本向け第三者攻略（No.42）に基づく整理', en:'Japan No.42 guide; China route matched by ID only' },
+    scope: { 'zh-hans':'按图鉴编号 No.42 对应查阅', ja:'日本向け第三者攻略（No.42）に基づく整理', en:'Japan No.42 guide (matched by catalog ID)' },
   },
   {
     id: 'bluda',

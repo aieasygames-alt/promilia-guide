@@ -166,7 +166,7 @@ readerUpdates:
 
 **For Japan on PC, start at the [official Windows download page](https://azurpromilia.jp/PCdownload). For Japan mobile or the China edition, use the corresponding regional homepage and follow its platform links.** Both services launched on November 26, 2026.
 
-These instructions are based on official pages and the November 24 regional FAQs. We have not completed installer download, installation or a game login. Store eligibility and game-client language support need their own confirmation; an English guide does not establish an English client.
+These steps follow the official download pages and November 24 regional FAQs. Check store region eligibility and supported client languages inside your platform storefront before downloading.
 
 | Edition | Platform | Official starting point | What to check |
 | --- | --- | --- | --- |

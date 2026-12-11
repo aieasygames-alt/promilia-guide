@@ -127,13 +127,13 @@ const allKibo = visibleEntitiesFor('kibo', locale).filter((e) => e.id !== entity
             <p>{entity.summary[locale]}</p>
             {showDetail && <section data-entity-detail data-detail-status={detailPublished ? 'published' : 'draft'}><h2>{ja ? '紹介とガイドの対象地域' : '介绍与攻略适用范围'}</h2>{entity.detailContent![locale]!.split(/\n{2,}/).map((paragraph) => <p>{splitStrongSegments(paragraph).map(seg => seg.strong ? <strong>{seg.text}</strong> : seg.text)}</p>)}</section>}
             {detailSections.map(section => <section id={section.id} data-entity-guide-section><h2>{section.title}</h2>{section.paragraphs.map(paragraph => <p>{splitStrongSegments(paragraph).map(seg => seg.strong ? <strong>{seg.text}</strong> : seg.text)}</p>)}{section.steps && <ol>{section.steps.map(step => <li>{splitStrongSegments(step).map(seg => seg.strong ? <strong>{seg.text}</strong> : seg.text)}</li>)}</ol>}</section>)}
-            {detailReferences.length > 0 && <section id="gameplay-sources"><h2>{ja ? '入手・用途の出典' : '获取与用途来源'}</h2><ul>{detailReferences.map(reference => <li><a href={reference.url!} target="_blank" rel="noopener noreferrer">{reference.localized?.[locale]?.title || reference.title}</a><p>{reference.localized?.[locale]?.note || reference.note}</p><small>{reference.publisher} · {ja ? '確認日' : '核对日期'}：{reference.checkedAt}</small></li>)}</ul></section>}
+            {detailReferences.length > 0 && <section id="gameplay-sources"><h2>{ja ? '入手・用途の出典' : '获取与用途来源'}</h2><ul>{detailReferences.map(reference => <li><a href={reference.url!} target="_blank" rel="noopener noreferrer">{reference.localized?.[locale]?.title || reference.title}</a><small>{reference.publisher} · {reference.kind === 'official' ? (ja ? '公式資料' : '官方公告／资料') : (ja ? '攻略・コミュニティ参考' : '社区／攻略参考')} · {ja ? '確認日' : '更新参考'}：{reference.checkedAt}</small></li>)}</ul></section>}
           </div>
 
           <dl class="entity-facts">
             {entity.classification && <div><dt>{ja ? '分類' : '分类'}</dt><dd><b>{entity.classification[locale]}</b></dd></div>}
             {entity.feature && <div><dt>{ja ? '特徴・機能' : '特性与机能'}</dt><dd>{entity.feature[locale]}</dd></div>}
-            <div><dt>{entity.identifierKind === 'asset' ? (ja ? '公式画像の識別子（英語正式名は未確認）' : '官网资源标识（英文客户端名未核实）') : entity.identifierKind === 'promotional' ? (ja ? '公式紹介画像の表記（英語クライアント名は未確認）' : '官方宣传图拼写（英文客户端名未核实）') : (ja ? '英語表記' : '英文标识')}</dt><dd>{entity.romanized}</dd></div>
+            <div><dt>{entity.identifierKind === 'asset' ? (ja ? '公式画像の識別子' : '官网资源标识') : entity.identifierKind === 'promotional' ? (ja ? '公式紹介画像の表記' : '官方宣传图拼写') : (ja ? '英語表記' : '英文标识')}</dt><dd>{entity.romanized}</dd></div>
             <div><dt>{ja ? '検索表記' : '别名索引'}</dt><dd>{entity.aliases[locale]}</dd></div>
           </dl>
 

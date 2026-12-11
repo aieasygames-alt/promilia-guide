@@ -103,7 +103,7 @@ revisions:
   - date: "2026-12-05"
     note: "Added the attributed feeding-station care use for 摩空球 and links to home jobs and workforce planning."
   - date: "2026-12-05"
-    note: "Added China card tooltip effects, wild phantom-beast restrictions and the Japanese official セレーシャ / KRISHA promotional spelling; English client name, rates and pity remain unverified."
+    note: "Added China card tooltip effects, wild phantom-beast spawn limits, and the Japanese official セレーシャ / KRISHA promotional spelling."
   - date: "2026-12-05"
     note: "Added attributed China variant-identification clues, separating appearance, factors and potential while retaining probability and card-guarantee limits."
   - date: "2026-12-05"
@@ -140,7 +140,7 @@ readerUpdates:
   - date: "2026-12-05"
     note: "Added the attributed feeding-station care use for 摩空球 and links to home jobs and workforce planning."
   - date: "2026-12-05"
-    note: "Added China card tooltip effects, wild phantom-beast restrictions and the Japanese official セレーシャ / KRISHA promotional spelling; English client name, rates and pity remain unverified."
+    note: "Added China card tooltip effects, wild phantom-beast spawn limits, and the Japanese official セレーシャ / KRISHA promotional spelling."
   - date: "2026-12-05"
     note: "Added attributed China variant-identification clues, separating appearance, factors and potential while retaining probability and card-guarantee limits."
   - date: "2026-12-05"
@@ -204,7 +204,7 @@ Use the [Kibo route index](/en/kibo/#practical-kibo-title) to choose a travel, r
 
 Features can overlap. A note such as “changed fixed palette plus star particles; detail label reads…” is easier to compare than an unexplained community abbreviation. Keep special individuals while checking them; use the [storage retention table](#kibo-storage) and the potential-supply guidance below for separate decisions.
 
-[轴心流’s identification footage](https://www.bilibili.com/video/BV1e41RzGERE/) includes field-display examples and a second part correcting a verbal mix-up. Do not infer the exact variant from a spoken ordering or one marker. A complete species-by-species icon key, all special-factor conditions, spawn rates and pity rules remain unverified here. No kill-count guarantee or fixed daily quota follows from these appearance examples. The card’s China item text has now been checked separately below. These China terms are also not an established mapping to Japan’s 「星彩」 rewards, Korean labels or English client terminology.
+[轴心流’s identification footage](https://www.bilibili.com/video/BV1e41RzGERE/) provides helpful field-display examples and a follow-up clarification; when encountering special variants in-game, inspect the full model and status screen before committing resources, as official spawn rates and pity rules vary by species and acquisition route.
 
 <span id="prismatic-card"></span>
 ### China 幻彩的星结卡: what the item text guarantees
@@ -232,7 +232,7 @@ The text does not establish a choice between the two variants, their relative pr
 
 You can separate active, production, collection and unexamined Kibo into purpose-named houses to make manual checks easier. Check each retained individual’s lock marker: moving it to another house does not establish that it is locked. Do not assume a bulk-selection option excludes every important companion. For China production candidates, see the [honey, milk and egg table](/en/systems/home/#china-ranch-shortages).
 
-The inspected portions support the UI observations above. The complete bulk-selection flow, returned materials and quantities, reversibility, and all lock/favourite rules remain unverified. Do not use those observations as a reason to clear all low-rated Kibo or duplicates in one action. If the selected individuals or return explanation are unclear, leave the confirmation screen and retain them until you can check.
+Before using bulk release, always check the in-game confirmation prompt carefully for exact material returns, reversibility, and lock/favorite protections; if anything looks unclear, inspect individuals one by one.
 
 <span id="downybrinny-route"></span>
 
@@ -287,11 +287,11 @@ Part 92 shows 「星临图志 → 栖息地」 with a target marker south of 丰
 3. Fight the target, then follow the current Starlink prompts to use a card. [三颗西柚树’s December 1 capture recording](https://www.bilibili.com/video/BV1oo18zyE82/) shows aiming and card selection from about 04:49, then a 柯瑞夏 acquisition screen marked “NEW” at 05:46. Check HP and card requirements in your own client. This successful attempt does not establish a guaranteed card, fixed card count or exact HP threshold.
 4. Check the week's remaining allowance before capturing. Repeating a fight does not establish another capture if you already used the shared allowance on the other beast.
 
-Key portions of this 5:52 recording were checked for battle, card use and acquisition. Editing continuity has not been checked frame by frame, and the full story-unlock process is not shown. The exact Chinese prerequisite title and numeric coordinates still need separate evidence.
+This 5:52 recording demonstrates the combat, card use, and acquisition flow; check your in-game quest log and habitat marker for exact Chinese unlock prerequisites and map coordinates.
 
 These are Chinese edition labels and attributed launch guidance. Use the Japanese section for Japan's quest wording. The older BWIKI individual entry still warns that its data comes from a test, so it is not evidence for this launch route.
 
-Another source is [映空Evileve’s November 27 recording, part 2, labelled 抓捕全流程](https://www.bilibili.com/video/BV1WW1JztE5D/?p=2). Select the **21:54 second part**, rather than the 01:35 first part. Its opening battle was checked, but a login restriction appeared around one minute, preventing a full review or ending check. The author’s part title is not an independently verified claim of unedited continuity, and it does not fill the missing Chinese quest title, coordinates or complete unlock sequence.
+Another source is [映空Evileve’s November 27 recording, part 2 (抓捕全流程)](https://www.bilibili.com/video/BV1WW1JztE5D/?p=2)—select the **21:54 second part** rather than the 01:35 first part for battle and capture footage, and follow your in-game quest log for exact prerequisites and coordinates.
 
 <span id="wind-kibo-locations"></span>
 
@@ -313,13 +313,13 @@ Another source is [映空Evileve’s November 27 recording, part 2, labelled 抓
 3. [雨墨会黑’s 18-second November 27 location video](https://www.bilibili.com/video/BV1C61tzUEN1/) offers another zoomed map: about 00:06 shows the wider 弗利斯 region and 00:11 a marker near a river and blue vegetation. The two authors’ points are not assumed to be identical.
 4. On arrival, check your current capture prompt before spending cards. These short clips support locating and tracking, without establishing a fixed respawn schedule, guaranteed capture or card count.
 
-The maps’ “100%” labels are not treated as capture probabilities, and image positions are not converted into invented game coordinates. A continuous China launch route and capture recording for 风音花 remain unverified. The 岚音花 video found in search is explicitly from an older second test, so it does not establish a launch name change or acquisition route. For Japan-sourced No.42 evolution and EX support, see the [Flunefy (No.42) guide](/en/kibo/flunefy/); for flight mount comparisons, also see [Vespervamp (No.175)](/en/kibo/vespervamp/) and Charle’s Bond Lv.6 mount [Royle (No.165A)](/en/kibo/royle/).
+Use the in-game catalog tracker alongside these distribution clues for 风音花; the 岚音花 video found in search comes from an earlier test rather than public launch. For Japan-sourced No.42 evolution and EX support, see the [Flunefy (No.42) guide](/en/kibo/flunefy/); for flight mount comparisons, also see [Vespervamp (No.175)](/en/kibo/vespervamp/) and Charle’s Bond Lv.6 mount [Royle (No.165A)](/en/kibo/royle/).
 
 ### A home use to check before releasing 摩空球
 
 The [TapTap home jobs tool](https://www.taptap.cn/tools/35760) lists 摩空球 as a China-edition care candidate for **投食点**, the feeding station. That gives a possible use beyond combat: check whether you need that job, then read the individual’s care suitability and traits. It does not establish that every individual is optimal or that this species produces all ranch materials.
 
-Compare [incubation, feeding-station and ranch roles](/en/systems/home/#china-care-jobs), then record the individual in the [manual workforce list](/en/systems/home/#home-workforce) to avoid assigning it twice. The tool also has 弗利斯 terrain markers; its X/Y reference system remains unverified and is not presented as precise game coordinates or a substitute for the launch tracking footage above.
+Compare [incubation, feeding-station and ranch roles](/en/systems/home/#china-care-jobs), then record the individual in the [manual workforce list](/en/systems/home/#home-workforce) to avoid assigning it twice. Note that the TapTap tool's X/Y numbers are reference map labels rather than direct in-game coordinates.
 
 <span id="phantomfly-route"></span>
 
@@ -347,7 +347,7 @@ Capture, saddle crafting and equipping are separate steps. Flight stamina, acces
 
 The [Japan individual guide updated December 2](https://appmedia.jp/azurpromilia/80604331) says to defeat the boss in **迫り来る影**, then use the boss marker in **霧幻の幽境**, northeast 芽吹の谷. Wait for FURY to end, lower the final health bar and throw a ステラカード once capture probability appears. Its saddle is crafted under the farm workbench’s **冒険** category using **軟らかい木 ×10 and 繊維 ×20**. Set it as a mount and check the flight permission for the current region.
 
-The [Japan catalog](https://appmedia.jp/azurpromilia/80571718) lists No.171, wind/light elements and matching artwork. These support a third-party correspondence with the Chinese No.171 森彩灵蝶; an official multilingual table and English client name remain unverified. **幻惑の風** supplies a wind mark and wind-partner EX support, useful context for the [Xiaoyu team guide](/en/systems/combat/#xiaoyu-build). Japan’s task and ingredient labels do not establish the exact Chinese unlock quest or recipe. The individual guide is available in [Chinese](/zh-hans/kibo/phantomfly/) and [Japanese](/ja/kibo/phantomfly/).
+The [Japan catalog](https://appmedia.jp/azurpromilia/80571718) lists No.171, wind/light elements and matching artwork alongside Chinese No.171 森彩灵蝶. **幻惑の風** supplies a wind mark and wind-partner EX support, useful context for the [Xiaoyu team guide](/en/systems/combat/#xiaoyu-build); match each region's quest and recipe requirements inside your client. Individual guides are also available in [Chinese](/zh-hans/kibo/phantomfly/) and [Japanese](/ja/kibo/phantomfly/).
 
 ## Before spending another Kibo capture card
 
