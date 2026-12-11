@@ -1827,7 +1827,7 @@ export const entities: readonly Entity[] = [
     "identifierKind": "promotional",
     "aliases": {
       "zh-hans": "セレーシャ · KRISHA（日本官方宣传图） · No.196",
-      "ja": "柯瑞夏（資料照合による対応） · KRISHA（日本公式紹介画像） · No.196"
+      "ja": "せれーしゃ（検索表記ゆれ） · 柯瑞夏（資料照合による対応） · KRISHA（日本公式紹介画像） · No.196"
     },
     "summary": {
       "zh-hans": "国服公测资料中的No.196；第三方编号、属性、外形与特性比对支持日文セレーシャ对应。主线前置与周捕获机会需按地区核对。",
@@ -2051,7 +2051,7 @@ export const entities: readonly Entity[] = [
     "romanized": "Tushan Xiaoyu",
     "aliases": {
       "zh-hans": "塗山小玉 · Tushan Xiaoyu · 小玉",
-      "ja": "涂山小玉 · Tushan Xiaoyu"
+      "ja": "涂山小玉 · 小玉 · Tushan Xiaoyu"
     },
     "summary": {
       "zh-hans": "国服官网标注风／光、猛攻；本页分别整理国服配队与日本向刻印、操作和装备参考。",
@@ -2094,7 +2094,7 @@ export const entities: readonly Entity[] = [
     },
     "detailTitle": {
       "zh-hans": "涂山小玉攻略：配队、技能触发与装备选择",
-      "ja": "塗山小玉の使い方・編成・アニマと装備"
+      "ja": "塗山小玉の使い方・編成・キボと装備"
     },
     "detailSections": {
       "zh-hans": [
@@ -2260,8 +2260,8 @@ export const entities: readonly Entity[] = [
     },
     "romanized": "Maple",
     "aliases": {
-      "zh-hans": "メイプル · Maple · 枫糖辅助",
-      "ja": "枫糖 · Maple"
+      "zh-hans": "楓糖 · メイプル · Maple · 枫糖辅助",
+      "ja": "枫糖 · 楓糖 · Maple"
     },
     "summary": {
       "zh-hans": "国服官网标注光／木、增幅；日本向资料中的メイプル为小玉队提供光刻印与短时间支援。",

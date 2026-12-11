@@ -87,3 +87,18 @@ test('Mofurine readers can follow the egg route and its Japan source on a narrow
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
   }
 });
+
+test('search query variants for 楓糖, せれーしゃ, and Xiaoyu Kibo title are discoverable without altering canonicals', async ({ page }) => {
+  await page.goto('/ja/characters/xiaoyu/');
+  await expect(page).toHaveTitle(/塗山小玉の使い方.*キボ.*装備/);
+  await expect(page.locator('.entity-facts')).toContainText('小玉');
+
+  for (const locale of ['zh-hans', 'ja']) {
+    await page.goto(`/${locale}/characters/maple/`);
+    await expect(page.locator('.entity-facts')).toContainText('楓糖');
+  }
+
+  await page.goto('/ja/kibo/krisha/');
+  await expect(page.locator('h1')).toContainText('セレーシャ');
+  await expect(page.locator('.entity-facts')).toContainText('せれーしゃ');
+});
