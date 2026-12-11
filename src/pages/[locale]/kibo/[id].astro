@@ -6,7 +6,7 @@ import { origin, languageTag } from '../../../lib/publication.mjs';
 import { t } from '../../../lib/i18n';
 import { sources } from '../../../lib/facts';
 import { preview, visibleEntitiesFor } from '../../../lib/content';
-import { isEntityDetailPublishable, entityDetailLocales } from '../../../lib/entity-publication.mjs';
+import { isEntityDetailPublishable, entityDetailLocales, splitStrongSegments } from '../../../lib/entity-publication.mjs';
 import WikiInfobox from '../../../components/WikiInfobox.astro';
 import { entityWikiMeta } from '../../../data/entity-wiki-meta';
 
@@ -125,8 +125,8 @@ const allKibo = visibleEntitiesFor('kibo', locale).filter((e) => e.id !== entity
 
           <div class="prose" style="padding: 1.5rem 0;">
             <p>{entity.summary[locale]}</p>
-            {showDetail && <section data-entity-detail data-detail-status={detailPublished ? 'published' : 'draft'}><h2>{ja ? '紹介とガイドの対象地域' : '介绍与攻略适用范围'}</h2>{entity.detailContent![locale]!.split(/\n{2,}/).map((paragraph) => <p>{paragraph}</p>)}</section>}
-            {detailSections.map(section => <section id={section.id} data-entity-guide-section><h2>{section.title}</h2>{section.paragraphs.map(paragraph => <p>{paragraph}</p>)}{section.steps && <ol>{section.steps.map(step => <li>{step}</li>)}</ol>}</section>)}
+            {showDetail && <section data-entity-detail data-detail-status={detailPublished ? 'published' : 'draft'}><h2>{ja ? '紹介とガイドの対象地域' : '介绍与攻略适用范围'}</h2>{entity.detailContent![locale]!.split(/\n{2,}/).map((paragraph) => <p>{splitStrongSegments(paragraph).map(seg => seg.strong ? <strong>{seg.text}</strong> : seg.text)}</p>)}</section>}
+            {detailSections.map(section => <section id={section.id} data-entity-guide-section><h2>{section.title}</h2>{section.paragraphs.map(paragraph => <p>{splitStrongSegments(paragraph).map(seg => seg.strong ? <strong>{seg.text}</strong> : seg.text)}</p>)}{section.steps && <ol>{section.steps.map(step => <li>{splitStrongSegments(step).map(seg => seg.strong ? <strong>{seg.text}</strong> : seg.text)}</li>)}</ol>}</section>)}
             {detailReferences.length > 0 && <section id="gameplay-sources"><h2>{ja ? '入手・用途の出典' : '获取与用途来源'}</h2><ul>{detailReferences.map(reference => <li><a href={reference.url!} target="_blank" rel="noopener noreferrer">{reference.localized?.[locale]?.title || reference.title}</a><p>{reference.localized?.[locale]?.note || reference.note}</p><small>{reference.publisher} · {ja ? '確認日' : '核对日期'}：{reference.checkedAt}</small></li>)}</ul></section>}
           </div>
 

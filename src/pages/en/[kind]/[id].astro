@@ -26,7 +26,7 @@ const schema = [{ '@context':'https://schema.org', '@type':'Article', headline:e
   <header class="page-heading"><p class="eyebrow">REGIONAL PRACTICAL GUIDE</p><h1 data-pagefind-meta="title">{entry.title}</h1><p>{entry.description}</p></header>
   <article class="prose english-entity" data-pagefind-body data-entity-detail data-detail-status="published">
     <WikiInfobox entity={entity} locale="en" meta={entityWikiMeta[entity.id]} imageAlt={imageAlt} imageCaption={imageCaption} cvText={entry.cv} updatedAt={entry.reviewedAt} showQuickCards={true} />
-    <p class="notice" data-region-scope>{entry.scope}</p><p>English editorial update: <time datetime={entry.reviewedAt}>{entry.reviewedAt}</time>. Original source-check dates are listed below. AI-assisted translation and editorial review; independent native-language review and gameplay testing have not been completed.</p>
+    <p class="notice" data-region-scope>{entry.scope}</p><p class="entity-meta-note">Last updated: <time datetime={entry.reviewedAt}>{entry.reviewedAt}</time>. Original regional source-check dates are listed below; see our <a href="/en/#editorial-policy">editorial policy</a> for verification scope.</p>
     <p>{entry.intro}</p><p>Names retain regional labels. See the <a href="/en/glossary/">three-language terminology and name-status notes</a> before treating a website identifier as an English client name.</p>
     <nav aria-label="On this page"><ul>{entry.sections.map(section => <li><a href={`#${section.id}`}>{section.title}</a></li>)}<li><a href="#gameplay-sources">Sources and check dates</a></li></ul></nav>
     {entry.sections.map(section => <section id={section.id} data-entity-guide-section><h2>{section.title}</h2>{section.paragraphs.map(paragraph => <p>{paragraph}</p>)}</section>)}

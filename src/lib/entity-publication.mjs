@@ -29,6 +29,15 @@ export function isEntityDetailPublishable(entity, locale, sources) {
   });
 }
 
+export function splitStrongSegments(text = '') {
+  return String(text)
+    .split(/(\*\*[^*]+\*\*)/g)
+    .filter(Boolean)
+    .map((part) => (part.startsWith('**') && part.endsWith('**') && part.length > 4
+      ? { text: part.slice(2, -2), strong: true }
+      : { text: part, strong: false }));
+}
+
 export function entityImpact(entities, sourceId) {
   return entities.flatMap((entity) => [...Object.values(entity.sourceRefs), ...(entity.detailSourceRefs || [])].includes(sourceId) ? [...Object.keys(entity.sourceRefs), ...(englishEntity(entity.id) ? ['en'] : [])].map((locale) => `/${locale}/${entity.kind === 'character' ? 'characters' : 'kibo'}/${entity.id}/`) : []);
 }

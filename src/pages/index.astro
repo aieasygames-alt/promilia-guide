@@ -2,10 +2,59 @@
 import Base from '../layouts/Base.astro';
 import Icon from '../components/Icon.astro';
 import { origin } from '../lib/publication.mjs';
+import { visibleGuides, articlePath } from '../lib/content';
+import { claims, sources } from '../lib/facts';
+import { releaseSummary } from '../lib/editorial.mjs';
 const alternates = [{ lang: 'zh-Hans', href: origin + '/zh-hans/' }, { lang: 'ja', href: origin + '/ja/' }, { lang: 'en', href: origin + '/en/' }, { lang: 'x-default', href: origin + '/' }];
+const releases = [
+  releaseSummary({ claims, sources, locale: 'zh-hans', region: 'cn' }),
+  releaseSummary({ claims, sources, locale: 'ja', region: 'jp' }),
+];
+const [enGuides, zhGuides, jaGuides] = await Promise.all([visibleGuides('en'), visibleGuides('zh-hans'), visibleGuides('ja')]);
+const pickGuides = (list: typeof enGuides, ids: string[]) => ids.flatMap((id) => { const found = list.find((item) => item.data.contentId === id); return found ? [found] : []; });
+const featuredIds = ['global-release', 'download', 'banner-schedule', 'combat', 'home', 'kibo-guide'];
+const featuredEn = pickGuides(enGuides, featuredIds);
+const featuredZh = pickGuides(zhGuides, featuredIds);
+const featuredJa = pickGuides(jaGuides, featuredIds);
 ---
 <Base locale="en" title="Choose language / 选择语言 / 言語を選択" description="Promilia Guide · 蓝色星原：旅谣非官方攻略 / Azur Promilia 非公式ガイド / English release, download and requirements guides" alternates={alternates} searchable={false}>
   <div class="language-landing container"><div class="landing-emblem"><Icon name="star" size={46}/></div><p class="eyebrow">YOUR JOURNEY, YOUR LANGUAGE</p><h1>Every journey<br/>begins with a <em>little guidance.</em></h1><p><span lang="zh-Hans">选择你的语言，开始星原之旅。</span><br/><span lang="ja">言語を選んで、星原への旅を始めましょう。</span></p><div class="language-options"><a href="/zh-hans/" data-language-choice="zh-hans" lang="zh-Hans"><small>01 / ZH-HANS</small><strong>简体中文</strong><span>星原旅伴<Icon name="arrow" size={20}/></span></a><a href="/ja/" data-language-choice="ja" lang="ja"><small>02 / JA</small><strong>日本語</strong><span>Promilia Guide<Icon name="arrow" size={20}/></span></a><a href="/en/" data-language-choice="en" lang="en"><small>03 / EN</small><strong>English</strong><span>Promilia Guide<Icon name="arrow" size={20}/></span></a></div><p class="language-suggestion" id="language-suggestion" aria-live="polite"></p></div>
+  <section class="landing-overview container" aria-labelledby="overview-title">
+    <div class="overview-intro">
+      <p class="eyebrow">AZUR PROMILIA · TRILINGUAL FIELD REFERENCE</p>
+      <h2 id="overview-title">Regional launches, practical system guides &amp; character references</h2>
+      <p>Promilia Guide is an independent, unofficial reference for <strong>Azur Promilia</strong> (<em>蓝色星原：旅谣</em> / <em>アズールプロミリア</em>). Regional announcements, download channels, banner guarantees, starter rosters, farm order calculators and Kibo capture guides are kept separate by server edition across Simplified Chinese, Japanese and English.</p>
+    </div>
+    <div class="overview-status-grid">
+      {releases.map((release) => (
+        <article class="overview-card">
+          <span class="pill">{release.label}</span>
+          <p>{release.detail}</p>
+        </article>
+      ))}
+      <article class="overview-card">
+        <span class="pill">English &amp; Global</span>
+        <p>Official English social channels target summer 2027 (subject to change). Use the English edition for regional downloads, cross-save rules, banner schedules, farm tools and 20 character and Kibo guides.</p>
+      </article>
+    </div>
+    <div class="overview-guides-grid">
+      <section class="overview-lang-block" aria-labelledby="featured-en">
+        <h3 id="featured-en"><a href="/en/">English guides →</a></h3>
+        <ul>{featuredEn.map((entry) => <li><a href={articlePath(entry.data)}>{entry.data.title}</a><small>{entry.data.description}</small></li>)}</ul>
+        <p class="overview-links"><a href="/en/characters/">Characters</a> · <a href="/en/kibo/">Kibo</a> · <a href="/en/faq/">FAQ</a> · <a href="/en/glossary/">Glossary</a></p>
+      </section>
+      <section class="overview-lang-block" lang="zh-Hans" aria-labelledby="featured-zh">
+        <h3 id="featured-zh"><a href="/zh-hans/">简体中文精选攻略 →</a></h3>
+        <ul>{featuredZh.map((entry) => <li><a href={articlePath(entry.data)}>{entry.data.title}</a><small>{entry.data.description}</small></li>)}</ul>
+        <p class="overview-links"><a href="/zh-hans/characters/">角色攻略</a> · <a href="/zh-hans/kibo/">奇波图鉴</a> · <a href="/zh-hans/database/">总索引</a> · <a href="/zh-hans/faq/">常见问题</a></p>
+      </section>
+      <section class="overview-lang-block" lang="ja" aria-labelledby="featured-ja">
+        <h3 id="featured-ja"><a href="/ja/">日本語おすすめガイド →</a></h3>
+        <ul>{featuredJa.map((entry) => <li><a href={articlePath(entry.data)}>{entry.data.title}</a><small>{entry.data.description}</small></li>)}</ul>
+        <p class="overview-links"><a href="/ja/characters/">キャラ一覧</a> · <a href="/ja/kibo/">キボ図鑑</a> · <a href="/ja/database/">総合索引</a> · <a href="/ja/faq/">よくある質問</a></p>
+      </section>
+    </div>
+  </section>
   <script>
     let preferred: string | null = null;
     try { preferred = localStorage.getItem('promilia:language'); } catch { /* Browser preference is optional. */ }
@@ -15,3 +64,18 @@ const alternates = [{ lang: 'zh-Hans', href: origin + '/zh-hans/' }, { lang: 'ja
     if (hint) hint.textContent = preferred === 'en' ? 'English is suggested. You can change language at any time.' : preferred === 'ja' ? '日本語をおすすめしています。言語はいつでも変更できます。' : '推荐简体中文。你可以随时切换语言。';
   </script>
 </Base>
+<style>
+  .landing-overview { padding: 2rem 0 4.5rem; border-top: 1px solid var(--line); }
+  .overview-intro { max-width: 780px; margin-bottom: 2rem; }
+  .overview-intro h2 { font-family: var(--serif); font-size: clamp(1.35rem, 2.4vw, 1.85rem); margin: .75rem 0; font-weight: 500; }
+  .overview-intro p { color: var(--muted); line-height: 1.85; }
+  .overview-status-grid, .overview-guides-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; margin-bottom: 2rem; }
+  .overview-card, .overview-lang-block { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.25rem; min-width: 0; }
+  .overview-card p { margin: .75rem 0 0; font-size: .9rem; color: var(--muted); line-height: 1.75; }
+  .overview-lang-block h3 { font-size: 1.1rem; margin: 0 0 1rem; color: var(--green); }
+  .overview-lang-block h3 a, .overview-lang-block li a, .overview-links a { text-decoration: underline; text-underline-offset: .2em; }
+  .overview-lang-block ul { list-style: none; padding: 0; margin: 0; display: grid; gap: .9rem; }
+  .overview-lang-block li small { display: block; color: var(--muted); font-size: .82rem; line-height: 1.6; margin-top: .2rem; }
+  .overview-links { margin: 1.2rem 0 0; padding-top: .9rem; border-top: 1px solid var(--line); font-size: .86rem; color: var(--green); }
+  @media (max-width: 860px) { .overview-status-grid, .overview-guides-grid { grid-template-columns: 1fr; } }
+</style>

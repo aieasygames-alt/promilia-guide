@@ -19,30 +19,30 @@
         "id": "rotation",
         "title": "Separate immediate healing from sustained healing",
         "paragraphs": [
-          "星響 provides immediate team healing, a light mark and attack support. The source says switching the active character does not interrupt that activation. 星極 provides sustained healing and 星極 charge recovery; check its energy requirement separately.",
-          "The charged-attack support attached to 星極 requires consuming light or earth marks. Matching a character’s element alone does not establish that the effect activated. Check marks, the skill activation and the resulting effect in that order."
+          "The Star Resonance skill (星響) provides immediate team healing, a light mark and attack support. The source says switching the active character does not interrupt that activation. The Star Polar ultimate (星極) provides sustained healing and Star Polar charge recovery; check its energy requirement separately.",
+          "The charged-attack support attached to Star Polar (星極) requires consuming light or earth marks. Matching a character’s element alone does not establish that the effect activated. Check marks, the skill activation and the resulting effect in that order."
         ]
       },
       {
         "id": "charged-attacks",
         "title": "The second charged attack and the second duplicate upgrade",
         "paragraphs": [
-          "The basic branch is described as continuing to hold attack after the third normal attack. The branch directly after 星響 is separately listed under the second duplicate upgrade. If a video uses that shortcut, check its upgrade state as well as its button presses; an unupgraded character cannot assume the same entry condition."
+          "The basic branch is described as continuing to hold attack after the third normal attack. The branch directly after Star Resonance (星響) is separately listed under the second duplicate upgrade. If a video uses that shortcut, check its upgrade state as well as its button presses; an unupgraded character cannot assume the same entry condition."
         ]
       },
       {
         "id": "equipment",
         "title": "Match equipment and anima to effects you can trigger",
         "paragraphs": [
-          "The Japan guide lists 旅路の錬磨 for midgame and 慈悲の光 for later progression. The former’s four-piece effect starts from 星響; the latter supports healing and the attack of healed teammates. Use an available working combination before chasing a completed set. Complete recipes and material totals remain unverified.",
-          "For an anima you already own, compare the mark-consumption condition of ごちそうまであと少し with the healing support of 水境の霊. 森の舞踏会 requires 星閃, which is a different action from 星響. Original Japanese labels help you find the referenced item; these are not confirmed English client names."
+          "The Japan guide lists Traveler’s Temper (旅路の錬磨) for midgame and Light of Mercy (慈悲の光) for later progression. The former’s four-piece effect starts from Star Resonance (星響); the latter supports healing and the attack of healed teammates. Use an available working combination before chasing a completed set. Complete recipes and material totals remain unverified.",
+          "For an anima you already own, compare the mark-consumption condition of Almost Time for the Feast (ごちそうまであと少し) with the healing support of Spirit of the Water’s Edge (水境の霊). Forest Ball (森の舞踏会) requires Star Flash (星閃), which is a different action from Star Resonance (星響). Original Japanese labels help you find the referenced item; these are not confirmed English client names."
         ]
       },
       {
         "id": "kibo",
         "title": "Choose Kibo for the missing support",
         "paragraphs": [
-          "The source includes セレーシャ among healing and buff candidates. Read the separate Krisha guide for regional prerequisites and the shared weekly capture slot before planning an acquisition. Existing Kibo that meet the healing or mark requirement can be compared first. Full raising costs and an independently tested best team are outside the evidence."
+          "The source includes Krisha (セレーシャ) among healing and buff candidates. Read the separate Krisha guide for regional prerequisites and the shared weekly capture slot before planning an acquisition. Existing Kibo that meet the healing or mark requirement can be compared first. Full raising costs and an independently tested best team are outside the evidence."
         ]
       }
     ],
@@ -66,7 +66,7 @@
     "title": "Maple guide: light marks, skill sequence and team support",
     "description": "Prepare Maple’s state before the Japan skill sequence, check duplicate-dependent effects and compare support equipment and available Kibo.",
     "scope": "Japan skill descriptions and China team examples are attributed separately; regional website lettering is not an English client confirmation.",
-    "intro": "Maple can prepare light marks and team support during a short appearance. Begin with the state required for the two-part 星響 sequence, then hand over to your attacker. Regional official pages use Maple alongside メイプル and 枫糖; a complete official multilingual table has not been obtained.",
+    "intro": "Maple can prepare light marks and team support during a short appearance. Begin with the state required for the two-part Star Resonance (星響) sequence, then hand over to your attacker. Regional official pages use Maple alongside メイプル and 枫糖; a complete official multilingual table has not been obtained.",
     "sections": [
       {
         "id": "role",
@@ -77,26 +77,26 @@
       },
       {
         "id": "rotation",
-        "title": "Prepare the state, then use 星響 → 星極 → 星響",
+        "title": "Prepare the state, then use Star Resonance (星響) → Star Polar (星極) → Star Resonance (星響)",
         "paragraphs": [
-          "Charged attacks, dodge counters, just parries and 星極 are listed as ways to gain ニャンニャンラッシュ. Using 星響 during the state permits a second activation within ten seconds. A single button press does not provide both parts of its support.",
-          "The first 星響 provides light marks and team attack support; the second adds light marks and damage support. 星極 supplies two light marks, one wood mark and a circle that supports the active character’s EX strength while inside. Watch the actual energy, cooldown and circle rather than treating the sequence as an always-available fixed timer.",
-          "Passing ニャンニャンラッシュ to the next character is listed under the first duplicate upgrade. Check your own unlocked effect before including it in the rotation; full upgrades are not assumed."
+          "Charged attacks, dodge counters, just parries and Star Polar (星極) are listed as ways to gain Meow-Meow Rush (ニャンニャンラッシュ). Using Star Resonance (星響) during the state permits a second activation within ten seconds. A single button press does not provide both parts of its support.",
+          "The first Star Resonance (星響) provides light marks and team attack support; the second adds light marks and damage support. Star Polar (星極) supplies two light marks, one wood mark and a circle that supports the active character’s EX strength while inside. Watch the actual energy, cooldown and circle rather than treating the sequence as an always-available fixed timer.",
+          "Passing Meow-Meow Rush (ニャンニャンラッシュ) to the next character is listed under the first duplicate upgrade. Check your own unlocked effect before including it in the rotation; full upgrades are not assumed."
         ]
       },
       {
         "id": "equipment",
         "title": "Trigger the support before comparing numbers",
         "paragraphs": [
-          "未来のスター supports team attack when 星響 is used. For alternatives you already own, check whether you can meet their mark-gain, 星極 or 星閃 conditions. Similar-looking skill labels are not interchangeable.",
-          "The Japan guide lists 破陣の勇志: two pieces give 120 EX strength; four pieces give 20% team EX damage for 30 seconds after the wearer uses 星極. Without that activation, the four-piece effect has not been established. These figures belong to the cited Japan guide and its revision."
+          "Star of Tomorrow (未来のスター) supports team attack when Star Resonance (星響) is used. For alternatives you already own, check whether you can meet their mark-gain, Star Polar (星極) or Star Flash (星閃) conditions. Similar-looking skill labels are not interchangeable.",
+          "The Japan guide lists Vanguard’s Resolve (破陣の勇志): two pieces give 120 EX strength; four pieces give 20% team EX damage for 30 seconds after the wearer uses Star Polar (星極). Without that activation, the four-piece effect has not been established. These figures belong to the cited Japan guide and its revision."
         ]
       },
       {
         "id": "kibo",
         "title": "Fill the remaining team gap",
         "paragraphs": [
-          "モフリーネ is a light-mark option, while フログレーミ is listed for wind marks and healing. If light is already sufficient, compare the other missing function. The Downybrinny guide explains the Japan selection-egg route.",
+          "Downybrinny (モフリーネ) is a light-mark option, while Froglami (フログレーミ) is listed for wind marks and healing. If light is already sufficient, compare the other missing function. The Downybrinny guide explains the Japan selection-egg route.",
           "A China build image instead lists 音霸蛙 No.73 for 枫糖. Keep that author’s suggestion separate; similar uses alone do not prove a name correspondence."
         ]
       },
@@ -130,30 +130,30 @@
     "title": "Metsa guide: collect seeds, heal and support wood or wind teams",
     "description": "Separate Metsa’s healing seeds from charge seeds, troubleshoot collection and choose Japan-sourced Kibo, anima and equipment.",
     "scope": "Japan-oriented Game8 launch guides checked on November 28 and December 5; official profile details are separate from third-party mechanics.",
-    "intro": "Metsa is introduced by the Japan official profile as an Evergarden gardener associated with ローズランサ. Game8 describes a wood/wind support character whose seeds restore HP or 星極 charge when collected. The following is an attributed practical guide, without independent gameplay or damage testing.",
+    "intro": "Metsa is introduced by the Japan official profile as an Evergarden gardener associated with Roselansa (ローズランサ). Game8 describes a wood/wind support character whose seeds restore HP or Star Polar (星極) charge when collected. The following is an attributed practical guide, without independent gameplay or damage testing.",
     "sections": [
       {
         "id": "combat-loop",
         "title": "Make seeds, collect them, then switch",
         "paragraphs": [
-          "The third normal attack creates 蝶生の種 for team HP recovery. 星響 creates 霊木の種 for 星極 charge recovery. Creating a seed is only the first step: collect it to obtain its effect. A charged attack can draw in nearby seeds and enemies.",
-          "The fourth normal attack applies the defense-reducing 茨 effect. When it is safe, use 星響, reach the third or fourth normal attack, gather seeds with a charged attack, and use 星極 for healing and wood/wind support before switching to the attacker. Prioritize collection or dodging when positioning makes the full sequence unsafe."
+          "The third normal attack creates Butterfly Seed (蝶生の種) for team HP recovery. Star Resonance (星響) creates Spiritwood Seed (霊木の種) for Star Polar (星極) charge recovery. Creating a seed is only the first step: collect it to obtain its effect. A charged attack can draw in nearby seeds and enemies.",
+          "The fourth normal attack applies the defense-reducing Thorn (茨) effect. When it is safe, use Star Resonance (星響), reach the third or fourth normal attack, gather seeds with a charged attack, and use Star Polar (星極) for healing and wood/wind support before switching to the attacker. Prioritize collection or dodging when positioning makes the full sequence unsafe."
         ]
       },
       {
         "id": "seed-checks",
         "title": "If HP or charge does not increase",
         "paragraphs": [
-          "Game8’s December 5 update places the seeds where the third normal attack or 星響 hits. Check whether the action hit, which kind of seed remains and whether it was collected. HP recovery, 星極 charge recovery and an anima trigger are separate checks.",
-          "The next active character can also collect remaining seeds. If using 新生, its condition additionally requires the wearer to make a charged attack within six seconds of gaining a wood or wind mark. Picking up a seed alone does not establish every support effect."
+          "Game8’s December 5 update places the seeds where the third normal attack or Star Resonance (星響) hits. Check whether the action hit, which kind of seed remains and whether it was collected. HP recovery, Star Polar (星極) charge recovery and an anima trigger are separate checks.",
+          "The next active character can also collect remaining seeds. If using Rebirth (新生), its condition additionally requires the wearer to make a charged attack within six seconds of gaining a wood or wind mark. Picking up a seed alone does not establish every support effect."
         ]
       },
       {
         "id": "kibo",
         "title": "Compare wood/wind marks and healing",
         "paragraphs": [
-          "Game8 lists リーフォ, ブラウディ and フログレーミ as provisional early options. リーフォ is described with wood marks and critical-rate support; ブラウディ with wood marks, binding and attack support for wood allies. Compare the current special-skill descriptions of Kibo you own.",
-          "フログレーミ is listed for HP recovery, energy recovery for wind allies and wind marks. That energy recovery is distinct from the charge restored by 霊木の種. When using Xiaoyu, check the whole team’s wind and light supply. These are Japan candidates, without a guaranteed acquisition order or best-Kibo ranking."
+          "Game8 lists Leafo (リーフォ), Browdy (ブラウディ) and Froglami (フログレーミ) as provisional early options. Leafo is described with wood marks and critical-rate support; Browdy with wood marks, binding and attack support for wood allies. Compare the current special-skill descriptions of Kibo you own.",
+          "Froglami (フログレーミ) is listed for HP recovery, energy recovery for wind allies and wind marks. That energy recovery is distinct from the charge restored by Spiritwood Seed (霊木の種). When using Xiaoyu, check the whole team’s wind and light supply. These are Japan candidates, without a guaranteed acquisition order or best-Kibo ranking."
         ]
       },
       {
@@ -168,15 +168,15 @@
         "id": "anima",
         "title": "Choose an anima whose condition fits collection",
         "paragraphs": [
-          "Game8’s first candidate is 新生: after gaining a wood or wind mark, the wearer uses a charged attack within six seconds to trigger team attack support. It fits the 星響-to-charged-attack collection pattern.",
-          "木漏れ日の眼差し is an alternative described as raising the attack of a healed character. Start with an owned support anima whose condition you can meet. Use the current client description for your upgrade stage rather than copying an unverified value."
+          "Game8’s first candidate is Rebirth (新生): after gaining a wood or wind mark, the wearer uses a charged attack within six seconds to trigger team attack support. It fits the Star Resonance (星響)-to-charged-attack collection pattern.",
+          "Dappled Sunlight Gaze (木漏れ日の眼差し) is an alternative described as raising the attack of a healed character. Start with an owned support anima whose condition you can meet. Use the current client description for your upgrade stage rather than copying an unverified value."
         ]
       },
       {
         "id": "equipment",
         "title": "Midgame and later equipment candidates",
         "paragraphs": [
-          "Game8 lists 旅路の錬磨 for midgame, with a four-piece support effect triggered by 星響. The later 慈悲の光 is described with a two-piece healing bonus and a four-piece attack benefit for healed teammates.",
+          "Game8 lists Traveler’s Temper (旅路の錬磨) for midgame, with a four-piece support effect triggered by Star Resonance (星響). The later Light of Mercy (慈悲の光) is described with a two-piece healing bonus and a four-piece attack benefit for healed teammates.",
           "Use available pieces that meet your healing and activation needs before spending heavily. These are the source’s progression suggestions, without a complete cost table or a verified optimum under all conditions."
         ]
       },
@@ -223,9 +223,9 @@
         "id": "rotation",
         "title": "Build 縁結び and spend the matching marks",
         "paragraphs": [
-          "AppMedia describes gaining the ten-second 縁結び state at 100 points, built through charged or special charged attacks, dodge counters and just parries. 星極 can also gain or refresh it.",
-          "Special and enhanced special charged attacks consume wind marks for added EX damage; 星響 uses light marks. 星極 can consume up to three of each. Normal damage and EX damage have different support conditions.",
-          "Prepare marks with supports and Kibo, then switch to Xiaoyu. Confirm 縁結び and follow the final normal attack, 星響 or 星極 with a hold to enter the relevant charged branch. Switch back after the enhanced special attack activates; switching at an arbitrary point does not prove the same action will continue."
+          "AppMedia describes gaining the ten-second Affinity Bond (縁結び) state at 100 points, built through charged or special charged attacks, dodge counters and just parries. Star Polar (星極) can also gain or refresh it.",
+          "Special and enhanced special charged attacks consume wind marks for added EX damage; Star Resonance (星響) uses light marks. Star Polar (星極) can consume up to three of each. Normal damage and EX damage have different support conditions.",
+          "Prepare marks with supports and Kibo, then switch to Xiaoyu. Confirm Affinity Bond (縁結び) and follow the final normal attack, Star Resonance (星響) or Star Polar (星極) with a hold to enter the relevant charged branch. Switch back after the enhanced special attack activates; switching at an arbitrary point does not prove the same action will continue."
         ]
       },
       {
@@ -248,8 +248,8 @@
         "id": "equipment",
         "title": "Finish an effect you can activate",
         "paragraphs": [
-          "AppMedia lists 大空の調べ: two pieces give 120 EX strength; four pieces give 8% EX damage for 15 seconds after the wearer consumes a mark, up to three stacks. Compare purple pieces of the same set while gold pieces are missing.",
-          "Look for the needed slot in current equipment-dungeon rewards. For owned gold equipment, inspect the weapon-workshop crafting options unlocked at 星識 20 and the combat guide’s inheritance explanation. Older China post values of 110 and 7% are a separate record; fixed drops and a full material table remain unverified."
+          "AppMedia lists Tune of the Vast Sky (大空の調べ): two pieces give 120 EX strength; four pieces give 8% EX damage for 15 seconds after the wearer consumes a mark, up to three stacks. Compare purple pieces of the same set while gold pieces are missing.",
+          "Look for the needed slot in current equipment-dungeon rewards. For owned gold equipment, inspect the weapon-workshop crafting options unlocked at Star Knowledge (星識) Lv.20 and the combat guide’s inheritance explanation. Older China post values of 110 and 7% are a separate record; fixed drops and a full material table remain unverified."
         ]
       },
       {
@@ -289,23 +289,23 @@
         "id": "map",
         "title": "Use the current rare-Kibo marker",
         "paragraphs": [
-          "AppMedia describes a rare Kibo that appears randomly among candidate locations, including the Harvest Valley logging area, the area near イオーク大風車 and the Melt Lake mining area. A candidate is not a guaranteed current spawn.",
-          "Open the adventure map and enable 珍種のキボ. Select a current marker, travel there, and confirm the target name and capture prompt. If no marker is present, do not treat a candidate point as a fixed spawn. The source was still investigating weekdays, so this guide does not assert a Monday/Thursday schedule."
+          "AppMedia describes a rare Kibo that appears randomly among candidate locations, including the Harvest Valley logging area, the area near Eoak Windmill (イオーク大風車) and the Melt Lake mining area. A candidate is not a guaranteed current spawn.",
+          "Open the adventure map and enable the Rare Kibo filter (珍種のキボ). Select a current marker, travel there, and confirm the target name and capture prompt. If no marker is present, do not treat a candidate point as a fixed spawn. The source was still investigating weekdays, so this guide does not assert a Monday/Thursday schedule."
         ]
       },
       {
         "id": "egg",
         "title": "Exchange a selection egg, choose it, then hatch",
         "paragraphs": [
-          "The article lists 星識 level 30 and 180 晦冥の星砂 for the exchange. Open ショップ → 資源交換 → 天道の余塵 → 恒光のタマゴ・選択. Before spending, check the target, currency, price and remaining limit in your current screen. Sources differ on the limit period; a fixed two-per-month rule is not established.",
-          "After the exchange, use the selection item in the bag and choose 恒光のモフリーネのタマゴ. Hatch the selected egg at the farm’s 孵化ポスト. Buying a selection item, choosing an egg and completing incubation are separate steps. No unverified incubation duration is supplied."
+          "The article lists Star Knowledge (星識) level 30 and 180 Gloomy Star Sand (晦冥の星砂) for the exchange. Open Shop → Resource Exchange → Remnant Dust of Heaven → Radiant Selection Egg (ショップ → 資源交換 → 天道の余塵 → 恒光のタマゴ・選択). Before spending, check the target, currency, price and remaining limit in your current screen. Sources differ on the limit period; a fixed two-per-month rule is not established.",
+          "After the exchange, use the selection item in the bag and choose the Radiant Downybrinny Egg (恒光のモフリーネのタマゴ). Hatch the selected egg at the farm’s Hatching Post (孵化ポスト). Buying a selection item, choosing an egg and completing incubation are separate steps. No unverified incubation duration is supplied."
         ]
       },
       {
         "id": "role",
         "title": "A light-mark option for your team",
         "paragraphs": [
-          "AppMedia describes もふもふ爆弾 as several light bombs followed by an area attack, with two light marks. Compare the effect and cost with Kibo you own when light marks are missing. It does not substitute for wind-mark supply, and is not required in every team.",
+          "AppMedia describes Fluffy Bomb (もふもふ爆弾) as several light bombs followed by an area attack, with two light marks. Compare the effect and cost with Kibo you own when light marks are missing. It does not substitute for wind-mark supply, and is not required in every team.",
           "A complete farm suitability table, independent raised-stat comparison and best-team damage ranking are outside this guide."
         ]
       },
@@ -402,10 +402,10 @@
         "id": "japan-route",
         "title": "Japan: main quest, FURY, saddle and permission",
         "paragraphs": [
-          "AppMedia’s December 2 individual guide says the boss appears at 霧幻の幽境 in northeast 芽吹の谷 after defeating it in 迫り来る影. Use the newly added boss marker.",
-          "Wait until FURY ends, reduce the last HP bar and throw a ステラカード when a capture rate appears. Capture is unavailable during the enraged state; card or HP adjustments do not guarantee success.",
-          "The Japan saddle recipe is 軟らかい木 ×10 and 繊維 ×20 at the farm workbench’s 冒険 category. Set it as a mount. If flight is unavailable, check that region’s exploration progress and flight permission. Do not use this Japanese quest or recipe to fill the missing China evidence.",
-          "The guide describes 幻惑の風 as wind marks and wind-partner EX support. Its riding trait 疾走本能 adds 5% speed every ten seconds up to three stacks, removed on dismount. No all-mount speed comparison has been performed here."
+          "AppMedia’s December 2 individual guide says the boss appears at Misty Phantom Realm (霧幻の幽境) in northeast Sprouting Valley (芽吹の谷) after defeating it in Looming Shadow (迫り来る影). Use the newly added boss marker.",
+          "Wait until FURY ends, reduce the last HP bar and throw a Stella Card (ステラカード) when a capture rate appears. Capture is unavailable during the enraged state; card or HP adjustments do not guarantee success.",
+          "The Japan saddle recipe is Softwood (軟らかい木) ×10 and Fiber (繊維) ×20 at the farm workbench’s Adventure (冒険) category. Set it as a mount. If flight is unavailable, check that region’s exploration progress and flight permission. Do not use this Japanese quest or recipe to fill the missing China evidence.",
+          "The guide describes Bewitching Wind (幻惑の風) as wind marks and wind-partner EX support. Its riding trait Sprint Instinct (疾走本能) adds 5% speed every ten seconds up to three stacks, removed on dismount. No all-mount speed comparison has been performed here."
         ]
       },
       {
@@ -475,7 +475,7 @@
         "id": "japan-route",
         "title": "Japan: after 暗雲の嵐の中で",
         "paragraphs": [
-          "AppMedia’s individual guide says to complete the main quest 暗雲の嵐の中で, then visit the 幻域獣 challenge at ハーベストバレー南部 in フリス. Lower HP and follow the current ステラカード prompt. Compare the quest and target names in your client; no fixed successful HP or card count is established."
+          "AppMedia’s individual guide says to complete the main quest Inside the Dark Storm Clouds (暗雲の嵐の中で), then visit the Phantom Beast (幻域獣) challenge at Southern Harvest Valley (ハーベストバレー南部) in Fliss (フリス). Lower HP and follow the current Stella Card (ステラカード) prompt. Compare the quest and target names in your client; no fixed successful HP or card count is established."
         ]
       },
       {
@@ -499,7 +499,7 @@
         "id": "role",
         "title": "Sustained healing and survival support",
         "paragraphs": [
-          "AppMedia describes 豊穣領域 as creating an area with ongoing team HP recovery plus attack and defense support. Compare conditions with an owned Kibo when healing or survival is missing; this is not a universal requirement or a highest-healing ranking.",
+          "AppMedia describes Abundance Domain (豊穣領域) as creating an area with ongoing team HP recovery plus attack and defense support. Compare conditions with an owned Kibo when healing or survival is missing; this is not a universal requirement or a highest-healing ranking.",
           "Reviving a defeated partner and gaining attack/defense with time on field are traits also used for regional identification. Full multipliers, levels, area, cooldowns and comparative farm suitability remain independently unverified."
         ]
       },
@@ -623,7 +623,7 @@
         "id": "farm",
         "title": "Crafting, forging and ranch outputs",
         "paragraphs": [
-          "Japan notes list 手作業 30–45 and 鍛造 30–45, with ranch products 凝結した晶核 and 秘文の円盤.",
+          "Japan notes list Crafting (手作業) 30–45 and Forging (鍛造) 30–45, with ranch products Condensed Crystal Core (凝結した晶核) and Runic Disc (秘文の円盤).",
           "Individual stats vary within the range, so inspect a captured Kibo’s actual ratings and your current recipe shortfall before replacing existing workers."
         ]
       },
@@ -631,8 +631,8 @@
         "id": "combat",
         "title": "Combat skills and dark-team support",
         "paragraphs": [
-          "Traits include 野性の咬撃 (7% lifesteal) and 影舞 (+22% crit damage against 裂傷 targets). Special skill 暗影の爪撃 raises crit rate for itself and dark partners (1.5% base up to 7.5%), applies 裂傷 and heals.",
-          "Normal skills cover dark (暗影の巨力) and wind (風柱連発); Kibo Fight template fields are omitted."
+          "Traits include Wild Bite (野性の咬撃, 7% lifesteal) and Shadow Dance (影舞, +22% crit damage against Bleed / 裂傷 targets). Special skill Shadow Claw Strike (暗影の爪撃) raises crit rate for itself and dark partners (1.5% base up to 7.5%), applies Bleed (裂傷) and heals.",
+          "Normal skills cover dark (Shadow Giant Power / 暗影の巨力) and wind (Wind Pillar Barrage / 風柱連発); Kibo Fight template fields are omitted."
         ]
       },
       {
@@ -684,7 +684,7 @@
         "id": "combat",
         "title": "Light resistance debuff and combat skills",
         "paragraphs": [
-          "Trait 聖なる懲戒 increases light damage taken by targets hit by its special skill (1.4% per stack, up to 10 stacks for 24s); special skill 光耀連撃 deals multi-hit light damage.",
+          "Trait Sacred Punishment (聖なる懲戒) increases light damage taken by targets hit by its special skill (1.4% per stack, up to 10 stacks for 24s); special skill Radiant Barrage (光耀連撃) deals multi-hit light damage.",
           "Water-element Kibo Fight template entries on the source page are omitted because they conflict with its light-element profile."
         ]
       },
@@ -692,7 +692,7 @@
         "id": "farm",
         "title": "Elemental station rating and ranch items",
         "paragraphs": [
-          "AppMedia lists 元素 work suitability at 40–40 and ranch products 獣霊の角 and ふわふわの綿毛.",
+          "AppMedia lists Elemental Station (元素) work suitability at 40–40 and ranch products Beast-Spirit Horn (獣霊の角) and Fluffy Wool (ふわふわの綿毛).",
           "Check your current station and material priorities before assigning an exclusive traversal mount to farm duty."
         ]
       },
@@ -731,7 +731,7 @@
         "id": "role",
         "title": "Burst role and standard-pool context",
         "paragraphs": [
-          "AppMedia describes シャル as a 5-star water/light burst attacker who pulls enemies in with 星響 for attack and poise buffs before spending collected marks with 星極 and an enhanced spear throw.",
+          "AppMedia describes Charle (シャル) as a 5-star water/light burst attacker who pulls enemies in with Star Resonance (星響) for attack and poise buffs before spending collected marks with Star Polar (星極) and an enhanced spear throw.",
           "China’s November 26 standard-pool notice lists 夏儿 among ten 5-star characters; Japan banner terms and rates remain separate."
         ]
       },
@@ -747,8 +747,8 @@
         "id": "equipment",
         "title": "Equipment and anima triggers",
         "paragraphs": [
-          "Midgame gear suggestion is 反復の楽章; endgame suggestion is 秘刃の破勢 (2-piece +8% crit rate, 4-piece stacking crit damage up to 10 stacks).",
-          "Recommended anima is 夜に羽ばたく想い (+20% charged crit rate and +40% charged damage with 2+ water/light marks), with substitutes including 寄り添う思い出, 碧水の激浪 and 積み重ねる努力."
+          "Midgame gear suggestion is Movement of Repetition (反復の楽章); endgame suggestion is Secret Blade’s Breakthrough (秘刃の破勢: 2-piece +8% crit rate, 4-piece stacking crit damage up to 10 stacks).",
+          "Recommended anima is Thoughts Fluttering in the Night (夜に羽ばたく想い: +20% charged crit rate and +40% charged damage with 2+ water/light marks), with substitutes including Lingering Memories (寄り添う思い出), Surge of Clear Water (碧水の激浪) and Accumulated Effort (積み重ねる努力)."
         ]
       },
       {
@@ -796,8 +796,8 @@
         "id": "role",
         "title": "Universal mark amplifier and team examples",
         "paragraphs": [
-          "Switching to the Protagonist and using 星響 (12s CD) adds another mark of whichever element an ally gained immediately before, while applying defense penetration (輝映) and a switch-out team attack buff.",
-          "AppMedia highlights two setups: 塗山小玉 + メイプル + 主人公 (supplying scarce wind marks) and ルビーナ + キャスベル + 主人公 (supplying lightning marks)."
+          "Switching to the Protagonist and using Star Resonance (星響, 12s CD) adds another mark of whichever element an ally gained immediately before, while applying defense penetration (Glow / 輝映) and a switch-out team attack buff.",
+          "AppMedia highlights two setups: Tushan Xiaoyu + Maple + Protagonist (塗山小玉 + メイプル + 主人公, supplying scarce wind marks) and Rubina + Cathbelle + Protagonist (ルビーナ + キャスベル + 主人公, supplying lightning marks)."
         ]
       },
       {
@@ -805,23 +805,23 @@
         "title": "Rotation rule: generate the target mark first",
         "paragraphs": [
           "Always gain the desired elemental mark via a teammate or Kibo skill before switching to the Protagonist; switching in with no prior mark cannot target a specific element.",
-          "Note that 星極 must connect with its final hit to add a mark, and the exit 星閃 skill (24s CD) adds one more mark on switch-out."
+          "Note that Star Polar (星極) must connect with its final hit to add a mark, and the exit Star Flash (星閃) skill (24s CD) adds one more mark on switch-out."
         ]
       },
       {
         "id": "equipment",
-        "title": "Equipment: 旅路の錬磨 4-piece set",
+        "title": "Equipment: Traveler’s Temper (旅路の錬磨) 4-piece set",
         "paragraphs": [
-          "AppMedia recommends 旅路の錬磨 for both midgame and endgame builds: 2 pieces give +10% attack, and 4 pieces grant +25% team all-element damage for 30 seconds after 星響.",
-          "Early progression can use 斥候 pieces until you assemble a working 4-piece 旅路の錬磨 set."
+          "AppMedia recommends Traveler’s Temper (旅路の錬磨) for both midgame and endgame builds: 2 pieces give +10% attack, and 4 pieces grant +25% team all-element damage for 30 seconds after Star Resonance (星響).",
+          "Early progression can use Scout (斥候) pieces until you assemble a working 4-piece Traveler’s Temper (旅路の錬磨) set."
         ]
       },
       {
         "id": "anima-dupes",
-        "title": "Exploration-reward anima 星の意志 and upgrades",
+        "title": "Exploration-reward anima Star’s Will (星の意志) and upgrades",
         "paragraphs": [
-          "The recommended anima 星の意志 (restoring 3.2 星極 charge on mark gain) is earned from 芽吹の谷 exploration-level rewards rather than gacha. Alternatives include 夜に棲む梟の声, 熱気あふれる, 畑仕事の時間 and 太古の鍵.",
-          "Duplicate upgrade materials come from exploration levels and 星の律動 submissions."
+          "The recommended anima Star’s Will (星の意志, restoring 3.2 Star Polar / 星極 charge on mark gain) is earned from Sprouting Valley (芽吹の谷) exploration-level rewards rather than gacha. Alternatives include Voice of the Night Owl (夜に棲む梟の声), Full of Enthusiasm (熱気あふれる), Farm Work Time (畑仕事の時間) and Ancient Key (太古の鍵).",
+          "Duplicate upgrade materials come from exploration levels and Star Rhythm (星の律動) submissions."
         ]
       },
       {
@@ -872,10 +872,10 @@
       },
       {
         "id": "equipment",
-        "title": "Equipment: 鋒砕き 4-piece and anima choices",
+        "title": "Equipment: Point Crusher (鋒砕き) 4-piece and anima choices",
         "paragraphs": [
-          "AppMedia recommends 鋒砕き 4-piece across midgame and endgame: 2 pieces give +15% break efficiency, and 4 pieces stack +2.5% team damage per normal or charged attack (up to 6 stacks for 30s).",
-          "Signature anima is 徹底掃除！ (+18% break efficiency on mark-consuming charged attacks and +24% team crit rate after mark-consuming 星極). Substitutes include 破壊大王 (exchangeable via プロミリア漫遊記), 火力強化 and 森境の霊."
+          "AppMedia recommends Point Crusher (鋒砕き) 4-piece across midgame and endgame: 2 pieces give +15% break efficiency, and 4 pieces stack +2.5% team damage per normal or charged attack (up to 6 stacks for 30s).",
+          "Signature anima is Thorough Cleanup! (徹底掃除！: +18% break efficiency on mark-consuming charged attacks and +24% team crit rate after mark-consuming Star Polar / 星極). Substitutes include King of Destruction (破壊大王, exchangeable via Promilia Travelogue / プロミリア漫遊記), Firepower Boost (火力強化) and Forest Spirit (森境の霊)."
         ]
       },
       {
@@ -937,8 +937,8 @@
         "id": "equipment",
         "title": "Gear: 反復の楽章, 破陣の勇志 and 千朔の夢",
         "paragraphs": [
-          "Midgame gear suggestion is 反復の楽章; endgame suggestion is 破陣の勇志 4-piece (2 pieces +120 EX strength, 4 pieces +20% team EX damage for 30s after 星極).",
-          "Top anima candidate is 千朔の夢 (stacking team attack after dark damage), with substitutes 闇に潜む者, 夜に棲む梟の声, 熱気あふれる, 畑仕事の時間 and 太古の鍵."
+          "Midgame gear suggestion is Movement of Repetition (反復の楽章); endgame suggestion is Vanguard’s Resolve (破陣の勇志) 4-piece (2 pieces +120 EX strength, 4 pieces +20% team EX damage for 30s after Star Polar / 星極).",
+          "Top anima candidate is Dream of a Thousand Dawn (千朔の夢, stacking team attack after dark damage), with substitutes Lurker in the Dark (闇に潜む者), Voice of the Night Owl (夜に棲む梟の声), Full of Enthusiasm (熱気あふれる), Farm Work Time (畑仕事の時間) and Ancient Key (太古の鍵)."
         ]
       },
       {
@@ -985,14 +985,14 @@
         "title": "Official role & Nov 20 broadcast combat preview (CV: M・A・O)",
         "paragraphs": [
           "Mainland China’s official website preview displays 源千代 as five-star Dark / Burst, and Japan’s 12-character roster includes 源千代. Game8’s Dec 10 profile also lists Japanese voice actor M・A・O, katana weapon and Oni (鬼人族) lineage, though live summon eligibility always depends on Dec 17 in-game banners.",
-          "Citing the Nov 20 official Japan livestream development preview (multipliers unannounced and subject to change), Game8 summarizes a multi-hit style that summons a spectral hand (鬼手) alongside her blade: normal chain 乱刀・断界 triggers extra hits on steps 3–5 and preserves combo progress through dodges, while skills (including 星響 刹那百連斬 +1 Dark mark and 星極 朧影抜刀 +2 Dark marks) and max charged attacks build 業火 stacks to spend for Dark follow-up strikes."
+          "Citing the Nov 20 official Japan livestream development preview (multipliers unannounced and subject to change), Game8 summarizes a multi-hit style that summons a spectral hand (鬼手) alongside her blade: normal chain Chaotic Blade: Severing World (乱刀・断界) triggers extra hits on steps 3–5 and preserves combo progress through dodges, while skills (including Star Resonance: Hundred-Slash Flash / 星響・刹那百連斬 +1 Dark mark and Star Polar: Hazy Shadow Draw / 星極・朧影抜刀 +2 Dark marks) and max charged attacks build Karma Flame (業火) stacks to spend for Dark follow-up strikes."
         ]
       },
       {
         "id": "schedule",
         "title": "Dec 17 banner, companion anima 妖影斬り & 90-pull carryover",
         "paragraphs": [
-          "Launch banners for Xiaoyu close on December 17, 2026 at 04:59 JST / 03:59 UTC+8. AppMedia and Game8 list 焔心を秘めし刀 (源千代) and companion anima banner 孤剣は鞘へ (featuring limited five-star anima 妖影斬り per Game8), alongside story event 刃鳴散る！狩猟の祭典 and skin 緋夜の潜行 for Dec 17–Jan 5 04:59 JST.",
+          "Launch banners for Xiaoyu close on December 17, 2026 at 04:59 JST / 03:59 UTC+8. AppMedia and Game8 list Blade Concealing Flame Heart (焔心を秘めし刀, featuring 源千代) and companion anima banner Lone Sword Into the Scabbard (孤剣は鞘へ, featuring limited five-star anima Phantom Slash / 妖影斬り per Game8), alongside story event Clashing Blades! Hunting Festival (刃鳴散る！狩猟の祭典) and outfit Scarlet Night’s Stealth (緋夜の潜行) for Dec 17–Jan 5 04:59 JST.",
           "Limited character banners guarantee the featured 5★ within 90 pulls and carry non-five-star pity forward within the same category, while limited anima banners carry separately up to 80 pulls. Wait for live Dec 17 stats and localized mainland China titles before finalizing anima pulls."
         ]
       },
@@ -1001,7 +1001,7 @@
         "title": "Pre-release dark squad hypotheses & standard 5★ selector",
         "paragraphs": [
           "AppMedia advises players targeting 源千代 to consider holding their standard five-star selector (checking in-game expiry rules) until Dec 17 confirms synergy with 蘭香子 (Lanko), while avoiding free event Peipei (ペイペイ) from 小さな侠客育成.",
-          "Because her 鬼手 follow-ups are previewed as non-EX Dark hits, Game8’s pre-release team hypotheses focus on pairing Break 追い打ち teammates: Cathbelle (キャスベル) + Lanko (蘭香子) as the primary pair, 4★ Nono + Protagonist/Katal as F2P substitutes, or Abby + Luluka for break and healing. Verify all hypotheses after Dec 17 launch."
+          "Because her spectral-hand (鬼手) follow-ups are previewed as non-EX Dark hits, Game8’s pre-release team hypotheses focus on pairing Break follow-up (追い打ち) teammates: Cathbelle (キャスベル) + Lanko (蘭香子) as the primary pair, 4★ Nono + Protagonist/Katal as F2P substitutes, or Abby + Luluka for break and healing. Verify all hypotheses after Dec 17 launch."
         ]
       },
       {
@@ -1051,8 +1051,8 @@
         "id": "choice-egg",
         "title": "Alternative route: 恒光の甘露のタマゴ",
         "paragraphs": [
-          "AppMedia also lists a guaranteed hatch route: purchase 恒光のタマゴ・選択 from 資源交換 - 天道の余塵, select 恒光の甘露のタマゴ from your bag, and hatch it at the farm.",
-          "Check your 星識 level, currency stock and remaining shop limits before exchanging."
+          "AppMedia also lists a guaranteed hatch route: purchase a Radiant Selection Egg (恒光のタマゴ・選択) from Resource Exchange → Remnant Dust of Heaven (資源交換 - 天道の余塵), select the Radiant Nectar Egg (恒光の甘露のタマゴ) from your bag, and hatch it at the farm.",
+          "Check your Star Knowledge (星識) level, currency stock and remaining shop limits before exchanging."
         ]
       },
       {
@@ -1066,15 +1066,15 @@
         "id": "combat",
         "title": "Water/light buffs and bleed/poison immunity",
         "paragraphs": [
-          "Trait 太古の血脈 grants team-wide immunity to 裂傷 (bleed) and 毒 (poison), while 重波 stacks up to +7% water/light damage on hits.",
-          "Special skill 輝光の甘露 (18s CD) grants +2.7% to +13.5% team water/light damage scaling with max HP and heals the team for 3.5% of its max HP."
+          "Trait Ancient Bloodline (太古の血脈) grants team-wide immunity to 裂傷 (bleed) and 毒 (poison), while Layered Waves (重波) stacks up to +7% water/light damage on hits.",
+          "Special skill Radiant Nectar (輝光の甘露, 18s CD) grants +2.7% to +13.5% team water/light damage scaling with max HP and heals the team for 3.5% of its max HP."
         ]
       },
       {
         "id": "farm-scope",
         "title": "Farm ratings, ranch items and scope limits",
         "paragraphs": [
-          "AppMedia lists 水やり 40–60 and 畑仕事 40–60, with ranch products 獣霊の角 and ふわふわの綿毛. Confirmed English client names and China drop/quest details remain unverified."
+          "AppMedia lists Watering (水やり) 40–60 and Fieldwork (畑仕事) 40–60, with ranch products Beast-Spirit Horn (獣霊の角) and Fluffy Wool (ふわふわの綿毛). Confirmed English client names and China drop/quest details remain unverified."
         ]
       }
     ],
@@ -1104,7 +1104,7 @@
         "id": "acquisition",
         "title": "Wild spawns in 芽吹の谷 (No.42)",
         "paragraphs": [
-          "AppMedia lists 芽吹の谷 as its habitat, and its distribution map marks three day/night locations north of the central vortex in 芽吹の谷.",
+          "AppMedia lists Sprouting Valley (芽吹の谷) as its habitat, and its distribution map marks three day/night locations north of the central vortex in Sprouting Valley (芽吹の谷).",
           "China build author 时差 also lists 风音花 No.42 for Xiaoyu; verify No.42 in your own regional catalog before searching."
         ]
       },
@@ -1119,7 +1119,7 @@
         "id": "combat",
         "title": "Combat role: +13% partner EX strength",
         "paragraphs": [
-          "Trait リィフ reduces its own crit damage by 10% while boosting both its own and its partner’s EX strength by 13%. Special skill フルネフィの飛舞 (24s CD) creates an 8s wind field stacking team wind damage up to three times.",
+          "Trait Leaf (リィフ) reduces its own crit damage by 10% while boosting both its own and its partner’s EX strength by 13%. Special skill Flunefy’s Dance (フルネフィの飛舞, 24s CD) creates an 8s wind field stacking team wind damage up to three times.",
           "While it pairs well with EX attackers like Xiaoyu, it does not directly generate wind marks itself. Water-element Kibo Fight template rows on the source page are omitted."
         ]
       },
@@ -1127,7 +1127,7 @@
         "id": "farm",
         "title": "Crafting, care ratings and ranch items",
         "paragraphs": [
-          "AppMedia lists 手作業 35–55 and 世話 35–55, with ranch products 凝結した晶核 and 秘文の円盤. Compare your captured individual’s actual stats before reassigning farm stations."
+          "AppMedia lists Crafting (手作業) 35–55 and Care (世話) 35–55, with ranch products Condensed Crystal Core (凝結した晶核) and Runic Disc (秘文の円盤). Compare your captured individual’s actual stats before reassigning farm stations."
         ]
       },
       {
@@ -1174,8 +1174,8 @@
         "id": "rotation",
         "title": "Combat loop: gaining 炎舞 and charged healing follow-ups",
         "paragraphs": [
-          "Trigger 炎舞 upon entering the field, casting 星響 skills, or landing a just parry (ジャストパリィ). Each 炎舞 trigger raises defense and refills 星極 energy.",
-          "After gaining 炎舞, branch into her follow-up charged attack to keep attacking with strong interruption resistance while recovering HP on each hit."
+          "Trigger Flame Dance (炎舞) upon entering the field, casting Star Resonance (星響) skills, or landing a just parry (ジャストパリィ). Each Flame Dance (炎舞) trigger raises defense and refills Star Polar (星極) energy.",
+          "After gaining Flame Dance (炎舞), branch into her follow-up charged attack to keep attacking with strong interruption resistance while recovering HP on each hit."
         ]
       },
       {
@@ -1190,8 +1190,8 @@
         "id": "equipment",
         "title": "Recommended gear sets and anima options",
         "paragraphs": [
-          "Mid-game pieces mix 望月の香り / 流光の響き / 鉄火の響き / 流光の音色 / 青流の華, moving to 4-piece 大空の調べ (+120 EX strength on 2-pc; +8% EX damage up to 3 stacks on mark consumption).",
-          "AppMedia recommends 狩りの心得 as primary anima (+205 EX strength; +30% Fire damage after Fire/Wind EX hits), with 待ちきれなくて, キッチンの秘密, 一進一退の攻防！, and 疑心 listed as alternatives."
+          "Mid-game pieces mix Scent of Full Moon / Echo of Flowing Light / Echo of Iron Fire / Tone of Flowing Light / Azure Flower (望月の香り / 流光の響き / 鉄火の響き / 流光の音色 / 青流の華), moving to 4-piece Tune of the Vast Sky (大空の調べ: +120 EX strength on 2-pc; +8% EX damage up to 3 stacks on mark consumption).",
+          "AppMedia recommends Hunter’s Know-How (狩りの心得) as primary anima (+205 EX strength; +30% Fire damage after Fire/Wind EX hits), with Can’t Wait (待ちきれなくて), Kitchen Secret (キッチンの秘密), Seesaw Battle! (一進一退の攻防！), and Suspicion (疑心) listed as alternatives."
         ]
       },
       {
@@ -1235,8 +1235,8 @@
         "id": "water-buff",
         "title": "Combat trait: party Water damage up to +29%",
         "paragraphs": [
-          "Its trait 飛び散る水しぶき increases all allies’ Water damage by 2.9% each time Bluda activates its Kibo special skill, stacking up to 29%.",
-          "While active combat and Kibo-fight skill tables remain marked 準備中 (pending) on Game8, the trait fits Water attacker teams such as Charle setups."
+          "Its trait Water Splash (飛び散る水しぶき) increases all allies’ Water damage by 2.9% each time Bluda activates its Kibo special skill, stacking up to 29%.",
+          "While active combat and Kibo-fight skill tables remain marked pending (準備中) on Game8, the trait fits Water attacker teams such as Charle setups."
         ]
       },
       {
@@ -1244,7 +1244,7 @@
         "title": "Farm watering job and wild drops",
         "paragraphs": [
           "Its farm role is Watering (水やり), helping cover crop irrigation early on despite having no mount travel capability.",
-          "Defeating wild Bluda drops まだらの風切り羽 and 鋭いくちばし."
+          "Defeating wild Bluda drops Mottled Flight Feather (まだらの風切り羽) and Sharp Beak (鋭いくちばし)."
         ]
       },
       {

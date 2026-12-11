@@ -6,7 +6,7 @@ import { origin, languageTag } from '../../../lib/publication.mjs';
 import { t } from '../../../lib/i18n';
 import { sources } from '../../../lib/facts';
 import { preview, visibleEntitiesFor } from '../../../lib/content';
-import { isEntityDetailPublishable, entityDetailLocales } from '../../../lib/entity-publication.mjs';
+import { isEntityDetailPublishable, entityDetailLocales, splitStrongSegments } from '../../../lib/entity-publication.mjs';
 import FeatureVisual from '../../../components/FeatureVisual.astro';
 import WikiInfobox from '../../../components/WikiInfobox.astro';
 import { entityWikiMeta } from '../../../data/entity-wiki-meta';
@@ -132,9 +132,9 @@ const relatedEntities = entities.filter(e => entity.relatedEntities?.includes(e.
           <div class="prose" style="padding: 1.5rem 0;">
             {entity.quote && <blockquote>{entity.quote[locale]}</blockquote>}
             <p>{entity.summary[locale]}</p>
-            {showDetail && <section data-entity-detail data-detail-status={detailPublished ? 'published' : 'draft'}><h2>{ja ? '人物紹介とゲーム内情報' : '人物介绍与游戏信息'}</h2>{entity.detailContent![locale]!.split(/\n{2,}/).map((paragraph) => <p>{paragraph}</p>)}</section>}
+            {showDetail && <section data-entity-detail data-detail-status={detailPublished ? 'published' : 'draft'}><h2>{ja ? '人物紹介とゲーム内情報' : '人物介绍与游戏信息'}</h2>{entity.detailContent![locale]!.split(/\n{2,}/).map((paragraph) => <p>{splitStrongSegments(paragraph).map(seg => seg.strong ? <strong>{seg.text}</strong> : seg.text)}</p>)}</section>}
             {detailSections.length > 0 && <nav aria-label={ja ? '攻略の目次' : '攻略目录'}><ul>{detailSections.map(section => <li><a href={`#${section.id}`}>{section.title}</a></li>)}</ul></nav>}
-            {detailSections.map(section => <section id={section.id} data-entity-guide-section><h2>{section.title}</h2>{section.paragraphs.map(paragraph => <p>{paragraph}</p>)}{section.steps && <ol>{section.steps.map(step => <li>{step}</li>)}</ol>}{entity.id === 'metsa' && section.id === 'kibo' && <FeatureVisual id="kibo-companions" locale={locale} sizes="(max-width: 650px) calc(100vw - 72px), (max-width: 1100px) calc(100vw - 112px), 739px"/>}</section>)}
+            {detailSections.map(section => <section id={section.id} data-entity-guide-section><h2>{section.title}</h2>{section.paragraphs.map(paragraph => <p>{splitStrongSegments(paragraph).map(seg => seg.strong ? <strong>{seg.text}</strong> : seg.text)}</p>)}{section.steps && <ol>{section.steps.map(step => <li>{splitStrongSegments(step).map(seg => seg.strong ? <strong>{seg.text}</strong> : seg.text)}</li>)}</ol>}{entity.id === 'metsa' && section.id === 'kibo' && <FeatureVisual id="kibo-companions" locale={locale} sizes="(max-width: 650px) calc(100vw - 72px), (max-width: 1100px) calc(100vw - 112px), 739px"/>}</section>)}
             {detailReferences.length > 0 && <section id="gameplay-sources"><h2>{ja ? '性能・育成情報の出典' : '玩法与培养资料来源'}</h2><ul>{detailReferences.map(reference => <li><a href={reference.url!} target="_blank" rel="noopener noreferrer">{reference.localized?.[locale]?.title || reference.title}</a><p>{reference.localized?.[locale]?.note || reference.note}</p><small>{reference.publisher} · {ja ? '確認日' : '核对日期'}：{reference.checkedAt}</small></li>)}</ul></section>}
           </div>
 
@@ -179,7 +179,7 @@ const relatedEntities = entities.filter(e => entity.relatedEntities?.includes(e.
       <aside class="article-aside">
         <div class="notice">
           <strong>{ja ? '公式根拠について' : '资料说明'}</strong>
-          <p>{entity.detailSourceNote?.[locale] || (detailReferences.length > 0 ? (ja ? '人物設定は日本公式、性能・育成は出典付きの日本向け第三者攻略から整理しています。現在の技能や排出条件はゲーム内の説明をご確認ください。' : '人物设定来自日本官方；玩法与培养建议注明日本向第三方攻略来源。当前技能和卡池条件请以游戏内说明为准。') : (ja ? '公式人物紹介の名前と概要を掲載しています。スキルや育成素材は、プレイ中のゲーム内説明をご確認ください。' : '本页的名称与简介来自官方人物介绍。实际技能和培养材料请查看所玩版本的游戏内说明。'))}</p>
+          <p>{entity.detailSourceNote?.[locale] ? splitStrongSegments(entity.detailSourceNote[locale]).map(seg => seg.strong ? <strong>{seg.text}</strong> : seg.text) : (detailReferences.length > 0 ? (ja ? '人物設定は日本公式、性能・育成は出典付きの日本向け第三者攻略から整理しています。現在の技能や排出条件はゲーム内の説明をご確認ください。' : '人物设定来自日本官方；玩法与培养建议注明日本向第三方攻略来源。当前技能和卡池条件请以游戏内说明为准。') : (ja ? '公式人物紹介の名前と概要を掲載しています。スキルや育成素材は、プレイ中のゲーム内説明をご確認ください。' : '本页的名称与简介来自官方人物介绍。实际技能和培养材料请查看所玩版本的游戏内说明。'))}</p>
         </div>
         <div style="margin-top: 1rem;">
           <a class="text-link" href={`/${locale}/characters/`}>← {ja ? 'キャラクター一覧へ戻る' : '返回角色图鉴总览'}</a>
