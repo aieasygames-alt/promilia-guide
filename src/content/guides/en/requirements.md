@@ -3,11 +3,11 @@ contentId: requirements
 locale: en
 slug: requirements
 section: guides
-title: "Azur Promilia PC & Mobile Requirements: Storage and Specs"
-description: "Check Azur Promilia PC, Android and iOS requirements by region, including recommended free space, official specs and the difference between download and installed size."
+title: "Azur Promilia PC & Mobile Requirements: File Size & Specs"
+description: "Azur Promilia official recommended free space (120GB PC / 55GB mobile for JP & CN; 160GB / ~85GB installed for KR), minimum specs, and storage checks."
 author: Promilia Guide
 publishedAt: "2026-11-25"
-updatedAt: "2026-12-08"
+updatedAt: "2026-12-12"
 gameVersion: Launch version
 gameRegion: Japan and mainland China, described separately
 verification: official
@@ -70,6 +70,8 @@ related:
   - getting-started
   - support
 revisions:
+  - date: "2026-12-12"
+    note: "Highlighted official regional free-space and Korea installed-size figures in the search title and summary."
   - date: "2026-12-08"
     note: "Clarified the search-result title and summary around PC/mobile requirements, regional scope and storage; no new device or size claims added."
   - date: "2026-12-05"
@@ -112,6 +114,8 @@ revisions:
 order: 3
 minutes: 8
 readerUpdates:
+  - date: "2026-12-12"
+    note: "Highlighted official regional free-space and Korea installed-size figures in the search title and summary."
   - date: "2026-12-05"
     note: "Site review: clarified dated notices and snapshots, aligned existing route references and shared facts, and retained verification limits."
   - date: "2026-12-01"

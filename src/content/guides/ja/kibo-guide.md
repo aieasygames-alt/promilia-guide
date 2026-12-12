@@ -3,11 +3,11 @@ contentId: kibo-guide
 locale: ja
 slug: kibo
 section: systems
-title: "キボ攻略：森彩灵蝶の捕獲・鞍と潜能訓練の入手先"
-description: "中国本土の投稿から森彩灵蝶の捕獲、作業台での鞍製作、ホイールへの装備を案内。日本の特典条件や潜能訓練用アイテムの交換先もまとめています。"
+title: "アズプロ キボ攻略｜珍種のキボ・モルフォーレ鞍・潜能訓練"
+description: "アズールプロミリアのキボ攻略。珍種のキボ（モフリーネ）の地図検索、セレーシャ／アマルテイアの週枠、モルフォーレ（森彩灵蝶）の捕獲・鞍製作、潜能訓練の交換先を地域別に案内。"
 author: Promilia Guide 編集部
 publishedAt: "2026-11-21"
-updatedAt: "2026-12-09"
+updatedAt: "2026-12-12"
 gameVersion: 正式サービス版
 gameRegion: 日本・中国本土、韓国・繁体字版の投稿は別記
 verification: editorial
@@ -57,6 +57,9 @@ sourceRefs:
 sourceRevision: 22
 translationStatus: published
 aliases:
+  - 珍種のキボ
+  - モフリーネ
+  - モルフォーレ
   - 异色 星彩 闪光
   - Kibo variants
   - 柯瑞夏
@@ -78,6 +81,8 @@ related:
 order: 13
 minutes: 15
 revisions:
+  - date: "2026-12-12"
+    note: "タイトルを日本語表記（モルフォーレ）と珍種のキボ検索に合わせて整理し、モフリーネ探索への導線を冒頭に追加しました。"
   - date: "2026-12-09"
     note: "アマルテイア・フルネフィ・ナイトフォール・ロイレーの個別ガイドへの導線を追加。"
   - date: "2026-12-08"
@@ -148,6 +153,8 @@ translatedFromRevision: 22
 reviewer: "Codex (December 8 content update; editorial and translation checks; no independent gameplay or human language review)"
 reviewedAt: "2026-12-09"
 readerUpdates:
+  - date: "2026-12-12"
+    note: "タイトルを日本語表記（モルフォーレ）と珍種のキボ検索に合わせて整理し、モフリーネ探索への導線を冒頭に追加しました。"
   - date: "2026-12-09"
     note: "アマルテイア（No.197）、フルネフィ（No.42）、ナイトフォール（No.175）、シャル専用キボ・ロイレー（No.165A）の個別ガイドに接続。"
   - date: "2026-12-08"
@@ -203,6 +210,8 @@ readerUpdates:
 個体別の手順は[森彩灵蝶の捕獲と鞍（中国本土版）](/ja/kibo/phantomfly/)、[セレーシャの解放・場所と週捕獲枠](/ja/kibo/krisha/)、[モフリーネの地図検索と孵化](/ja/kibo/downybrinny/)から読めます。このページには捕獲予算・潜能・イベント受取の共通確認を残しています。
 
 個体別の入口だけ探している場合は、[セレーシャ／柯瑞夏の中国本土・日本ルート](#krisha-route-quick)を先に確認してください。潜能訓練素材の場所は、[繁体字版「危機討伐」ショップの例](#potential-training)に掲載しています。地域や商品表示が違う場合は、その版の現在の画面を優先します。
+
+**日本版の「珍種のキボ」を探している場合は、冒険マップで「珍種のキボ」フィルターを有効にして候補マーカーを確認してください。** モフリーネ（No.194）の候補地域と星識Lv.30の選択タマゴ孵化は[モフリーネの出現場所・入手方法](/ja/kibo/downybrinny/)にまとめています。なお、中国本土版の「异色・星彩・闪光」といった外見違いの判別例とは区分して案内しています。
 
 <span id="kibo-variants"></span>
 ## 中国本土版の「异色・星彩・闪光」：外見と育成を別々に確認

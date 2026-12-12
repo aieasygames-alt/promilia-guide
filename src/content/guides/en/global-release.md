@@ -3,11 +3,11 @@ contentId: global-release
 locale: en
 slug: global-release
 section: guides
-title: "Azur Promilia Global Release: English Date & SEA Status"
-description: "The official English release targets summer 2027, subject to change. Compare that plan with SEA preregistration and the Japan, China, Korea and Taiwan editions."
+title: "Azur Promilia Global & SEA Release Date: Summer 2027 Target"
+description: "The official English release targets summer 2027 (subject to change), while SEA has separate preregistration. Compare with Japan, China, Korea and Taiwan."
 author: Promilia Guide
 publishedAt: "2026-11-25"
-updatedAt: "2026-12-08"
+updatedAt: "2026-12-12"
 gameVersion: Launch version
 gameRegion: Japan, China, Traditional Chinese, Korea, SEA and English release plan
 verification: official
@@ -75,6 +75,7 @@ aliases:
   - azure promilia
   - Azur Promilia release date global
   - Azur Promilia global release date
+  - Azur Promilia SEA release date
   - Azur Promilia JP release
 related:
   - download
@@ -83,6 +84,8 @@ related:
   - resources
   - banner-rules
 revisions:
+  - date: "2026-12-12"
+    note: "Highlighted the summer 2027 English target and separate SEA preregistration status in the page title and summary."
   - date: "2026-12-08"
     note: "Made the English release target and separate SEA preregistration explicit in the search-result title and summary; no new date claims added."
   - date: "2026-12-05"
@@ -117,6 +120,8 @@ revisions:
 order: 1
 minutes: 6
 readerUpdates:
+  - date: "2026-12-12"
+    note: "Highlighted the summer 2027 English target and separate SEA preregistration status in the page title and summary."
   - date: "2026-12-05"
     note: "Site review: clarified dated notices and snapshots, aligned existing route references and shared facts, and retained verification limits."
   - date: "2026-11-28"

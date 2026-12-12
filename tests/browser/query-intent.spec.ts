@@ -102,3 +102,42 @@ test('search query variants for 楓糖, せれーしゃ, and Xiaoyu Kibo title a
   await expect(page.locator('h1')).toContainText('セレーシャ');
   await expect(page.locator('.entity-facts')).toContainText('せれーしゃ');
 });
+
+test('GSC CTR optimizations preserve canonicals, title limits, and Japanese/English query intent', async ({ page }) => {
+  await page.goto('/ja/systems/kibo/');
+  await expect(page).toHaveTitle(/珍種のキボ.*モルフォーレ/);
+  await expect(page.locator('h1')).not.toContainText('森彩灵蝶');
+  expect(await page.title()).not.toContain('森彩灵蝶');
+
+  await page.goto('/ja/kibo/downybrinny/');
+  await expect(page).toHaveTitle(/モフリーネ.*珍種のキボ.*入手方法/);
+
+  await page.goto('/ja/systems/combat/');
+  await expect(page).toHaveTitle(/小玉の編成・装備ガイド.*大空の調べ/);
+  await expect(page.locator('.prose a[href="/ja/characters/xiaoyu/"]').first()).toBeVisible();
+
+  await page.goto('/ja/characters/xiaoyu/');
+  await expect(page).toHaveTitle(/アズプロ 塗山小玉の使い方.*キボと装備/);
+
+  await page.goto('/ja/guides/redeem-codes/');
+  await expect(page).toHaveTitle(/アズールプロミリア.*引き換えコード/);
+  await expect(page.locator('meta[name="description"]')).toHaveAttribute('content', /引換コード/);
+
+  await page.goto('/ja/guides/banner-rules/');
+  await expect(page).toHaveTitle(/すり抜けなし/);
+
+  await page.goto('/ja/characters/metsa/');
+  await expect(page).toHaveTitle(/アズプロ.*メーツァ.*メッツァ/);
+
+  for (const [path, expected] of [
+    ['/en/guides/global-release/', 'Global & SEA Release Date: Summer 2027 Target'],
+    ['/en/guides/requirements/', 'File Size & Specs'],
+    ['/en/guides/support/', 'Missing Character'],
+    ['/en/faq/', 'Global Release, Download, Codes & Kibo'],
+  ] as const) {
+    await page.goto(path);
+    const title = await page.title();
+    expect(title).toContain(expected);
+    expect([...title].length).toBeLessThanOrEqual(70);
+  }
+});

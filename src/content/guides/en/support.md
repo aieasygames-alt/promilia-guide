@@ -3,10 +3,8 @@ contentId: support
 locale: en
 slug: support
 section: guides
-title: "Azur Promilia Support: Login, Errors & Missing Rewards"
-description: Find official Azur Promilia support for Japan and China. Prepare
-  login, download and missing-reward reports, with Japanese form labels and an
-  English checklist.
+title: "Azur Promilia Support: Contact, Login & Missing Character"
+description: "Official Azur Promilia support links for Japan and China, cross-save missing character checks, login error fixes, and Japanese inquiry form labels."
 claimRefs:
   - cn-public-launch-platform-rules
   - jp-public-launch-platform-rules
@@ -38,7 +36,7 @@ related:
   - getting-started
 author: Promilia Guide
 publishedAt: "2026-11-26"
-updatedAt: "2026-12-05"
+updatedAt: "2026-12-12"
 gameVersion: Launch version
 gameRegion: Japan and mainland China, described separately
 verification: editorial
@@ -59,6 +57,8 @@ reviewer: Codex (content review; publication authorized in conversation)
 reviewedAt: "2026-12-05"
 minutes: 10
 revisions:
+  - date: "2026-12-12"
+    note: "Clarified the search title and summary around official support links, login errors and missing character checks."
   - date: "2026-12-05"
     note: "Site review: clarified dated notices and snapshots, aligned existing route references and shared facts, and retained verification limits."
   - date: "2026-12-02"
@@ -80,6 +80,8 @@ revisions:
       authorized by the project owner’s current request and standing deployment
       instruction. No independent language review or gameplay test claimed.
 readerUpdates:
+  - date: "2026-12-12"
+    note: "Clarified the search title and summary around official support links, login errors and missing character checks."
   - date: "2026-12-05"
     note: "Site review: clarified dated notices and snapshots, aligned existing route references and shared facts, and retained verification limits."
   - date: "2026-12-02"

@@ -4,10 +4,10 @@ locale: ja
 slug: download
 section: guides
 title: アズールプロミリアのダウンロード｜PC・スマホの公式配布先と手順
-description: 日本版PC・Android・iPhoneの公式ダウンロードとインストール手順。Yostarランチャー、追加データ、必要な空き容量、ログインできない場合や地域別のエラー対処を案内します。
+description: 日本版PC・Android・iPhoneの公式ダウンロードとインストール手順。Yostarランチャー、追加データ、空き容量、アンインストール・再インストールとアカウント削除の違い、エラー対処を案内。
 author: Promilia Guide 編集部
 publishedAt: "2026-11-14"
-updatedAt: "2026-12-08"
+updatedAt: "2026-12-12"
 gameVersion: 正式サービス版
 gameRegion: 日本・中国本土・繁体字版・韓国・SEA・英語版（地域別に記載）
 verification: official
@@ -67,6 +67,8 @@ aliases:
   - azur promillia
   - アズールプロミリア
   - アズプロ 起動しない
+  - アズールプロミリア アンインストール
+  - アンインストール 再インストール
   - ダウンロード 失敗
   - 強制終了
   - ファイル検証エラー
@@ -79,6 +81,8 @@ related:
 order: 3
 minutes: 11
 revisions:
+  - date: "2026-12-12"
+    note: "アンインストール・再インストール時の注意点が検索概要で確認できるよう整理しました。"
   - date: "2026-12-08"
     note: "クライアントのアンインストールとアカウント削除を区別し、地域・手順の適用範囲を明確化。アカウント状態の復旧や再設定を断定していません。"
   - date: "2026-12-05"
@@ -190,6 +194,8 @@ claimRevisions:
 reviewer: Codex（12月8日内容更新；复核地区限定的卸载／账号删除说明；未进行账号恢复实操或独立母语审校）
 reviewedAt: "2026-12-08"
 readerUpdates:
+  - date: "2026-12-12"
+    note: "アンインストール・再インストール時の注意点が検索概要で確認できるよう整理しました。"
   - date: "2026-12-08"
     note: "アンインストール・再インストール・アカウント削除を分け、旧中国本土テスト版と日本版の適用範囲を整理。"
   - date: "2026-12-05"
