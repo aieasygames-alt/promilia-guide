@@ -7,7 +7,7 @@ title: 蓝色星原新手攻略：主线、福利、首次抽卡与每日任务
 description: 新手从哪里开始？按创角、主线、邮箱福利和首次抽卡安排开局，查每日周常入口、账号奖励绑定，以及时间少时的游玩顺序。
 author: Promilia Guide 编辑部
 publishedAt: "2026-11-14"
-updatedAt: "2026-12-05"
+updatedAt: "2026-12-13"
 gameVersion: 公测正式版
 gameRegion: 中国大陆、日本；韩语／繁中社区记录分区说明
 verification: editorial
@@ -43,6 +43,12 @@ sourceRefs:
   - kr-community-auto-seeds-2026-11-27
   - tc-community-weekly-materials-2026-11-28
   - tc-community-map-travel-2026-11-28
+  - jp-game8-ranch-2026-12-05
+  - jp-appmedia-equipment-2026-12-01
+  - jp-appmedia-downybrinny-2026-12-01
+  - jp-appmedia-celestia-2026-12-01
+  - cn-taptap-krisha-unlock-2026-11-30
+  - jp-appmedia-royle-2026-12-09
 sourceRevision: 23
 translationStatus: published
 aliases:
@@ -53,6 +59,9 @@ aliases:
   - azure promilia
   - azur promillia
   - アズールプロミリア
+  - 蓝色星原主线
+  - 蓝色星原任务
+  - 系统解锁
 related:
   - launch
   - requirements
@@ -67,6 +76,8 @@ related:
 order: 6
 minutes: 14
 revisions:
+  - date: "2026-12-13"
+    note: "新增按主线任务与星识等级汇总的功能解锁里程碑总表，分别标明地区与信息来源。"
   - date: "2026-12-05"
     note: "同步更新近期公告时间线、各地区路线链接与区服说明，方便按当前版本查找。"
   - date: "2026-12-01"
@@ -187,6 +198,8 @@ claimRevisions:
 reviewer: Codex（按既有开发发布授权进行内容复审）
 reviewedAt: "2026-12-05"
 readerUpdates:
+  - date: "2026-12-13"
+    note: "新增主线进度与星识等级的功能解锁速查表，方便对照牧场、武器工房与幻域兽前置。"
   - date: "2026-12-05"
     note: "同步更新近期公告时间线、各地区路线链接与区服说明，方便按当前版本查找。"
   - date: "2026-12-01"
@@ -277,6 +290,19 @@ readerUpdates:
 3. 使用底部传送按钮，到村口后再走向要找的交接对象。
 
 这不是传送到每位NPC面前，也不能据此确定其他地区的村名或解锁等级。如果委托入口或按钮还没有出现，先按当前主线提示继续。准备跑地图首领时，也可先查看[首领标记的传送示例](/zh-hans/systems/combat/#跑首领前先看地图有没有传送按钮)。
+
+## 主线与星识等级解锁总表
+
+下表按已核对的日本、繁中及国服资料整理功能与系统解锁节点；**每行条件仅对应其标注地区与来源，实际解锁请以你所在区服的游戏内任务提示为准。**
+
+| 进度 / 里程碑 | 对应解锁内容 | 地区与来源 | 深入指南 |
+| --- | --- | --- | --- |
+| 日服主线「狼の導き」末段（繁中记录为击败主线野猪王后） | 日常「活躍」与周常任务入口 | 日本 AppMedia / 繁中巴哈姆特玩家记录 | 见上文「日服日常的解锁与领取」 |
+| 星识 **Lv.15** ＋ 主线「はじめての芽吹の谷」 | 农园牧场功能解锁 | 日本 Game8 | [家园与牧场指南](/zh-hans/systems/home/) |
+| 星识 **Lv.20** | 农园「武器工房」解锁（制作已获取过的同名金装） | 日本 AppMedia | [装备获取与继承](/zh-hans/systems/equipment/) |
+| 星识 **Lv.30** | 资源兑换 → 天道の余塵 → 恒光のタマゴ・選択（モフリーネ蛋） | 日本 AppMedia | [绒心布里尼攻略](/zh-hans/kibo/downybrinny/) |
+| 主线「暗雲の嵐の中で」（国服为弗利斯当地主线） | 柯瑞夏／セレーシャ幻域兽挑战 | 日本 AppMedia / 国服 TapTap | [柯瑞夏位置与周枠](/zh-hans/kibo/krisha/) |
+| 夏儿（シャル）羁绊 **Lv.6** | 专属奇波ロイレー解锁领取 | 日本 AppMedia | [ロイレー解锁攻略](/zh-hans/kibo/royle/) |
 
 ## 每天时间少，优先做哪些？
 

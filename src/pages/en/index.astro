@@ -12,7 +12,7 @@ const entries = await visibleGuides('en');
 const groups = [
   { id: 'prepare', title: 'Choose your version and get online', description: 'Regional dates, supported devices, cross-save and help when installation or login fails.', topics: ['global-release', 'launch', 'download', 'requirements', 'platforms', 'cloud-gaming', 'support'] },
   { id: 'account-rewards', title: 'First pulls, rewards and account choices', description: 'Keep banner counts, selector milestones and regional claim conditions separate.', topics: ['getting-started', 'resources', 'reroll', 'banner-rules', 'banner-schedule', 'redeem-codes', 'recharge-return'] },
-  { id: 'gameplay', title: 'Build your team, farm and Kibo collection', description: 'Practical troubleshooting and attributed community ideas for your next session.', topics: ['combat', 'home', 'kibo-guide'] },
+  { id: 'gameplay', title: 'Build your team, farm and Kibo collection', description: 'Practical troubleshooting and attributed community ideas for your next session.', topics: ['combat', 'equipment', 'home', 'kibo-guide'] },
 ];
 const alternates = [...locales.map(locale => ({ lang: languageTag[locale], href: `${origin}/${locale}/` })), { lang: 'x-default', href: origin + '/' }];
 ---

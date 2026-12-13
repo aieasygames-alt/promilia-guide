@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-13",
+    "title": {
+      "zh-hans": "新增三语装备与继承指南，补账号换绑注销、语言边界与主线解锁总表",
+      "ja": "装備の集め方・継承ガイドを3言語で新設、言語・アカウント管理・解放目安表を追加",
+      "en": "Added 3-language Equipment & Inheritance guide, language/account rules & unlock milestones"
+    },
+    "note": {
+      "zh-hans": "依据近期搜索热点上线三语装备获取与继承专题（systems/equipment），集中整理副本部位排查、星识Lv.20武器工房制作、同名高品级继承与全角色套装对照；优化云游戏及菜鸡（Cabbird）页面检索标题，并在区服、客服、新手与奇波指南补充日服汉化风险边界、账号换绑注销与启动器排错、主线/星识解锁里程碑总表及社区地图/特殊刷新核对范围。",
+      "ja": "装備の集め方・星識Lv.20武器工房での製作・同名装備の継承手順と主要キャラのセット一覧をまとめた装備ガイド（systems/equipment）を3言語で公開。キャバード（Cabbird）・ロイレーの検索表記補完、12/17源千代スケジュール概要整理に加え、地域版ごとの言語対応と非公式パッチ注意、アカウント連携変更・削除規定、Yostarランチャー対処、メイン・星識Lv別の機能解放目安表を追加しました。",
+      "en": "Published a new three-language Equipment & Inheritance guide (systems/equipment) covering dungeon slot checks, Star-Sense Lv.20 Weapon Workshop crafting, same-name inheritance, and character sets. Also clarified regional client language boundaries (and unofficial patch risks), account rebinding/deletion rules, Yostar vs China PC launcher troubleshooting, main-story & Star-Sense unlock milestones, and community-map/rare-spawn limits."
+    },
+    "topics": ["equipment", "cloud-gaming", "global-release", "support", "getting-started", "banner-schedule", "kibo-guide"]
+  },
+  {
     "date": "2026-12-09",
     "title": {
       "zh-hans": "上线12/17源千代预备指南与常青卡池日历，补充跨期保底试算",

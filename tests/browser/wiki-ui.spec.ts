@@ -40,9 +40,9 @@ test('Phase 1 Wiki Infobox, Quick Build strip, and work-rating bars render clean
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
   }
 
-  // About page uses dynamic counts (17 guides, 10 characters, 10 Kibo) instead of stale 16 / 4 / 5
+  // About page uses dynamic counts (18 guides, 10 characters, 10 Kibo) instead of stale 16 / 4 / 5
   await page.goto('/zh-hans/about/');
-  await expect(page.locator('main')).toContainText('17');
+  await expect(page.locator('main')).toContainText('18');
   await expect(page.locator('main')).toContainText('10 名角色与 10 种奇波');
 });
 

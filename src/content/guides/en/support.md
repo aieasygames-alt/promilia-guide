@@ -20,6 +20,7 @@ sourceRefs:
   - jp-launch-faq-2026-11-24
   - jp-support-page-2026-11-24
   - jp-account-terms-2026-11-24
+  - jp-pc-download-page-2026-11-24
   - cn-thanks-download-update-2026-11-27
 order: 7
 aliases:
@@ -36,7 +37,7 @@ related:
   - getting-started
 author: Promilia Guide
 publishedAt: "2026-11-26"
-updatedAt: "2026-12-12"
+updatedAt: "2026-12-13"
 gameVersion: Launch version
 gameRegion: Japan and mainland China, described separately
 verification: editorial
@@ -57,6 +58,8 @@ reviewer: Codex (content review; publication authorized in conversation)
 reviewedAt: "2026-12-05"
 minutes: 10
 revisions:
+  - date: "2026-12-13"
+    note: "Added a dedicated section covering account rebinding routes, irreversible account deletion terms, and Yostar vs China PC launcher troubleshooting."
   - date: "2026-12-12"
     note: "Clarified the search title and summary around official support links, login errors and missing character checks."
   - date: "2026-12-05"
@@ -80,6 +83,8 @@ revisions:
       authorized by the project owner’s current request and standing deployment
       instruction. No independent language review or gameplay test claimed.
 readerUpdates:
+  - date: "2026-12-13"
+    note: "Added guidance on regional account rebinding routes, irreversible account deletion rules, and Yostar/China PC launcher restarts."
   - date: "2026-12-12"
     note: "Clarified the search title and summary around official support links, login errors and missing character checks."
   - date: "2026-12-05"
@@ -208,6 +213,14 @@ Do not treat deletion as a generic repair step. Japan's account terms state that
 ### What if the issue is an error in this guide?
 
 Use the site's [correction route](/en/#corrections) with the affected guide URL, region, passage and original evidence. For game login or reward problems, continue through regional official support. The [English FAQ](/en/faq/) can help identify the appropriate guide first.
+
+## Account Rebinding, Account Deletion & PC Launchers
+
+| Topic | Verified regional rule or route |
+| --- | --- |
+| **Account rebinding / link changes** | Neither Japan nor China FAQs list a universal self-service rebinding flow. For China official servers, check in-game `主页面 → 设置 → 账户 → 用户中心 → 联系客服` or official support; channel accounts must contact that channel's support. For Japan, use [Japan official support](https://azurpromilia.jp/contact) |
+| **Account deletion (irreversible)** | Under Japan's [Terms of Use Art. 4.6](https://azurpromilia.jp/terms/user), account rights terminate immediately upon deletion and cannot be restored even if deleted by mistake. Keep uninstalling the client separate from deleting your game account |
+| **PC launchers (Yostar vs China)** | Japan PC uses the official Yostar launcher from [azurpromilia.jp/PCdownload](https://azurpromilia.jp/PCdownload)—restart the **launcher** first on persistent verification errors and leave room for post-install resources. China's FAQ advises retrying, restarting the **client**, and redownloading from the official site if verification still fails |
 
 <span id="china-download-optimization-is-still-in-progress"></span>
 ## China download improvements: the November 27 notice

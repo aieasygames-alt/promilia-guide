@@ -41,7 +41,7 @@ translationStatus: "published"
 reviewer: "Codex (December 9 authorized implementation; editorial and translation checks, no independent gameplay or human language review)"
 reviewedAt: "2026-12-09"
 aliases: [ "蓝色星原", "藍色星原", "Azur Promilia", "azurpromilia", "azure promilia", "azur promillia", "アズールプロミリア" ]
-related: [ "reroll", "banner-rules", "getting-started" ]
+related: [ "equipment", "reroll", "banner-rules", "getting-started" ]
 order: 7
 minutes: 15
 revisions:
@@ -149,7 +149,7 @@ readerUpdates:
 3. 一度入手した金装備は、星識Lv.20で解放される農園の「武器工房」で製作できます。同名の目標を選び、現在の必要素材・数量を画面で確認して不足分を用意しましょう。
 4. 同名で高い品級の装備が手に入ったら、育成済み装備の強化画面で「継承」→右側の「＋」→高品級の同名装備を選びます。品級と維持される強化状態をプレビューで確認して確定します。
 
-入口が出ない場合は[デイリーの解放条件](/ja/guides/getting-started/#日本版活躍の解放と報酬の受け取り)へ。第三者資料から整理した手順で、当サイトの独立した実戦検証ではありません。
+入口が出ない場合は[デイリーの解放条件](/ja/guides/getting-started/#日本版活躍の解放と報酬の受け取り)へ。武器工房での製作・同名装備の継承手順と主要キャラのセット一覧は[装備の集め方と継承ガイド](/ja/systems/equipment/)でもまとめています。第三者資料から整理した手順で、当サイトの独立した実戦検証ではありません。
 
 <span id="china-xiaoyu-build"></span>
 ## 塗山小玉の編成例：枫糖と手持ちの補助役から

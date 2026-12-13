@@ -7,7 +7,7 @@ title: "蓝色星原卡池日历：12月17日源千代预告、保底继承与�
 description: "常青卡池与活动截止日历：整理首期涂山小玉/花之舞12月17日03:59结束时刻、日服第三方站刊载的12/17源千代「焔心を秘めし刀」日程、90/80抽跨期继承试算及常驻自选留存思路。"
 author: Promilia Guide 编辑部
 publishedAt: "2026-12-09"
-updatedAt: "2026-12-10"
+updatedAt: "2026-12-13"
 gameVersion: 公测正式版
 gameRegion: 中国大陆、日本（分地区说明）
 verification: editorial
@@ -26,6 +26,7 @@ sourceRevision: 2
 translationStatus: published
 aliases:
   - 源千代卡池
+  - 蓝色星原保底继承吗
   - 12月17日卡池
   - 下期卡池预告
   - 蓝色星原卡池日历
@@ -40,6 +41,8 @@ related:
 order: 10
 minutes: 8
 revisions:
+  - date: "2026-12-13"
+    note: "补充保底继承常见搜索词映射，方便按卡池切换日期与试算结果查找。"
   - date: "2026-12-10"
     note: "补充 12月10日核对的 Game8 日服预览信息：伴生限定アニマ「妖影斬り」、CV（M・A・O）、同期剧情「刃鳴散る！狩猟の祭典」与衣装「緋夜の潜行」，并更新站内实时倒计时面板。"
   - date: "2026-12-09"
@@ -53,6 +56,8 @@ claimRevisions:
 reviewer: 项目负责人（会话发布确认）
 reviewedAt: "2026-12-10"
 readerUpdates:
+  - date: "2026-12-13"
+    note: "优化保底继承相关索引，方便直接跳转90/80抽跨期试算。"
   - date: "2026-12-10"
     note: "补充12/17源千代伴生灵子「妖影斬り」、CV（M・A・O）与同期活动预览，日历与截止项支持实时倒计时。"
   - date: "2026-12-09"

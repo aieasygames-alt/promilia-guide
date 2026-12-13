@@ -7,7 +7,7 @@ title: アズールプロミリア初心者攻略｜序盤・特典・デイリ�
 description: 始めたら何をする？アカウント選び、メインストーリー、メール特典、初回ガチャの順に案内。デイリーが見つからないときや短時間で遊ぶ日の進め方も。
 author: Promilia Guide 編集部
 publishedAt: "2026-11-14"
-updatedAt: "2026-12-05"
+updatedAt: "2026-12-13"
 gameVersion: 正式サービス版
 gameRegion: 日本・中国本土、韓国・繁体字版の投稿は別記
 verification: editorial
@@ -43,6 +43,12 @@ sourceRefs:
   - kr-community-auto-seeds-2026-11-27
   - tc-community-weekly-materials-2026-11-28
   - tc-community-map-travel-2026-11-28
+  - jp-game8-ranch-2026-12-05
+  - jp-appmedia-equipment-2026-12-01
+  - jp-appmedia-downybrinny-2026-12-01
+  - jp-appmedia-celestia-2026-12-01
+  - cn-taptap-krisha-unlock-2026-11-30
+  - jp-appmedia-royle-2026-12-09
 sourceRevision: 23
 translationStatus: published
 aliases:
@@ -67,6 +73,8 @@ related:
 order: 6
 minutes: 14
 revisions:
+  - date: "2026-12-13"
+    note: "メインストーリー進行と星識Lvごとの主な機能解放一覧を追記し、出典と地域差を明記しました。"
   - date: "2026-12-05"
     note: "最新のお知らせ時期や日付情報、関連ガイド間の案内を整理し、現行バージョンに合わせて更新しました。"
   - date: "2026-12-01"
@@ -190,6 +198,8 @@ claimRevisions:
 reviewer: Codex（按既有开发发布授权进行内容复审）
 reviewedAt: "2026-12-05"
 readerUpdates:
+  - date: "2026-12-13"
+    note: "メインストーリー・星識Lv別の主な機能解放目安表を追加しました。"
   - date: "2026-12-05"
     note: "最新のお知らせ時期や日付情報、関連ガイド間の案内を整理し、現行バージョンに合わせて更新しました。"
   - date: "2026-12-01"
@@ -282,6 +292,19 @@ readerUpdates:
 
 各NPCの目の前に移動する機能ではありません。日本版の地名や必要レベルはこの画像だけでは確定できず、ボタンが出ない場合は現在のストーリー案内に従ってください。ボスへ向かう際には[ボスマークの転送例](/ja/systems/combat/#ボスへ向かう前にマップの転送ボタンを確認)も参考になります。
 
+
+## メインストーリー・星識Lv別の解放目安
+
+確認済みの日本向け攻略・地域投稿に基づく機能解放の目安です。**各条件は出典の地域・バージョンに依存するため、実際の解放条件はプレイ中のゲーム内ロック表示を確認してください。**
+
+| 進行度・条件 | 解放される主な要素 | 出典・地域 | 関連ガイド |
+| --- | --- | --- | --- |
+| 主線「狼の導き」終盤（繁体字版記録では猪王撃破後） | 「活躍」（デイリー・ウィークリー） | 日本 AppMedia / 繁体字版投稿 | 上記「日本版「活躍」の解放」 |
+| 星識 **Lv.15** ＋ 主線「はじめての芽吹の谷」 | 農園の牧場機能 | 日本 Game8 | [農園・牧場ガイド](/ja/systems/home/) |
+| 星識 **Lv.20** | 農園の「武器工房」（入手済み金装備の製作） | 日本 AppMedia | [装備の集め方と継承](/ja/systems/equipment/) |
+| 星識 **Lv.30** | 資源交換 → 天道の余塵 → 恒光のタマゴ・選択 | 日本 AppMedia | [モフリーネ攻略](/ja/kibo/downybrinny/) |
+| 主線「暗雲の嵐の中で」（中国本土はフリス主線） | セレーシャ／柯瑞夏の幻域獣チャレンジ | 日本 AppMedia / 中国本土 TapTap | [セレーシャ攻略](/ja/kibo/krisha/) |
+| シャル 絆レベル **Lv.6** | シャル専用キボ「ロイレー」受取 | 日本 AppMedia | [ロイレー解放条件](/ja/kibo/royle/) |
 
 ## 遊べる時間が少ない日は？
 

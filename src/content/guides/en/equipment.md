@@ -1,0 +1,108 @@
+---
+contentId: "equipment"
+locale: "en"
+slug: "equipment"
+section: "systems"
+title: "Azur Promilia Equipment Guide: Farming, Crafting & Inherit"
+description: "How to farm equipment slots, use purple transition sets, craft gold gear at the Star-Sense Lv.20 Weapon Workshop, inherit upgrades, and check character sets."
+author: "Promilia Guide"
+publishedAt: "2026-12-13"
+updatedAt: "2026-12-13"
+gameVersion: "Launch version"
+gameRegion: "Japan equipment loop and China build examples kept separate"
+verification: "editorial"
+status: "published"
+sourceRefs:
+  - jp-appmedia-equipment-2026-12-01
+  - jp-appmedia-xiaoyu-2026-12-01
+  - jp-appmedia-xiaoyu-2026-12-03
+  - cn-community-xiaoyu-shicha-2026-11-26
+  - jp-game8-metsa-build-2026-11-28
+  - jp-game8-metsa-followup-2026-12-05
+  - jp-appmedia-anais-2026-12-06
+  - jp-appmedia-protagonist-2026-12-09
+  - jp-appmedia-lanko-2026-12-09
+  - jp-appmedia-charle-2026-12-09
+  - jp-appmedia-cathbelle-2026-12-09
+  - jp-appmedia-terara-2026-12-10
+claimRefs: []
+claimRevisions: {}
+sourceRevision: 1
+translationStatus: "published"
+translatedFromRevision: 1
+reviewer: "Codex (publication authorized December 13; editorial and translation checks, no independent gameplay or human language review)"
+reviewedAt: "2026-12-13"
+aliases:
+  - "Azur Promilia equipment"
+  - "Azur Promilia gear guide"
+  - "Azur Promilia equipment inherit"
+  - "Azur Promilia weapon workshop"
+related:
+  - "combat"
+  - "getting-started"
+  - "home"
+  - "kibo-guide"
+order: 8
+minutes: 9
+revisions:
+  - date: "2026-12-13"
+    note: "Added a dedicated three-language guide for equipment farming, Star-Sense Lv.20 Weapon Workshop crafting, same-name gear inheritance, and character set references."
+checklist: []
+readerUpdates:
+  - date: "2026-12-13"
+    note: "Published the equipment guide covering dungeon slot checks, purple transition sets, Star-Sense Lv.20 Weapon Workshop crafting, inheritance steps, and character set links."
+---
+
+## Quick route: check reward slots, bridge with purple pieces, craft & inherit
+
+**To complete a character's equipment set cleanly, inspect each equipment dungeon's reward list under Daily Requests (`デイリー依頼`) for both the set and the specific slot, bridge missing gold pieces with matching purple pieces to activate 2- or 4-piece bonuses, craft previously obtained gold pieces at the Star-Sense Lv.20 Farm Weapon Workshop (`武器工房`), and transfer upgrades onto higher-grade same-name drops via Inherit (`継承`).** This workflow follows [AppMedia's Japan equipment guide](https://appmedia.jp/azurpromilia/80588689), retaining Japanese menu labels where no official English client exists. Regional terms and numbers from Japan and China sources are kept separate below.
+
+| Step | What to do | Scope & safeguard |
+| --- | --- | --- |
+| **1. Identify missing set & slot** | Check which set and slot your character needs; use matching purple pieces temporarily for 2- or 4-piece bonuses | Do not assume purple pieces have identical endgame stats; use them to activate the set condition early |
+| **2. Check dungeon reward lists** | Open the equipment dungeons under `デイリー依頼` and inspect the reward list for your target set **and slot** | **Different slots of the same set may drop from different dungeon entries.** One clear does not guarantee a full set |
+| **3. Craft at Weapon Workshop** | Once Star-Sense reaches **Lv.20**, unlock `武器工房` at the farm to craft copies of **gold equipment you have obtained at least once** | You must obtain a gold piece before crafting it there; verify exact material quantities in game |
+| **4. Inherit onto higher grade** | When a higher-grade copy with the **exact same name** drops, transfer your trained item's enhancement via `継承` | Only applies to **same-name** pieces; check the grade and retained state in the preview before confirming |
+
+If daily dungeons or farm workshops are still locked on your account, check [first-session unlock conditions](/en/guides/getting-started/) and the [farm production guide](/en/systems/home/).
+
+## How gear inheritance (`継承`) works
+
+Follow these steps from AppMedia's equipment guide when upgrading from a trained piece to a higher-grade copy with the same name:
+
+1. Open the enhancement screen of your **already trained equipment piece**.
+2. Select **`継承` (Inherit)**.
+3. Tap **`＋`** on the right side and choose the **higher-grade item with the same name**.
+4. Inspect the **preview** carefully to verify the resulting grade and retained enhancement state before confirming.
+
+**Boundary note:** Different item names or different sets cannot use this same-name transfer path. No unverified material-refund formula is claimed here; always rely on your in-game preview screen before confirming.
+
+## Weapon Workshop crafting (`星識 Lv.20`)
+
+1. Raise Star-Sense (`星識`) to **Lv.20** to unlock the farm's **`武器工房` (Weapon Workshop)**.
+2. Select a **gold equipment piece you have previously obtained**.
+3. Check the current required materials and counts displayed on screen, then gather any missing components from dungeons or farm production.
+
+Combining first-time dungeon drops with Weapon Workshop crafting reduces guesswork when hunting specific slots.
+
+## Character equipment set index (by regional source)
+
+Below are the set recommendations documented across our published character guides. **Japan set effects and China launch-post screenshots are kept separate.**
+
+| Character | Source scope | Recommended set(s) | Trigger & effect summary | Character guide |
+| --- | --- | --- | --- | --- |
+| **Xiaoyu (塗山小玉)** | Japan (AppMedia) | **大空の調べ** (4-piece) | 2pc: +120 EX Strength; 4pc: **on mark consumption**, +8% EX damage (15s, max 3 stacks) | [Xiaoyu guide](/en/characters/xiaoyu/) |
+| **Xiaoyu (涂山小玉)** | China post (时差) | **长空协奏** (4-piece: `星云同声`/`心之回响`/`翠华响`/`琉璃卷云`) | 2pc: +110 超限强度; 4pc: on mark consumption, +7% 超限 damage (15s, max 3 stacks) | [Xiaoyu guide](/en/characters/xiaoyu/) |
+| **Terara (テララ)** | Japan (AppMedia) | Midgame mix → Endgame **大空の調べ** (4-piece) | Pairs with mark-consuming Fire/Wind attacker rotations | [Terara guide](/en/characters/terara/) |
+| **Protagonist (星臨者)** | Japan (AppMedia) | Early `斥候` → Mid/Endgame **旅路の錬磨** (4-piece) | 2pc: +10% ATK; 4pc: after using **星響**, +25% all-element team DMG (30s) | [Protagonist guide](/en/characters/protagonist/) |
+| **Anais (アニス)** | Japan (AppMedia) | Midgame **旅路の錬磨** / Endgame **慈悲の光** | Former triggers on `星響`; latter scales healing and buffs healed allies' ATK | [Anais guide](/en/characters/anais/) |
+| **Metsa (メーツァ)** | Japan (Game8) | Midgame **旅路の錬磨** / Endgame **慈悲の光** | Chosen by whether your rotation prioritizes `星響` team buffing or seed healing | [Metsa guide](/en/characters/metsa/) |
+| **Lanko (蘭香子)** | Japan (AppMedia) | Midgame **反復の楽章** → Endgame **破陣の勇志** (4-piece) | `破陣の勇志`: 2pc +120 EX Strength; 4pc after **星極**, +20% team EX DMG (30s) | [Lanko guide](/en/characters/lanko/) |
+| **Charle (シャル)** | Japan (AppMedia) | Midgame **反復の楽章** → Endgame **秘刃の破勢** (4-piece) | `秘刃の破勢`: 2pc +8% Crit Rate; 4pc builds Crit DMG stacks on crits (max 10) | [Charle guide](/en/characters/charle/) |
+| **Cathbelle (キャスベル)** | Japan (AppMedia) | Mid/Endgame **鋒砕き** (4-piece) | 2pc: +15% Break Efficiency; 4pc: normal/charged hits add 2.5% team DMG (max 6 stacks, 30s) | [Cathbelle guide](/en/characters/cathbelle/) |
+
+## Common pitfalls to avoid
+
+- **Farming the wrong dungeon for a slot:** Two slots of the same set can live in different Daily Request entries—always check the reward preview per slot first.
+- **Ignoring the wearer trigger:** Most 4-piece bonuses require the **wearer** to consume a mark or cast `星響` / `星極`. If a buff is missing, check your skill and switch order in the [combat guide](/en/systems/combat/).
+- **Mixing regional numbers:** Do not apply Japan tooltip numbers directly to mainland China builds or vice versa; check your active server client's tooltips.

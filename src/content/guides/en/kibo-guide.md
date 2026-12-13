@@ -7,7 +7,7 @@ title: "Azur Promilia Kibo Guide: Butterfly Capture, Saddle & Training"
 description: "Follow an attributed China launch route to capture 森彩灵蝶, craft its saddle and equip it for riding. Also covers capture-card spending, potential training and regional rewards."
 author: Promilia Guide
 publishedAt: "2026-11-28"
-updatedAt: "2026-12-09"
+updatedAt: "2026-12-13"
 gameVersion: Launch version
 gameRegion: China capture and riding route; China/Japan rewards; Korean and Traditional Chinese reports attributed separately
 verification: editorial
@@ -92,6 +92,8 @@ related:
 order: 13
 minutes: 15
 revisions:
+  - date: "2026-12-13"
+    note: "Added guidance boundaries for third-party interactive maps and unconfirmed rare/special Kibo respawn timer claims."
   - date: "2026-12-09"
     note: "Added reciprocal links to Amalthea, Flunefy, Vespervamp and Royle practical guides."
   - date: "2026-12-08"
@@ -129,6 +131,8 @@ revisions:
   - date: "2026-11-28"
     note: Added attributed launch material, exchange and teleport routes from Traditional Chinese posts and screenshots, with regional limits. Published under standing development and deployment authorization; no independent gameplay or language review claimed.
 readerUpdates:
+  - date: "2026-12-13"
+    note: "Added verification limits for community interactive maps and rare or special-form respawn timers."
   - date: "2026-12-09"
     note: "Linked practical English guides for Amalthea (No.197), Flunefy (No.42), Vespervamp (No.175) and Royle (No.165A)."
   - date: "2026-12-08"
@@ -240,6 +244,10 @@ Before using bulk release, always check the in-game confirmation prompt carefull
 ## Finding モフリーネ and Japan phantom beasts
 
 The <a href="/ja/kibo/downybrinny/" lang="ja">モフリーネ detail (Japanese)</a> now covers the 珍種のキボ map filter and a selection-egg-to-farm-hatching route. The location is a candidate spawn, not a verified fixed weekday schedule. モフリーネ is the Japanese source name; no official English client name is established here. The following phantom-beast route also uses Japan source names, not confirmed English client terms.
+
+### Community interactive maps and rare/special respawn limits
+
+Community interactive maps (such as `素素地图` in Chinese communities) are unofficial reference snapshots for chests, teleporters, and habitats—always cross-check markers against your client's in-game map tracker (`星临图志` or `冒険マップ` filters like `珍種のキボ`). Daily reset times vary by regional server (for example, 05:00 JST in Japan vs 04:00 mentioned in some Chinese community posts), and universal spawn rates or fixed respawn timers for special/rare Kibo are not officially published.
 
 <span id="krisha-route"></span>
 

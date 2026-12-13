@@ -17,7 +17,7 @@ test('English filter defaults to all regions and keeps selected region across al
 });
 test('localized names, terminology, updates and new FAQ entries work on narrow screens',async({page})=>{
  for(const width of [320,768]){await page.setViewportSize({width,height:850});for(const locale of ['ja','en']){await page.goto(`/${locale}/glossary/`);await expect(page.locator('[data-term]')).toHaveCount(27);await expect(page.locator('.brand-local-name').first()).toHaveText(locale==='ja'?'アズールプロミリア':'Azur Promilia');expect(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth)).toBe(true);}}
- await page.goto('/en/updates/');await expect(page.locator('[data-guide-update]')).toHaveCount(37);await page.locator('a[href="/en/characters/anais/"]').click();await expect(page.locator('#charged-attacks')).toBeVisible();
+ await page.goto('/en/updates/');await expect(page.locator('[data-guide-update]')).toHaveCount(38);await page.locator('a[href="/en/characters/anais/"]').click();await expect(page.locator('#charged-attacks')).toBeVisible();
  await page.goto('/ja/characters/anais/');await expect(page.locator('[data-entity-cv]')).toContainText('薄井友里');
  await page.goto('/ja/systems/home/#japan-cooking-potaufeu');await expect(page.locator('#japan-cooking-potaufeu')).toBeAttached();await expect(page.locator('main')).toContainText('ポカポカポトフ');
  await page.goto('/en/faq/#q-character-skill');await expect(page.locator('#q-character-skill')).toHaveAttribute('open','');

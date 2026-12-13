@@ -41,7 +41,7 @@ translationStatus: "published"
 reviewer: "Codex (December 9 authorized implementation; editorial and translation checks, no independent gameplay or human language review)"
 reviewedAt: "2026-12-06"
 aliases: [ "蓝色星原", "藍色星原", "Azur Promilia", "azurpromilia", "azure promilia", "azur promillia", "アズールプロミリア" ]
-related: [ "reroll", "banner-rules", "getting-started" ]
+related: [ "equipment", "reroll", "banner-rules", "getting-started" ]
 order: 7
 minutes: 15
 revisions:
@@ -132,7 +132,7 @@ readerUpdates:
 3. 已经取得过的金装，可在星识等级20解锁的农园「武器工房」制作。到工房选同名目标，查看当前所需材料和数量，再制作缺件或同名强化材料；本文不补造固定材料表。
 4. 换到同名、较高品级的装备时，从旧装备强化页选「継承」，在右侧「＋」选择较高品级件，核对预览再确认。继承可保留强化状态；不同名字不能按这条路径处理。
 
-主线未推进到所需功能时，先回到[日常解锁说明](/zh-hans/guides/getting-started/#日服日常的解锁与领取)。以上为第三方流程整理，没有本站独立游戏实测。
+主线未推进到所需功能时，先回到[日常解锁说明](/zh-hans/guides/getting-started/#日服日常的解锁与领取)。完整装备继承流程与全角色套装速查见[装备获取与继承攻略](/zh-hans/systems/equipment/)。以上为第三方流程整理，没有本站独立游戏实测。
 
 ## 涂山小玉怎么配队？枫糖加一位现有辅助起步
 

@@ -49,6 +49,7 @@ aliases:
   - Azur Promilia team building
   - Azur Promilia skill not working
 related:
+  - equipment
   - reroll
   - banner-rules
   - getting-started
@@ -140,7 +141,7 @@ This route follows [AppMedia's Japan equipment guide](https://appmedia.jp/azurpr
 3. Once obtained, a gold equipment piece can be crafted at the farm's 武器工房, unlocked at 星識 level 20. Select the same named target and inspect the required materials and quantities before crafting. No unverified fixed material list is supplied here.
 4. For a higher-grade item with the same name, open the trained item's enhancement screen, choose 継承, use the right-side ＋ and select the higher-grade copy. Check the resulting grade and retained enhancement in the preview before confirming.
 
-If the menu is locked, see the [Japan daily unlock guidance](/en/guides/getting-started/#japan-daily-unlock-and-reward-collection). These are attributed third-party instructions, not an independent gameplay test.
+If the menu is locked, see the [Japan daily unlock guidance](/en/guides/getting-started/#japan-daily-unlock-and-reward-collection). For the full Weapon Workshop crafting steps, inheritance preview checks and character set index, see the [equipment farming and inheritance guide](/en/systems/equipment/). These are attributed third-party instructions, not an independent gameplay test.
 
 ## Xiaoyu build: start with 枫糖 and one available support
 

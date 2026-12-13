@@ -141,3 +141,44 @@ test('GSC CTR optimizations preserve canonicals, title limits, and Japanese/Engl
     expect([...title].length).toBeLessThanOrEqual(70);
   }
 });
+
+test('P0/P1/P2 content additions cover equipment inheritance, cloud gaming, Cabbird/Royle, language, account, milestones, and map limits', async ({ page }) => {
+  await page.goto('/zh-hans/systems/equipment/');
+  await expect(page).toHaveTitle(/装备获取与继承/);
+  await expect(page.locator('.prose')).toContainText('武器工房');
+  await expect(page.locator('.prose')).toContainText('継承');
+
+  await page.goto('/ja/systems/equipment/');
+  await expect(page).toHaveTitle(/装備の集め方と継承/);
+  await expect(page.locator('.prose a[href="/ja/characters/xiaoyu/"]').first()).toBeVisible();
+
+  await page.goto('/en/systems/equipment/');
+  const enEqTitle = await page.title();
+  expect(enEqTitle).toContain('Equipment Guide: Farming, Crafting & Inherit');
+  expect([...enEqTitle].length).toBeLessThanOrEqual(70);
+
+  await page.goto('/zh-hans/guides/cloud-gaming/');
+  await expect(page).toHaveTitle(/蓝色星原云游戏/);
+
+  await page.goto('/zh-hans/kibo/cabbird/');
+  await expect(page).toHaveTitle(/Cabbird/);
+  await page.goto('/ja/kibo/cabbird/');
+  await expect(page).toHaveTitle(/Cabbird/);
+  await page.goto('/ja/kibo/royle/');
+  await expect(page).toHaveTitle(/アズプロ ロイレー/);
+
+  await page.goto('/zh-hans/guides/global-release/');
+  await expect(page.locator('.prose')).toContainText('汉化');
+
+  await page.goto('/zh-hans/guides/support/');
+  await expect(page.locator('.prose')).toContainText('换绑');
+  await expect(page.locator('.prose')).toContainText('注销');
+
+  await page.goto('/zh-hans/guides/getting-started/');
+  await expect(page.locator('.prose')).toContainText('武器工房');
+  await expect(page.locator('.prose')).toContainText('星识');
+
+  await page.goto('/zh-hans/systems/kibo/');
+  await expect(page.locator('.prose')).toContainText('素素地图');
+  await expect(page.locator('.prose')).toContainText('未知气息');
+});

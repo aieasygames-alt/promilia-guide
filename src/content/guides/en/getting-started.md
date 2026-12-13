@@ -31,6 +31,12 @@ sourceRefs:
   - kr-community-auto-seeds-2026-11-27
   - tc-community-weekly-materials-2026-11-28
   - tc-community-map-travel-2026-11-28
+  - jp-game8-ranch-2026-12-05
+  - jp-appmedia-equipment-2026-12-01
+  - jp-appmedia-downybrinny-2026-12-01
+  - jp-appmedia-celestia-2026-12-01
+  - cn-taptap-krisha-unlock-2026-11-30
+  - jp-appmedia-royle-2026-12-09
 order: 4
 aliases:
   - Azur Promilia beginner guide
@@ -46,7 +52,7 @@ related:
   - global-release
 author: Promilia Guide
 publishedAt: "2026-11-26"
-updatedAt: "2026-12-05"
+updatedAt: "2026-12-13"
 gameVersion: Launch version
 gameRegion: Japan and mainland China; Korean and Traditional Chinese reports labeled separately
 verification: editorial
@@ -71,6 +77,8 @@ reviewer: Codex (content review; publication authorized in conversation)
 reviewedAt: "2026-12-05"
 minutes: 10
 revisions:
+  - date: "2026-12-13"
+    note: "Added a Main Story & Star-Sense unlock milestones table with regional source attribution."
   - date: "2026-12-05"
     note: "Site review: clarified dated notices and snapshots, aligned existing route references and shared facts, and retained verification limits."
   - date: "2026-12-01"
@@ -103,6 +111,8 @@ checklist:
   - id: rules
     text: Read current reward conditions and regional banner details
 readerUpdates:
+  - date: "2026-12-13"
+    note: "Added a main-story and Star-Sense unlock milestones table for dailies, ranch, Weapon Workshop, and Kibo prerequisites."
   - date: "2026-12-05"
     note: "Site review: clarified dated notices and snapshots, aligned existing route references and shared facts, and retained verification limits."
   - date: "2026-12-01"
@@ -195,6 +205,19 @@ Choose a difficulty you can currently complete and rewards your active character
 
 This takes you to the entrance rather than every NPC’s position. The post does not establish another region’s official village name or a universal unlock level. If the marker or button is missing, follow your current story prompt. For travel to a boss, also check the [boss-marker teleport example](/en/systems/combat/#check-the-boss-marker-for-a-teleport-button).
 
+
+## Main Story & Star-Sense Unlock Milestones
+
+This table summarizes feature unlock milestones confirmed in cited regional guides. **Each entry reflects its cited region and source; always verify current lock prompts in your own client.**
+
+| Milestone / Prerequisite | What unlocks | Cited region & source | Guide |
+| --- | --- | --- | --- |
+| Story `狼の導き` finale (TC post: after main-story boar boss) | Daily (`活躍`) & weekly tasks | Japan AppMedia / TC player report | See daily sections above |
+| Star-Sense **Lv.15** + Story `はじめての芽吹の谷` | Farm ranch production | Japan Game8 | [Farm & ranch guide](/en/systems/home/) |
+| Star-Sense **Lv.20** | Farm Weapon Workshop (`武器工房` for obtained gold gear) | Japan AppMedia | [Equipment guide](/en/systems/equipment/) |
+| Star-Sense **Lv.30** | Resource exchange → `天道の余塵` → `恒光のタマゴ・選択` (Mofurine egg) | Japan AppMedia | [Mofurine guide](/en/kibo/downybrinny/) |
+| Story `暗雲の嵐の中で` (CN: Friss main story) | セレーシャ / 柯瑞夏 phantom beast challenge | Japan AppMedia / CN TapTap | [Krisha guide](/en/kibo/krisha/) |
+| Charle (`シャル`) Bond **Lv.6** | Companion Kibo ロイレー reward | Japan AppMedia | [Royle guide](/en/kibo/royle/) |
 
 ## What if you have little time to play?
 

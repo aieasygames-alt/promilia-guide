@@ -3,12 +3,11 @@ contentId: cloud-gaming
 locale: zh-hans
 slug: cloud-gaming
 section: guides
-title: 云·蓝色星原怎么玩：Mac网页、免费时长与手机配置
-description: 核对11月26日官方云游戏公告：Windows与Mac浏览器入口、iOS 15和Android
-  6.0条件、首次600分钟与每日15分钟、600分钟上限和畅玩卡权益。
+title: "蓝色星原云游戏怎么玩：云·蓝色星原官网网页版、免费时长与配置"
+description: "蓝色星原云游戏（云·蓝色星原）官方入口与游玩指南：Windows/Mac浏览器网页版、Android 6.0与iOS 15云客户端条件、首次600分钟与每日15分钟免费时长及畅玩卡说明。"
 author: Promilia Guide 编辑部
 publishedAt: "2026-11-26"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-13"
 gameVersion: 公测正式版
 gameRegion: 中国大陆官方云游戏
 verification: official
@@ -25,7 +24,10 @@ reviewer: 项目负责人（会话发布确认）
 reviewedAt: "2026-11-28"
 aliases:
   - 蓝色星原云游戏
+  - 蓝色星原官网云游戏
   - 云蓝色星原
+  - 云蓝色星源
+  - 蓝色星原云玩
   - 蓝色星原Mac
   - 蓝色星原网页版
   - 免费时长
@@ -36,11 +38,15 @@ related:
 order: 3.5
 minutes: 7
 revisions:
+  - date: "2026-12-13"
+    note: "调整标题与摘要结构，前置国服云游戏官网网页版、手机端入口与免费时长规则，方便直接核对支持设备。"
   - date: "2026-11-26"
     note: 依据11月26日中国大陆官方云游戏公告新建，保留地区、原生版本及实测边界。项目负责人要求继续补充并沿用既有上线授权；此处记录发布确认，不另称独立语言审核或实机测试。
   - date: "2026-11-28"
     note: 按本轮用户要求审计并改写玩家正文与本地化表达；沿用既有开发上线授权，不记为独立语言审校或游戏实测。
 readerUpdates:
+  - date: "2026-12-13"
+    note: "在标题与摘要前置官方云游戏网页版、安卓/iOS云客户端与免费时长规则。"
   - date: "2026-11-28"
     note: 精简来源检查说明，突出Mac网页入口、免费时长与地区条件。
 ---

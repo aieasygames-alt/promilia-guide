@@ -110,6 +110,11 @@
       "requiredClaims": []
     },
     {
+      "contentId": "equipment",
+      "label": "Equipment farming, crafting & inheritance",
+      "requiredClaims": []
+    },
+    {
       "contentId": "home",
       "label": "Farm seeds, Kibo jobs and food",
       "requiredClaims": [

@@ -7,7 +7,7 @@ title: "Azur Promilia Global & SEA Release Date: Summer 2027 Target"
 description: "The official English release targets summer 2027 (subject to change), while SEA has separate preregistration. Compare with Japan, China, Korea and Taiwan."
 author: Promilia Guide
 publishedAt: "2026-11-25"
-updatedAt: "2026-12-12"
+updatedAt: "2026-12-13"
 gameVersion: Launch version
 gameRegion: Japan, China, Traditional Chinese, Korea, SEA and English release plan
 verification: official
@@ -84,6 +84,8 @@ related:
   - resources
   - banner-rules
 revisions:
+  - date: "2026-12-13"
+    note: "Clarified regional client language availability and warned against unofficial translation patches or client modifications."
   - date: "2026-12-12"
     note: "Highlighted the summer 2027 English target and separate SEA preregistration status in the page title and summary."
   - date: "2026-12-08"
@@ -120,6 +122,8 @@ revisions:
 order: 1
 minutes: 6
 readerUpdates:
+  - date: "2026-12-13"
+    note: "Clarified client language support across regions and warned against unofficial translation patches."
   - date: "2026-12-12"
     note: "Highlighted the summer 2027 English target and separate SEA preregistration status in the page title and summary."
   - date: "2026-12-05"
@@ -155,6 +159,8 @@ The [SEA FAQ](https://azurpromilia.playpark.com/en/faq/) lists five interface la
 The FAQ is dated October 9 and states that the launch date and device information have not been announced. On November 28, the All News list showed the October 20 release-confirmation and preregistration announcement.  Japan and China's November 26 date and hardware requirements should not be applied to SEA. The FAQ's general service-area wording and named-country list do not fully align; consult current SEA terms for your country.
 
 Japan's official client does not currently list English or Chinese text support in its official documentation; SEA's multi-language interface applies only to PlayPark SEA. Always verify supported text languages inside your specific regional client settings.
+
+Use the China or Traditional Chinese editions for native Chinese text, PlayPark SEA for its five announced UI languages, or wait for the summer 2027 English release target. Do not install unofficial client translation patches or file-injection tools, as modifying game files risks violating regional terms of service and breaking after updates.
 
 ## How to identify each regional app
 

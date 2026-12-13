@@ -1132,8 +1132,8 @@ export const entities: readonly Entity[] = [
     },
     "romanized": "CABBIRD",
     "aliases": {
-      "zh-hans": "CABBIRD · キャバード",
-      "ja": "CABBIRD · 菜鸡"
+      "zh-hans": "CABBIRD · Cabbird · キャバード",
+      "ja": "CABBIRD · Cabbird · 菜鸡"
     },
     "summary": {
       "zh-hans": "常被智慧种族饲养，性格温和友好；不喜欢被揪菜叶子，被摸头时会开心地展开尾羽。",
@@ -1196,8 +1196,8 @@ export const entities: readonly Entity[] = [
       "cn-taptap-catalog-jobs-2026-12-06"
     ],
     "detailTitle": {
-      "zh-hans": "菜鸡／キャバード攻略：产蛋、耕作照料与获取方式",
-      "ja": "キャバードの入手と使い道：卵・畑仕事・世話"
+      "zh-hans": "菜鸡（Cabbird / キャバード）攻略：产蛋、耕作照料与获取方式",
+      "ja": "キャバード（Cabbird）の入手と使い道：卵・畑仕事・世話"
     },
     "detailDescription": {
       "zh-hans": "核对菜鸡普通No.13与13A，区分牧场放养、照料和耕作；日本获取与40级进化另列，附国服第三方分布入口。",
@@ -2684,7 +2684,7 @@ export const entities: readonly Entity[] = [
     ],
     "detailTitle": {
       "zh-hans": "ロイレー怎么获得？夏儿专属奇波解锁条件、坐骑速度与技能",
-      "ja": "ロイレーの入手方法・解放条件｜シャルの絆Lv.6専用キボと移動速度"
+      "ja": "アズプロ ロイレーの入手方法・解放条件｜シャルの絆Lv.6専用キボと移動速度"
     },
     "detailDescription": {
       "zh-hans": "ロイレー（No.165A）获取攻略：非野外捕获，需把夏儿（シャル）羁绊等级升至 Lv.6 领取；整理陆空坐骑 850–1074 速度、光易伤特性与元素岗位。",

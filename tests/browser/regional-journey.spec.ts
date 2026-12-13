@@ -82,7 +82,7 @@ test('English device links land on real steps and all core journeys reach publis
         const html = await response.text();
         const hash = new URL(target, 'https://promiliaguide.com').hash;
         if (hash) expect(html).toContain(`id="${decodeURIComponent(hash.slice(1))}"`);
-        expect(html).toMatch(/data-published="true"|data-launch-roster|data-launch-kibo/);
+        expect(html).toMatch(/data-published="true"|data-detail-status="published"|data-launch-roster|data-launch-kibo/);
       }
     }
   }
