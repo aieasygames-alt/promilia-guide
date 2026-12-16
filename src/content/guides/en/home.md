@@ -8,7 +8,7 @@ description: "Plan a useful home production chain: recipe unlocks, farmland, see
   orders, market previews and currency priorities, with regional menu references."
 author: Promilia Guide
 publishedAt: "2026-11-28"
-updatedAt: "2026-12-09"
+updatedAt: "2026-12-16"
 gameVersion: Launch version
 gameRegion: China and Japan official information; Traditional Chinese, China and Korean community reports attributed separately
 verification: editorial
@@ -50,6 +50,8 @@ aliases:
   - ポトフ
   - ポカポカポトフ
   - Pot-au-feu
+  - Azur Promilia mining
+  - Topaz material
 related:
   - getting-started
   - resources
@@ -57,6 +59,8 @@ related:
 order: 12
 minutes: 17
 revisions:
+  - date: "2026-12-16"
+    note: "Added farm mining facility guidance for equipment crafting ores such as 黄玉 (Topaz)."
   - date: "2026-12-09"
     note: "Added Japan cooking station distinctions, 星識 Lv.40 ポカポカポトフ coin selling, capture dishes and market-note settlement tips from AppMedia."
   - date: "2026-12-06"
@@ -76,6 +80,8 @@ revisions:
     note: Expanded with an attributed launch-day Traditional Chinese community route. Published under
       standing authorization; no independent language review or gameplay test claimed.
 readerUpdates:
+  - date: "2026-12-16"
+    note: "Added farm mining guidance for equipment-crafting ores such as 黄玉 and linked the Weapon Workshop guide."
   - date: "2026-12-09"
     note: "Added Japan cooking tips distinguishing 調理鍋 from 調理場, 星識 Lv.40 ポカポカポトフ selling, capture dishes and 行商の手記 shipment timing."
   - date: "2026-12-06"
@@ -297,5 +303,9 @@ Japan’s [launch announcement](https://azurpromilia.jp/news/5225) lists farm ho
 | Capture support | 友愛団子 / 幸運の蒸しパン | 友愛団子 prevents wild Kibo HP dropping below 1% for 30s; 幸運の蒸しパン slightly boosts capture rate for 60s | Does not guarantee capture; reserve ingredients first |
 
 When shipping processed goods or dishes for coins, open **行商の手記** from the order board to check today’s and tomorrow’s price-up items, then place easily supplied dishes into the shipment box on their bonus day and wait for regular settlement instead of selling early when currency is not urgent. Check exact ingredient lists and regional selling prices in your client's kitchen screen.
+
+## Farm Mining Facilities & Crafting Ores (黄玉)
+
+When crafting equipment at the Star-Sense Lv.20 Weapon Workshop, Japan community notes (Game8) list **黄玉** as a crafting mineral obtainable at medium probability from **any farm mining facility (`採掘施設`)**, rather than being restricted to one specific mine. Keeping multiple mining facilities staffed and running in parallel helps accumulate ores faster; always verify exact material counts and current item tooltips inside the [Weapon Workshop & equipment guide](/en/systems/equipment/) in-game.
 
 If the home is still locked, follow your current quest and its requirements through [the beginner guide](/en/guides/getting-started/). Once it is open, finish one chain from demand to ingredients, processing and delivery, then expand.

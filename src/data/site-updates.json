@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-16",
+    "title": {
+      "zh-hans": "补齐 12/17 换池直答、六大套装速查、专属奇波与农园采掘（黄玉）指南",
+      "ja": "12/17次のガチャ即答・主要6装備セット・専用キボ・採掘素材「黄玉」ガイドを追加",
+      "en": "Added Dec 17 next-banner checklist, 6 equipment set cards, Companion Kibo & farm mining ores"
+    },
+    "note": {
+      "zh-hans": "依据近期搜索意图更新三语卡池日历首屏（12/17 切换时间与抽前 3 项检查）；在装备专题补充大空の調べ、破陣の勇志等六大套装速查与武器部位区分；在奇波指南新增「专属奇波（専用キボ）」机制与夏儿羁绊 Lv.6 实例；在家园、下载与日服福利页补充农园采掘设施「黄玉」、PC/手机安全卸载重装步骤及「集まれ！キボの巣穴探索」（12/31 截止）提醒。",
+      "ja": "ガチャスケジュール冒頭に「次のガチャはいつから？」即答と12/17事前チェックを追加。装備ガイドへ主要6セット（大空の調べ・破陣の勇志ほか）逆引きと武器・防具セットの区別を追記し、キボガイドに「専用キボ」解説、農園ガイドに採掘施設「黄玉」ルート、DLガイドにPC・スマホのアンインストール確認手順、特典ガイドに「集まれ！キボの巣穴探索」（12/31終了）を追加しました。",
+      "en": "Updated the banner schedule with a Dec 17 next-banner rotation checklist; expanded the equipment guide with quick cards for 6 verified sets and weapon-slot separation; added a Companion Kibo (専用キボ) section to the Kibo guide; and added farm mining guidance for 黄玉, a 3-step PC/mobile uninstall checklist, and top-level Dec 31 Kibo Nest event reminders."
+    },
+    "topics": ["banner-schedule", "equipment", "kibo-guide", "home", "download", "resources"]
+  },
+  {
     "date": "2026-12-13",
     "title": {
       "zh-hans": "新增三语装备与继承指南，补账号换绑注销、语言边界与主线解锁总表",

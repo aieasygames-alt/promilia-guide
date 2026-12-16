@@ -7,7 +7,7 @@ title: "Azur Promilia Equipment Guide: Farming, Crafting & Inherit"
 description: "How to farm equipment slots, use purple transition sets, craft gold gear at the Star-Sense Lv.20 Weapon Workshop, inherit upgrades, and check character sets."
 author: "Promilia Guide"
 publishedAt: "2026-12-13"
-updatedAt: "2026-12-13"
+updatedAt: "2026-12-16"
 gameVersion: "Launch version"
 gameRegion: "Japan equipment loop and China build examples kept separate"
 verification: "editorial"
@@ -37,6 +37,8 @@ aliases:
   - "Azur Promilia gear guide"
   - "Azur Promilia equipment inherit"
   - "Azur Promilia weapon workshop"
+  - "Azur Promilia best equipment sets"
+  - "Azur Promilia Xiaoyu weapon"
 related:
   - "combat"
   - "getting-started"
@@ -45,10 +47,14 @@ related:
 order: 8
 minutes: 9
 revisions:
+  - date: "2026-12-16"
+    note: "Added per-set breakdown cards for six verified equipment sets and clarified weapon versus armor set slots."
   - date: "2026-12-13"
     note: "Added a dedicated three-language guide for equipment farming, Star-Sense Lv.20 Weapon Workshop crafting, same-name gear inheritance, and character set references."
 checklist: []
 readerUpdates:
+  - date: "2026-12-16"
+    note: "Added quick-reference cards for six verified equipment sets and clarified weapon vs set-slot separation."
   - date: "2026-12-13"
     note: "Published the equipment guide covering dungeon slot checks, purple transition sets, Star-Sense Lv.20 Weapon Workshop crafting, inheritance steps, and character set links."
 ---
@@ -100,6 +106,32 @@ Below are the set recommendations documented across our published character guid
 | **Lanko (蘭香子)** | Japan (AppMedia) | Midgame **反復の楽章** → Endgame **破陣の勇志** (4-piece) | `破陣の勇志`: 2pc +120 EX Strength; 4pc after **星極**, +20% team EX DMG (30s) | [Lanko guide](/en/characters/lanko/) |
 | **Charle (シャル)** | Japan (AppMedia) | Midgame **反復の楽章** → Endgame **秘刃の破勢** (4-piece) | `秘刃の破勢`: 2pc +8% Crit Rate; 4pc builds Crit DMG stacks on crits (max 10) | [Charle guide](/en/characters/charle/) |
 | **Cathbelle (キャスベル)** | Japan (AppMedia) | Mid/Endgame **鋒砕き** (4-piece) | 2pc: +15% Break Efficiency; 4pc: normal/charged hits add 2.5% team DMG (max 6 stacks, 30s) | [Cathbelle guide](/en/characters/cathbelle/) |
+
+## Key Equipment Sets & Weapon Distinction
+
+Use this quick reference to look up verified 2-piece and 4-piece triggers by set name.
+
+### 大空の調べ (China post example: 长空协奏)
+- **Japan guide figures**: 2pc +120 EX Strength; 4pc **on wearer mark consumption**, +8% EX DMG (15s, max 3 stacks). Fits [Xiaoyu](/en/characters/xiaoyu/) and [Terara](/en/characters/terara/).
+- **China post separation**: The China launch screenshot for `长空协奏` lists 2pc +110 and 4pc +7% × 3 stacks—keep regional tooltip values separate.
+
+### 破陣の勇志
+- **Japan guide figures**: 2pc +120 EX Strength; 4pc after casting **星極**, +20% team EX DMG (30s). Recommended for [Lanko](/en/characters/lanko/).
+
+### 旅路の錬磨
+- **Japan guide figures**: 2pc +10% ATK; 4pc after casting **星響**, +25% all-element team DMG (30s). Core set for [Protagonist](/en/characters/protagonist/) and midgame option for [Anais](/en/characters/anais/) and [Metsa](/en/characters/metsa/).
+
+### 慈悲の光
+- **Japan guide figures**: 2pc boosts healing output; 4pc raises healed allies' ATK. Endgame healing-support option for [Anais](/en/characters/anais/) and [Metsa](/en/characters/metsa/).
+
+### 秘刃の破勢
+- **Japan guide figures**: 2pc +8% Crit Rate; 4pc stacks Crit DMG on critical hits (max 10 stacks). Endgame crit set for [Charle](/en/characters/charle/) (midgame transition: `反復の楽章`).
+
+### 鋒砕き
+- **Japan guide figures**: 2pc +15% Break Efficiency; 4pc adds +2.5% team DMG per normal/charged attack (max 6 stacks, 30s). Recommended for [Cathbelle](/en/characters/cathbelle/).
+
+### Weapons vs. Set Equipment Slots
+- **Weapons are separate from 4-piece set counts**: For example, the China Xiaoyu build separates the weapon (`云啸风吟`) from the 4 armor/accessory pieces of `长空协奏`. Always verify which exact slots count toward a 4-piece effect, and gather crafting ores such as `黄玉` from [farm mining facilities](/en/systems/home/) when crafting obtained gold pieces at the Star-Sense Lv.20 Weapon Workshop.
 
 ## Common pitfalls to avoid
 

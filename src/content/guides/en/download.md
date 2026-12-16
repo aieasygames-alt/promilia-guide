@@ -9,7 +9,7 @@ description: Official Japan, Korea, China and Traditional Chinese PC/mobile
   installation and account steps.
 author: Promilia Guide
 publishedAt: "2026-11-25"
-updatedAt: "2026-12-08"
+updatedAt: "2026-12-16"
 gameVersion: Launch version
 gameRegion: Japan, mainland China, Traditional Chinese, Korea, SEA and English
   release, described separately
@@ -102,6 +102,8 @@ related:
   - getting-started
   - support
 revisions:
+  - date: "2026-12-16"
+    note: "Added a practical 3-step PC and mobile checklist before uninstalling or reinstalling."
   - date: "2026-12-08"
     note: "Clarified that uninstalling a client and deleting an account are different actions, with region-specific scope for old test clients and Japan preload data."
   - date: "2026-12-06"
@@ -148,6 +150,8 @@ revisions:
 order: 2
 minutes: 8
 readerUpdates:
+  - date: "2026-12-16"
+    note: "Added a 3-step PC and mobile checklist before uninstalling or reinstalling."
   - date: "2026-12-08"
     note: "Separated client uninstall, reinstall and account deletion; did not infer that reinstall restores progress."
   - date: "2026-12-06"
@@ -238,6 +242,12 @@ The China FAQ says the old “旅迹测试” client cannot update directly to t
 | Deleting an account to reroll | Read the [Japan reroll and deletion risks](/en/guides/reroll/) first | Japan’s account terms say a deleted account cannot be restored; this is not a routine reset |
 
 The sources checked here do not establish that reinstalling automatically restores a login session or character data. Compare the region, distribution channel and sign-in method; if the original progress is missing, use the [support guide](/en/guides/support/) to contact the relevant regional support route.
+
+#### Before uninstalling or reinstalling on PC or mobile
+
+1. **Check whether a full uninstall is even needed**: Japan's FAQ advises keeping existing preloaded files and restarting the launcher (or the game for in-game resource errors) before deleting everything; China's uninstall instruction specifically targets removing the old `旅迹测试` beta client.
+2. **Save your region, account, and UID first**: Confirm your Yostar ID, Manjuu Pass, or channel login and UID beforehand—never treat in-game account deletion (irreversible under Japan's Terms Art. 4.6) as a reinstall step.
+3. **Uninstall via OS/launcher and reinstall only from official sources**: On Windows PC, remove via Installed Apps or the launcher flow and re-verify ~120GB free space on the target drive; on iOS/Android, remove the app from the device and reinstall solely from the matching regional official store.
 
 Japan's FAQ says players who already pre-downloaded do not need to download the whole client again. Follow the prompts for newly added resources instead.
 

@@ -182,3 +182,33 @@ test('P0/P1/P2 content additions cover equipment inheritance, cloud gaming, Cabb
   await expect(page.locator('.prose')).toContainText('素素地图');
   await expect(page.locator('.prose')).toContainText('未知气息');
 });
+
+test('2026-12-16 search-intent additions cover Dec 17 next banner, 6 sets, dedicated Kibo, mining ores, and Dec 31 event', async ({ page }) => {
+  await page.goto('/ja/guides/banner-schedule/');
+  await expect(page).toHaveTitle(/次のガチャ予定.*12\/17源千代/);
+
+  await page.goto('/en/guides/banner-schedule/');
+  const enBannerTitle = await page.title();
+  expect(enBannerTitle).toContain('Next Banner & Schedule: Dec 17 Gen Chiyo');
+  expect([...enBannerTitle].length).toBeLessThanOrEqual(70);
+
+  await page.goto('/ja/systems/equipment/');
+  await expect(page.locator('.prose')).toContainText('大空の調べ');
+  await expect(page.locator('.prose')).toContainText('破陣の勇志');
+  await expect(page.locator('.prose')).toContainText('武器');
+
+  await page.goto('/ja/systems/kibo/');
+  await expect(page.locator('.prose')).toContainText('専用キボ');
+  await expect(page.locator('.prose a[href="/ja/kibo/royle/"]').first()).toBeVisible();
+
+  await page.goto('/ja/characters/charle/');
+  await expect(page).toHaveTitle(/アズプロ シャル/);
+
+  await page.goto('/ja/systems/home/');
+  await expect(page.locator('.prose')).toContainText('黄玉');
+  await expect(page.locator('.prose')).toContainText('採掘施設');
+
+  await page.goto('/ja/guides/resources/');
+  await expect(page.locator('.prose')).toContainText('集まれ！キボの巣穴探索');
+  await expect(page.locator('.prose')).toContainText('12月31日');
+});

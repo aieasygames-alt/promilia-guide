@@ -7,7 +7,7 @@ title: アズールプロミリアの海外版｜韓国・繁体字・SEAと英�
 description: 日本・中国本土・繁体字・韓国とSEA版の公式入口を比較。英語版は2027年夏が目標。言語・アカウント・時期を版ごとに確認します。
 author: Promilia Guide 編集部
 publishedAt: "2026-11-14"
-updatedAt: "2026-12-13"
+updatedAt: "2026-12-16"
 gameVersion: 正式サービス版
 gameRegion: 日本・中国本土・繁体字・韓国・SEAと英語版予定（版別）
 verification: official
@@ -55,6 +55,8 @@ aliases:
   - アズプロ 日本版
   - アズールプロミリア 海外版
   - アズールプロミリア 中国語
+  - アズールプロミリア 英語
+  - アズプロ 中国語
 related:
   - launch
   - platforms

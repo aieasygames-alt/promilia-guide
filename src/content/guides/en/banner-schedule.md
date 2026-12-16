@@ -3,11 +3,11 @@ contentId: banner-schedule
 locale: en
 slug: banner-schedule
 section: guides
-title: "Azur Promilia Banner Schedule: Dec 17 Gen Chiyo"
-description: "Evergreen Azur Promilia banner calendar: official Dec 17 Xiaoyu close times, Japan third-party schedule for Gen Chiyo, 90/80 pity carryover calculator, and standard selector timing."
+title: "Azur Promilia Next Banner & Schedule: Dec 17 Gen Chiyo"
+description: "Current banner Xiaoyu closes Dec 17 (04:59 JST / 03:59 UTC+8). Check the upcoming Dec 17 Gen Chiyo & 妖影斬り schedule, 90/80 pity carryover, and pre-pull checklist."
 author: Promilia Guide
 publishedAt: "2026-12-09"
-updatedAt: "2026-12-10"
+updatedAt: "2026-12-16"
 gameVersion: Launch version
 gameRegion: Japan and mainland China, described separately
 verification: editorial
@@ -34,6 +34,8 @@ translationStatus: published
 aliases:
   - Azur Promilia banner schedule
   - Azur Promilia next banner
+  - Azur Promilia upcoming banners
+  - Azur Promilia current banner
   - Gen Chiyo banner
   - Azur Promilia Gen Chiyo
   - Dec 17 banner
@@ -48,16 +50,28 @@ minutes: 8
 reviewer: "Codex (publication authorized December 10; no independent native-language review or gameplay test)"
 reviewedAt: "2026-12-10"
 revisions:
+  - date: "2026-12-16"
+    note: "Updated title and added a direct Dec 17 rotation & pre-pull checklist for upcoming-banner queries."
   - date: "2026-12-10"
     note: "Added Dec 10 Game8 verification details for companion anima 妖影斬り, Japanese CV M・A・O, story event 刃鳴散る！狩猟の祭典, skin 緋夜の潜行, plus live deadline countdowns."
   - date: "2026-12-09"
     note: "Added evergreen banner calendar and pity carryover calculator covering the December 17 transition from Xiaoyu to Japan third-party schedule previews for Gen Chiyo."
 readerUpdates:
+  - date: "2026-12-16"
+    note: "Added a quick 'When is the next banner?' answer and 3-step Dec 17 pre-pull checklist."
   - date: "2026-12-10"
     note: "Added Dec 17 companion anima 妖影斬り, CV M・A・O, event preview notes, and live banner/event countdown badges."
   - date: "2026-12-09"
     note: "Published evergreen banner schedule and carryover calculator, distinguishing official Dec 17 end times from Japan third-party Gen Chiyo previews and standard selector timing."
 ---
+
+## When is the next banner? Dec 17 rotation & pre-pull checklist
+
+**The launch banners for Xiaoyu (塗山小玉) and 花ノ舞 close on December 17, 2026 at 04:59 JST / 03:59 UTC+8.** According to Japan third-party schedules (AppMedia and Game8), the next banners—**焔心を秘めし刀** featuring **源千代 (Minamoto Chiyo)** and **孤剣は鞘へ** featuring **妖影斬り**—run **December 17 (post-maintenance) through January 5, 2027 04:59 JST** (exact server maintenance hours pending official notice).
+
+- **Separate pity counters**: Unclaimed 90-pull limited character pity and 80-pull limited anima pity carry into their next same-type banners; keep `煌めく痕跡`, `析光の痕跡`, and `無垢な痕跡` (beginner/standard) separate.
+- **Wait before spending the standard 5★ selector**: Holding until after Dec 17 lets you check synergy with [Lanko](/en/characters/lanko/) or [Cathbelle](/en/characters/cathbelle/), and prevents spending the selector on free event `ペイペイ / 佩佩` ([reroll & selector guide](/en/guides/reroll/)).
+- **Pre-banner kit review**: Review Chiyo's livestream kit notes and preparation steps in the [Gen Chiyo pre-banner guide](/en/characters/chiyo/).
 
 ## Separate official Dec 17 end times from third-party previews
 

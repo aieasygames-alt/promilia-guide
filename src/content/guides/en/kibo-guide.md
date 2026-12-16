@@ -7,7 +7,7 @@ title: "Azur Promilia Kibo Guide: Butterfly Capture, Saddle & Training"
 description: "Follow an attributed China launch route to capture 森彩灵蝶, craft its saddle and equip it for riding. Also covers capture-card spending, potential training and regional rewards."
 author: Promilia Guide
 publishedAt: "2026-11-28"
-updatedAt: "2026-12-13"
+updatedAt: "2026-12-16"
 gameVersion: Launch version
 gameRegion: China capture and riding route; China/Japan rewards; Korean and Traditional Chinese reports attributed separately
 verification: editorial
@@ -82,6 +82,8 @@ aliases:
   - 森彩灵蝶鞍具
   - Kibo flying mount
   - Azur Promilia Kibo capture
+  - Azur Promilia companion Kibo
+  - dedicated Kibo
   - Azur Promilia capture cards
   - Azur Promilia eggs
   - Azur Promilia Kibo rewards
@@ -92,6 +94,8 @@ related:
 order: 13
 minutes: 15
 revisions:
+  - date: "2026-12-16"
+    note: "Added a dedicated Companion Kibo (専用キボ) section explaining bond-level unlocks vs wild captures with the verified Charle/Royle example."
   - date: "2026-12-13"
     note: "Added guidance boundaries for third-party interactive maps and unconfirmed rare/special Kibo respawn timer claims."
   - date: "2026-12-09"
@@ -131,6 +135,8 @@ revisions:
   - date: "2026-11-28"
     note: Added attributed launch material, exchange and teleport routes from Traditional Chinese posts and screenshots, with regional limits. Published under standing development and deployment authorization; no independent gameplay or language review claimed.
 readerUpdates:
+  - date: "2026-12-16"
+    note: "Added a section explaining Companion Kibo (専用キボ) bond unlocks and linking to Charle's Lv.6 companion Royle."
   - date: "2026-12-13"
     note: "Added verification limits for community interactive maps and rare or special-form respawn timers."
   - date: "2026-12-09"
@@ -237,6 +243,13 @@ The text does not establish a choice between the two variants, their relative pr
 You can separate active, production, collection and unexamined Kibo into purpose-named houses to make manual checks easier. Check each retained individual’s lock marker: moving it to another house does not establish that it is locked. Do not assume a bulk-selection option excludes every important companion. For China production candidates, see the [honey, milk and egg table](/en/systems/home/#china-ranch-shortages).
 
 Before using bulk release, always check the in-game confirmation prompt carefully for exact material returns, reversibility, and lock/favorite protections; if anything looks unclear, inspect individuals one by one.
+
+## Companion Kibo (専用キボ): Bond Unlocks vs Wild Captures
+
+**A companion or dedicated Kibo (`専用キボ`) is tied to a specific character and obtained from character bond progression rather than wild field spawns.**
+
+- **Verified example — Charle (`シャル`) & Royle (`ロイレー`, No.165A)**: Unlock [Charle](/en/characters/charle/) and raise her bond level to **Lv.6** to claim [Royle](/en/kibo/royle/), a Light-attribute land/flight mount (base speed 850, up to 977–1074 with skills).
+- **Avoid wasted capture cards**: Do not search wild zones for bond-locked companions. Check each owned character's in-game bond reward panel rather than assuming every character shares an identical companion unlock.
 
 <span id="downybrinny-route"></span>
 
