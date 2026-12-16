@@ -2,16 +2,16 @@
   {
     "date": "2026-12-16",
     "title": {
-      "zh-hans": "补齐 12/17 换池直答、六大套装速查、专属奇波与农园采掘（黄玉）指南",
-      "ja": "12/17次のガチャ即答・主要6装備セット・専用キボ・採掘素材「黄玉」ガイドを追加",
-      "en": "Added Dec 17 next-banner checklist, 6 equipment set cards, Companion Kibo & farm mining ores"
+      "zh-hans": "新增角色强度配队榜、灵子兑换榜与阿比/璐璐卡实操页，补全 12/17 换池与升级刷亲密攻略",
+      "ja": "最強キャラ・編成＆アニマ優先度・アビィ/ルルカ攻略を新設、星識・親密度・料理・12/17予定を拡充",
+      "en": "Added Tier List, Anima Priority & Abby/Luruka guides plus Dec 17 prep, cooking, leveling & affinity"
     },
     "note": {
-      "zh-hans": "依据近期搜索意图更新三语卡池日历首屏（12/17 切换时间与抽前 3 项检查）；在装备专题补充大空の調べ、破陣の勇志等六大套装速查与武器部位区分；在奇波指南新增「专属奇波（専用キボ）」机制与夏儿羁绊 Lv.6 实例；在家园、下载与日服福利页补充农园采掘设施「黄玉」、PC/手机安全卸载重装步骤及「集まれ！キボの巣穴探索」（12/31 截止）提醒。",
-      "ja": "ガチャスケジュール冒頭に「次のガチャはいつから？」即答と12/17事前チェックを追加。装備ガイドへ主要6セット（大空の調べ・破陣の勇志ほか）逆引きと武器・防具セットの区別を追記し、キボガイドに「専用キボ」解説、農園ガイドに採掘施設「黄玉」ルート、DLガイドにPC・スマホのアンインストール確認手順、特典ガイドに「集まれ！キボの巣穴探索」（12/31終了）を追加しました。",
-      "en": "Updated the banner schedule with a Dec 17 next-banner rotation checklist; expanded the equipment guide with quick cards for 6 verified sets and weapon-slot separation; added a Companion Kibo (専用キボ) section to the Kibo guide; and added farm mining guidance for 黄玉, a 3-step PC/mobile uninstall checklist, and top-level Dec 31 Kibo Nest event reminders."
+      "zh-hans": "上线三语《最强角色与配队指南》（SS–B 分层与 5 套阵容）、《灵子推荐与兑换优先级》（10 名常驻专武、避坑「修行中」与漫游记「破壊大王」），以及五星角色「阿比」「璐璐卡」独立攻略；同时更新 12/17 源千代换池前检查、装备六大套装卡片、专属奇波、星识升级（日常/抓5只/探索图腾）、亲密度刷法与按用途料理指南。",
+      "ja": "最強キャラ・5大おすすめ編成ガイド（guides/tier-list）、恒常星5＆漫遊記アニマ交換ガイド（systems/anima）と「アビィ」「ルルカ」個別ページを公開。あわせて12/17次のガチャ即答、装備6セット早見、専用キボ、採掘素材「黄玉」、星識レベル上げ・親密度周回・戦闘/捕獲向け料理と12/31ネスト探索期限を拡充しました。",
+      "en": "Published the three-language Tier List & Best Teams guide, Anima Selector & Battle Pass guide (highlighting 破壊大王 and skipping free 修行中), and dedicated character guides for Abby and Luruka; plus Dec 17 next-banner prep, 6 equipment set cards, Companion Kibo, farm mining (黄玉), cooking by role, Star-Sense leveling, and Affinity farming."
     },
-    "topics": ["banner-schedule", "equipment", "kibo-guide", "home", "download", "resources"]
+    "topics": ["tier-list", "anima", "banner-schedule", "equipment", "kibo-guide", "getting-started", "home", "download", "resources"]
   },
   {
     "date": "2026-12-13",

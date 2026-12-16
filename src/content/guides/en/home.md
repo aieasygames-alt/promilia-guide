@@ -52,6 +52,8 @@ aliases:
   - Pot-au-feu
   - Azur Promilia mining
   - Topaz material
+  - Azur Promilia cooking recipes
+  - Azur Promilia food guide
 related:
   - getting-started
   - resources
@@ -60,7 +62,7 @@ order: 12
 minutes: 17
 revisions:
   - date: "2026-12-16"
-    note: "Added farm mining facility guidance for equipment crafting ores such as 黄玉 (Topaz)."
+    note: "Added farm mining facility guidance for equipment crafting ores such as 黄玉 (Topaz) and a cooking quick-reference covering combat buffs, capture dishes, and station progression."
   - date: "2026-12-09"
     note: "Added Japan cooking station distinctions, 星識 Lv.40 ポカポカポトフ coin selling, capture dishes and market-note settlement tips from AppMedia."
   - date: "2026-12-06"
@@ -81,7 +83,7 @@ revisions:
       standing authorization; no independent language review or gameplay test claimed.
 readerUpdates:
   - date: "2026-12-16"
-    note: "Added farm mining guidance for equipment-crafting ores such as 黄玉 and linked the Weapon Workshop guide."
+    note: "Added farm mining guidance for Topaz / 黄玉 crafting ores and expanded cooking recipes across feeding, coin sales, capture aid, and boss combat buffs."
   - date: "2026-12-09"
     note: "Added Japan cooking tips distinguishing 調理鍋 from 調理場, 星識 Lv.40 ポカポカポトフ selling, capture dishes and 行商の手記 shipment timing."
   - date: "2026-12-06"
@@ -303,6 +305,12 @@ Japan’s [launch announcement](https://azurpromilia.jp/news/5225) lists farm ho
 | Capture support | 友愛団子 / 幸運の蒸しパン | 友愛団子 prevents wild Kibo HP dropping below 1% for 30s; 幸運の蒸しパン slightly boosts capture rate for 60s | Does not guarantee capture; reserve ingredients first |
 
 When shipping processed goods or dishes for coins, open **行商の手記** from the order board to check today’s and tomorrow’s price-up items, then place easily supplied dishes into the shipment box on their bonus day and wait for regular settlement instead of selling early when currency is not urgent. Check exact ingredient lists and regional selling prices in your client's kitchen screen.
+
+### How to cook and pick dishes by purpose
+
+- **Station progression (`調理鍋` → `調理場`)**: Craft a starter `調理鍋` at your workbench, place it in the homestead, select a recipe and quantity, and start production. Once `工作工房` unlocks at Star-Sense **Lv.35**, build `調理場` for higher-rarity recipes including Lv.40 `ポカポカポトフ`.
+- **Combat buff dishes for bosses & Phantom Beasts**: Routine fights rarely need food; save ingredients to craft **ATK / primary Element DMG** dishes when slightly short on boss DPS, or **DEF dishes** when struggling to survive heavy hits.
+- **Workforce rations & wild capture**: Keep working Kibo fed cheaply with 4-ingredient `ポポクッキー（小）`, eat `友愛団子` before lowering tough wild Kibo HP (prevents drops below 1% for 30s), and eat `幸運の蒸しパン` right before throwing Stella Cards for a 60s capture-rate boost.
 
 ## Farm Mining Facilities & Crafting Ores (黄玉)
 

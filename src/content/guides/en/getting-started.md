@@ -37,11 +37,16 @@ sourceRefs:
   - jp-appmedia-celestia-2026-12-01
   - cn-taptap-krisha-unlock-2026-11-30
   - jp-appmedia-royle-2026-12-09
+  - jp-appmedia-starlight-level-2026-12-16
+  - jp-appmedia-affinity-2026-12-16
 order: 4
 aliases:
   - Azur Promilia beginner guide
   - Azur Promilia first day
   - Azur Promilia account
+  - Azur Promilia Starlight level
+  - Azur Promilia daily routine
+  - Azur Promilia affinity bond
 related:
   - download
   - requirements
@@ -52,7 +57,7 @@ related:
   - global-release
 author: Promilia Guide
 publishedAt: "2026-11-26"
-updatedAt: "2026-12-13"
+updatedAt: "2026-12-16"
 gameVersion: Launch version
 gameRegion: Japan and mainland China; Korean and Traditional Chinese reports labeled separately
 verification: editorial
@@ -77,6 +82,8 @@ reviewer: Codex (content review; publication authorized in conversation)
 reviewedAt: "2026-12-05"
 minutes: 10
 revisions:
+  - date: "2026-12-16"
+    note: "Added Starlight/Star-Sense fast leveling tips (3,000 daily EXP, 3x stamina, 5x Kibo captures, Exploration Totem) and character Affinity/Bond farming guidance."
   - date: "2026-12-13"
     note: "Added a Main Story & Star-Sense unlock milestones table with regional source attribution."
   - date: "2026-12-05"
@@ -111,6 +118,8 @@ checklist:
   - id: rules
     text: Read current reward conditions and regional banner details
 readerUpdates:
+  - date: "2026-12-16"
+    note: "Added fast Star-Sense leveling routines (3,000 daily EXP, 5x per-species Kibo capture EXP, Exploration Totem) and Affinity/Bond farming guidance (+150/+450 per Area Quest clear)."
   - date: "2026-12-13"
     note: "Added a main-story and Star-Sense unlock milestones table for dailies, ranch, Weapon Workshop, and Kibo prerequisites."
   - date: "2026-12-05"
@@ -218,6 +227,23 @@ This table summarizes feature unlock milestones confirmed in cited regional guid
 | Star-Sense **Lv.30** | Resource exchange → `天道の余塵` → `恒光のタマゴ・選択` (Mofurine egg) | Japan AppMedia | [Mofurine guide](/en/kibo/downybrinny/) |
 | Story `暗雲の嵐の中で` (CN: Friss main story) | セレーシャ / 柯瑞夏 phantom beast challenge | Japan AppMedia / CN TapTap | [Krisha guide](/en/kibo/krisha/) |
 | Charle (`シャル`) Bond **Lv.6** | Companion Kibo ロイレー reward | Japan AppMedia | [Royle guide](/en/kibo/royle/) |
+
+## Fast Star-Sense Leveling & Daily EXP Sources
+
+When main-story progress locks behind a Star-Sense (`星識`) level wall, Japan’s December 16 [AppMedia leveling guide](https://appmedia.jp/azurpromilia/80561548) prioritizes these EXP sources:
+
+1. **Clear daily tasks every day (3,000 EXP)**: Overlapping the “spend 200 stamina” objective with material runs secures 3,000 daily EXP plus milestone box rewards.
+2. **Use 3× stamina clears safely**: Spending 3× stamina per material run saves time without sacrificing Star-Sense EXP per stamina spent.
+3. **Catch Kibo up to 5 times per species**: Both first-time species discovery and up to **five captures per Kibo kind** grant Star-Sense EXP; throw spare Stella Cards while traversing zones.
+4. **Exploration Totem + Main Requests (300 EXP each)**: Craft `探索のトーテム` at the farm workbench to reveal nearby chests, minigames, and Kibo challenges, alongside 300-EXP main requests.
+
+## Character Affinity / Bond Farming & Companion Kibo Unlocks
+
+To raise Bond levels for stats, mementos, or Companion Kibo such as [Charle’s Royle](/en/kibo/royle/), Japan’s December 16 [AppMedia affinity guide](https://appmedia.jp/azurpromilia/80588527) highlights:
+
+- **3-star Area Quest runs give the best value**: Bring target characters into 3-star Area Quests for **+150 Affinity per clear** (**+450** on 3× stamina), combining material farming with bond leveling.
+- **Farm-shop gifts vs. Shining Coins**: Top up missing points using preferred gifts in the farm shop; **avoid buying expensive Shining Coin gifts**, as converting coins into stamina refills for Area Quests stretches further.
+- **Unlock rewards**: Higher Bond levels grant ATK/HP stat boosts, currency/mementos, exclusive non-wild **Companion Kibo**, and character letters or episodes.
 
 ## What if you have little time to play?
 

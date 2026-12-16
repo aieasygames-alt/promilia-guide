@@ -212,3 +212,28 @@ test('2026-12-16 search-intent additions cover Dec 17 next banner, 6 sets, dedic
   await expect(page.locator('.prose')).toContainText('集まれ！キボの巣穴探索');
   await expect(page.locator('.prose')).toContainText('12月31日');
 });
+
+test('competitor-gap SEO additions cover tier-list, anima, Abby/Luruka, cooking, leveling, affinity, and glossary', async ({ page }) => {
+  for (const locale of ['zh-hans', 'ja', 'en']) {
+    await page.goto(`/${locale}/guides/tier-list/`);
+    await expect(page.locator('.prose')).toContainText('SS / Tier 0');
+    await expect(page.locator(`.prose a[href="/${locale}/characters/abby/"]`).first()).toBeVisible();
+    await expect(page.locator(`.prose a[href="/${locale}/characters/luruka/"]`).first()).toBeVisible();
+
+    await page.goto(`/${locale}/systems/anima/`);
+    await expect(page.locator('.prose')).toContainText('破壊大王');
+    await expect(page.locator('.prose')).toContainText('修行中');
+  }
+
+  await page.goto('/ja/systems/home/');
+  await expect(page.locator('.prose')).toContainText('ポポクッキー（小）');
+  await expect(page.locator('.prose')).toContainText('友愛団子');
+
+  await page.goto('/ja/guides/getting-started/');
+  await expect(page.locator('.prose')).toContainText('3,000 EXP');
+  await expect(page.locator('.prose')).toContainText('親密度+150');
+
+  await page.goto('/en/glossary/#abby');
+  await expect(page.locator('#abby')).toBeVisible();
+  await expect(page.locator('#anima')).toBeVisible();
+});

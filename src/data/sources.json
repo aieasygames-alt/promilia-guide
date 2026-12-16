@@ -3995,5 +3995,213 @@
         "publisher": "Game8編集部"
       }
     }
+  },
+  {
+    "id": "jp-appmedia-abby-2026-12-16",
+    "title": "AppMedia：アビィ（阿比）定位、配队、装备、灵子、奇波与声优",
+    "url": "https://appmedia.jp/azurpromilia/80593474",
+    "kind": "community",
+    "publisher": "AppMedia",
+    "publishedAt": "2026-12-16",
+    "checkedAt": "2026-12-16",
+    "gameVersion": "公测后 / 2026-12-16核对",
+    "gameRegion": "日本版（第三方攻略）",
+    "status": "verified",
+    "excerpt": "アビィ（星5・破壊・水/木・CV長縄まりあ・専用キボなし）；派生重撃第2形態聚怪・第3形態破韧・星極降防，破韧后提高非EX受击伤害适配シャル；編成 アビィ＋シャル＋ルルカ；中級装備 鋒砕き、上級装備 隙をつく影（2セットブレイク効率+15%、4セット星響/チャージ命中で体勢破壊効率+35% 30秒）；アニマ エネルギー補給（星5モチーフ、ブレイク値180、登場型星閃後6秒チャージブレイク効率+36%、水/木刻印消費で全体チャージダメ+28% 24秒）、代用 はむはむするの（星4）；キボ アズドラーン。",
+    "note": "读取日本向 AppMedia 阿比角色实操指南，覆盖水/木破刃定位、派生重击形态分工、夏露+阿比+璐璐卡配队、鋒砕き与隙をつく影套装、エネルギー補給/はむはむするの灵子、アズドラーン奇波与声优長縄まりあ；未主张全服数值一致。",
+    "evidenceFile": "plans/CURRENT-STATUS.md",
+    "localized": {
+      "ja": {
+        "title": "AppMedia：アビィのおすすめ編成・装備・アニマ・キボと声優",
+        "note": "2026年12月16日確認の日本向け攻略。水・木破壊の立ち回り、シャル編成、鋒砕き・隙をつく影、エネルギー補給、アズドラーン、CV長縄まりあを記載。"
+      },
+      "en": {
+        "title": "AppMedia: アビィ (Abby) Water Break rotation, teams, gear, anima & CV",
+        "note": "Source checked December 16, 2026. Covers 5-star Water/Wood Breaker kit, Charle/Luruka team, gear sets, signature anima エネルギー補給, Kibo アズドラーン, and CV Maria Naganawa.",
+        "publisher": "AppMedia"
+      }
+    }
+  },
+  {
+    "id": "jp-appmedia-luruka-2026-12-16",
+    "title": "AppMedia：ルルカ（璐璐卡）召唤机制、配队、装备、灵子、奇波与声优",
+    "url": "https://appmedia.jp/azurpromilia/80593468",
+    "kind": "community",
+    "publisher": "AppMedia",
+    "publishedAt": "2026-12-16",
+    "checkedAt": "2026-12-16",
+    "gameVersion": "公测后 / 2026-12-16核对",
+    "gameRegion": "日本版（第三方攻略）",
+    "status": "verified",
+    "excerpt": "ルルカ（星5・支援・水/氷・CV指出毬亜・専用キボなし）；攻撃・回復・挑発精霊召喚、星響で継続攻撃＋全体会心率アップ、星極で挑発、退場後回復精霊がHPと会心ダメージ支援；編成 ルルカ＋シャル＋アビィ；中級装備 旅路の錬磨、上級装備 慈悲の光（2セット回復+20%、4セット回復対象攻撃+15% 30秒）；アニマ 霊の呼び声（星5モチーフ、HP30%、持続型星閃後全体回復26%＆攻撃+26% 24秒）、代用 籠いっぱいの薬草（星4）・森の舞踏会（星4）・熱気あふれる（星3）・ドゥルの心得（星3）；キボ アマルテイア。",
+    "note": "读取日本向 AppMedia 璐璐卡角色实操指南，覆盖水/冰召唤支援定位、星響/星極与后台回血爆伤精霊、夏露+阿比+璐璐卡配队、旅路の錬磨与慈悲の光套装、霊の呼び声及替代灵子、アマルテイア奇波与声优指出毬亜；未主张全服数值一致。",
+    "evidenceFile": "plans/CURRENT-STATUS.md",
+    "localized": {
+      "ja": {
+        "title": "AppMedia：ルルカのおすすめ編成・装備・アニマ・キボと声優",
+        "note": "2026年12月16日確認の日本向け攻略。精霊召喚と控え回復、シャル・アビィ編成、旅路の錬磨・慈悲の光、霊の呼び声、アマルテイア、CV指出毬亜を記載。"
+      },
+      "en": {
+        "title": "AppMedia: ルルカ (Luruka) spirit summons, teams, gear, anima & CV",
+        "note": "Source checked December 16, 2026. Covers 5-star Water/Ice Support summon spirits, Charle/Abby team, healing sets, signature anima 霊の呼び声, Kibo アマルテイア, and CV Maria Sashide.",
+        "publisher": "AppMedia"
+      }
+    }
+  },
+  {
+    "id": "jp-appmedia-tier-list-2026-12-16",
+    "title": "AppMedia：最强角色节奏榜与分职责评估标准（2026-12-16）",
+    "url": "https://appmedia.jp/azurpromilia/80549752",
+    "kind": "community",
+    "publisher": "AppMedia",
+    "publishedAt": "2026-12-16",
+    "checkedAt": "2026-12-16",
+    "gameVersion": "公测后 / 2026-12-16核对",
+    "gameRegion": "日本版（第三方攻略）",
+    "status": "verified",
+    "excerpt": "最強キャラランキング・Tier表（2026-12-16更新）：SS(Tier0) 塗山小玉・ルビーナ・主人公；S(Tier1) キャスベル・ルルカ・モーレン・メーツァ；A(Tier2) 蘭香子・シャル・ファランタ・メイプル・ミィティ；B(Tier3) ペイペイ・アビィ・アニス・カタル・テララ・寒悠悠；C(Tier4) ノノ・シンフォーリア・リリィ・ポンポン。評価基準は編成軸アタッカー優先、増幅の汎用性、支援の汎用サポート能力。",
+    "note": "记录日本向 AppMedia 2026-12-16 角色分级表与职责评价口径（主轴输出优先、增幅/支援泛用性）；标注为日服开服期第三方参考排名，非官方强度或全服定论。",
+    "evidenceFile": "plans/CURRENT-STATUS.md",
+    "localized": {
+      "ja": {
+        "title": "AppMedia：最強キャラランキング・Tier表と評価基準",
+        "note": "2026年12月16日確認。SS〜Cの環境整理と、編成軸アタッカー・増幅・支援ごとの評価観点を参照。"
+      },
+      "en": {
+        "title": "AppMedia: Best characters Tier list and role evaluation criteria",
+        "note": "Source checked December 16, 2026. Summarizes Japan SS–C role groupings (Tushan Xiaoyu, Rubina, Protagonist at SS) and team-axis evaluation criteria.",
+        "publisher": "AppMedia"
+      }
+    }
+  },
+  {
+    "id": "jp-appmedia-teams-2026-12-16",
+    "title": "AppMedia：最强队伍与主流属性配队汇总（2026-12-16）",
+    "url": "https://appmedia.jp/azurpromilia/80600566",
+    "kind": "community",
+    "publisher": "AppMedia",
+    "publishedAt": "2026-12-16",
+    "checkedAt": "2026-12-16",
+    "gameVersion": "公测后 / 2026-12-16核对",
+    "gameRegion": "日本版（第三方攻略）",
+    "status": "verified",
+    "excerpt": "最強パーティ編成（2026-12-16更新）：塗山小玉編成（塗山小玉＋主人公＋メイプル、代用メーツァ）；ルビーナ編成（ルビーナ＋主人公＋キャスベル、代用ファランタ/ミィティ）；モーレン編成（モーレン＋ミィティ＋キャスベル、代用メーツァ）；シャル編成（シャル＋アビィ＋ルルカ、キボ イエローアルビ/アズドラーン/アマルテイア）；テララ編成（テララ＋寒悠悠＋メーツァ）。",
+    "note": "记录日本向 AppMedia 2026-12-16 五套核心队伍（小玉风光、ルビーナ火雷、モーレン雷、夏露水破刃、テララ低配过渡）与替代方案及奇波示例，仅供开荒组队对照。",
+    "evidenceFile": "plans/CURRENT-STATUS.md",
+    "localized": {
+      "ja": {
+        "title": "AppMedia：最強パーティ編成・代用枠とキボ例",
+        "note": "2026年12月16日確認。塗山小玉・ルビーナ・モーレン・シャル・テララ軸の編成例と代用候補・推奨キボを参照。"
+      },
+      "en": {
+        "title": "AppMedia: Top team compositions, substitutes & Kibo pairings",
+        "note": "Source checked December 16, 2026. Covers Xiaoyu, Rubina, Moren, Charle (with Abby & Luruka), and Terara teams plus substitute picks.",
+        "publisher": "AppMedia"
+      }
+    }
+  },
+  {
+    "id": "jp-appmedia-anima-exchange-2026-12-16",
+    "title": "AppMedia：常驻五星灵子（アニマ）自选兑换推荐",
+    "url": "https://appmedia.jp/azurpromilia/80604199",
+    "kind": "community",
+    "publisher": "AppMedia",
+    "publishedAt": "2026-12-15",
+    "checkedAt": "2026-12-16",
+    "gameVersion": "公测后 / 2026-12-16核对",
+    "gameRegion": "日本版（第三方攻略）",
+    "status": "verified",
+    "excerpt": "恒常星5アニマ交換おすすめ（2026-12-15更新）：メーツァ=新生、モーレン=キッチンの秘密、ファランタ=碧き空の下で、ルルカ=霊の呼び声、シャル=夜に羽ばたく想い、アビィ=エネルギー補給、ルビーナ=月下の秘儀、蘭香子=千朔の夢、キャスベル=徹底掃除！、ペイペイ=修行中。1編成3キャラでアタッカー依存が高いため所有アタッカー優先、次点で主力サポーター；ペイペイの「修行中」はイベント「小さな侠客育成」で無料入手できるため交換非推奨；交換期限なし。",
+    "note": "读取 10 名常驻五星角色与专武灵子对应表、优先顺序（先给已持有主C再给主力辅助）、避坑提示（ペイペイ专武修行中可于活动小さな侠客育成免费拿）及无兑换期限说明。",
+    "evidenceFile": "plans/CURRENT-STATUS.md",
+    "localized": {
+      "ja": {
+        "title": "AppMedia：恒常星5アニマ交換おすすめ・モチーフ対応表",
+        "note": "2026年12月16日確認。恒常星5キャラとモチーフアニマ対応、アタッカー優先・修行中のイベント無料入手注意を記載。"
+      },
+      "en": {
+        "title": "AppMedia: Standard 5-star Anima exchange priorities & signature table",
+        "note": "Source checked December 16, 2026. Lists all 10 standard 5-star character-to-Anima pairs, attacker-first priority, and warning not to exchange 修行中 (free via event).",
+        "publisher": "AppMedia"
+      }
+    }
+  },
+  {
+    "id": "jp-appmedia-anima-pass-2026-12-16",
+    "title": "AppMedia：漫游记（戦令）灵子兑换推荐与5职业性能一覧",
+    "url": "https://appmedia.jp/azurpromilia/80639464",
+    "kind": "community",
+    "publisher": "AppMedia",
+    "publishedAt": "2026-12-15",
+    "checkedAt": "2026-12-16",
+    "gameVersion": "公测后 / 2026-12-16核对",
+    "gameRegion": "日本版（第三方攻略）",
+    "status": "verified",
+    "excerpt": "漫遊記アニマ交換おすすめ（2026-12-15更新）：メインストーリー「狼の導き」終了で解放；5職業対応は爆発=碧水の激浪（会心ダメ47.5%、会心時与ダメ+10%×3）、破壊=破壊大王（ブレイク値171、ブレイク後全体攻撃+30% 24秒、最も汎用推奨）、猛攻=猛攻対決（EX強度255、刻印3以上でEX強度+30%）、増幅=夜に棲む梟の声（攻撃22.8%、刻印獲得で直感最大5層→星極消費で全体EX会心率+6%/層 24秒）、支援=森の舞踏会（HP28.5%、星閃後被ダメ-20%＆与ダメ+20% 24秒）。",
+    "note": "读取漫游记（季票）灵子解锁前置（主线狼の導き结束）与5职业灵子数值效果；指出最泛用推荐为破刃职业的「破壊大王」，其次按主力缺专武职业补选。",
+    "evidenceFile": "plans/CURRENT-STATUS.md",
+    "localized": {
+      "ja": {
+        "title": "AppMedia：漫遊記アニマの交換おすすめと5職業別性能",
+        "note": "2026年12月16日確認。「狼の導き」後の解放条件と、破壊大王（破壊）など全5職の性能一覧を記載。"
+      },
+      "en": {
+        "title": "AppMedia: Battle Pass (漫遊記) Anima rankings & 5-role stats",
+        "note": "Source checked December 16, 2026. Covers unlock condition after 狼の導き and all 5 role Anima stats, highlighting 破壊大王 as top universal pick.",
+        "publisher": "AppMedia"
+      }
+    }
+  },
+  {
+    "id": "jp-appmedia-affinity-2026-12-16",
+    "title": "AppMedia：角色亲密度（绊等级）高效刷取方法与解锁收益",
+    "url": "https://appmedia.jp/azurpromilia/80588527",
+    "kind": "community",
+    "publisher": "AppMedia",
+    "publishedAt": "2026-12-16",
+    "checkedAt": "2026-12-16",
+    "gameVersion": "公测后 / 2026-12-16核对",
+    "gameRegion": "日本版（第三方攻略）",
+    "status": "verified",
+    "excerpt": "親密度の効率的な上げ方（2026-12-16更新）：上げたいキャラを編成してエリアクエスト星3周回が最効率（報酬1回で1人+150、3倍消費で+450）；農園ショップの好みプレゼントで不足分調整（輝くコイン交換の高価プレゼントは費用対効果低く非推奨）；メリットはステータス強化、ユニ・星脈結晶・記念品、一部キャラの専用キボ解放、手紙・エピソード閲覧。",
+    "note": "读取日服亲密度刷取流程（编队打星3区域本单次+150/3倍+450、农园商店送偏好礼物、不推荐用輝くコイン换昂贵礼物）以及属性提升、货币纪念品、部分角色专属奇波与书信剧情解锁。",
+    "evidenceFile": "plans/CURRENT-STATUS.md",
+    "localized": {
+      "ja": {
+        "title": "AppMedia：親密度の効率的な上げ方と絆レベルのメリット",
+        "note": "2026年12月16日確認。エリアクエスト星3周回（+150／3倍+450）、農園ショップの好みプレゼント、専用キボ等の解放特典を記載。"
+      },
+      "en": {
+        "title": "AppMedia: How to raise character affinity efficiently & bond rewards",
+        "note": "Source checked December 16, 2026. Details Area Quest 3-star stamina farming (+150/+450), farm-shop gifts, avoiding coin gifts, and Companion Kibo unlocks.",
+        "publisher": "AppMedia"
+      }
+    }
+  },
+  {
+    "id": "jp-appmedia-starlight-level-2026-12-16",
+    "title": "AppMedia：星识等级（プレイヤーレベル）高效升级途径与探索技巧",
+    "url": "https://appmedia.jp/azurpromilia/80561548",
+    "kind": "community",
+    "publisher": "AppMedia",
+    "publishedAt": "2026-12-16",
+    "checkedAt": "2026-12-16",
+    "gameVersion": "公测后 / 2026-12-16核对",
+    "gameRegion": "日本版（第三方攻略）",
+    "status": "verified",
+    "excerpt": "星識レベルの効率的な上げ方（2026-12-16更新）：デイリー任務（1日3,000 EXP、スタミナ200消費と並行）、スタミナ消費（3倍消費で時短）、初捕獲および各種キボ5回までの捕獲EXP、マップ宝箱・ミニゲーム・キボ挑戦（農園作業台の「探索のトーテム」で位置把握）、メインストーリー依頼（1件300 EXP）、サブクエスト。",
+    "note": "读取日服星识等级经验来源汇总：每日活跃 3,000 EXP、体力副本（3倍扫荡不亏EXP）、新奇波首抓与每类前5次捕获经验、探索のトーテム找宝箱挑战与主线委托 300 EXP。",
+    "evidenceFile": "plans/CURRENT-STATUS.md",
+    "localized": {
+      "ja": {
+        "title": "AppMedia：星識レベルの効率的な上げ方と日常EXP稼ぎ",
+        "note": "2026年12月16日確認。デイリー3,000EXP・スタミナ3倍消費・キボ5回捕獲EXP・探索のトーテム・メイン依頼300EXPを記載。"
+      },
+      "en": {
+        "title": "AppMedia: Fast Star-Sense (Starlight) leveling & daily EXP sources",
+        "note": "Source checked December 16, 2026. Lists 3,000 daily EXP, 3x stamina clears, 5x-per-species Kibo capture EXP, Exploration Totem chest tracking, and 300-EXP main requests.",
+        "publisher": "AppMedia"
+      }
+    }
   }
 ]

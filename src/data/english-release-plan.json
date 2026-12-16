@@ -105,6 +105,11 @@
       ]
     },
     {
+      "contentId": "tier-list",
+      "label": "Role tier list and best team compositions",
+      "requiredClaims": []
+    },
+    {
       "contentId": "combat",
       "label": "Starter teams and combat troubleshooting",
       "requiredClaims": []
@@ -112,6 +117,11 @@
     {
       "contentId": "equipment",
       "label": "Equipment farming, crafting & inheritance",
+      "requiredClaims": []
+    },
+    {
+      "contentId": "anima",
+      "label": "Anima selector priorities and Battle Pass picks",
       "requiredClaims": []
     },
     {

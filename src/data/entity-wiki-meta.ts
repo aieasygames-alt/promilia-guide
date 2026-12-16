@@ -576,4 +576,57 @@ export const entityWikiMeta: Record<string, WikiMeta> = {
       },
     ],
   },
+  abby: {
+    rarity: 5,
+    elements: ['water', 'wood'],
+    role: { 'zh-hans': '破壊（水木破刃·非EX增伤）', ja: '破壊（体勢崩し・非EX補助）', en: 'Breaker (Water/Wood)' },
+    pool: { 'zh-hans': '国服常驻五星名单', ja: '星5キャラ（AppMedia解説）', en: '5★ (CN Standard Pool)' },
+    specialTag: { 'zh-hans': '破韧非EX增伤 · 聚怪', ja: '重撃2段集敵・3段破靭', en: 'Heavy Pull & Break' },
+    quickCards: [
+      {
+        label: { 'zh-hans': '重击与星極分工', ja: '立ち回りの核', en: 'Core kit' },
+        value: { 'zh-hans': '2段重击聚怪 · 3段破韧提非EX伤 · 星極降防', ja: '2段集敵・3段ブレイク＆非EX被ダメ増・星極降防', en: '2nd pull, 3rd break + DEF shred' },
+      },
+      {
+        label: { 'zh-hans': '代表配队', ja: '推奨編成', en: 'Featured team' },
+        value: { 'zh-hans': '夏儿 ＋ 阿比 ＋ 璐璐卡（アズドラーン）', ja: 'シャル ＋ アビィ ＋ ルルカ', en: 'Charle + Abby + Luruka' },
+        href: { 'zh-hans': '/zh-hans/characters/charle/', ja: '/ja/characters/charle/', en: '/en/characters/charle/' },
+      },
+      {
+        label: { 'zh-hans': '装备套装梯度', ja: '装備セット', en: 'Gear sets' },
+        value: { 'zh-hans': '中级 鋒砕き → 上级 隙をつく影（破韧效率+35%）', ja: '鋒砕き → 上級「隙をつく影」4セット', en: '鋒砕き → 隙をつく影 4-pc' },
+      },
+      {
+        label: { 'zh-hans': '灵子推荐', ja: '推奨アニマ', en: 'Best Anima' },
+        value: { 'zh-hans': 'エネルギー補給（5★） ／ 代用 はむはむするの', ja: 'エネルギー補給 ／ 代用: はむはむするの', en: 'エネルギー補給 / はむはむするの' },
+      },
+    ],
+  },
+  luruka: {
+    rarity: 5,
+    elements: ['water', 'ice'],
+    role: { 'zh-hans': '支援（召唤精灵·后台奶/暴伤）', ja: '支援（精霊召喚・控え回復）', en: 'Support (Summon Spirits)' },
+    pool: { 'zh-hans': '国服常驻五星名单', ja: '星5キャラ（AppMedia S評価）', en: '5★ (CN Standard Pool)' },
+    specialTag: { 'zh-hans': '后台回血 + 暴击/暴伤', ja: '控え回復・会心率＆会心ダメ', en: 'Off-Field Heal & CRIT' },
+    quickCards: [
+      {
+        label: { 'zh-hans': '精灵循环机制', ja: '精霊召喚の役割', en: 'Spirit loop' },
+        value: { 'zh-hans': '星響加暴击率 · 星極嘲讽 · 退场持续奶与暴伤', ja: '星響で会心率・星極で挑発・控えからHP＆会心ダメ支援', en: 'Off-field healing + CRIT rate/DMG' },
+      },
+      {
+        label: { 'zh-hans': '推荐套装', ja: '装備セット', en: 'Gear sets' },
+        value: { 'zh-hans': '旅路の錬磨 → 上级 慈悲の光（回血后全队+15%攻）', ja: '旅路の錬磨 → 上級「慈悲の光」4セット', en: '旅路の錬磨 → 慈悲の光 4-pc' },
+      },
+      {
+        label: { 'zh-hans': '灵子与搭档', ja: 'アニマ・キボ', en: 'Anima & Kibo' },
+        value: { 'zh-hans': '霊の呼び声（5★）· 森の舞踏会 ／ アマルテイア', ja: '霊の呼び声・森の舞踏会 ／ アマルテイア', en: '霊の呼び声 / 森の舞踏会 · Amalthea' },
+        href: { 'zh-hans': '/zh-hans/kibo/amalthea/', ja: '/ja/kibo/amalthea/', en: '/en/kibo/amalthea/' },
+      },
+      {
+        label: { 'zh-hans': '示例配队', ja: '参考編成', en: 'Example team' },
+        value: { 'zh-hans': '夏儿 ＋ 阿比 ＋ 璐璐卡（水系破刃投枪）', ja: 'シャル ＋ アビィ ＋ ルルカ', en: 'Charle + Abby + Luruka' },
+        href: { 'zh-hans': '/zh-hans/characters/charle/', ja: '/ja/characters/charle/', en: '/en/characters/charle/' },
+      },
+    ],
+  },
 };

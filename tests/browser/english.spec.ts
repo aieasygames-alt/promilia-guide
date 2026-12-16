@@ -1,6 +1,6 @@
 import { test, expect } from '@playwright/test';
 
-const topics = ['global-release', 'download', 'requirements', 'cloud-gaming', 'getting-started', 'resources', 'redeem-codes', 'support', 'banner-rules', 'banner-schedule', 'reroll', 'platforms', 'launch', 'recharge-return'].map(slug => `guides/${slug}/`).concat(['combat', 'equipment', 'home', 'kibo'].map(slug => `systems/${slug}/`));
+const topics = ['global-release', 'download', 'requirements', 'cloud-gaming', 'getting-started', 'resources', 'redeem-codes', 'support', 'banner-rules', 'banner-schedule', 'reroll', 'tier-list', 'platforms', 'launch', 'recharge-return'].map(slug => `guides/${slug}/`).concat(['combat', 'equipment', 'anima', 'home', 'kibo'].map(slug => `systems/${slug}/`));
 
 test('English preparation checklist persists through Japanese switching and FAQ returns to its guide', async ({ page }) => {
   await page.goto('/en/guides/getting-started/');
@@ -81,8 +81,8 @@ test('all planned English topics have article alternates and grouped homepage di
   await page.locator('.language-selector a[lang="en"]').click();
   await expect(page).toHaveURL(/\/en\/guides\/recharge-return\/$/);
   await page.goto('/en/');
-  await expect(page.locator('#guides .guide-card')).toHaveCount(18);
-  await expect(page.locator('#gameplay .guide-card')).toHaveCount(4);
+  await expect(page.locator('#guides .guide-card')).toHaveCount(20);
+  await expect(page.locator('#gameplay .guide-card')).toHaveCount(5);
   await expect(page.locator('#regional-status')).toBeVisible();
   await expect(page.locator('.english-scope')).toContainText('summer 2027, subject to change');
   await expect(page.locator('.english-scope')).toContainText('PlayPark SEA is a separate service');

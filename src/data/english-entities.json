@@ -1265,5 +1265,138 @@
       "jp-official-kibo-2026-11-14": "2026-11-14",
       "jp-game8-bluda-2026-12-10": "2026-12-10"
     }
+  },
+  {
+    "id": "abby",
+    "name": "Abby (アビィ / 阿比)",
+    "cv": "Maria Naganawa (長縄まりあ, per AppMedia)",
+    "title": "Abby guide: Water Break rotation, gear & Anima",
+    "description": "5-star Water/Wood Breaker guide: 2nd vs 3rd heavy attack forms, DEF shred and non-EX break bonus for Charle teams, 隙をつく影 gear, and エネルギー補給 Anima.",
+    "scope": "Official CN/JP roster pages confirm 阿比 and アビィ; Break mechanics, Charle team comps, gear sets, エネルギー補給 Anima, アズドラーン Kibo and CV follow Japan-oriented AppMedia guides checked December 16, 2026.",
+    "intro": "Abby (アビィ / 阿比) is a 5-star Water and Wood Breaker (破壊) who pairs enemy grouping and rapid stance break with a non-EX damage-taken debuff during Break windows, making her a core partner for Charle.",
+    "imageAlt": "Azur Promilia official character ensemble visual (standalone portrait for アビィ is not archived here).",
+    "imageCaption": "Official character ensemble visual; standalone portrait for アビィ is not archived here.",
+    "sections": [
+      {
+        "id": "role",
+        "title": "Water/Wood Breaker role and Charle synergy",
+        "paragraphs": [
+          "AppMedia places Abby as a dedicated stance Breaker who supplies Water marks with Star Resonance (星響) and applies DEF reduction when Star Polar (星極) hits.",
+          "Her third-form charged attack raises the non-EX damage an enemy takes while broken, matching Charle’s empowered spear throws directly."
+        ]
+      },
+      {
+        "id": "rotation",
+        "title": "2nd-form pull vs. 3rd-form stance break",
+        "paragraphs": [
+          "When enemies spawn spread out, hold into the second heavy-attack form to pull mobs together before switching.",
+          "Against bosses or elites with thick stance gauges, commit to the third heavy-attack form and Star Polar to trigger a fast Break window."
+        ]
+      },
+      {
+        "id": "teams",
+        "title": "Example team: Charle + Abby + Luruka",
+        "paragraphs": [
+          "AppMedia’s December 16 lineup pairs Charle (イエローアルビ) with Abby (アズドラーン) and Luruka (アマルテイア).",
+          "Start on Luruka for Water marks and CRIT support, switch to Abby to break stance and lower DEF, then finish with Charle’s three-mark spear burst."
+        ]
+      },
+      {
+        "id": "equipment",
+        "title": "Gear progression and recommended Anima",
+        "paragraphs": [
+          "Transition from midgame 鋒砕き (+15% Break efficiency; teamwide DMG stacks on normal/charged hits) to endgame 隙をつく影 (+15% Break efficiency; +35% stance break efficiency for 30s after Star Resonance or charged hits).",
+          "Signature five-star Anima エネルギー補給 (Break 180) boosts charged Break efficiency by 36% for 6s after entry Star Flash and adds +28% team charged-attack DMG for 24s on Water/Wood mark spend; four-star substitute is はむはむするの, and Battle Pass 破壊大王 also fits."
+        ]
+      },
+      {
+        "id": "kibo-scope",
+        "title": "Kibo pairing and source boundaries",
+        "paragraphs": [
+          "AppMedia lists アズドラーン as her recommended Kibo companion and shows no dedicated Companion Kibo for Abby.",
+          "Japanese voice actor is Maria Naganawa (長縄まりあ). Verify live multipliers, localization, and drop numbers inside your regional client."
+        ]
+      }
+    ],
+    "sourceLocale": "ja",
+    "status": "published",
+    "revision": 1,
+    "translatedFromRevision": 1,
+    "reviewer": "Codex: source-bounded English editorial and translation check; no independent native-language or gameplay review",
+    "reviewedAt": "2026-12-16",
+    "sourceChecks": {
+      "jp-home-character-roster-2026-12-06": "2026-12-06",
+      "cn-standard-character-pool-2026-12-06": "2026-12-06",
+      "cn-home-character-roster-2026-12-06": "2026-12-06",
+      "jp-appmedia-abby-2026-12-16": "2026-12-16",
+      "jp-appmedia-teams-2026-12-16": "2026-12-16",
+      "jp-appmedia-anima-exchange-2026-12-16": "2026-12-16"
+    }
+  },
+  {
+    "id": "luruka",
+    "name": "Luruka (ルルカ / 璐璐卡)",
+    "cv": "Maria Sashide (指出毬亜, per AppMedia)",
+    "title": "Luruka guide: summon buffs, healing gear & Anima",
+    "description": "5-star Water/Ice Support guide: attack, taunt and off-field healing spirits, CRIT rate & CRIT DMG buffs, 慈悲の光 healing gear, 霊の呼び声 Anima, and Charle/Abby teams.",
+    "scope": "China’s November 26 standard-pool notice confirms 璐璐卡; summon rotation, S-tier Support evaluation, 慈悲の光 gear, 霊の呼び声 Anima, アマルテイア Kibo and CV come from AppMedia checked December 16, 2026.",
+    "intro": "Luruka (ルルカ / 璐璐卡) is a 5-star Water and Ice Support (支援) who summons attack, taunt, and off-field healing spirits—sustaining allies and boosting CRIT stats even after swapping out.",
+    "imageAlt": "Azur Promilia official character ensemble visual (standalone portrait for ルルカ is not archived here).",
+    "imageCaption": "Official character ensemble visual; standalone portrait for ルルカ is not archived here.",
+    "sections": [
+      {
+        "id": "role",
+        "title": "Versatile Water/Ice summon Support",
+        "paragraphs": [
+          "Luruka brings sustained Water marks, teamwide healing, taunt pressure relief, and both CRIT rate and CRIT DMG support in a single slot.",
+          "Rated S-tier among AppMedia’s supports on December 16, she anchors Charle Water teams and fills flexible third-slot support needs across other rosters."
+        ]
+      },
+      {
+        "id": "rotation",
+        "title": "Summon sequence and off-field spirit healing",
+        "paragraphs": [
+          "Cast Star Resonance (星響) to summon an attacking spirit that grants party-wide CRIT rate, and use Star Polar (星極) when you need the taunt spirit to draw enemy aggression.",
+          "Swap quickly to your main carry once her spirits are active: her healing spirit stays active off-field, restoring HP while increasing healed allies’ CRIT DMG."
+        ]
+      },
+      {
+        "id": "teams",
+        "title": "Example team: Charle + Abby + Luruka",
+        "paragraphs": [
+          "In AppMedia’s Charle composition, Luruka opens with Water marks and CRIT support before handing off to Abby for Break and Charle for empowered spear throws.",
+          "Outside Water teams, she works as a low-field-time CRIT and healing partner for Ice or mixed teams."
+        ]
+      },
+      {
+        "id": "equipment",
+        "title": "Recommended gear sets and Anima options",
+        "paragraphs": [
+          "Equip midgame 旅路の錬磨 (+25% party elemental DMG for 30s after Star Resonance) while working toward endgame 慈悲の光 (+20% healing; +15% ATK for 30s to healed teammates), which pairs directly with her off-field healing spirit.",
+          "Top five-star Anima is 霊の呼び声 (HP +30%; restores 26% of Luruka’s max HP to the team and raises ATK +26% for 24s after sustained Star Flash). Alternatives include four-star 籠いっぱいの薬草 and Battle Pass 森の舞踏会, or three-star 熱気あふれる and ドゥルの心得."
+        ]
+      },
+      {
+        "id": "kibo-scope",
+        "title": "Kibo companion and verification scope",
+        "paragraphs": [
+          "AppMedia pairs Luruka with the Water phantom Kibo Amalthea (アマルテイア) and lists no dedicated Companion Kibo unlock for her.",
+          "Japanese voice actor is Maria Sashide (指出毬亜). Check exact skill values and official English localization in your client once available."
+        ]
+      }
+    ],
+    "sourceLocale": "ja",
+    "status": "published",
+    "revision": 1,
+    "translatedFromRevision": 1,
+    "reviewer": "Codex: source-bounded English editorial and translation check; no independent native-language or gameplay review",
+    "reviewedAt": "2026-12-16",
+    "sourceChecks": {
+      "jp-appmedia-luruka-2026-12-16": "2026-12-16",
+      "cn-standard-character-pool-2026-12-06": "2026-12-06",
+      "jp-appmedia-teams-2026-12-16": "2026-12-16",
+      "jp-appmedia-anima-exchange-2026-12-16": "2026-12-16",
+      "jp-appmedia-anima-pass-2026-12-16": "2026-12-16"
+    }
   }
 ]

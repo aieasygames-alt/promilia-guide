@@ -285,14 +285,21 @@
     "jaStatus": "verified",
     "en": "Anima",
     "nameStatus": "editorial",
-    "aliases": [],
+    "aliases": [
+      "灵子",
+      "アニマ",
+      "Anima",
+      "星之记忆"
+    ],
     "sourceRefs": [
-      "jp-game8-metsa-followup-2026-12-05"
+      "jp-game8-metsa-followup-2026-12-05",
+      "cn-anima-banner-2026-11-24",
+      "jp-appmedia-anima-exchange-2026-12-16"
     ],
     "note": {
-      "zh-hans": "攻略中的查找与解释用语；各地区原文分别引用，不是英语客户端官方译名或所有效果等同的证明。",
-      "ja": "攻略を読むための説明用語です。地域の原表記を区別し、英語版の公式訳や全効果の一致を示すものではありません。",
-      "en": "Reading aid used by these guides. Regional source labels stay distinct; this is not an official English client translation or proof of identical effects."
+      "zh-hans": "攻略中的查找与解释用语（武器/礼装位系统，国服「羁点观测」80 抽保底）；各地区原文分别引用，不代表英语客户端官方译名或全服数值相同。",
+      "ja": "攻略を読むための説明用語（武器・礼装枠相当の装備、中国本土公式では「灵子」・80回天井）です。英語版の公式訳や全効果の一致を示すものではありません。",
+      "en": "Reading aid for the character weapon-card slot called 灵子 in China (80-pull limited banner) and アニマ in Japan guides; regional names stay distinct."
     }
   },
   {
@@ -580,6 +587,140 @@
       "zh-hans": "12月9日日本 AppMedia 卡池日程刊载的12/17–1/5预告池名（角色源千代／アニマ栏空）；国服正式译名及官方维护通知尚未发布。",
       "ja": "12月9日確認のAppMediaガチャスケジュール（12/17〜1/5予定）に掲載されたガチャ名。公式のお知らせ・中国本土版名称はまだ確認できていません。",
       "en": "Dec 17–Jan 5 banner titles listed on AppMedia's Japan schedule (源千代 character banner and companion anima banner); check in-game notices on Dec 17 for final maintenance hours and China titles."
+    }
+  },
+  {
+    "id": "abby",
+    "zh": "阿比",
+    "ja": "アビィ",
+    "jaStatus": "verified",
+    "en": "Abby (アビィ / 阿比)",
+    "nameStatus": "regional-official",
+    "aliases": [
+      "阿比",
+      "アビィ",
+      "Abby"
+    ],
+    "sourceRefs": [
+      "cn-home-character-roster-2026-12-06",
+      "jp-home-character-roster-2026-12-06",
+      "jp-appmedia-abby-2026-12-16"
+    ],
+    "note": {
+      "zh-hans": "国服与日本官网确认「阿比 / アビィ」（水·木/破坏/五星常驻）；夏儿水系破刃队搭档玩法参考 12/16 AppMedia 攻略。",
+      "ja": "日中公式サイトで確認済みの水・木「破壊」星5キャラ。シャル編成での運用は2026年12月16日のAppMedia攻略を参照しています。",
+      "en": "Official CN/JP roster name 阿比 / アビィ (5★ Water/Wood Breaker); Charle Break-team mechanics come from AppMedia checked Dec 16, 2026."
+    }
+  },
+  {
+    "id": "luruka",
+    "zh": "璐璐卡",
+    "ja": "ルルカ",
+    "jaStatus": "verified",
+    "en": "Luruka (ルルカ / 璐璐卡)",
+    "nameStatus": "regional-official",
+    "aliases": [
+      "璐璐卡",
+      "ルルカ",
+      "Luruka"
+    ],
+    "sourceRefs": [
+      "cn-standard-character-pool-2026-12-06",
+      "jp-appmedia-luruka-2026-12-16"
+    ],
+    "note": {
+      "zh-hans": "国服常驻五星名单确认「璐璐卡」，日本攻略作「ルルカ」（水·冰/支援/精霊召唤）；非英语客户端官方译名确认。",
+      "ja": "中国本土恒常星5表の「璐璐卡」と、日本向けAppMedia攻略の「ルルカ」（水・氷／支援）を並記しています。",
+      "en": "China’s standard-pool disclosure confirms 璐璐卡 alongside Japan AppMedia’s ルルカ (5★ Water/Ice summon Support); English spelling is descriptive."
+    }
+  },
+  {
+    "id": "battle-pass",
+    "zh": "漫游记",
+    "ja": "漫遊記",
+    "jaStatus": "verified",
+    "en": "Promilia Odyssey / Battle Pass (漫遊記)",
+    "nameStatus": "editorial",
+    "aliases": [
+      "漫游记",
+      "漫遊記",
+      "プロミリア漫遊記",
+      "破壊大王"
+    ],
+    "sourceRefs": [
+      "jp-appmedia-anima-pass-2026-12-16"
+    ],
+    "note": {
+      "zh-hans": "主线「狼の導き」后开启的赛季通行证系统，高阶档包含可自选「破壊大王」等 5 职业灵子的特別記憶ギフトボックス。",
+      "ja": "メインストーリー「狼の導き」後に解放されるシーズンパス報酬。「破壊大王」など5職業の限定アニマを選べるギフトボックスを含みます。",
+      "en": "Seasonal pass unlocked after main story 狼の導き; includes the choice box with 5 class-locked Battle Pass Anima led by 破壊大王."
+    }
+  },
+  {
+    "id": "companion-kibo",
+    "zh": "专属奇波",
+    "ja": "専用キボ",
+    "jaStatus": "verified",
+    "en": "Companion Kibo (専用キボ)",
+    "nameStatus": "editorial",
+    "aliases": [
+      "专属奇波",
+      "専用キボ",
+      "Companion Kibo",
+      "ロイレー"
+    ],
+    "sourceRefs": [
+      "jp-appmedia-royle-2026-12-09",
+      "jp-appmedia-affinity-2026-12-16"
+    ],
+    "note": {
+      "zh-hans": "仅能通过特定角色亲密度/羁绊等级解锁、无法在野外地图捕捉的特殊奇波（如夏儿羁绊 Lv.6 解锁ロイレー）。",
+      "ja": "エリアでの野生捕獲ができず、対象キャラの親密度・絆レベルを上げて仲間にする特殊なキボ（例：シャル絆Lv.6のロイレー）。",
+      "en": "Special non-wild Kibo unlocked through specific character Bond/Affinity levels (such as Charle Bond Lv.6 for ロイレー)."
+    }
+  },
+  {
+    "id": "starlight-level",
+    "zh": "星识等级",
+    "ja": "星識レベル",
+    "jaStatus": "verified",
+    "en": "Star-Sense / Starlight Level (星識レベル)",
+    "nameStatus": "editorial",
+    "aliases": [
+      "星识等级",
+      "星識レベル",
+      "Star-Sense",
+      "Starlight level"
+    ],
+    "sourceRefs": [
+      "jp-appmedia-starlight-level-2026-12-16",
+      "jp-appmedia-equipment-2026-12-01"
+    ],
+    "note": {
+      "zh-hans": "决定主线推进门槛、牧场（Lv.15）、武器工房（Lv.20）、調理場（Lv.35）与选蛋兑换（Lv.30）的账号核心等级。",
+      "ja": "メインストーリーや牧場(Lv.15)・武器工房(Lv.20)・調理場(Lv.35)などの解放条件となるプレイヤーランクです。",
+      "en": "Account progression rank gating main-story milestones, Ranch (Lv.15), Weapon Workshop (Lv.20), Kitchen (Lv.35), and choice eggs (Lv.30)."
+    }
+  },
+  {
+    "id": "friendship-dango",
+    "zh": "友爱团子",
+    "ja": "友愛団子",
+    "jaStatus": "verified",
+    "en": "Friendship Dango (友愛団子)",
+    "nameStatus": "editorial",
+    "aliases": [
+      "友爱团子",
+      "友愛団子",
+      "友愛の団子"
+    ],
+    "sourceRefs": [
+      "jp-appmedia-cooking-2026-12-09"
+    ],
+    "note": {
+      "zh-hans": "日本攻略中常用于捕捉野生奇波前的辅助料理：食用后 30 秒内目标奇波 HP 不会降到 1% 以下，防止打死导致捕宠失败。",
+      "ja": "野生キボ捕獲で便利な料理。食べると30秒間、野生キボのHPが1%未満にならなくなるため、倒しすぎ防止に役立ちます。",
+      "en": "Capture-support dish from Japan guides: prevents wild Kibo HP from dropping below 1% for 30s so you avoid accidental KO before throwing Stella Cards."
     }
   }
 ]
