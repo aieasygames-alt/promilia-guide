@@ -17,14 +17,74 @@ const featuredEn = pickGuides(enGuides, featuredIds);
 const featuredZh = pickGuides(zhGuides, featuredIds);
 const featuredJa = pickGuides(jaGuides, featuredIds);
 ---
-<Base locale="en" title="Choose language / 选择语言 / 言語を選択" description="Promilia Guide · 蓝色星原：旅谣非官方攻略 / Azur Promilia 非公式ガイド / English release, download and requirements guides" alternates={alternates} searchable={false}>
-  <div class="language-landing container"><div class="landing-emblem"><Icon name="star" size={46}/></div><p class="eyebrow">YOUR JOURNEY, YOUR LANGUAGE</p><h1>Every journey<br/>begins with a <em>little guidance.</em></h1><p><span lang="zh-Hans">选择你的语言，开始星原之旅。</span><br/><span lang="ja">言語を選んで、星原への旅を始めましょう。</span></p><div class="language-options"><a href="/zh-hans/" data-language-choice="zh-hans" lang="zh-Hans"><small>01 / ZH-HANS</small><strong>简体中文</strong><span>星原旅伴<Icon name="arrow" size={20}/></span></a><a href="/ja/" data-language-choice="ja" lang="ja"><small>02 / JA</small><strong>日本語</strong><span>Promilia Guide<Icon name="arrow" size={20}/></span></a><a href="/en/" data-language-choice="en" lang="en"><small>03 / EN</small><strong>English</strong><span>Promilia Guide<Icon name="arrow" size={20}/></span></a></div><p class="language-suggestion" id="language-suggestion" aria-live="polite"></p></div>
+<Base locale="en" title="Azur Promilia Guides, Tier List & Wiki" description="Comprehensive Azur Promilia guides, role tier list, character builds, equipment sets, Kibo capture routes, farm production tools, and regional downloads in English, Chinese, and Japanese." alternates={alternates} searchable={false}>
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow">AZUR PROMILIA · COMPLETE FIELD GUIDE</p>
+      <h1><span class="hero-game">Promilia Guide</span>Master combat, Kibo,<br/><em>and every region.</em></h1>
+      <p class="hero-intro">Independent guides for <strong>Azur Promilia</strong> (<em>蓝色星原：旅谣</em> / <em>アズールプロミリア</em>): character tier lists, elemental mark rotations, equipment sets, anima builds, Kibo capture &amp; ranch calculators, banner pity carryover, and regional download paths.</p>
+      <div class="hero-actions">
+        <a class="button" href="/en/guides/tier-list/">Role Tier List &amp; Teams<Icon name="arrow" size={18}/></a>
+        <a class="hero-secondary" href="/en/">Browse English Edition</a>
+      </div>
+      <div class="hero-note"><span class="note-rule"></span><span>Chinese · Japanese · English · Verified Regional Sources</span></div>
+    </div>
+    <div class="hero-visual">
+      <img src="/images/feature/home-world.webp" srcset="/images/feature/home-world-800w.webp 800w, /images/feature/home-world.webp 1500w" sizes="(max-width: 900px) 100vw, 55vw" width="1500" height="843" alt="Azur Promilia landscape artwork with mountains, flowers and characters." fetchpriority="high" loading="eager" decoding="async"/>
+      <div class="visual-coordinate" aria-hidden="true">PROMILIA FIELD NOTES<br/>TRILINGUAL WIKI &amp; TOOLS</div>
+      <div class="visual-caption"><span class="caption-symbol">✧</span><span><small>MULTILINGUAL COVERAGE</small><strong>Choose your guide language below or jump straight in.</strong></span></div>
+    </div>
+  </section>
+
+  <section class="container language-strip" aria-labelledby="choose-lang-title">
+    <h2 id="choose-lang-title" class="strip-heading">Choose your preferred guide edition</h2>
+    <div class="language-options">
+      <a href="/zh-hans/" data-language-choice="zh-hans" lang="zh-Hans"><small>01 / ZH-HANS</small><strong>简体中文</strong><span>完整开荒与角色攻略<Icon name="arrow" size={20}/></span></a>
+      <a href="/ja/" data-language-choice="ja" lang="ja"><small>02 / JA</small><strong>日本語</strong><span>公式情報・実戦ガイド<Icon name="arrow" size={20}/></span></a>
+      <a href="/en/" data-language-choice="en" lang="en"><small>03 / EN</small><strong>English</strong><span>Regional &amp; Global Guides<Icon name="arrow" size={20}/></span></a>
+    </div>
+    <p class="language-suggestion" id="language-suggestion" aria-live="polite"></p>
+  </section>
+
   <section class="landing-overview container" aria-labelledby="overview-title">
     <div class="overview-intro">
-      <p class="eyebrow">AZUR PROMILIA · TRILINGUAL FIELD REFERENCE</p>
-      <h2 id="overview-title">Regional launches, practical system guides &amp; character references</h2>
-      <p>Promilia Guide is an independent, unofficial reference for <strong>Azur Promilia</strong> (<em>蓝色星原：旅谣</em> / <em>アズールプロミリア</em>). Regional announcements, download channels, banner guarantees, starter rosters, farm order calculators and Kibo capture guides are kept separate by server edition across Simplified Chinese, Japanese and English.</p>
+      <p class="eyebrow">CORE SYSTEMS &amp; GAMEPLAY GUIDES</p>
+      <h2 id="overview-title">Built around real gameplay mechanics &amp; server rules</h2>
+      <p>Azur Promilia combines three-character elemental mark combat, collectible Kibo companions for exploration and homestead production, and region-specific banner schedules across Mainland China, Japan, Korea, Traditional Chinese, and SEA. Promilia Guide tracks each server separately so you never mix up download clients, account rules, or pity counters.</p>
     </div>
+
+    <div class="overview-pillars-grid">
+      <article class="overview-card">
+        <span class="pill">Combat &amp; Team Synergy</span>
+        <h3>Elemental Marks, Break &amp; Burst</h3>
+        <p>Strong teams pair mark suppliers (Light, Wind, Dark, Fire, Thunder, Water), high-stagger Breakers like Cathbelle or Abby, and EX Burst carries such as Tushan Xiaoyu, Charle, or Gen Chiyo. Compare equipment sets like Tune of the Vast Sky and Anima triggers before spending scarce materials.</p>
+        <p><a href="/en/guides/tier-list/">Tier list &amp; 5 team comps →</a> · <a href="/en/systems/equipment/">Equipment sets →</a></p>
+      </article>
+      <article class="overview-card">
+        <span class="pill">Kibo &amp; Homestead</span>
+        <h3>Capture Routes, Ranch &amp; Mounts</h3>
+        <p>Distinguish wild exploration targets, weekly shared Phantom Beasts (Krisha &amp; Amalthea), selection eggs, and flying mounts that require separate workbench saddles. Plan farm order batches, feeding stations, and Pot-au-Feu coin recipes without stalling food supply.</p>
+        <p><a href="/en/systems/kibo/">Kibo capture guide →</a> · <a href="/en/systems/home/">Homestead planner →</a></p>
+      </article>
+      <article class="overview-card">
+        <span class="pill">Banners &amp; Servers</span>
+        <h3>90 / 80 Pity &amp; Dec 17 Rotation</h3>
+        <p>Limited character banners guarantee the featured 5-star within 90 pulls and limited Anima banners within 80 pulls, carrying pity forward strictly within the same pool type. Track China (10:00 UTC+8) and Japan (11:00 JST) openings alongside Korea, Taiwan, PlayPark SEA, and the summer 2027 English target.</p>
+        <p><a href="/en/guides/banner-schedule/">Banner calendar &amp; calculator →</a> · <a href="/en/guides/global-release/">Regional guide →</a></p>
+      </article>
+    </div>
+
+    <div class="overview-visual-strip">
+      <figure class="root-visual-card">
+        <img src="/images/feature/public-beta.webp" srcset="/images/feature/public-beta-960w.webp 960w, /images/feature/public-beta.webp 1920w" sizes="(max-width: 860px) 100vw, 50vw" width="1920" height="1080" loading="lazy" decoding="async" alt="Azur Promilia November 26 launch visual with characters, Kibo and a field scene." />
+        <figcaption>Launch progression, PC/mobile specs (120GB / 55GB), and cross-save coverage across regional editions.</figcaption>
+      </figure>
+      <figure class="root-visual-card">
+        <img src="/images/feature/azur-promilia-kibo-companions.webp" srcset="/images/feature/azur-promilia-kibo-companions-400w.webp 400w, /images/feature/azur-promilia-kibo-companions.webp 739w" sizes="(max-width: 860px) 100vw, 50vw" width="739" height="415" loading="lazy" decoding="async" alt="White-haired rabbit-eared character with goggles beside vegetable-like Kibo in a blue landscape." />
+        <figcaption>Dedicated profiles for 12 characters and 10 key Kibo with combat roles, flight speeds, and ranch assignments.</figcaption>
+      </figure>
+    </div>
+
     <div class="overview-status-grid">
       {releases.map((release) => (
         <article class="overview-card">
@@ -33,10 +93,11 @@ const featuredJa = pickGuides(jaGuides, featuredIds);
         </article>
       ))}
       <article class="overview-card">
-        <span class="pill">English &amp; Global</span>
-        <p>Official English social channels target summer 2027 (subject to change). Use the English edition for regional downloads, cross-save rules, banner schedules, farm tools and 20 character and Kibo guides.</p>
+        <span class="pill">English &amp; Global Roadmap</span>
+        <p>Official English channels target summer 2027 (subject to change), while PlayPark SEA supports English UI in preregistration. Use our English edition to follow China/Japan gameplay meta today.</p>
       </article>
     </div>
+
     <div class="overview-guides-grid">
       <section class="overview-lang-block" aria-labelledby="featured-en">
         <h3 id="featured-en"><a href="/en/">English guides →</a></h3>
@@ -65,17 +126,26 @@ const featuredJa = pickGuides(jaGuides, featuredIds);
   </script>
 </Base>
 <style>
-  .landing-overview { padding: 2rem 0 4.5rem; border-top: 1px solid var(--line); }
-  .overview-intro { max-width: 780px; margin-bottom: 2rem; }
+  .hero-game { display: block; font: 600 1rem/1.6 var(--font-body, sans-serif); color: var(--green); margin-bottom: .75rem; }
+  .language-strip { padding: 1.5rem 0 2.5rem; }
+  .strip-heading { font-family: var(--serif); font-size: 1.25rem; margin: 0 0 1rem; font-weight: 500; }
+  .landing-overview { padding: 2.5rem 0 4.5rem; border-top: 1px solid var(--line); }
+  .overview-intro { max-width: 820px; margin-bottom: 2rem; }
   .overview-intro h2 { font-family: var(--serif); font-size: clamp(1.35rem, 2.4vw, 1.85rem); margin: .75rem 0; font-weight: 500; }
   .overview-intro p { color: var(--muted); line-height: 1.85; }
-  .overview-status-grid, .overview-guides-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; margin-bottom: 2rem; }
+  .overview-pillars-grid, .overview-status-grid, .overview-guides-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; margin-bottom: 2rem; }
+  .overview-visual-strip { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem; margin-bottom: 2rem; }
+  .root-visual-card { margin: 0; background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+  .root-visual-card img { width: 100%; height: auto; display: block; aspect-ratio: 16 / 9; object-fit: cover; }
+  .root-visual-card figcaption { padding: .85rem 1.1rem; font-size: .86rem; color: var(--muted); line-height: 1.6; }
   .overview-card, .overview-lang-block { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.25rem; min-width: 0; }
-  .overview-card p { margin: .75rem 0 0; font-size: .9rem; color: var(--muted); line-height: 1.75; }
+  .overview-card h3 { font-size: 1.05rem; margin: .75rem 0 .5rem; }
+  .overview-card p { margin: .65rem 0 0; font-size: .9rem; color: var(--muted); line-height: 1.75; }
+  .overview-card a { color: var(--green); text-decoration: underline; text-underline-offset: .2em; }
   .overview-lang-block h3 { font-size: 1.1rem; margin: 0 0 1rem; color: var(--green); }
   .overview-lang-block h3 a, .overview-lang-block li a, .overview-links a { text-decoration: underline; text-underline-offset: .2em; }
   .overview-lang-block ul { list-style: none; padding: 0; margin: 0; display: grid; gap: .9rem; }
   .overview-lang-block li small { display: block; color: var(--muted); font-size: .82rem; line-height: 1.6; margin-top: .2rem; }
   .overview-links { margin: 1.2rem 0 0; padding-top: .9rem; border-top: 1px solid var(--line); font-size: .86rem; color: var(--green); }
-  @media (max-width: 860px) { .overview-status-grid, .overview-guides-grid { grid-template-columns: 1fr; } }
+  @media (max-width: 860px) { .overview-pillars-grid, .overview-status-grid, .overview-guides-grid, .overview-visual-strip { grid-template-columns: 1fr; } }
 </style>

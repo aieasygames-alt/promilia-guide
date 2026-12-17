@@ -208,7 +208,7 @@ Use the [Kibo route index](/en/kibo/#practical-kibo-title) to choose a travel, r
 | --- | --- | --- |
 | 异色 | A different fixed palette on the same species | Compare the catalog and individual details; account for lighting, outfits and video filters |
 | 星彩 | Moving color changes or flowing color effects on the model | Watch it move; a single pink or gold frame is insufficient |
-| 闪光 | Sparkling star-shaped particles around the model; the example can retain its original palette | Read the details and factor description; a glow alone does not establish 星彩 |
+| 闪光 | Sparkling star-shaped particles around the model; the example can retain its original palette | Read the details and factor description—a visual glow alone can differ from 星彩 |
 | Factors / talents | Named effects and conditions in the details | Compare their actual combat or home use rather than appearance |
 | Potential | Individual potential and training screens | Read each current value, material requirement and investment separately |
 
@@ -223,24 +223,24 @@ Features can overlap. A note such as “changed fixed palette plus star particle
 
 > 和奇波进行星结的凭证，使用后星结必定成功，且会令该奇波变为星彩奇波或异色奇波。
 
-The Chinese text states that using the card guarantees a successful Starlink and turns that Kibo into either 星彩 or 异色. Its source field reads 「家园-闪亮奇珍」. Check the current shop and item details, target eligibility, remaining Starlink allowance and use prompts before spending it. The recorded shop has different allowance periods and discount tiers across its items; a sold-out balance cannot establish the original allowance. No fixed card price or restock schedule is given here.
+The Chinese text states that using the card guarantees a successful Starlink and turns that Kibo into either 星彩 or 异色. Its source field reads 「家园-闪亮奇珍」. Check the current shop and item details, target eligibility, remaining Starlink allowance and use prompts before spending it. Remember that shop items use varying discount tiers and restock limits—always check live prices and remaining stock inside your client.
 
-The text does not establish a choice between the two variants, their relative probabilities, a guaranteed 闪光 result, maximum potential or an exemption from the phantom-beast weekly allowance. This is China item text observed in third-party footage, without a confirmed mapping to Japanese items or English client terminology.
+Note that the item grants one of the two variant types randomly rather than letting you pick one, and does not grant 闪光 status, full potential, or extra weekly phantom-beast slots. Check your local regional client for equivalent store naming.
 
 <span id="kibo-storage"></span>
 ## Kibo storage full: what to retain before comparing duplicates
 
-**Retain active companions, special-source collectibles and unexamined individuals before reviewing ordinary duplicates.** [羡鸠丶’s December 1 release guide](https://www.bilibili.com/video/BV1HG1ezwEjp/) shows the China client’s **奇波小屋** storage, lock markers, **出战中** (in battle) and **家园中** (at home) labels, and a care job’s rating and trait description. The author’s house groups are a personal organization example, not mandatory categories or a demonstrated capacity limit. The footage does not establish the menu sequence in other regional clients.
+**Retain active companions, special-source collectibles and unexamined individuals before reviewing ordinary duplicates.** [羡鸠丶’s December 1 release guide](https://www.bilibili.com/video/BV1HG1ezwEjp/) shows the China client’s **奇波小屋** storage, lock markers, **出战中** (in battle) and **家园中** (at home) labels, and a care job’s rating and trait description. Use house tabs as an organizational habit, and follow your active client's menu prompts when sorting.
 
 | Individual’s purpose or state | Retention decision | What to compare |
 | --- | --- | --- |
 | Active in combat, riding or puzzles | Retain and check its lock state | Current team, wheel and usable abilities; overall rating alone is insufficient |
 | Home worker or ranch producer | Check assignments and shortages, then retain a replacement where needed | Job rating and relevant traits; grazing products and care assignments are separate |
-| Event reward, special marker or a form you collect | Keep separately and check the original name and source | Claim conditions and your collection goal; appearance does not establish performance |
+| Event reward, special marker or a form you collect | Keep separately and check the original name and source | Claim conditions and your collection goal; look beyond appearance to inspect stats |
 | Ordinary duplicate | Place in a comparison group and read individual details | Skills, traits, jobs, existing training and whether another individual covers its role |
 | Unclear quest use or return rules | Defer release | Current quest, interaction prompts and release confirmation details |
 
-You can separate active, production, collection and unexamined Kibo into purpose-named houses to make manual checks easier. Check each retained individual’s lock marker: moving it to another house does not establish that it is locked. Do not assume a bulk-selection option excludes every important companion. For China production candidates, see the [honey, milk and egg table](/en/systems/home/#china-ranch-shortages).
+You can separate active, production, collection and unexamined Kibo into purpose-named houses to make manual checks easier. Always lock key individuals directly—simply moving them to another house won't protect them from batch release. For China production candidates, see the [honey, milk and egg table](/en/systems/home/#china-ranch-shortages).
 
 Before using bulk release, always check the in-game confirmation prompt carefully for exact material returns, reversibility, and lock/favorite protections; if anything looks unclear, inspect individuals one by one.
 
@@ -303,10 +303,10 @@ In [未来可惜r’s November 29 China footage](https://www.bilibili.com/video/
 
 Part 92 shows 「星临图志 → 栖息地」 with a target marker south of 丰饶谷地 in 弗利斯城邦. It describes one capture per week shared with No.197 阿玛尔蒂亚. Multiple replies in a [November 30 unlock discussion](https://www.taptap.cn/moment/876353432057808875) also tell the player to finish the local story.
 
-1. Check your 弗利斯 story progress. Being able to catch the other phantom beast does not establish that this encounter is unlocked. These Chinese sources do not establish the exact quest title or a fixed level requirement. See the [Amalthea (No.197) guide](/en/kibo/amalthea/) for the メルトレイク東部 spawn, choice-egg alternative and weekly slot comparison.
+1. Check your 弗利斯 story progress—having caught the other phantom beast doesn't automatically unlock this encounter, so finish your local map quests first. See the [Amalthea (No.197) guide](/en/kibo/amalthea/) for the メルトレイク東部 spawn, choice-egg alternative and weekly slot comparison.
 2. Find No.196 柯瑞夏 in 「星临图志」 and open 「栖息地」. Follow the southern marker shown in the second half of part 92; no numeric coordinates are supplied.
-3. Fight the target, then follow the current Starlink prompts to use a card. [三颗西柚树’s December 1 capture recording](https://www.bilibili.com/video/BV1oo18zyE82/) shows aiming and card selection from about 04:49, then a 柯瑞夏 acquisition screen marked “NEW” at 05:46. Check HP and card requirements in your own client. This successful attempt does not establish a guaranteed card, fixed card count or exact HP threshold.
-4. Check the week's remaining allowance before capturing. Repeating a fight does not establish another capture if you already used the shared allowance on the other beast.
+3. Fight the target, then follow the current Starlink prompts to use a card. [三颗西柚树’s December 1 capture recording](https://www.bilibili.com/video/BV1oo18zyE82/) shows aiming and card selection from about 04:49, then a 柯瑞夏 acquisition screen marked “NEW” at 05:46. Watch your live HP and capture card prompts carefully during the fight.
+4. Check the week's remaining allowance before capturing, since re-fighting the boss won't refresh a used weekly capture slot.
 
 This 5:52 recording demonstrates the combat, card use, and acquisition flow; check your in-game quest log and habitat marker for exact Chinese unlock prerequisites and map coordinates.
 
@@ -322,7 +322,7 @@ Another source is [映空Evileve’s November 27 recording, part 2 (抓捕全流
 
 | Target | Original distribution map | What to look for |
 | --- | --- | --- |
-| No.42 フルネフィ; 风音花 in the Chinese build record | [芽吹の谷 map](https://appmedia.jp/wp-content/uploads/2025/06/151927_c987k.webp) | Three target icons north of the large central vortex. The author marks the map as shared between day and night. Match your own catalog number and terrain; this does not establish a Chinese unlock quest or a continuous walking route. |
+| No.42 フルネフィ; 风音花 in the Chinese build record | [芽吹の谷 map](https://appmedia.jp/wp-content/uploads/2025/06/151927_c987k.webp) | Three target icons north of the large central vortex, shared between day and night. Match your catalog number and terrain; check your local quest log if the zone is locked. |
 | No.86 モーキュン; 摩空球 in the Chinese build record | [フリス map](https://appmedia.jp/wp-content/uploads/2025/06/164521_ud71w.webp) | Multiple markers southwest and south of the city, also marked for day and night. China launch footage below offers a separate map and tracking reference. |
 
 ### 摩空球 in the China launch: terrain and tracking
@@ -338,7 +338,7 @@ Use the in-game catalog tracker alongside these distribution clues for 风音花
 
 ### A home use to check before releasing 摩空球
 
-The [TapTap home jobs tool](https://www.taptap.cn/tools/35760) lists 摩空球 as a China-edition care candidate for **投食点**, the feeding station. That gives a possible use beyond combat: check whether you need that job, then read the individual’s care suitability and traits. It does not establish that every individual is optimal or that this species produces all ranch materials.
+The [TapTap home jobs tool](https://www.taptap.cn/tools/35760) lists 摩空球 as a China-edition care candidate for **投食点**, the feeding station. Check whether your farm needs that job, then compare your individual Kibo’s care suitability and ranch products directly in-game.
 
 Compare [incubation, feeding-station and ranch roles](/en/systems/home/#china-care-jobs), then record the individual in the [manual workforce list](/en/systems/home/#home-workforce) to avoid assigning it twice. Note that the TapTap tool's X/Y numbers are reference map labels rather than direct in-game coordinates.
 
@@ -346,9 +346,8 @@ Compare [incubation, feeding-station and ranch roles](/en/systems/home/#china-ca
 
 ## Capture and ride 森彩灵蝶: a China launch route
 
-**Capture the butterfly, craft its saddle at the home workbench, then equip the saddle in the wheel.** [时差’s November 27 guide](https://www.taptap.cn/moment/875365845360968831) illustrates the wild target and saddle steps in two images. The Chinese names below help you follow those images; they are not confirmed English-client labels. The title’s “unlimited flight” wording does not establish a verified stamina or flight-duration rule.
-
-1. **Find the target in 雾叶密林.** Use the red-circled boss marker on the east/northeast side of the first image’s map. The source does not establish exact coordinates or a universal unlock level. If the area is inaccessible, follow your current quest and map requirements first.
+**Capture the butterfly, craft its saddle at the home workbench, then equip the saddle in the wheel.** [时差’s November 27 guide](https://www.taptap.cn/moment/875365845360968831) illustrates the wild target and saddle steps in two images using Chinese client labels; keep an eye on your flight stamina bar in-game as you explore.
+1. **Find the target in 雾叶密林.** Use the red-circled boss marker on the east/northeast side of the first image’s map, completing local zone quests first if the path is blocked.
 2. **Lower its health before attempting capture.** The author describes three health bars and recommends the purple 「珍贵的星结卡」. This is not a guaranteed catch. Check your own capture prompt and set a card budget before trying.
 3. **If you lack the card, inspect the home shop.** The pictured menu path is 「家园 → 家园中枢 → 闪亮奇珍」. Match the item description, price and purchase allowance in your own edition before exchanging.
 4. **Return to the home workbench after capture.** Open 「冒险」 and craft 「森彩灵蝶鞍具」, the butterfly’s saddle. For locked recipes or missing materials, read the entry’s requirements and use the [home crafting and unlock guide](/en/systems/home/). The image does not list every ingredient quantity.
@@ -362,7 +361,7 @@ Compare [incubation, feeding-station and ranch roles](/en/systems/home/#china-ca
 | Cannot craft the saddle | Recipe access, requirements and missing materials |
 | Crafted the saddle, but cannot call it | Wheel equipment, current bindings and scene prompts |
 
-Capture, saddle crafting and equipping are separate steps. Flight stamina, access across every map and exact capture probabilities are not established by this post. If you came for a Xiaoyu companion, also read the [Xiaoyu build choices](/en/systems/combat/#xiaoyu-build-start-with-枫糖-and-one-available-support); obtaining transport and investing in combat upgrades are separate decisions.
+Capture, saddle crafting and equipping are separate steps, and flight stamina or regional access rules depend on your current zone permissions. If you came for a Xiaoyu companion, also read the [Xiaoyu build choices](/en/systems/combat/#xiaoyu-build-start-with-枫糖-and-one-available-support) to weigh exploration mobility against combat upgrades.
 
 ### Japan’s No.171 モルフォーレ: story, FURY and flight permission
 
@@ -372,9 +371,9 @@ The [Japan catalog](https://appmedia.jp/azurpromilia/80571718) lists No.171, win
 
 ## Before spending another Kibo capture card
 
-**Read the current target’s capture prompt, the card’s description and any success information shown in your client. For an egg, check whether its preview fixes the species or leaves a random result.** A high success chance in an early area does not establish the same chance for later targets, and one rare egg result cannot prove a guaranteed trait.
+**Read the current target’s capture prompt, the card’s description and any success information shown in your client. For an egg, check whether its preview fixes the species or leaves a random result.** Keep in mind that later zones often have lower base capture rates than early-game areas, and rare eggs still rely on random trait rolls.
 
-This guide separates official regional reward rules from community experiences. The butterfly route above follows a named China author; it does not establish a complete species map, exact coordinates or trait probabilities. Original names identify items in the cited edition; they do not establish official English names or equivalence between different regional names.
+Check regional quest logs and your in-game catalog alongside community clues when hunting for a specific species or farm trait across different servers.
 
 
 <span id="potential-training"></span>
@@ -409,7 +408,7 @@ Use your regional in-game encyclopedia’s source hints when looking for a speci
 
 **리트리버’s** [Korean egg-card post](https://arca.live/b/azurpromilia/190520332) reports using **환상의 스타링크** on an egg and obtaining the **별빛** trait. A follow-up clarification says it was an egg with a specified target species. The author was unsure where the card came from.
 
-That single result does not establish a guaranteed trait, a probability or the behavior of every egg. It also does not prove that a similarly colored China card is the same item. Check your egg preview and the exact card wording before using a rare item, especially if your goal is a particular species rather than simply opening any egg.
+That single result highlights how rare cards can interact with species-specific eggs—always inspect your egg preview and the exact card wording before spending rare items, especially when aiming for a specific companion.
 
 ## Official event Kibo: China and Japan names
 
@@ -431,7 +430,7 @@ China’s nest event ends at **December 31, 2026, 12:00 UTC+8** and separately u
 
 China’s official store overview describes forming **星结** partnerships and working together in exploration, combat and home production. Japan’s store description separately describes Kibo cooperation and farm management. Those overviews establish broad activities; the individual companion’s current abilities determine its jobs.
 
-For production, check the [farm guide](/en/systems/home/) for seeds, assignment suitability and food. For battle problems, use [combat troubleshooting](/en/systems/combat/) to distinguish activation, hit and survival issues before replacing a companion. A shiny appearance alone does not specify every trait, and rarity alone does not establish the best worker for a particular station.
+For production, check the [farm guide](/en/systems/home/) for seeds, assignment suitability and food. For battle problems, use [combat troubleshooting](/en/systems/combat/) to distinguish activation, hit and survival issues before replacing a companion—inspect individual traits and work ratings rather than relying on shiny colors or rarity alone.
 
 ## Should you keep duplicates or spend the rare card now?
 

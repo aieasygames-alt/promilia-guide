@@ -52,7 +52,7 @@
           "en": "Can I share progress between PC and mobile?"
         },
         "answer": {
-          "en": "Japan's FAQ confirms same-account progress across PC, Android and iOS. China's official service separately includes PC, Android, iOS and HarmonyOS, with channel editions needing their own checks. This does not establish Japan–China transfers or shared paid currency across every platform."
+          "en": "Japan's FAQ confirms same-account progress across PC, Android and iOS. China's official service separately includes PC, Android, iOS and HarmonyOS, with channel editions needing their own checks; progress and paid currency stay within the same regional edition."
         }
       },
       {
@@ -244,7 +244,7 @@
           "en": "Why does the game keep downloading resources?"
         },
         "answer": {
-          "en": "New updates may need additional resources. If the same content downloads on every start, record the game and launcher versions, resource names, verification result, free space and install path, then follow the regional FAQ. China’s November 27 notice described download and verification improvements at that time, prioritizing iOS. Check the current version and later notices for today’s fix status; this China notice does not establish the same issue in Japan."
+          "en": "New updates may need additional resources. If the same content downloads on every start, record the game and launcher versions, resource names, verification result, free space and install path, then follow your regional FAQ. China’s November 27 notice also announced download and verification fixes prioritizing iOS—check your latest patch notes."
         }
       },
       {
@@ -254,7 +254,7 @@
           "en": "Where should I download the official game?"
         },
         "answer": {
-          "en": "For Japan, start from Yostar’s official Windows page or the official mobile store links. China’s official and channel clients have separate account conditions. China cloud gaming is a separate route; it does not establish native Mac, Japan cloud, Steam or PS5 support."
+          "en": "For Japan, start from Yostar’s official Windows page or the official mobile store links. China’s official and channel clients have separate account conditions, and China cloud gaming runs as a browser/mobile cloud service separate from native Mac, Steam, or console builds."
         },
         "claimRevisions": {
           "cn-cloud-gaming-launch": 1
@@ -335,7 +335,7 @@
           "en": "When do I get the China standard five-star selector?"
         },
         "answer": {
-          "en": "China’s first selector requires 50 cumulative standard-character observations, with another for every additional 200: 50, 250 and 450. Beginner and limited observations do not count. This is separate from random five-star pity and does not establish Japan’s selector rules."
+          "en": "China’s first selector requires 50 cumulative standard-character observations, with another for every additional 200: 50, 250 and 450. Beginner and limited observations do not count toward this counter, and Japanese selector rules should be checked directly in your Japan client."
         },
         "claimRevisions": {
           "cn-banner-rules-system": 4

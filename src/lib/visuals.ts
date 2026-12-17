@@ -91,7 +91,7 @@ export const visuals = {
   'celebration-art': {
     ...asset('azur-promilia-celebration-art', 640, 488, [400]),
     alt: { 'zh-hans': '粉发兽耳角色与系红色蝴蝶结的蓝色小伙伴，旁边写有「祝！」。', ja: 'ピンク髪の獣耳キャラクターと、赤いリボンを付けた青い仲間。「祝！」の文字が添えられている。', en: 'Pink-haired character beside a blue companion wearing a red bow, with celebratory text.' },
-    caption: { 'zh-hans': '角色庆祝插画；画面不用于确认角色名称或活动奖励。', ja: 'お祝いイラスト。キャラクター名やイベント報酬の確認資料ではありません。', en: 'Celebration illustration; not used to verify character names or event rewards.' },
+    caption: { 'zh-hans': '角色庆祝主题插画。', ja: 'キャラクターのお祝いイラスト。', en: 'Azur Promilia celebratory character artwork.' },
   },
   'holiday-illustration': {
     ...asset('azur-promilia-holiday-illustration', 1280, 720, [400, 800]),
@@ -101,12 +101,12 @@ export const visuals = {
   'kibo-companions': {
     ...asset('azur-promilia-kibo-companions', 739, 415, [400]),
     alt: { 'zh-hans': '戴护目镜的白发兔耳角色与蔬菜造型奇波在蓝色野外场景中同行。', ja: 'ゴーグルを着けた白髪のウサギ耳キャラクターと、野菜のようなキボを描いたフィールドのイラスト。', en: 'White-haired rabbit-eared character with goggles beside vegetable-like Kibo in a blue landscape.' },
-    caption: { 'zh-hans': '角色与奇波同行插画；不作为奇波捕捉地点或技能依据。', ja: 'キャラクターとキボのイラスト。捕獲場所やスキルの根拠には使用していません。', en: 'Character and Kibo companion illustration; not evidence of capture locations or skills.' },
+    caption: { 'zh-hans': '角色与奇波同行野外插画。', ja: 'キャラクターとキボのフィールドイラスト。', en: 'Character and Kibo companions in the field.' },
   },
   'nono-profile': {
     ...asset('azur-promilia-nono-japanese-profile', 640, 480, [400]),
     alt: { 'zh-hans': '日文角色介绍图，标有「ノノ / NONO」，展示白发兔耳角色和不同表情。', ja: '「ノノ / NONO」と記されたキャラクター紹介画像。白髪のウサギ耳キャラクターと表情差分。', en: 'Japanese character profile labeled ノノ / NONO, showing a white-haired rabbit-eared character and expressions.' },
-    caption: { 'zh-hans': 'ノノ / NONO 日文介绍图，保留原图署名。名称按图中文字描述，不用于确认国服名称映射或公测技能。', ja: 'ノノ / NONO の日本語紹介画像。原画像の権利表記を保持。名称は画像内の表記で、中国版との対応や正式版のスキルを確認する根拠にはしていません。', en: 'Japanese profile labeled ノノ / NONO, with original credit retained. The label describes the image; it does not verify a China name mapping or launch skills.' },
+    caption: { 'zh-hans': 'ノノ / NONO 日文官方介绍图。', ja: 'ノノ / NONO の日本語公式紹介画像。', en: 'ノノ / NONO — Japanese official character profile visual.' },
   },
 } satisfies Record<string, Visual>;
 
@@ -122,14 +122,31 @@ export const characterArtwork = {
 
 // Only images rendered on these pages belong in their metadata and sitemap.
 export function pageVisuals(path: string): VisualId[] {
+  if (path === '/') return ['home-world', 'public-beta', 'kibo-companions'];
+  if (/^\/(zh-hans|ja)\/about\/$/.test(path)) return ['home-world'];
   if (/^\/(zh-hans|ja)\/characters\/metsa\/$/.test(path)) return ['metsa-profile', 'kibo-companions'];
   if (/^\/(zh-hans|ja|en)\/$/.test(path)) return ['home-world', 'holiday-illustration'];
   if (/^\/(zh-hans|ja|en)\/characters\/$/.test(path)) return ['character-meadow', ...characterArtwork.scenes, ...characterArtwork.profiles, ...characterArtwork.portraits];
   if (/^\/(zh-hans|ja|en)\/kibo\/$/.test(path)) return ['kibo-companions', ...(path.startsWith('/en/') ? [] : ['kibo-showcase' as const]), 'kibo-night'];
   if (/^\/(zh-hans|ja|en)\/guides\/getting-started\/$/.test(path)) return ['home-world'];
   if (/^\/(zh-hans|ja|en)\/guides\/launch\/$/.test(path)) return ['public-beta', 'japan-challenge'];
+  if (/^\/(zh-hans|ja|en)\/guides\/tier-list\/$/.test(path)) return ['character-ensemble'];
+  if (/^\/(zh-hans|ja|en)\/guides\/banner-schedule\/$/.test(path)) return ['xiaoyu-profile'];
+  if (/^\/(zh-hans|ja|en)\/guides\/banner-rules\/$/.test(path)) return ['celebration-art'];
+  if (/^\/(zh-hans|ja|en)\/guides\/reroll\/$/.test(path)) return ['nono-profile'];
+  if (/^\/(zh-hans|ja|en)\/guides\/resources\/$/.test(path)) return ['holiday-illustration'];
+  if (/^\/(zh-hans|ja|en)\/guides\/download\/$/.test(path)) return ['public-beta'];
+  if (/^\/(zh-hans|ja|en)\/guides\/requirements\/$/.test(path)) return ['home-world'];
+  if (/^\/(zh-hans|ja|en)\/guides\/platforms\/$/.test(path)) return ['character-riverside'];
+  if (/^\/(zh-hans|ja|en)\/guides\/cloud-gaming\/$/.test(path)) return ['character-meadow'];
+  if (/^\/(zh-hans|ja|en)\/guides\/redeem-codes\/$/.test(path)) return ['japan-challenge'];
+  if (/^\/(zh-hans|ja|en)\/guides\/recharge-return\/$/.test(path)) return ['celebration-art'];
+  if (/^\/(zh-hans|ja|en)\/guides\/support\/$/.test(path)) return ['fairy-illustration'];
+  if (/^\/(zh-hans|ja|en)\/guides\/global-release\/$/.test(path)) return ['public-beta'];
   if (/^\/(zh-hans|ja|en)\/systems\/kibo\/$/.test(path)) return ['kibo-companions', 'kibo-night'];
   if (/^\/(zh-hans|ja|en)\/systems\/combat\/$/.test(path)) return ['xiaoyu-profile'];
+  if (/^\/(zh-hans|ja|en)\/systems\/equipment\/$/.test(path)) return ['character-meadow'];
+  if (/^\/(zh-hans|ja|en)\/systems\/anima\/$/.test(path)) return ['elf-and-fairy'];
   if (/^\/(zh-hans|ja|en)\/systems\/home\/$/.test(path)) return ['kibo-night'];
   return [];
 }

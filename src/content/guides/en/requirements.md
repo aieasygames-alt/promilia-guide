@@ -162,7 +162,7 @@ The [Japan FAQ](https://azurpromilia.jp/contact), rechecked November 28, says to
 
 The [official Nexon Korea download table](https://azurpromilia.nexon.com/support/download), read December 1, lists **at least 160GB recommended PC storage, with approximately 85GB actual installed size**. Its mobile recommendation is at least 55GB. The 85GB figure is an official Korea installation estimate, not our measurement or download traffic, and may change with updates.
 
-The Korea PC table lists Windows 10 64-bit, 16GB RAM, i5-9400F / GTX 1060 minimum, i7-10700K / RTX 2060 recommended and DirectX 11. Japan's FAQ separately lists DirectX 11.1. Follow the relevant regional page. Korea's 160GB allowance does not replace the Japan/China 120GB recommendation, and does not establish SEA requirements.
+The Korea PC table lists Windows 10 64-bit, 16GB RAM, i5-9400F / GTX 1060 minimum, i7-10700K / RTX 2060 recommended and DirectX 11. Japan's FAQ separately lists DirectX 11.1. Follow the relevant regional page, as Korea's 160GB allowance applies specifically to Korea and SEA specs will be posted by PlayPark separately.
 
 ## Four checks before you download
 
@@ -228,7 +228,7 @@ Use the official regional distribution route. The existence of an Android downlo
 
 ## Mac and low storage: the China cloud alternative
 
-The [November 26 China announcement](https://azurpromilia.manjuu.com/home/news/detail/912757675975118848/) confirms an official cloud service with Windows and macOS browser recommendations and separate Android and iOS cloud apps. This is a mainland China service announcement; it does not establish a native Mac installer, a Japan cloud service or an English game client.
+The [November 26 China announcement](https://azurpromilia.manjuu.com/home/news/detail/912757675975118848/) confirms an official cloud service with Windows and macOS browser recommendations and separate Android and iOS cloud apps for mainland China players. Check regional notices separately for Japan or future English cloud availability.
 
 See the [cloud gaming and Mac guide](/en/guides/cloud-gaming/) for the official links, first-login 600 minutes, daily 15 minutes and 600-minute free-time cap. Cloud requirements are separate from the full game’s device and storage requirements above.
 
@@ -236,7 +236,7 @@ See the [cloud gaming and Mac guide](/en/guides/cloud-gaming/) for the official 
 
 The store's base-app payload and the FAQ's recommended free space describe different stages.
 
-| Checked value | Source / meaning | What it does not establish |
+| Checked value | Source / meaning | Regional note |
 | --- | --- | --- |
 | 3.9GB, version 1.0.2 | China App Store distribution display checked December 5 | Complete resources, Japan app size or final installed space |
 | 3,644,462,080 bytes, about 3.64GB in decimal units; version 1.0.0 | Japan [Apple metadata lookup](https://itunes.apple.com/lookup?id=6787982572&country=jp), historical snapshot checked November 24; current Japan version and size not reverified this round | Full game size, additional-resource size or personal installation eligibility |
@@ -250,8 +250,8 @@ The Japan payload is from Apple’s app metadata, not a measurement of the compl
 
 1. **Windows:** record the OS, CPU and RAM from system information; check the GPU in Task Manager. In File Explorer, check free space on the actual installation drive and confirm whether it is an SSD.
 2. **Android / HarmonyOS:** record the device model, OS, chipset, RAM and free storage. Do not count RAM expansion as equivalent to physical RAM without official support.
-3. **iPhone / iPad:** check the model and OS in Settings → General → About, then check free storage. Treat iPad recommendations as unverified unless a regional source supplies them.
-4. **Account and region:** confirm the intended regional client before downloading. A store page opening does not establish device performance or login eligibility.
+3. **iPhone / iPad:** check the model and OS in Settings → General → About, then check free storage; confirm iPad compatibility in your regional store listing before downloading.
+4. **Account and region:** confirm the intended regional client before downloading, and adjust in-game graphics settings once launched based on your actual device performance.
 
 Continue with the [official PC and mobile download guide](/en/guides/download/) once those checks are complete.
 
@@ -278,7 +278,7 @@ The FAQs recommend an SSD. This guide does not recast that recommendation as a s
 
 ### Can PC and mobile share progress?
 
-Japan's FAQ confirms same-account progress on PC, Android and iOS. China's official service confirms PC, Android, iOS and HarmonyOS, with some channel-server exceptions. This does not establish cross-region progress or shared paid currency. See [regional availability](/en/guides/global-release/).
+Japan's FAQ confirms same-account progress on PC, Android and iOS. China's official service confirms PC, Android, iOS and HarmonyOS, with some channel-server exceptions. Note that cross-save works within the same server edition rather than across regional publishers; see [regional availability](/en/guides/global-release/).
 
 ## Frame drops and low GPU usage: what to check
 

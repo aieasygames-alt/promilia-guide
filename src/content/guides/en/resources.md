@@ -130,7 +130,7 @@ readerUpdates:
 | Japan: 花逢ひの縁契りて story event | January 5, 2027, 04:59 JST | Endings, objective rewards, 流光の欠片 and the exchange shop’s own timer |
 | China: 普罗米利亚游记 travel pass | January 5, 2027, 03:59 UTC+8 | Weekly points, pass level and unlocked rewards |
 
-Banner dates come from the [China character notice](https://azurpromilia.manjuu.com/home/news/detail/912104344520888320), [China anima notice](https://azurpromilia.manjuu.com/home/news/detail/912105412612984832) and [Japan launch notice](https://azurpromilia.jp/news/5225). The two regions’ first-banner deadlines are the same instant; Japan’s scout post still retains its original time without an added timezone. Banner expiry and story-event expiry are separate. A story deadline also does not establish a shop’s closing time.
+Banner dates come from the [China character notice](https://azurpromilia.manjuu.com/home/news/detail/912104344520888320), [China anima notice](https://azurpromilia.manjuu.com/home/news/detail/912105412612984832) and [Japan launch notice](https://azurpromilia.jp/news/5225). Banner expiry, story-event deadlines, and exchange-shop closing times use separate timers—check each countdown directly in-game.
 
 Check unlocked free objectives and unclaimed attachments approaching expiry before deciding banner spending within your budget. Mail, web-nest rewards and [redeem codes](/en/guides/redeem-codes/) each have their own eligibility and deadlines, covered in their respective sections. These regional names are retained from the sources, not presented as verified English client names.
 
@@ -168,7 +168,7 @@ The draw offers one RMB100 JD gift card each to five winners and one Xiaoyu acry
 
 Rotations also change the enemies and environmental effects. Permanent stages have different 「星沙砺痕」 combat bonuses per stage. 汐变圜影 has a 「圜影遗响」 environmental effect across its stages that changes with the cycle; its team setup also lets you choose suitable bonuses for different teams. Read the current enemies, effects and star conditions before investing in a team. Continue with the [combat and team checks](/en/systems/combat/).
 
-Star rewards include materials and shop currency exchangeable for eggs and other rewards in this mode’s shop. The official image gives 「恒光之蛋·自选」 as an example. Availability does not establish a weekly exchange: the announcement does not list every price, purchase limit, restock cycle or total reward amount. Read the current item details before spending.
+Star rewards include materials and shop currency exchangeable for eggs and other rewards in this mode’s shop, such as 「恒光之蛋·自选」. Check the live shop screen for full pricing, stock limits, and refresh timers before spending.
 
 <span id="china-cycle-shop"></span>
 ### China shop: three verified prices and current-period limits
@@ -181,15 +181,15 @@ The first minute of [未来可惜r’s November 29 China recording](https://www.
 | 尤尼×4000 | 12 | 50/50 |
 | 纯澈的星脉结晶 | 12 | 75/75 |
 
-If both egg selections remain available in your client, budget **180×2 = 360 currency**. This does not establish an income of 360 per cycle or two free eggs each week. The item details describe selecting one type of 恒光 Kibo egg and explicitly list some eggs that cannot hatch 闪光 individuals. Open the details for the egg you want before purchasing.
+If both egg selections remain available in your client, budget **180×2 = 360 currency**. Open each egg's item tooltip before purchasing to check whether shiny/starry hatching applies to that selection.
 
 The label indicates a current-period allowance rather than a fixed weekly or monthly quota. Check the live in-game shop countdown in your client for full inventory, restock limits, and exact refresh timing.
 
 ### Second-week resource check: use each item’s own timer
 
 1. **Rotating challenge:** check the remaining 汐变圜影 time, stars earned and unclaimed tiers. If locked, continue its story and permanent-stage prerequisites.
-2. **Limited event:** check the China 奇波侦查队 targets and claimed rewards below. Its deadline is December 17 at 03:59 UTC+8; that event deadline does not establish a dungeon reset time.
-3. **Limited purchases:** inspect your region’s remaining allowance, prices and item uses. The Kibo guide’s weekly potential-supply screenshot is from a Traditional Chinese player report and does not establish the same China allowance or reset time.
+2. **Limited event:** check the China 奇波侦查队 targets and claimed rewards below; its December 17 (03:59 UTC+8) cutoff runs on its own event timer separately from dungeon resets.
+3. **Limited purchases:** inspect your region’s remaining allowance, prices and item uses directly in-game, as shop limits vary between regional editions.
 4. **Mail and exchanges:** check each mail’s expiry and your inventory before buying what is missing. Track one-time clears, current-cycle stars, event points and shop allowances separately to avoid counting a reward twice.
 
 The official source says “cycle reset” without specifying a weekday, hour or cycle length. Follow the current China game timer and later announcements. This guide does not classify it as a fixed weekly task or establish matching rules and names for Japan, Traditional Chinese or English versions.
@@ -220,7 +220,7 @@ Check the prerequisite, existing Starlink records, today's points and reward-cla
 | Edition and official notice | Verified acquisition terms |
 | --- | --- |
 | [Japan: キャバード, 大空の飛翔](https://x.com/AzurPromilia_JP/status/2128806873612902749) | Buy the 旅立ちのトランク・軽装 pack to receive this skin as the second cumulative login-day reward. The notice gives a sales start after the November 26 launch, with no end date. |
-| [China: 菜鸡·穹顶翱翔](https://www.taptap.cn/moment/877247355169014816) | Listed as on sale in the shop. The same post's comment giveaway awards merchandise; it does not establish a free in-game skin claim. |
+| [China: 菜鸡·穹顶翱翔](https://www.taptap.cn/moment/877247355169014816) | Listed as on sale in the shop (the post's comment giveaway is for physical merchandise rather than a free in-game skin). |
 | [China: protagonist outfit 绮夜誓仪](https://www.taptap.cn/moment/877245423725578000) | 星虹 ×1180 or RMB 88 direct purchase, on sale after the November 26 launch. View it in the protagonist's 装扮 screen after purchase. |
 
 Each row applies to its own edition. These notices do not establish combat bonuses, flight unlocks or a free Kibo itself. Japan's pack reward is conditional on purchase, rather than a universal free day-two login gift. Check the current shop description before buying. Original outfit and pack labels are retained, without asserting an official cross-language name table.

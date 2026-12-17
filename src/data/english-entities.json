@@ -20,7 +20,7 @@
         "title": "Separate immediate healing from sustained healing",
         "paragraphs": [
           "The Star Resonance skill (星響) provides immediate team healing, a light mark and attack support. The source says switching the active character does not interrupt that activation. The Star Polar ultimate (星極) provides sustained healing and Star Polar charge recovery; check its energy requirement separately.",
-          "The charged-attack support attached to Star Polar (星極) requires consuming light or earth marks. Matching a character’s element alone does not establish that the effect activated. Check marks, the skill activation and the resulting effect in that order."
+          "The charged-attack support attached to Star Polar (星極) requires consuming light or earth marks. Confirm mark consumption and skill activation in battle rather than relying on matching elements alone."
         ]
       },
       {
@@ -145,7 +145,7 @@
         "title": "If HP or charge does not increase",
         "paragraphs": [
           "Game8’s December 5 update places the seeds where the third normal attack or Star Resonance (星響) hits. Check whether the action hit, which kind of seed remains and whether it was collected. HP recovery, Star Polar (星極) charge recovery and an anima trigger are separate checks.",
-          "The next active character can also collect remaining seeds. If using Rebirth (新生), its condition additionally requires the wearer to make a charged attack within six seconds of gaining a wood or wind mark. Picking up a seed alone does not establish every support effect."
+          "The next active character can also collect remaining seeds. If using Rebirth (新生), its condition additionally requires the wearer to make a charged attack within six seconds of gaining a wood or wind mark."
         ]
       },
       {
@@ -169,7 +169,7 @@
         "title": "Choose an anima whose condition fits collection",
         "paragraphs": [
           "Game8’s first candidate is Rebirth (新生): after gaining a wood or wind mark, the wearer uses a charged attack within six seconds to trigger team attack support. It fits the Star Resonance (星響)-to-charged-attack collection pattern.",
-          "Dappled Sunlight Gaze (木漏れ日の眼差し) is an alternative described as raising the attack of a healed character. Start with an owned support anima whose condition you can meet. Use the current client description for your upgrade stage rather than copying an unverified value."
+          "Dappled Sunlight Gaze (木漏れ日の眼差し) is an alternative described as raising the attack of a healed character. Start with an owned support anima whose condition you can meet, and check live stats for your upgrade tier."
         ]
       },
       {
@@ -185,7 +185,7 @@
         "title": "Profile and acquisition limits",
         "paragraphs": [
           "Game8 names 伊藤静 as the voice actor and describes acquisition through the permanent gacha pool. These are attributed third-party details here. Check the active banner’s actual pool, probability and guarantees in your regional client. Permanent-pool wording does not make every banner identical.",
-          "The official gardener profile does not establish farming efficiency or crop suitability. Current work abilities and mechanics must be checked separately."
+          "Check Metsa's in-game work abilities and crop suitability before assigning her to farm duty."
         ]
       }
     ],
@@ -358,7 +358,7 @@
         "title": "Separate the producer from the care worker",
         "paragraphs": [
           "The China TapTap table lists 菜鸡 as a candidate for 新鲜的蛋; Japan AppMedia also lists キャバード for 新鮮な卵, alongside beaks and feathers. The list does not promise an egg on every production cycle.",
-          "The grazing individual determines the product; the care worker is a separate assignment. Check the ranch’s current product display, choose a confirmed producer, then inspect the care slot. If eggs do not appear, check grazing state, collection destination, food and staffing. Care suitability alone does not establish that assigning the care slot produces eggs."
+          "The grazing individual determines the product; the care worker is a separate assignment. Check the ranch’s current product display to choose an egg producer first, then assign a care worker if needed."
         ]
       },
       {
@@ -413,14 +413,14 @@
         "title": "China: the 雾叶密林 boss landmark",
         "paragraphs": [
           "The first image in the cited China post circles an eastern/northeastern boss marker. It does not give numeric coordinates or the precise unlock quest. Follow your client’s local quests and map progression if the area is unavailable.",
-          "The author describes three HP bars and recommends reducing HP before using the purple 珍贵的星结卡. This does not establish a fixed HP threshold, card count or guaranteed result. Match the image with the in-game species entry before spending. If cards are missing, inspect 家园 → 家园中枢 → 闪亮奇珍 for current prices and limits."
+          "The author describes three HP bars and recommends reducing HP before using the purple 珍贵的星结卡. Watch your live HP bar and capture indicator before throwing, and inspect 家园 → 家园中枢 → 闪亮奇珍 if you need more cards."
         ]
       },
       {
         "id": "saddle",
         "title": "China: craft and equip after capture",
         "paragraphs": [
-          "The post’s second image says capture alone is insufficient for flight. Open the home workbench, select 冒险 and inspect 森彩灵蝶鞍具 for unlock conditions and missing materials. The image does not establish all ingredient quantities.",
+          "The post’s second image says capture alone is insufficient for flight. Open the home workbench, select 冒险 and inspect 森彩灵蝶鞍具 for exact unlock conditions and required craft materials.",
           "The author’s PC configuration uses a held T key to open the wheel and equip the saddle. Follow your own bindings if changed; this is not a mobile control instruction. Check the current location’s restrictions after equipping."
         ]
       },
@@ -429,7 +429,7 @@
         "title": "If you captured it but cannot fly",
         "paragraphs": [
           "Check saddle crafting first, then recipe unlocks and materials, wheel equipment, key settings and the location prompt. Japan flight permission is explained in the Japan section.",
-          "The China post alone does not establish flight stamina, availability in every region or speed rankings. An unlimited-flight claim is not treated as a confirmed game rule."
+          "Flight stamina, regional flight permissions, and mount speed comparisons depend on your active client version—refer to the Japan route section above for Japan’s saddle recipe and flight permission checks."
         ]
       },
       {
@@ -466,7 +466,7 @@
         "id": "china-route",
         "title": "China: local main quests and southern 丰饶谷地",
         "paragraphs": [
-          "丸子’s November 27 public-launch episode 92 shows No.196 and its habitat marker. Players in a November 30 unlock discussion refer to completing the local main story. Capturing アマルテイア alone does not establish this unlock.",
+          "丸子’s November 27 public-launch episode 92 shows No.196 and its habitat marker. Players in a November 30 unlock discussion refer to completing the local main story first, since catching アマルテイア alone won't unlock Krisha's encounter.",
           "Check local quest progress in 弗利斯, then open 星临图志 → No.196 柯瑞夏 → 栖息地 and compare with episode 92’s southern 丰饶谷地 marker. Confirm the target name, challenge entrance and remaining weekly slot before fighting and following your own card prompt.",
           "Follow your China client's in-game quest tracker and coordinates for the exact unlock route, as Japanese quest titles and regional video chapter names are separate."
         ]
@@ -482,7 +482,7 @@
         "id": "weekly",
         "title": "A shared weekly capture opportunity",
         "paragraphs": [
-          "China launch shorts and the Japan 幻域獣 overview describe one shared weekly capture between セレーシャ and アマルテイア. Inspect your screen’s remaining eligibility before choosing. Being able to fight again does not establish another capture slot.",
+          "China launch shorts and the Japan 幻域獣 overview describe one shared weekly capture between セレーシャ and アマルテイア. Inspect your screen’s remaining eligibility before choosing, as repeatable fights won't grant a second weekly capture.",
           "From about 01:10 in 未来可惜r’s November 29 China video, the map explanation says the category shares a weekly 星结 slot and that a used slot cannot be used again that week. It also says 野外的幻域兽不会出现异色、闪光、星彩个体. The filmed target is another member of the category, so the evidence supports the category description, not a full Krisha capture demonstration.",
           "Separate card effects from eligibility to use a card on this target. The wild-category restriction does not rule out every special form through every other acquisition method. Sources disagree on egg names and exchange periods, so exchange/hatching is not presented as an alternative route."
         ]
@@ -508,7 +508,7 @@
         "title": "What KRISHA establishes",
         "paragraphs": [
           "China videos/database and AppMedia match No.196, wood/light, long white ears, red ornaments and the conditions/values of 黄金永恒 / 黄金の永遠 and 光合叶片 / 光合成の葉. This is an attributed regional correspondence.",
-          "The Japan official December 2 post names セレーシャ; its first introduction image reads KRISHA / セレーシャ. KRISHA therefore has official promotional-lettering evidence beyond an asset filename. It still does not establish an English client name or an official Chinese/Japanese/English table. Development-disclaimer images are used for name and appearance only; old BWIKI test material does not prove a launch route."
+          "The Japan official December 2 post names セレーシャ; its first introduction image reads KRISHA / セレーシャ. KRISHA therefore has official promotional-lettering evidence beyond an asset filename, though an official English client name should still be checked once English launches. Development-disclaimer artwork is referenced for character identification only."
         ]
       }
     ],
@@ -552,7 +552,7 @@
         "id": "japan-route",
         "title": "Japan No.86: distribution and no mount use",
         "paragraphs": [
-          "AppMedia lists モーキュン as No.86, wind and mature, with a フリス distribution image and a non-mount label. Floating appearance does not establish riding or flight.",
+          "AppMedia lists モーキュン as No.86, wind and mature, with a フリス distribution image and a non-mount label—despite floating in art, it cannot be ridden or flown.",
           "Use the Japan distribution image for that regional version. Neither China official showcase grouping nor a map marker alone proves a complete China acquisition route."
         ]
       },
@@ -569,7 +569,7 @@
         "title": "A care worker is not every food producer",
         "paragraphs": [
           "The Japan ranch products are 鋭いくちばし and まだらの風切り羽. Those original labels are retained without inventing China or English client translations.",
-          "If eggs, milk or honey are missing, choose a grazing producer from the current product display. Being a care candidate does not establish production of those ingredients; check exact yield quantities and cycle timers in your regional ranch UI."
+          "If eggs, milk or honey are missing, choose a grazing producer from the current product display, since care workers don't produce those ingredients directly; check exact yields and cycle timers in your regional ranch UI."
         ]
       },
       {

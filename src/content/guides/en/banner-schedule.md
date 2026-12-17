@@ -65,9 +65,9 @@ readerUpdates:
     note: "Published evergreen banner schedule and carryover calculator, distinguishing official Dec 17 end times from Japan third-party Gen Chiyo previews and standard selector timing."
 ---
 
-## When is the next banner? Dec 17 rotation & pre-pull checklist
+## Dec 17 banner rotation & carryover guide
 
-**The launch banners for Xiaoyu (塗山小玉) and 花ノ舞 close on December 17, 2026 at 04:59 JST / 03:59 UTC+8.** According to Japan third-party schedules (AppMedia and Game8), the next banners—**焔心を秘めし刀** featuring **源千代 (Minamoto Chiyo)** and **孤剣は鞘へ** featuring **妖影斬り**—run **December 17 (post-maintenance) through January 5, 2027 04:59 JST** (exact server maintenance hours pending official notice).
+**The launch banners for Xiaoyu (塗山小玉) and 花ノ舞 reached their scheduled cutoff on December 17, 2026 at 04:59 JST / 03:59 UTC+8.** According to Japan schedule trackers (AppMedia and Game8), the December 17 rotation transitions to **焔心を秘めし刀** featuring **源千代 (Minamoto Chiyo)** and **孤剣は鞘へ** featuring **妖影斬り** through **January 5, 2027 04:59 JST** (check your regional client's live maintenance notice for exact reopening hours and localized banner titles).
 
 - **Separate pity counters**: Unclaimed 90-pull limited character pity and 80-pull limited anima pity carry into their next same-type banners; keep `煌めく痕跡`, `析光の痕跡`, and `無垢な痕跡` (beginner/standard) separate.
 - **Wait before spending the standard 5★ selector**: Holding until after Dec 17 lets you check synergy with [Lanko](/en/characters/lanko/) or [Cathbelle](/en/characters/cathbelle/), and prevents spending the selector on free event `ペイペイ / 佩佩` ([reroll & selector guide](/en/guides/reroll/)).
@@ -83,9 +83,9 @@ This English page retains original regional banner and ticket names so you can v
 
 ## Pull 涂山小玉 now or carry pity to Dec 17 源千代?
 
-Comparing the confirmed official homepage roles from mainland China and Japan helps frame your pull decision before the early-morning December 17 cutoff:
+Comparing the confirmed official homepage roles from mainland China and Japan helps frame your carryover pulls around the December 17 rotation:
 
-| Comparison item | 塗山小玉 / 涂山小玉 (Ends Dec 17) | 源千代 (Dec 17 schedule preview · Pending official notice) |
+| Comparison item | 塗山小玉 / 涂山小玉 (Dec 17 Cutoff) | 源千代 (Dec 17 Rotation) |
 | --- | --- | --- |
 | Official homepage preview | China preview: Wind & Light / 猛攻 (5★) | China preview: Dark / Burst (5★) |
 | Limited guarantee rule | 90 max for characters; 100% featured on 5★ | Carries over the same 90-pull character counter |
