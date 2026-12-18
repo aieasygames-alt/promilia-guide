@@ -70,6 +70,7 @@ const alternates = alternateLocales.map((l) => ({ lang: languageTag[l], href: or
 <Base locale={locale} title={seoTitles[page] || labels[page]} description={intros[page]} noindex={noindex} searchable={!['search', 'contact'].includes(page) && (!catalog || entries.length > 0)} alternates={alternates} languageTarget={`/${ja ? 'zh-hans' : 'ja'}/${page}/`}>
   <div class="container"><nav class="breadcrumb" aria-label={ja ? 'パンくずリスト' : '面包屑'}><a href={`/${locale}/`}>{c.home}</a><span>/</span>{labels[page]}</nav><header class="page-heading"><p class="eyebrow">PROMILIA FIELD NOTES</p><h1>{labels[page]}</h1><p>{intros[page]}</p></header>
     {catalog && <ContentRoutes locale={locale} entries={entries} section={page === 'systems' ? 'systems' : 'guides'}/>}
+    {page === 'systems' && <FeatureVisual id="kibo-companions" locale={locale} priority/>}
     {page === 'systems' && <section class="prose" style="max-width: 900px; margin-bottom: 2rem;" data-pagefind-body>
       <h2>{ja ? 'システム別の早見と計算ツール' : '系统机制导读与交互工具'}</h2>
       <p>{ja ? '戦闘・農園・キボの3つの柱は互いに連動しています。属性刻印が足りなければ対応キボを探し、農園生産が止まったら種・食料・担当適性を切り分けて確認します。各ページには注文計算・捕獲予算計算・症状別の切り分けツールを載せています。' : '战斗、家园生产与奇波培养三套系统相互关联：配队缺印记时可对照对应奇波获取路径，家园停产则先按心得解锁、田地开垦、种子排序与餐桌补给依次排查。三篇核心系统页均内置了订单试算、捕获预算或症状排查工具。'}</p>

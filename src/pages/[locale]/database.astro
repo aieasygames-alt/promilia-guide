@@ -3,9 +3,11 @@ import BannerCharacters from '../../components/BannerCharacters.astro';
 import LaunchRoster from '../../components/LaunchRoster.astro';
 import LaunchKibo from '../../components/LaunchKibo.astro';
 import Base from '../../layouts/Base.astro';
+import FeatureVisual from '../../components/FeatureVisual.astro';
 import ContentRoutes from '../../components/ContentRoutes.astro';
 import { preview, visibleEntitiesFor, visibleGuides, type ReferenceLocale as Locale } from '../../lib/content';
 import { sources } from '../../lib/facts';
+import { imageObject } from '../../lib/visuals';
 import { isEntityCatalogPublishable, isEntityDetailPublishable } from '../../lib/entity-publication.mjs';
 import { worldRegions } from '../../data/world-regions';
 import { referenceLocales as locales, languageTag, origin } from '../../lib/publication.mjs';
@@ -20,13 +22,14 @@ const description = ja ? '公式に確認したキャラクターとキボの名
 const worldSource = sources.find(source => source.id === 'jp-world-overview-2026-11-24');
 const worldAvailable = worldSource?.status === 'verified';
 const alternates = locales.map(l => ({ lang: languageTag[l], href: `${origin}/${l}/database/` })).concat([{ lang: 'x-default', href: `${origin}/zh-hans/database/` }]);
-const schema = { '@context': 'https://schema.org', '@type': 'CollectionPage', name: title, description, url: `${origin}/${locale}/database/`, inLanguage: languageTag[locale], hasPart: ['characters', 'kibo', 'systems', 'faq'].map(path => ({ '@type': 'WebPage', url: `${origin}/${locale}/${path}/` })) };
+const schema = { '@context': 'https://schema.org', '@type': 'CollectionPage', name: title, description, url: `${origin}/${locale}/database/`, inLanguage: languageTag[locale], primaryImageOfPage: imageObject('home-world', locale), image: [imageObject('home-world', locale)], hasPart: ['characters', 'kibo', 'systems', 'faq'].map(path => ({ '@type': 'WebPage', url: `${origin}/${locale}/${path}/` })) };
 ---
 <Base locale={locale} title={title} description={description} alternates={alternates} languageTarget={`/${ja ? 'zh-hans' : 'ja'}/database/`} schema={schema}>
   <div class="container">
     <nav class="breadcrumb" aria-label={ja ? 'パンくずリスト' : '面包屑'}><a href={`/${locale}/`}>{ja ? 'ホーム' : '首页'}</a><span>/</span>{ja ? '図鑑' : '图鉴'}</nav>
     <header class="page-heading"><p class="eyebrow">A FIELD GUIDE TO PROMILIA</p><h1>{title}</h1><p>{description}</p></header>
     <div data-pagefind-body>
+      <FeatureVisual id="home-world" locale={locale} priority/>
       <nav class="database-index" aria-label={ja ? '図鑑の分類' : '图鉴分类'}>
         <a href="#characters"><strong>{String(characters.length).padStart(2, '0')}</strong><span>{ja ? 'キャラクター' : '角色资料'}<small>{ja ? '名前・設定・出典' : '姓名、设定与来源'}</small></span></a>
         <a href="#kibo"><strong>{String(kibo.length).padStart(2, '0')}</strong><span>{ja ? 'キボ' : '奇波资料'}<small>{ja ? '分類・生態・出典' : '分类、生态与来源'}</small></span></a>
