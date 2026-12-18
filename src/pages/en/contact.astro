@@ -1,0 +1,31 @@
+---
+import Base from '../../layouts/Base.astro';
+import Feedback from '../../components/Feedback.astro';
+import { locales, languageTag, origin } from '../../lib/publication.mjs';
+
+const alternates = [...locales.map(locale => ({ lang: languageTag[locale], href: `${origin}/${locale}/contact/` })), { lang: 'x-default', href: `${origin}/zh-hans/contact/` }];
+---
+<Base locale="en" title="Contact & Corrections: Feedback, Privacy & Rights" description="Report guide errors, broken links, or rights and privacy requests for Promilia Guide, and learn when to contact official game support instead." alternates={alternates} searchable={false}>
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/en/">Home</a><span>/</span>Contact &amp; Corrections</nav>
+    <header class="page-heading"><p class="eyebrow">PROMILIA FIELD NOTES</p><h1>Contact &amp; Corrections</h1><p>Share guide corrections, outdated banner or maintenance notices, tool issues, or rights inquiries.</p></header>
+    <div class="narrow">
+      <Feedback locale="en"/>
+      <section class="prose" style="margin-top: 2rem;">
+        <h2>Site corrections vs. official game support</h2>
+        <p>Promilia Guide is an independent fan site. Use the email contact or GitHub link above to report factual errors in guides, outdated regional announcements, calculator bugs, privacy questions or intellectual-property notices. Personal account recovery, missing top-up rebates, expired in-game codes or client crash tickets require account verification and must be sent directly to the regional publisher's customer support.</p>
+        <h3>Helpful details to include in a correction report</h3>
+        <p>To help us verify and update a passage quickly, please include the exact page URL, the paragraph or table row that needs updating, the server region affected (China, Japan, Korea, Traditional Chinese, SEA or Global English), and a link to the official notice or in-game text.</p>
+        <h3>Check these pages first</h3>
+        <ul>
+          <li><a href="/en/guides/support/">Official game support &amp; troubleshooting triage →</a></li>
+          <li><a href="/en/faq/">English FAQ for release, download &amp; account questions →</a></li>
+          <li><a href="/en/updates/">English guide revision history →</a></li>
+          <li><a href="/en/privacy/">Privacy policy &amp; local storage details →</a></li>
+        </ul>
+      </section>
+      <p class="search-help">Never include account passwords, verification codes or unnecessary personal documents in any correction note.</p>
+      <a class="text-link" href="/en/editorial-policy/">Editorial Policy →</a>
+    </div>
+  </div>
+</Base>

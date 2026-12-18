@@ -123,7 +123,7 @@ export const characterArtwork = {
 // Only images rendered on these pages belong in their metadata and sitemap.
 export function pageVisuals(path: string): VisualId[] {
   if (path === '/') return ['home-world', 'public-beta', 'kibo-companions'];
-  if (/^\/(zh-hans|ja)\/about\/$/.test(path)) return ['home-world'];
+  if (/^\/(zh-hans|ja|en)\/about\/$/.test(path)) return ['home-world'];
   if (/^\/(zh-hans|ja)\/characters\/metsa\/$/.test(path)) return ['metsa-profile', 'kibo-companions'];
   if (/^\/(zh-hans|ja|en)\/$/.test(path)) return ['home-world', 'holiday-illustration'];
   if (/^\/(zh-hans|ja|en)\/characters\/$/.test(path)) return ['character-meadow', ...characterArtwork.scenes, ...characterArtwork.profiles, ...characterArtwork.portraits];

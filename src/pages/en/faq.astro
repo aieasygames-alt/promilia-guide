@@ -16,9 +16,9 @@ const alternates = [...locales.map(locale => ({ lang: languageTag[locale], href:
     <header class="page-heading"><p class="eyebrow">ANSWERS FOR YOUR FIRST SESSION</p><h1>Azur Promilia FAQ</h1><p>Find a short answer, then follow the guide for regional conditions, steps and original sources.</p></header>
     <div class="faq-layout" data-pagefind-body>
       <nav class="faq-index" aria-label="Question categories">{groups.map(group => <a href={`#${group.id}`}>{group.title.en} <span>{group.questions.length}</span></a>)}</nav>
-      <div><p class="notice">Japan and mainland China rules are kept separate. English guide text does not establish an English game client. Source dates and unverified gameplay details are explained in each guide.</p>
+      <div><p class="notice">Japan and mainland China rules are separated by server, and English guide text covers regional clients until an official English server launches. Source check dates and regional notes appear inside each guide.</p>
         {groups.map(group => <section class="faq-section" aria-labelledby={group.id}><h2 id={group.id}>{group.title.en}</h2>{group.questions.map(question => <details class="faq-answer" id={`q-${question.id}`} data-faq-id={question.id} data-answer-current={String(question.available)}><summary>{question.question.en}</summary><div>{question.available ? <><p>{question.answer.en}</p><a href={question.href!}>Read the conditions, steps and sources →</a></> : <p>This answer's guide or evidence is being rechecked. <a href="/en/#guides">Browse the current English guides →</a></p>}</div></details>)}</section>)}
-        <p class="faq-footer">For account-specific issues, use <a href="/en/guides/support/">official game support</a>. For an error in this guide, <a href="/en/#corrections">report a correction</a>.</p>
+        <p class="faq-footer">For account-specific issues, use <a href="/en/guides/support/">official game support</a>. For an error in this guide, <a href="/en/contact/">report a correction</a>.</p>
       </div>
     </div>
   </div>

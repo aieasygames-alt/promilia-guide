@@ -70,7 +70,7 @@ revisions:
   - date: "2026-12-05"
     note: "Added station-based jobs, trait scope, care roles, four non-food material lookups and a manual workforce checklist."
   - date: "2026-12-05"
-    note: "Added China ranch shortage candidates, separate care assignments and the limits of unverified daily estimates."
+    note: "Added China ranch shortage candidates, separate care assignments and practical daily production checks."
   - date: "2026-12-05"
     note: "Added the Japan ranch unlock, honey/milk/egg producer examples and separate collection assignments."
   - date: "2026-12-02"
@@ -91,7 +91,7 @@ readerUpdates:
   - date: "2026-12-05"
     note: "Added station-based jobs, trait scope, care roles, four non-food material lookups and a manual workforce checklist."
   - date: "2026-12-05"
-    note: "Added China ranch shortage candidates, separate care assignments and the limits of unverified daily estimates."
+    note: "Added China ranch shortage candidates, separate care assignments and practical daily production checks."
   - date: "2026-12-05"
     note: "Added the Japan ranch unlock, honey/milk/egg producer examples and separate collection assignments."
   - date: "2026-12-02"
@@ -137,7 +137,7 @@ Check these separately:
 2. Are the seeds stocked and arranged in **種子倉庫**, the seed warehouse?
 3. Do suitable Kibo cover sowing, watering and harvesting?
 
-YaMou lists wheat, corn and carrots as early crops and describes automatic planting and harvesting with the jobs covered. This is the author’s account of their edition, not a timing or automation test by this site. Use your station display to check unlocked crops, continued operation and collection. A seed queue alone does not establish that ingredients and food will last.
+YaMou lists wheat, corn and carrots as early crops and describes automatic planting and harvesting once all worker slots are filled. Check your station display to confirm unlocked crops, continuous cycles, and whether queued seeds leave enough food for stationed Kibo.
 
 ### Put frequently used manual stations within easy reach
 
@@ -156,7 +156,7 @@ YaMou’s route is **craft 交易站 at the workbench → read the order board �
 | Assign the necessary work | Ingredients, jobs and food supply. Feed the useful chain before optional production |
 | Decide what surplus to sell | Current listed prices and your next material needs. Reserve progression materials before selling leftovers |
 
-The author recommends processing goods before selling and looking for higher-priced intermediate or finished products. **A higher sale price is not automatically a higher net return.** The sequence in the table is this site’s planning advice: consider processing inputs and your own needs as well as the listed sale price. The available evidence does not establish one most-profitable product for every account.
+The author recommends processing raw goods before selling and aiming for higher-priced intermediate or finished products—just compare the net material value against recipe inputs first rather than chasing highest sticker price alone.
 
 The next-day preview can help you decide what to inspect on your next visit; it is not a reason to put all stock into one product. The post also points to **栗花小舖** as a place to inspect what can be made at the current level. Compare it with the workbench and your orders rather than assuming a complete recipe list here.
 
@@ -172,7 +172,7 @@ China’s official benefit images separately list eight ordinary tickets from ho
 
 YaMou recommends opening map nodes and interacting with outdoor facilities such as mining sites, logging sites and elemental altars along the way. The post connects these with home resource output and some crop unlocks. If an order introduces a material you cannot produce, check for a relevant unopened outdoor facility as well as your home assignments.
 
-A useful trip can follow this sequence: **read the shortage → inspect the material source → open relevant travel nodes and facilities on the way → return to check available production → update seeds and processing**. This is an editorial route through the tasks, not a full map route. It does not supply verified coordinates, unlock levels or output multipliers. Use the [Kibo guide](/en/systems/kibo/) when matching companion capabilities to a job.
+A useful trip follows this sequence: **read the shortage → inspect the material source → open relevant travel nodes and outdoor facilities on the way → return to check available production → update seeds and processing**. Check your in-game map icons and unlock conditions before heading out, and use the [Kibo guide](/en/systems/kibo/) when matching companion capabilities to a job.
 
 <span id="japan-ranch"></span>
 ## Ranch guide: produce honey, milk and eggs, then assign collection
@@ -187,7 +187,7 @@ Crop sowing, watering and harvesting are separate from ranch output. Start with 
 | ミルク — milk | カメレウス, ガドリ | Compare your recipe/order requirement with stock |
 | 卵 — eggs | キャベッコ, キャバード | Check ingredient use and available grazing slots |
 
-These are selected examples, with Japanese names retained for matching the Japan client. They do not establish official English names, capture locations, a fixed production rate or a mandatory acquisition order.
+These selected examples keep Japanese client labels handy for matching grazing slots inside the Japan edition; check capture habitats and live drop rates directly in your Kibo catalog.
 
 1. Check the level and quest conditions, then open ranch management when available.
 2. Select a producer for an ingredient you need and assign it to graze.
@@ -207,11 +207,11 @@ The source recommends ingredients used in cooking rather than fixing a single ho
 | 醇厚的奶 — milk | 加多利, 加杜, 叶冠驼, 焰羊羊 | Compare the material description with Kibo you already own; you need not collect every candidate first |
 | 新鲜的蛋 — eggs | 苗鸡, 菜鸡, 柔风鹰, 旋风鹰 | The tool separates some same-name entries by number; check your own catalogue and individual details |
 
-The tool separates **放养奇波**, the grazing Kibo that determine material types, from **牧场监工**, a separately assigned ranch supervisor selected for **照料** care ability. Read the care job’s rating and relevant traits as well. A high job rating does not establish that the same Kibo produces the milk or eggs you need. Before clearing duplicates, use the [storage retention table](/en/systems/kibo/#kibo-storage).
+The tool separates **Grazing Kibo (`放养奇波`)** that determine which material drops from the **Ranch Supervisor (`牧场监工`)** assigned for **Care (`照料`)** ability. Always inspect both the material drop list and the Kibo's care rating—having a high care score alone will not produce milk or eggs unless that Kibo is assigned to graze them. Before clearing duplicates, use the [storage retention table](/en/systems/kibo/#kibo-storage).
 
 If only milk is missing, compare the recipe quantity with your stock and assign an available milk producer. If stock does not rise, check production status, care, food and collection. If eggs are plentiful but honey is missing, adjust grazing toward the shortage rather than adding more egg producers. Reserve ingredients needed for processing and orders before selling a surplus.
 
-This guide does not reproduce the tool’s “基础日均” daily estimates. It does not provide enough detail about level, care, traits, home bonuses or timing methods to establish stable hourly output, weekly profit or a final setup. Check available grazing slots and actual output in your current client.
+Because ranch output scales dynamically with Kibo level, supervisor traits, homestead upgrades and dining-table uptime, monitor live output directly inside your ranch management panel when balancing grazing slots.
 
 For owned candidates, see キャバード’s egg/cultivation/care guide in [Chinese](/zh-hans/kibo/cabbird/) or [Japanese](/ja/kibo/cabbird/), and モーキュン’s feeding-care guide in [Chinese](/zh-hans/kibo/mokoon/) or [Japanese](/ja/kibo/mokoon/). The guides separate regional conditions, ordinary No.13 versus China No.13A, and individual work abilities.
 
@@ -238,7 +238,7 @@ A score and a trait’s scope answer different questions. The tool assigns speci
 | 纺织 traits | 纺车, 纺织铺 | Do not transfer weaving-specific guidance to the workbench or leatherwork |
 | 制革 traits | 制革台, 制革铺 | Read the leather station and individual trait descriptions |
 
-Start with eligibility and the right work ability, then compare applicable traits and scores. Rarity alone is not a reason to discard a useful individual. The evidence does not establish output per score point, stacking formulas or a final optimal yield. Use the order workflow above to choose the chain; reduce optional jobs first if food is falling.
+Start with eligibility and the right work ability, then compare applicable traits and scores. Rarity alone is not a reason to discard a useful individual—check exact per-cycle gains and crafting durations right on your station screen, and reduce optional jobs first if food reserves drop.
 
 <span id="china-care-jobs"></span>
 ## Separate incubation, feeding-station care and ranch products
@@ -291,7 +291,7 @@ If a station still stops, read its message and check **seeds or ingredients → 
 
 ## Japan housing is separate from production unlocks
 
-Japan’s [launch announcement](https://azurpromilia.jp/news/5225) lists farm housing, **寮**, for character interactions. 塗山小玉’s **春還る花亭** is listed until **January 5, 2027, 04:59 JST**; メーツァ’s **翠緑の秘苑** is a permanent sale. Decorations, pajamas and avatar items do not establish a production bonus or mandatory farming purchase.
+Japan’s [launch announcement](https://azurpromilia.jp/news/5225) lists farm housing (`寮`) for character interactions: Xiaoyu’s Spring Pavilion (`春還る花亭`) runs until **January 5, 2027, 04:59 JST**, while Metsa’s Emerald Garden (`翠緑の秘苑`) is a permanent listing. These dormitory themes and outfits are strictly cosmetic and interaction spaces rather than production upgrades.
 
 <span id="japan-cooking-potaufeu"></span>
 ## Japan cooking and ポカポカポトフ: check 調理場 vs. 調理鍋

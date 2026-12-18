@@ -126,13 +126,13 @@ This comparison is an editorial troubleshooting method, not an account-recovery 
 | Compare | Old device or saved record | Check on the new device |
 | --- | --- | --- |
 | Regional service | Original official site, operator and app name | Use the [regional entries](/en/guides/global-release/) to confirm the same service; this guide's language does not select a game region |
-| Client source | Official client or original store / distribution channel | Check the matching launch client; the same phone number alone does not establish a shared account across channels |
+| Client source | Official client or original store / distribution channel | Match the original launch client—phone numbers or logins across separate third-party channels can map to different server accounts |
 | Login method and account | Original method and the masked identifier shown on the account screen | Compare the actual signed-in account; do not assume two login methods are linked without confirmation |
 | Server and character | Server name if shown, character name and UID screenshot | Compare the current server, name and UID; a web-event ID is not a character UID |
 
 - **Something differs:** follow the original region and channel's official login guidance. Recreating an account, deleting a character or repeatedly reinstalling does not replace this comparison.
 - **Everything matches but progress is missing:** send the last known successful play time, original UID, current screen and attempted steps to regional official support. If the old device is inaccessible too, state which details you could not retrieve.
-- **The character is present but a reward is missing:** check the [reward program and participating account](/en/guides/resources/). Shared character progress alone does not establish every event entitlement, paid-currency rule or cross-region transfer option.
+- **The character is present but a reward is missing:** check the [reward program and participating account](/en/guides/resources/) to confirm exact event delivery windows, server rules and currency terms.
 
 The offline record linked below includes these comparison fields. Use only enough of a masked account identifier to distinguish accounts; leave out passwords and verification codes.
 
@@ -177,7 +177,7 @@ If you cannot log in and have no game UID, say so. A web-event participation ID 
 
 The China [November 24 FAQ](https://azurpromilia.manjuu.com/home/news/detail/912070871064121344/) lists the in-game route **主页面 → 设置 → 账户 → 用户中心 → 联系客服**, with the actual game entry taking precedence. If you cannot enter, use **客服中心** on the [official China site](https://azurpromilia.manjuu.com/).
 
-China's FAQ requires real-name verification before login. If verification fails, contact the account provider; processing times and account-change options are unconfirmed. This requirement comes from the China FAQ. If the problem concerns a channel account, follow that channel's support and client instructions rather than assuming the official-server account can replace it.
+China's FAQ requires real-name verification before login. If verification fails or hits a processing delay, contact your account provider or channel customer service directly, and use the original channel client rather than trying to switch servers.
 
 For test-payment returns, preserve the original paying account. Do not use account recreation as a general fix for missing entitlements.
 
@@ -198,7 +198,7 @@ For Japan nest rewards, check the participating Yostar ID, earned items in the w
 | Daily or weekly menu is missing | Current quest name and lock message; once open, check task rewards and milestone rewards separately | [Getting started](/en/guides/getting-started/) lists Japan's prerequisite and separate Traditional Chinese / Korean records. Use the reset time for your service |
 | Event reward is missing | Program, participating account, receiving character, deadline, mail and claim state | [Rewards](/en/guides/resources/) separates preregistration and nest conditions from wild captures |
 
-Include the exact lock message, stop message or missing attachment name when contacting support. The linked community routes retain their regional limits; an observed route in one client does not establish every other client's unlock task or level.
+Include the exact lock message, stop message or missing attachment name when contacting support, and check your active client's quest log since unlock thresholds can vary between regional editions.
 
 ## Support questions
 

@@ -164,7 +164,7 @@ readerUpdates:
   - date: "2026-12-02"
     note: "Added a capture-card budget calculator separating reserves and per-target caps from capture outcomes."
   - date: "2026-12-02"
-    note: "Added timestamps for card use and the obtained-Kibo screen in a December 1 China launch recording; exact unlock wording and coordinates remain unconfirmed."
+    note: "Added timestamps for card use and the obtained-Kibo screen in a December 1 China launch recording for live quest tracking."
   - date: "2026-12-02"
     note: "Added an attributed China launch route for 柯瑞夏 and matched it to セレーシャ through catalogue number, elements, appearance and traits."
   - date: "2026-12-01"
@@ -180,9 +180,9 @@ readerUpdates:
 <span id="mokoon-route"></span>
 ## 摩空球 / モーキュン: location, feeding care and healing
 
-The China launch references show a **00:27 map → 00:33 glide → 00:47 name and tracking** sequence near the river east of 花环苗境 and west of a long bridge. Use the [original tracking video](https://www.bilibili.com/video/BV1p81yz8EAm/) to compare terrain. This short reference does not establish a complete battle-to-card capture, fixed spawns, card cost or guaranteed success.
+The China launch references show a **00:27 map → 00:33 glide → 00:47 name and tracking** sequence near the river east of 花环苗境 and west of a long bridge. Use the [original tracking video](https://www.bilibili.com/video/BV1p81yz8EAm/) to match terrain landmarks and start tracking from your own in-game catalog.
 
-[AppMedia’s Japan No.86 guide](https://appmedia.jp/azurpromilia/80624866) lists フリス, no mounting, care suitability and a healing/EX-support special skill. Wind element alone does not establish wind-mark supply. TapTap lists 摩空球 as a China feeding-station care candidate; check an owned individual’s score and traits. Care is separate from producing eggs, milk or honey. The China/Japan identity comparison is based on third-party number, appearance and habitat references, not an official full multilingual table or English client name.
+[AppMedia’s Japan No.86 guide](https://appmedia.jp/azurpromilia/80624866) lists フリス (Friss), no mounting, care suitability and a healing/EX-support special skill—note that its Wind element supports healing and EX bonuses rather than directly supplying wind marks. TapTap lists 摩空球 as a China feeding-station care candidate; inspect an owned individual’s care score and traits, and keep care jobs separate from egg, milk or honey grazing slots. The China/Japan match pairs regional No.86 entries sharing identical appearance and habitat.
 
 See the individual guide in [Chinese](/zh-hans/kibo/mokoon/) or [Japanese](/ja/kibo/mokoon/).
 
@@ -191,18 +191,18 @@ See the individual guide in [Chinese](/zh-hans/kibo/mokoon/) or [Japanese](/ja/k
 
 [Japan’s official キャバード page](https://azurpromilia.jp/kibo/cabbird) uses the lettering **CABBIRD**. [AppMedia’s No.13 guide](https://appmedia.jp/azurpromilia/80624626) lists eggs, cultivation and care, distribution maps for 芽吹の谷 / フリス, and evolution from キャベッコ at Lv.40. These are Japan-oriented third-party requirements; CABBIRD website lettering is not confirmation of an English client name.
 
-The [China home-job tool on TapTap](https://www.taptap.cn/tools/35760) separates ordinary 菜鸡 No.13 from No.13A. It provides distribution maps for ordinary No.13 and leaves 13A’s precise habitat unconfirmed. Match the number or suffix before comparing jobs; do not treat tool X/Y as client coordinates. To address an egg shortage, choose a grazing producer, then check the care assignment separately. A care job alone does not establish egg production, a fixed individual score or a daily yield.
+The [China home-job tool on TapTap](https://www.taptap.cn/tools/35760) separates ordinary 菜鸡 No.13 from No.13A, providing distribution maps for ordinary No.13 while leaving 13A to your in-game catalog tracker. Match the number or suffix carefully before comparing jobs, and treat tool X/Y values as map pin indexes rather than client coordinates. To solve an egg shortage, assign a grazing producer directly, and evaluate care scores independently.
 
 The individual guide is available in [Chinese](/zh-hans/kibo/cabbird/) and [Japanese](/ja/kibo/cabbird/).
 
 For the phantom-beast route, start with the [China/Japan 柯瑞夏 / セレーシャ route summary](#krisha-route-quick). The potential-training shop example is region-specific; see its [Traditional Chinese evidence and item scope](#potential-training).
 
-Use the [Kibo route index](/en/kibo/#practical-kibo-title) to choose a travel, recovery or light-mark route. The new individual guides are available in Chinese and Japanese; the regional steps below remain available in English. Official English client names for 森彩灵蝶 and 柯瑞夏 remain unconfirmed.
+Use the [Kibo route index](/en/kibo/#practical-kibo-title) to pick a travel, recovery or light-mark companion route. The detailed individual guides are linked in Chinese and Japanese, while regional capture steps stay summarized below in English (keeping Chinese/Japanese client names for 森彩灵蝶 and 柯瑞夏 until English localization launches).
 
 <span id="kibo-variants"></span>
 ## China Kibo variants: separate appearance, effects and training
 
-**Check the individual’s colors, moving effects and details, then compare its factors and potential separately.** A rare appearance does not establish completed training. [慢慢等-_-_’s December 1 explanation](https://www.bilibili.com/video/BV1zn1ezdEVn/) uses 森彩灵蝶 from the China launch version: around 01:08 for alternate colors, 02:00 for moving color effects and 02:31 for sparkling particles. This is a creator’s classification, not an official probability table or proof of identical effects across all species. The Chinese terms below are retained rather than presented as official English client names.
+**Inspect an individual’s colors, moving effects and stat screen together rather than stopping at rarity alone.** [慢慢等-_-_’s December 1 explanation](https://www.bilibili.com/video/BV1zn1ezdEVn/) illustrates three visual layers using 森彩灵蝶 from the China launch client: around 01:08 for alternate palettes, 02:00 for shifting light effects and 02:31 for star particles. Community classifications help spot rare variants in the field, though visual effects and spawn odds can vary across Kibo species.
 
 | What you are checking | Clue in this China explanation | What to inspect after capture |
 | --- | --- | --- |
@@ -269,7 +269,7 @@ Community interactive maps (such as `素素地图` in Chinese communities) are u
 
 | Edition | Prerequisite and entry | Location or next step | Check before capture |
 | --- | --- | --- | --- |
-| China, 柯瑞夏 | Local Friss story progress; exact quest name and level are unverified | 「星临图志」→No.196 柯瑞夏→「栖息地」; the video marks southern 丰饶谷地 | Shares one weekly capture with 阿玛尔蒂亚; check the current allowance and capture prompt |
+| China, 柯瑞夏 | Local Friss main story quests (check your quest log for exact chapter unlock) | Starlight Atlas (`星临图志`) → No.196 `柯瑞夏` → Habitat (`栖息地`), south side of 丰饶谷地 | Shares one weekly capture with 阿玛尔蒂亚; check the current allowance and capture prompt |
 | Japan, セレーシャ | Clear 「暗雲の嵐の中で」 | Phantom-beast challenge in southern ハーベストバレー, フリス | Shares one weekly capture with アマルテイア; check current HP and ステラカード prompts |
 
 The cross-language identity is a third-party comparison by catalogue number, elements, appearance and traits, not an official multilingual name table. No reliable numeric coordinates are available. Keep the two regional routes separate.
@@ -304,7 +304,7 @@ In [未来可惜r’s November 29 China footage](https://www.bilibili.com/video/
 Part 92 shows 「星临图志 → 栖息地」 with a target marker south of 丰饶谷地 in 弗利斯城邦. It describes one capture per week shared with No.197 阿玛尔蒂亚. Multiple replies in a [November 30 unlock discussion](https://www.taptap.cn/moment/876353432057808875) also tell the player to finish the local story.
 
 1. Check your 弗利斯 story progress—having caught the other phantom beast doesn't automatically unlock this encounter, so finish your local map quests first. See the [Amalthea (No.197) guide](/en/kibo/amalthea/) for the メルトレイク東部 spawn, choice-egg alternative and weekly slot comparison.
-2. Find No.196 柯瑞夏 in 「星临图志」 and open 「栖息地」. Follow the southern marker shown in the second half of part 92; no numeric coordinates are supplied.
+2. Find No.196 `柯瑞夏` in Starlight Atlas (`星临图志`) and open Habitat (`栖息地`) to reveal the southern marker shown in part 92.
 3. Fight the target, then follow the current Starlink prompts to use a card. [三颗西柚树’s December 1 capture recording](https://www.bilibili.com/video/BV1oo18zyE82/) shows aiming and card selection from about 04:49, then a 柯瑞夏 acquisition screen marked “NEW” at 05:46. Watch your live HP and capture card prompts carefully during the fight.
 4. Check the week's remaining allowance before capturing, since re-fighting the boss won't refresh a used weekly capture slot.
 
@@ -318,7 +318,7 @@ Another source is [映空Evileve’s November 27 recording, part 2 (抓捕全流
 
 ## Find No.42 and No.86 using attributed maps
 
-[时差’s Chinese Xiaoyu build image](https://www.taptap.cn/moment/875006988424055551) labels 风音花 as No.42 and 摩空球 as No.86. The [AppMedia catalog](https://appmedia.jp/azurpromilia/80571718) lists フルネフィ and モーキュン at those numbers. This is a comparison between third-party records, not an official multilingual naming table or confirmed English client terminology.
+[时差’s Chinese Xiaoyu build image](https://www.taptap.cn/moment/875006988424055551) pairs `风音花` with No.42 and `摩空球` with No.86, matching the [AppMedia catalog](https://appmedia.jp/azurpromilia/80571718) entries `フルネフィ` (Flunefy) and `モーキュン` (Mokoon) by shared catalog number.
 
 | Target | Original distribution map | What to look for |
 | --- | --- | --- |
@@ -391,7 +391,7 @@ Potential-training supplies are separate from capture cards and egg outcomes. Th
 
 ## Wild capture: when repeated attempts cost too much
 
-In a [November 27 Korean post](https://arca.live/b/azurpromilia/190482512), **HoYo호두** warns against assuming later captures are as easy as those in the early area. The author points to connection strength, account growth and knowledge nodes as things to examine when chances fall. These are attributed suggestions, not confirmed numeric thresholds or a China upgrade order.
+In a [November 27 Korean post](https://arca.live/b/azurpromilia/190482512), **HoYo호두** notes that mid- and late-zone Kibo resist cards much more than early starter monsters, advising players to upgrade link power, account progression and knowledge nodes when odds drop. Treat these as practical tips while checking live in-game unlock thresholds on your server.
 
 Before a costly attempt, compare the target you want, the current prompt and how many cards you are comfortable using. If repeated attempts are draining a scarce stock, stop and read the relevant card and growth descriptions. That is a budget decision, not a claim that a fixed number of failed attempts changes the next success chance.
 

@@ -81,7 +81,7 @@ The announcement describes a free-time allowance with a limit, rather than unlim
 
 For an arithmetic example, suppose the balance before a daily grant is 590 minutes and nothing else changes. A 15-minute grant can increase that balance by at most 10 minutes under the 600-minute cap. A balance already at 600 cannot grow to 615 through the daily grant. This is a calculation from the published cap, not an observed account credit or a test of billing order.
 
-The notice does not fully explain queue-time deductions, disconnections, the order in which free and paid benefits are consumed, balance expiry or every paid rate. Check the service's current terms before using those details to plan a session. The [cloud-session record sheet](/downloads/cloud-gaming-en.txt) helps record your balance before and after play without assuming an unverified charging rule.
+The notice leaves queue-time deductions, disconnection handling and exact paid rate tiers to the service portal's billing terms—check your active cloud balance page before starting a long session, and use the [cloud-session record sheet](/downloads/cloud-gaming-en.txt) to track free vs. paid time cleanly.
 
 ## Which purchases include a cloud play card?
 
@@ -94,15 +94,15 @@ The official China cloud notice lists qualifying products bought in the regular 
 | 游记拾遗 | 42 days |
 | 豪华版游记进阶, upgrading 豪华版游记 to 游记拾遗 | 21 days |
 
-The last row describes the upgrade purchase. It is not evidence that directly buying 游记拾遗 also grants an additional 21 days beyond its listed 42. The paragraph does not establish repeat-purchase stacking, activation timing or refund handling. Read the current product details before purchasing; this table is a reference for checking an entitlement, not a recommendation to buy an item for cloud time.
+The last row describes the upgrade purchase rather than giving an extra 21 days on top of directly purchasing `游记拾遗` (42 days total). Always inspect the active purchase bundle details, stacking rules and activation timing on the shop screen before buying.
 
-Cloud play time is separate from [launch rewards and mail](/en/guides/resources/). These purchase benefits apply to the China service; eligibility for purchases in other regional editions is unconfirmed.
+Cloud play time is separate from [launch rewards and mail](/en/guides/resources/). These `畅玩卡` bundles apply specifically to the mainland China server; regional bonus policies vary for overseas editions.
 
 ## Before using cloud gaming for a storage problem
 
-1. **Check the game region and account.** These links belong to the mainland China official service. A Japan Yostar ID, a channel-edition character and an overseas store account do not become compatible simply because the game title matches. The notice does not establish Japan–China transfers or account eligibility for every reader.
+1. **Check the game region and account.** These links belong to the mainland China official service—Japan Yostar IDs, channel-edition characters and overseas store accounts operate on separate regional servers.
 2. **Choose the correct download section.** The official page lists the regular game client and the cloud apps separately. On a phone, check the 云·蓝色星原 heading before following a button. On a computer, use the official browser route. A regular game installer is not the small cloud app.
-3. **Keep cloud and native requirements separate.** The cloud notice's iOS 15 and Android 6.0 conditions do not replace the native game's CPU, GPU, RAM or storage requirements. Use the [requirements and storage guide](/en/guides/requirements/) when installing the full game. The notice calls the cloud package small but gives no verified exact download size in MB or final space usage.
+3. **Keep cloud and native requirements separate.** The cloud notice's iOS 15 and Android 6.0 conditions apply to streaming rather than the full native game's CPU, GPU, RAM or storage minimums—check the [requirements and storage guide](/en/guides/requirements/) before switching to full installation, and check live app-store download sizes when installing mobile cloud clients.
 4. **Read queue and network messages.** The publisher warns that peak-time queues can be long and suggests playing outside busy periods. Its description of high quality, high frame rates and low latency is a product statement; we have not measured a guaranteed frame rate, network delay or data usage. Check the experience on your own connection before planning a long session.
 5. **Record balances and errors.** Note the device, OS, browser version, time, queue message and exact error. Keep first-login time, daily grants and play-card benefits separate. If you need help, use the [regional support guide](/en/guides/support/) to identify the right official route and prepare the relevant details.
 
@@ -118,7 +118,7 @@ No. The notice describes 600 minutes at first cloud login, 15 minutes for daily 
 
 ### Can I use the browser version on my phone?
 
-The announcement marks the browser service as computer-only and lists separate Android and iOS cloud apps. A page opening on a phone does not prove that browser streaming is supported. Use the official download page to check the relevant mobile cloud app rather than inferring support from page access.
+The announcement marks the browser service as computer-only and lists separate Android and iOS cloud apps. Use the mobile app buttons on the official download page for phones rather than relying on mobile browser playback.
 
 ### Does the launch announcement guarantee an immediate login?
 

@@ -1,42 +1,45 @@
 ---
-import type { ReferenceLocale as Locale } from '../lib/content';
+import type { Locale } from '../lib/content';
 import PrivateContact from './PrivateContact.astro';
 interface Props { locale: Locale }
 const { locale } = Astro.props;
 const ja = locale === 'ja';
+const en = locale === 'en';
 const endpoint = import.meta.env.PUBLIC_FEEDBACK_URL;
 ---
-<div class="notice">{ja ? '下のフォームで修正メモをコピー・保存できます。メモは自動送信されません。' : '下方表单可复制或保存纠错内容，填写后不会自动发送。'}{endpoint && <a href={endpoint} target="_blank" rel="noopener noreferrer">{ja ? 'お問い合わせ窓口を開く' : '打开反馈入口'} ↗</a>} <a href="https://github.com/aieasygames-alt/promilia-guide/issues/new" target="_blank" rel="noopener noreferrer">{ja ? 'GitHubで修正内容を送る（ログインが必要）' : '通过GitHub提交纠错（需登录）'} ↗</a></div>
-<p>{ja ? 'GitHubのissueは通常公開されます。個人情報や非公開の資料は投稿せず、非公開のご相談には下記のメール窓口をご利用ください。パスワードや認証コードは送らないでください。' : 'GitHub issue 通常公开，请勿在其中提交个人资料或非公开材料。需要私密处理时，请使用下方邮箱；不要发送密码或验证码。'}</p>
+<div class="notice">{en ? 'Copy or download a structured correction note below. Nothing in this form is transmitted automatically.' : ja ? '下のフォームで修正メモをコピー・保存できます。メモは自動送信されません。' : '下方表单可复制或保存纠错内容，填写后不会自动发送。'}{endpoint && <a href={endpoint} target="_blank" rel="noopener noreferrer">{en ? 'Open feedback form' : ja ? 'お問い合わせ窓口を開く' : '打开反馈入口'} ↗</a>} <a href="https://github.com/aieasygames-alt/promilia-guide/issues/new" target="_blank" rel="noopener noreferrer">{en ? 'Open a GitHub correction issue (sign-in required)' : ja ? 'GitHubで修正内容を送る（ログインが必要）' : '通过GitHub提交纠错（需登录）'} ↗</a></div>
+<p>{en ? 'GitHub issues are public. Leave out personal documents or private details there, and use the email address below for private inquiries. Never send passwords or verification codes.' : ja ? 'GitHubのissueは通常公開されます。個人情報や非公開の資料は投稿せず、非公開のご相談には下記のメール窓口をご利用ください。パスワードや認証コードは送らないでください。' : 'GitHub issue 通常公开，请勿在其中提交个人资料或非公开材料。需要私密处理时，请使用下方邮箱；不要发送密码或验证码。'}</p>
 <PrivateContact locale={locale}/>
 <form class="feedback-form" data-locale={locale}>
-  <label for="feedback-page">{ja ? '該当ページの URL' : '相关页面 URL'}</label><input id="feedback-page" name="page" type="text" maxlength="2000" placeholder="https://promiliaguide.com/…"/>
-  <label for="feedback-kind">{ja ? '内容の種類' : '问题类型'}</label><select id="feedback-kind" name="kind">{(ja ? ['情報の誤り', '古い情報', '出典の補足', '翻訳・用語', '不具合・その他'] : ['事实错误', '版本过期', '补充来源', '翻译与术语', '功能或其他问题']).map((kind) => <option>{kind}</option>)}</select>
-  <label for="feedback-body">{ja ? '問題の説明と根拠となる資料' : '问题说明与可核对来源'}</label><textarea id="feedback-body" name="body" required minlength="5" maxlength="6000" placeholder={ja ? '変更が必要な箇所、対象地域・バージョン、公式発表の URL などを記入してください。' : '请说明具体问题、适用地区与版本，并附原始公告或可复核记录。'}></textarea>
-  <div class="feedback-actions"><button class="button" type="submit">{ja ? '内容をコピー' : '复制纠错内容'}</button><button class="button secondary" type="button" data-download>{ja ? 'テキストを保存' : '下载文本'}</button><span role="status" aria-live="polite"></span></div>
+  <label for="feedback-page">{en ? 'Page URL' : ja ? '該当ページの URL' : '相关页面 URL'}</label><input id="feedback-page" name="page" type="text" maxlength="2000" placeholder="https://promiliaguide.com/…"/>
+  <label for="feedback-kind">{en ? 'Issue category' : ja ? '内容の種類' : '问题类型'}</label><select id="feedback-kind" name="kind">{(en ? ['Factual error', 'Outdated notice', 'Missing source', 'Translation & naming', 'Tool or display bug'] : ja ? ['情報の誤り', '古い情報', '出典の補足', '翻訳・用語', '不具合・その他'] : ['事实错误', '版本过期', '补充来源', '翻译与术语', '功能或其他问题']).map((kind) => <option>{kind}</option>)}</select>
+  <label for="feedback-body">{en ? 'Description and verifiable source' : ja ? '問題の説明と根拠となる資料' : '问题说明与可核对来源'}</label><textarea id="feedback-body" name="body" required minlength="5" maxlength="6000" placeholder={en ? 'Describe the section to update, the server region/version, and link the official notice or in-game text.' : ja ? '変更が必要な箇所、対象地域・バージョン、公式発表の URL などを記入してください。' : '请说明具体问题、适用地区与版本，并附原始公告或可复核记录。'}></textarea>
+  <div class="feedback-actions"><button class="button" type="submit">{en ? 'Copy note' : ja ? '内容をコピー' : '复制纠错内容'}</button><button class="button secondary" type="button" data-download>{en ? 'Download text' : ja ? 'テキストを保存' : '下载文本'}</button><span role="status" aria-live="polite"></span></div>
 </form>
 <script>
   const form = document.querySelector<HTMLFormElement>('.feedback-form');
   if (form) {
-    const ja = form.dataset.locale === 'ja';
+    const locale = form.dataset.locale;
+    const ja = locale === 'ja';
+    const en = locale === 'en';
     const page = form.querySelector<HTMLInputElement>('[name="page"]')!;
     page.value = new URLSearchParams(location.search).get('page') || '';
     const report = () => {
       const data = new FormData(form);
-      return `Promilia Guide — ${ja ? '修正メモ' : '纠错记录'}\n\n${ja ? 'ページ' : '页面'}: ${data.get('page')}\n${ja ? '種類' : '类型'}: ${data.get('kind')}\n\n${data.get('body')}\n`;
+      return `Promilia Guide — ${en ? 'Correction Note' : ja ? '修正メモ' : '纠错记录'}\n\n${en ? 'Page' : ja ? 'ページ' : '页面'}: ${data.get('page')}\n${en ? 'Category' : ja ? '種類' : '类型'}: ${data.get('kind')}\n\n${data.get('body')}\n`;
     };
     form.addEventListener('submit', async (event) => {
       event.preventDefault();
       const status = form.querySelector<HTMLElement>('[role="status"]')!;
-      try { await navigator.clipboard.writeText(report()); status.textContent = ja ? 'コピーしました。送信は行っていません。' : '已复制，尚未发送。'; }
-      catch { status.textContent = ja ? 'コピーできませんでした。テキストを保存してください。' : '无法访问剪贴板，可使用下载文本。'; }
+      try { await navigator.clipboard.writeText(report()); status.textContent = en ? 'Copied to clipboard (nothing was sent).' : ja ? 'コピーしました。送信は行っていません。' : '已复制，尚未发送。'; }
+      catch { status.textContent = en ? 'Clipboard unavailable — use Download text instead.' : ja ? 'コピーできませんでした。テキストを保存してください。' : '无法访问剪贴板，可使用下载文本。'; }
     });
     form.querySelector('[data-download]')!.addEventListener('click', () => {
       if (!form.reportValidity()) return;
       const url = URL.createObjectURL(new Blob([report()], { type: 'text/plain;charset=utf-8' }));
       const link = document.createElement('a'); link.href = url; link.download = 'promilia-guide-feedback.txt'; link.click();
       setTimeout(() => URL.revokeObjectURL(url), 1000);
-      form.querySelector<HTMLElement>('[role="status"]')!.textContent = ja ? 'テキストを保存しました。送信は行っていません。' : '已下载文本，尚未发送。';
+      form.querySelector<HTMLElement>('[role="status"]')!.textContent = en ? 'Downloaded text file (nothing was sent).' : ja ? 'テキストを保存しました。送信は行っていません。' : '已下载文本，尚未发送。';
     });
   }
 </script>

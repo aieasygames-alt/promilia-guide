@@ -1,0 +1,34 @@
+---
+import Base from '../../layouts/Base.astro';
+import { locales, languageTag, origin } from '../../lib/publication.mjs';
+
+const alternates = [...locales.map(locale => ({ lang: languageTag[locale], href: `${origin}/${locale}/editorial-policy/` })), { lang: 'x-default', href: `${origin}/zh-hans/editorial-policy/` }];
+---
+<Base locale="en" title="Editorial Policy: Source Checks & Regional Separation" description="How Promilia Guide separates official regional notices, test records and editorial tips, and keeps China, Japan, SEA and English terms distinct." alternates={alternates}>
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/en/">Home</a><span>/</span>Editorial Policy</nav>
+    <header class="page-heading"><p class="eyebrow">PROMILIA FIELD NOTES</p><h1>Editorial Policy</h1><p>How evidence is sourced, dated and separated by server region before reaching published guides.</p></header>
+    <div class="narrow prose" data-pagefind-body>
+      <h2>Clear distinction between source types</h2>
+      <ul>
+        <li><strong>Official announcement:</strong> Facts traced back to publisher news posts, store listings, customer-service notices or official maintenance schedules, scoped to the exact named server.</li>
+        <li><strong>Closed-test record:</strong> Observations recorded during pre-launch tests with version labels attached so test-only numbers or watermarks are never presented as final launch balance.</li>
+        <li><strong>Editorial recommendation:</strong> Practical setup steps, pull budgeting or farm-order priorities explained with assumptions clearly stated rather than presented as official game rules.</li>
+        <li><strong>Developing or region-specific detail:</strong> Items awaiting a formal notice in another server or showing regional differences, held back from cross-server generalization until confirmed.</li>
+      </ul>
+      <h2>Separate dates for source checks and updates</h2>
+      <p>Every cited reference lists its publisher, original URL, publication date, check date and applicable version; video references retain timestamps where relevant. Re-checking an existing link without changing guide facts does not artificially bump an article's update date. Pre-release teasers or community speculation are kept distinct from confirmed game mechanics.</p>
+      <h2>Keeping language and server rules independent</h2>
+      <p>Reading a guide in English does not make it about an English-language game server. Mainland China billing rules, HarmonyOS distribution, recharge return windows and Bilibili channel policies remain clearly separated from Japan's Yostar launcher, PlayPark SEA preregistrations and global English announcements. Noticeably changed announcements trigger re-verification across all affected locales, and regional client names awaiting an official English localization are marked explicitly in the <a href="/en/glossary/">Terminology &amp; Names glossary</a>.</p>
+      <h2>Pre-publication checks</h2>
+      <ol>
+        <li>Verify that each section answers the heading's practical player question with concrete prerequisites and next steps.</li>
+        <li>Attach primary regional URLs and check dates to release dates, banner schedules, download requirements and account rules.</li>
+        <li>Preserve exact regional script labels alongside English explanations when official global terminology is still pending.</li>
+        <li>Run automated build, canonical/hreflang, image metadata, mobile layout and search-index checks before publishing.</li>
+      </ol>
+      <h2>Corrections and asset inquiries</h2>
+      <p>Confirmed factual errors or outdated notices are updated with revised source citations and logged on <a href="/en/updates/">English guide updates</a>. Rights holders or players reporting inaccurate passages can submit details via <a href="/en/contact/">Contact &amp; Corrections</a>.</p>
+    </div>
+  </div>
+</Base>

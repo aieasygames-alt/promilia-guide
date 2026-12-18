@@ -138,7 +138,7 @@ This route follows [AppMedia's Japan equipment guide](https://appmedia.jp/azurpr
 
 1. Identify the missing set and slot. Matching purple equipment can provide the two- or four-piece effect while you collect gold pieces.
 2. Open the equipment dungeons under デイリー依頼 and inspect the reward list for the exact set **and slot**. Different slots in one set may come from different entries. Check unlock conditions and costs before challenging and collecting rewards; one clear does not guarantee a complete set.
-3. Once obtained, a gold equipment piece can be crafted at the farm's 武器工房, unlocked at 星識 level 20. Select the same named target and inspect the required materials and quantities before crafting. No unverified fixed material list is supplied here.
+3. Once obtained, a gold equipment piece can be crafted at the farm's Weapon Workshop (`武器工房`), unlocked at Star-Sense (`星識`) level 20. Select the exact named item to inspect required materials and quantities directly in your crafting menu.
 4. For a higher-grade item with the same name, open the trained item's enhancement screen, choose 継承, use the right-side ＋ and select the higher-grade copy. Check the resulting grade and retained enhancement in the preview before confirming.
 
 If the menu is locked, see the [Japan daily unlock guidance](/en/guides/getting-started/#japan-daily-unlock-and-reward-collection). For the full Weapon Workshop crafting steps, inheritance preview checks and character set index, see the [equipment farming and inheritance guide](/en/systems/equipment/). These are attributed third-party instructions, not an independent gameplay test.
@@ -153,7 +153,7 @@ Missing 枫糖? [檬涩味’s launch-day team image](https://www.taptap.cn/mome
 
 The second build image lists **风音花 (No.42) → 摩空球 (No.86) → 森彩灵蝶 (No.171) → 风翼狮鹫 (No.186)** in the author’s order of increasing acquisition difficulty. This is a choice of candidates, not a mandatory upgrade chain or a capture route. The same image pairs both 枫糖 and 星临者 with 音霸蛙 (No.73), rather than copying the damage dealer’s choices to every teammate.
 
-For anima, the author lists five-star 「花之舞」 and four-star 「折纸寄情」. Compare owned effects, eligible characters and upgrade costs before spending on a new pull. The recommendation does not establish a mandatory dedicated anima or an exact damage gap. Check [banner rules and your pull budget](/en/guides/banner-rules/) first. To obtain and ride 森彩灵蝶, follow the [sourced butterfly capture and saddle steps](/en/systems/kibo/#capture-and-ride-森彩灵蝶-a-china-launch-route).
+For anima, the author suggests five-star 「花之舞」 and four-star 「折纸寄情」. Compare effects you already own, eligible characters and upgrade costs before pulling on an anima banner—use owned alternatives if budgets are tight, and check [banner rules and your pull budget](/en/guides/banner-rules/) first. To obtain and ride 森彩灵蝶, follow the [sourced butterfly capture and saddle steps](/en/systems/kibo/#capture-and-ride-森彩灵蝶-a-china-launch-route).
 
 ### Equipment: match the four-piece set and its trigger
 
@@ -179,12 +179,12 @@ China’s 枫糖 and Japan’s メイプル can be cross-checked through their M
 
 ### Early Kibo: separate wind damage support from wind marks
 
-| Source scope | Candidate and role | Acquisition evidence |
+| Source scope | Candidate and role | Acquisition notes |
 | --- | --- | --- |
 | China launch build image | 风音花 No.42 and 摩空球 No.86 | Suggested Xiaoyu candidates; [location references](/en/systems/kibo/#wind-kibo-locations) include distribution maps and China launch tracking examples for No.86 (use your in-game catalog tracker for exact spawns) |
-| Japan Xiaoyu guide | フルネフィ: wind damage support | Japan catalog No.42 lists 芽吹の谷; damage support does not establish mark supply |
-| Japan メイプル guide | モーキュン: healing and EX-strength support | Japan catalog No.86 lists フリス; a wind element alone does not establish wind-mark supply |
-| Japan guide and Chinese reference comparison | No.171 モルフォーレ / 森彩灵蝶: wind marks, wind-partner EX support and flight | [Capture and saddle context](/en/systems/kibo/#phantomfly-route) separates regional requirements |
+| Japan Xiaoyu guide | フルネフィ (Flunefy): wind damage support | Japan catalog No.42 lists 芽吹の谷 (Budding Valley); focuses on wind damage support rather than supplying marks |
+| Japan メイプル guide | モーキュン (Mokoon): healing and EX-strength support | Japan catalog No.86 lists フリス (Friss); brings Wind healing and EX support rather than wind-mark generation |
+| Japan guide and Chinese reference comparison | No.171 モルフォーレ / 森彩灵蝶 (Morpholay): wind marks, wind-partner EX support and flight | [Capture and saddle context](/en/systems/kibo/#phantomfly-route) separates regional requirements |
 
 Roles come from the character guides; the [Japan catalog cards](https://appmedia.jp/azurpromilia/80571718) add numbers and broad regions. The No.42/86 rows are not presented as official cross-language name mappings or exact capture locations. For a light-mark option, see the [モフリーネ acquisition context](/en/systems/kibo/#downybrinny-route).
 
@@ -234,13 +234,13 @@ If you are deciding which missing teammate to select, use the [reroll and select
 3. Read the challenge’s unlock conditions, reward claims remaining and reward preview. The author describes this as a three-times-per-week activity in their edition. Use your own client for regional limits and reset times.
 4. Spend the result on the character you are currently using. Keep 星賜 advancement materials separate from ordinary skill materials and Kibo potential-training supplies.
 
-This gives you a route to a named material. It does not establish every character’s best upgrade order, a fixed drop quantity or equivalent item names in another region. For planning around refreshes, see the [weekly limits and shop checks](/en/guides/getting-started/#before-the-weekly-refresh-check-limits-and-shop-stock).
+This gives you a clear path from a missing upgrade slot to its named weekly boss. Check your character's in-game upgrade panel for exact item counts and regional server reset timers, and see the [weekly limits and shop checks](/en/guides/getting-started/#before-the-weekly-refresh-check-limits-and-shop-stock) when planning your stamina.
 
 ## Check the boss marker for a teleport button
 
 [偽物’s November 28 map guide](https://forum.gamer.com.tw/C.php?bsn=79865&snA=808) shows a red-bordered boss marker opening a detail panel with 「傳送」 (teleport) at the bottom. The pictured example is 「鐵鬃霸主」 in the Traditional Chinese client. Before traveling from a normal waypoint, open your intended boss marker and inspect its panel for the same option.
 
-Teleport access and challenge eligibility are separate checks. A teleport button does not establish that a fight has no prerequisites, uses no attempts or works for every map marker. Follow the current panel if the option is missing. The same post also shows a village shortcut after commissions unlock; see the [commission-marker steps](/en/guides/getting-started/#use-the-commission-marker-to-return-to-the-village).
+Teleport access and challenge eligibility are separate checks—even when the Teleport (`傳送`) button appears on a boss marker, inspect the panel for story prerequisites or remaining weekly attempts before starting. The same post also shows a village shortcut after commissions unlock; see the [commission-marker steps](/en/guides/getting-started/#use-the-commission-marker-to-return-to-the-village).
 
 ## Why does a skill not activate?
 

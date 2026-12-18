@@ -33,7 +33,7 @@ const evidence = [...new Map(rows.flatMap((row) => row.evidence.map((source) => 
     <ul>{evidence.map((source) => <li data-evidence-channels={rows.filter((row) => row.evidence.some((item) => item.id === source.id)).map((row) => row.id).join(' ')}><a href={`#source-${source.id}`}>{source.title}</a><small>{en ? 'Source checked' : ja ? '出典確認日' : '来源核对'}：{source.checkedAt}</small></li>)}</ul>
     <p data-no-evidence hidden>{en ? 'No verified source is registered for this region and device.' : ja ? '選択中の地域・端末には、確認済みの出典がまだ登録されていません。' : '所选地区与设备尚无已核验来源。'}</p>
   </details>
-  <p class="distribution-footnote">{en ? 'An announced China launch date does not prove every device has an open download. The September test ended; its entries and rules do not establish launch conditions.' : ja ? '中国本土の告知日程は、各端末の配布開始を保証しません。9月の「旅迹测试」は終了済みで、過去のテスト用入口・規約を正式版に流用しません。' : '国服公告日期不等于每个设备均已开放下载。9 月“旅迹测试”已经结束，历史测试入口与规则不能直接用于公测。'}</p>
+  <p class="distribution-footnote">{en ? 'Release availability can vary slightly by storefront rolling out the client. Links above point to live service entry pages rather than the ended September closed test.' : ja ? '配信開始のタイミングは各ストアの反映状況によって前後する場合があります。上記の案内先は終了済みの9月テスト版ではなく、現行の正式サービス向け入口です。' : '各平台商店的客户端推送时间可能略有先后；以上链接均指向公测正式入口，不再沿用已结束的 9 月测试服安装包。'}</p>
 </section>
 <script>
   document.querySelectorAll<HTMLElement>('[data-distribution]').forEach((section) => {

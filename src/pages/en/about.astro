@@ -1,0 +1,38 @@
+---
+import Base from '../../layouts/Base.astro';
+import FeatureVisual from '../../components/FeatureVisual.astro';
+import { visibleGuides } from '../../lib/content';
+import { entities } from '../../data/entities';
+import { sources } from '../../lib/facts';
+import { isEntityDetailPublishable } from '../../lib/entity-publication.mjs';
+import { locales, languageTag, origin } from '../../lib/publication.mjs';
+
+const all = await visibleGuides('en');
+const charCount = entities.filter(e => e.kind === 'character' && isEntityDetailPublishable(e, 'en', sources)).length;
+const kiboCount = entities.filter(e => e.kind === 'kibo' && isEntityDetailPublishable(e, 'en', sources)).length;
+const alternates = [...locales.map(locale => ({ lang: languageTag[locale], href: `${origin}/${locale}/about/` })), { lang: 'x-default', href: `${origin}/zh-hans/about/` }];
+---
+<Base locale="en" title="About Promilia Guide: Scope, Sources & Unofficial Status" description="Learn what Promilia Guide covers in English, how regional rules are kept separate, and our independent editorial and copyright standards." alternates={alternates}>
+  <div class="container">
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/en/">Home</a><span>/</span>About Us</nav>
+    <header class="page-heading"><p class="eyebrow">PROMILIA FIELD NOTES</p><h1>About Promilia Guide</h1><p>An independent, community-maintained reference for Azur Promilia across China, Japan, Korea, Traditional Chinese, SEA and the upcoming English release.</p></header>
+    <div class="narrow prose" data-pagefind-body>
+      <FeatureVisual id="home-world" locale="en" priority/>
+      <h2>What this site helps players solve</h2>
+      <p>Promilia Guide is an unofficial trilingual fan site maintained by an independent developer. In English, Simplified Chinese and Japanese, the site maintains {all.length} practical guides covering regional launches, device downloads, cross-save accounts, first-week banner schedules, team synergy, home production, Kibo capture and game support, alongside {charCount} dedicated character pages and {kiboCount} Kibo companion pages.</p>
+      <p>Because Azur Promilia launched in Japan and mainland China on November 26, 2026 while SEA preregistrations and the English edition target separate schedules, mixed-region search results often cause players to lose top-up bonuses, link accounts to the wrong server, or plan around an unavailable client. Every guide states which region and version each rule applies to so you can decide your next step accurately.</p>
+      <h2>What you can use inside the English edition</h2>
+      <ul>
+        <li><strong>Regional release &amp; client setup:</strong> Step-by-step comparisons for mainland China, Japan (Yostar), PlayPark SEA and the global English roadmap, including install footprints, HarmonyOS / Mac cloud notes and top-up rebate terms.</li>
+        <li><strong>Post-launch mechanics &amp; interactive tools:</strong> Live calculators for Dec 17 banner carryover and ticket planning, farm order batch and ingredient reverse-planning, Kibo capture-card budgeting and a four-way combat troubleshooting panel.</li>
+        <li><strong>Character, Kibo &amp; terminology references:</strong> Dedicated practical pages for launch characters and starter/boss Kibo companions, paired with a three-language glossary distinguishing official regional names from temporary asset identifiers.</li>
+      </ul>
+      <h2>How information is documented</h2>
+      <p>Every guide links directly to original regional announcements, store pages, or publicly shared post-launch testing records, recording both when sources were checked and which version they cover. Where official English client terms have not been published yet, regional source labels stay visible instead of inventing unofficial names or fabricated playtesting claims.</p>
+      <h2>Unofficial notice and intellectual property</h2>
+      <p>Promilia Guide is an independent fan publication and is not affiliated with Manjuu, Yostar, or any regional publisher. All game titles, trademarks, character artwork and world illustrations remain the property of their respective owners and are presented strictly with regional and development context.</p>
+      <h2>Browser storage and site privacy</h2>
+      <p>No user registration or game login is required to browse guides or run calculators. Interactive checklists and manual language preferences stay inside your browser's local storage, while search executes locally over a static index. Review our <a href="/en/privacy/">Privacy Policy</a>, <a href="/en/editorial-policy/">Editorial Policy</a> and <a href="/en/contact/">Contact &amp; Corrections</a> pages for full details.</p>
+    </div>
+  </div>
+</Base>
