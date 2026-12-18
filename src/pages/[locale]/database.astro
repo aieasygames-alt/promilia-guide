@@ -8,6 +8,7 @@ import ContentRoutes from '../../components/ContentRoutes.astro';
 import { preview, visibleEntitiesFor, visibleGuides, type ReferenceLocale as Locale } from '../../lib/content';
 import { sources } from '../../lib/facts';
 import { imageObject } from '../../lib/visuals';
+import { entityWikiMeta, elementLabels } from '../../data/entity-wiki-meta';
 import { isEntityCatalogPublishable, isEntityDetailPublishable } from '../../lib/entity-publication.mjs';
 import { worldRegions } from '../../data/world-regions';
 import { referenceLocales as locales, languageTag, origin } from '../../lib/publication.mjs';
@@ -23,6 +24,17 @@ const worldSource = sources.find(source => source.id === 'jp-world-overview-2026
 const worldAvailable = worldSource?.status === 'verified';
 const alternates = locales.map(l => ({ lang: languageTag[l], href: `${origin}/${l}/database/` })).concat([{ lang: 'x-default', href: `${origin}/zh-hans/database/` }]);
 const schema = { '@context': 'https://schema.org', '@type': 'CollectionPage', name: title, description, url: `${origin}/${locale}/database/`, inLanguage: languageTag[locale], primaryImageOfPage: imageObject('home-world', locale), image: [imageObject('home-world', locale)], hasPart: ['characters', 'kibo', 'systems', 'faq'].map(path => ({ '@type': 'WebPage', url: `${origin}/${locale}/${path}/` })) };
+function entityBadgeText(entity: (typeof characters)[number] | (typeof kibo)[number]) {
+  const direct = entity.origin?.[locale] || entity.classification?.[locale];
+  if (direct) return direct;
+  const meta = entityWikiMeta[entity.id];
+  if (meta?.role?.[locale]) return meta.role[locale];
+  if (meta?.elements?.length) {
+    const els = meta.elements.map((e) => elementLabels[e][locale]).join('／');
+    return meta.catalogNo ? `${meta.catalogNo} · ${els}` : els;
+  }
+  return entity.kind === 'character' ? (ja ? 'キャラクター' : '角色档案') : (ja ? 'キボ図鑑' : '奇波图鉴');
+}
 ---
 <Base locale={locale} title={title} description={description} alternates={alternates} languageTarget={`/${ja ? 'zh-hans' : 'ja'}/database/`} schema={schema}>
   <div class="container">
@@ -42,7 +54,7 @@ const schema = { '@context': 'https://schema.org', '@type': 'CollectionPage', na
       <LaunchKibo locale={locale} compact/>
       {[{ id: 'characters', items: characters, label: ja ? 'キャラクター早見表' : '角色名称速查', path: 'characters' }, { id: 'kibo', items: kibo, label: ja ? 'キボ早見表' : '奇波名称速查', path: 'kibo' }].map(group => <section class="database-section" aria-labelledby={group.id}>
         <div class="section-head"><h2 id={group.id}>{group.label}</h2><a class="text-link" href={`/${locale}/${group.path}/`}>{ja ? '画像付き一覧へ' : '查看图文目录'} →</a></div>
-        <div class="database-table"><table><caption class="sr-only">{group.label}</caption><thead><tr><th scope="col">{ja ? '名前 / 検索表記' : '名称／检索标识'}</th><th scope="col">{ja ? '所属・分類' : '所属／分类'}</th><th scope="col">{ja ? '紹介・資料' : '介绍与资料'}</th></tr></thead><tbody>{group.items.map(entity => <tr><th scope="row">{preview || isEntityDetailPublishable(entity, locale, sources) ? <a href={`/${locale}/${group.path}/${entity.id}/`}>{entity.names[locale]}</a> : <span>{entity.names[locale]}</span>}<small>{entity.romanized}{entity.identifierKind === 'asset' ? (ja ? '（公式画像識別子）' : '（官网资源标识）') : entity.identifierKind === 'promotional' ? (ja ? '（公式紹介画像表記）' : '（官方宣传图拼写）') : ''}</small></th><td>{entity.origin?.[locale] || entity.classification?.[locale] || (ja ? '詳細確認中' : '分类暂缺')}</td><td><p>{entity.summary[locale]}</p><a href={sources.find(source => source.id === entity.sourceRefs[locale])!.url!} target="_blank" rel="noopener noreferrer">{ja ? '公式出典' : '官方来源'} ↗</a></td></tr>)}</tbody></table></div>
+        <div class="database-table"><table><caption class="sr-only">{group.label}</caption><thead><tr><th scope="col">{ja ? '名前 / 検索表記' : '名称／检索标识'}</th><th scope="col">{ja ? '所属・分類' : '所属／分类'}</th><th scope="col">{ja ? '紹介・資料' : '介绍与资料'}</th></tr></thead><tbody>{group.items.map(entity => <tr><th scope="row">{preview || isEntityDetailPublishable(entity, locale, sources) ? <a href={`/${locale}/${group.path}/${entity.id}/`}>{entity.names[locale]}</a> : <span>{entity.names[locale]}</span>}<small>{entity.romanized}{entity.identifierKind === 'asset' ? (ja ? '（公式画像識別子）' : '（官网资源标识）') : entity.identifierKind === 'promotional' ? (ja ? '（公式紹介画像表記）' : '（官方宣传图拼写）') : ''}</small></th><td>{entityBadgeText(entity)}</td><td><p>{entity.summary[locale]}</p><a href={sources.find(source => source.id === entity.sourceRefs[locale])!.url!} target="_blank" rel="noopener noreferrer">{ja ? '公式出典' : '官方来源'} ↗</a></td></tr>)}</tbody></table></div>
       </section>)}
       {worldAvailable && <section class="database-section" aria-labelledby="regions"><div class="section-head"><h2 id="regions">{ja ? '世界・地域の公開設定' : '世界与地区的公开设定'}</h2><a class="text-link" href={worldSource!.url!} target="_blank" rel="noopener noreferrer">{ja ? '日本公式の地域紹介' : '日本官网地区介绍'} ↗</a></div><p class="database-note">{ja ? '日本公式の世界観紹介に基づく地域設定です。ゲーム内の探索順・進入条件・採取場所は実際のマップ画面でご確認ください。' : '以下地域设定参考日本官网世界观介绍并保留原名，实际探索顺序、解锁条件与采集位置请以游戏内地图为准。'}</p><dl class="world-regions">{worldRegions.map(region => <div><dt>{region.name}</dt><dd>{region.note[locale]}</dd></div>)}</dl><p class="database-note">{ja ? '出典確認日' : '来源参考'}：{worldSource!.checkedAt}</p></section>}
       <section class="database-section" aria-labelledby="cross-server-index">
