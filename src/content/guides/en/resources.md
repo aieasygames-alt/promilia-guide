@@ -58,8 +58,8 @@ claimRevisions:
   jp-kibo-web-rewards: 1
   cn-kibo-web-rewards: 1
   cn-preregister-mail-benefits: 1
-sourceRevision: 23
-translatedFromRevision: 23
+sourceRevision: 24
+translatedFromRevision: 24
 translationStatus: published
 reviewer: "Codex (publication authorized December 9; no independent native-language review or gameplay test)"
 reviewedAt: "2026-12-19"
@@ -98,6 +98,8 @@ revisions:
       authorized by the project owner’s current request and standing deployment
       instruction. No independent language review or gameplay test claimed.
 readerUpdates:
+  - date: "2026-12-19"
+    note: "Aligned historical Kibo Scout archive notes with the Dec 17 close across all three languages."
   - date: "2026-12-19"
     note: "Added cross-links to the Jan 5 pre-maintenance checklist and redeem-code tracker (Ver.1.1 livestream and codes not yet announced as of Dec 19)."
   - date: "2026-12-19"

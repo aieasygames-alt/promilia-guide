@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-19",
+    "title": {
+      "zh-hans": "v1.1–v1.3：源千代实装切池、新增 7 名三语角色攻略与五大高频指南深化",
+      "ja": "v1.1–v1.3：源千代実装切替、7キャラ個別攻略新設と主要ガイド拡充",
+      "en": "v1.1–v1.3: Live Gen Chiyo banner switch, 7 new character guides & core guide updates"
+    },
+    "note": {
+      "zh-hans": "完成三轮连续更新：卡池日历与首页倒计时切换至当期源千代「焔心を秘めし刀」与「妖影斬り」（12/17～2027-01-05）；上线露比娜（红宝石）、末音、诺诺、佩佩、法兰塔、米蒂、卡塔露 7 名角色独立三语攻略（实用角色 12→19、实体详情 22→29，常驻五星／SS–A 级／源千代池 UP 100% 覆盖）；深化奇波养成、农园扩建与 Lv.18 沃土、掉帧卡顿排查及 Ver.1.1 追踪、PS5/Steam 现状；刷新灵子、装备（全 19 名对齐）、兑换码（AZPR1126 与 1.1 前瞻追踪）及 1/5 维护前必清清单。",
+      "ja": "開催中の源千代「焔心を秘めし刀」・妖影斬り（12/17〜1/5）へ切替。ルビーナ・モーレン・ノノ・ペイペイ・ファランタ・ミィティ・カタルの7名を追加し全19キャラ（恒常星5・SS〜A・源千代PUを網羅）を整備。キボ育成優先度、農園拡張・Lv.18沃土、処理落ち対処とVer.1.1予告、PS5/Steam状況、アニマ・装備（19名分）・引き換えコード・1/5メンテ前チェックリストを更新しました。",
+      "en": "Switched live banner schedule and timers to Gen Chiyo and 妖影斬り (Dec 17–Jan 5); added seven trilingual character guides (Rubina, Moren, Nono, Peipei, Faridah, Mitty, Katal) reaching 19 characters and 10 Kibo (100% standard 5★, SS–A, and Chiyo-banner coverage); deepened Kibo training, farm expansion & Lv.18 Fertile Soil, lag/crash diagnostics & Ver.1.1 tracker, and PS5/Steam status; refreshed Anima, Equipment (19 characters), Redeem Codes, and the Jan 5 pre-maintenance checklist."
+    },
+    "topics": ["banner-schedule", "tier-list", "reroll", "resources", "anima", "equipment", "kibo-guide", "home", "requirements", "support", "platforms", "redeem-codes"]
+  },
+  {
     "date": "2026-12-16",
     "title": {
       "zh-hans": "新增角色强度配队榜、灵子兑换榜与阿比/璐璐卡实操页，补全 12/17 换池与升级刷亲密攻略",

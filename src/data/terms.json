@@ -722,5 +722,155 @@
       "ja": "野生キボ捕獲で便利な料理。食べると30秒間、野生キボのHPが1%未満にならなくなるため、倒しすぎ防止に役立ちます。",
       "en": "Capture-support dish from Japan guides: prevents wild Kibo HP from dropping below 1% for 30s so you avoid accidental KO before throwing Stella Cards."
     }
+  },
+  {
+    "id": "rubina",
+    "zh": "红宝石（露比娜）",
+    "ja": "ルビーナ",
+    "jaStatus": "verified",
+    "en": "Rubina (ルビーナ)",
+    "nameStatus": "editorial",
+    "aliases": ["红宝石", "露比娜", "ルビーナ", "Rubina"],
+    "sourceRefs": ["cn-standard-character-pool-2026-12-06", "jp-appmedia-rubina-2026-12-19"],
+    "note": {
+      "zh-hans": "国服常驻五星名单称「红宝石」，日服称「ルビーナ」（火/雷・猛攻），AppMedia 12/19 评为 SS 级。",
+      "ja": "中国本土恒常星5表では「红宝石」、日本版は「ルビーナ」（星5・火/雷・猛攻、CV：水樹奈々）。",
+      "en": "Standard 5★ Fire/Thunder Onslaught carry listed as 红宝石 in China and ルビーナ in Japan (CV: Nana Mizuki)."
+    }
+  },
+  {
+    "id": "moren",
+    "zh": "末音",
+    "ja": "モーレン",
+    "jaStatus": "verified",
+    "en": "Moren (モーレン)",
+    "nameStatus": "editorial",
+    "aliases": ["末音", "モーレン", "Moren"],
+    "sourceRefs": ["cn-standard-character-pool-2026-12-06", "jp-appmedia-moren-2026-12-19"],
+    "note": {
+      "zh-hans": "国服常驻五星名单称「末音」，日服称「モーレン」（雷/风・猛攻），高耗雷印主C。",
+      "ja": "中国本土恒常星5表では「末音」、日本版は「モーレン」（星5・雷/風・猛攻、CV：佐倉綾音）。",
+      "en": "Standard 5★ Thunder/Wind Onslaught carry listed as 末音 in China and モーレン in Japan (CV: Ayane Sakura)."
+    }
+  },
+  {
+    "id": "nono",
+    "zh": "诺诺",
+    "ja": "ノノ",
+    "jaStatus": "verified",
+    "en": "Nono (ノノ)",
+    "nameStatus": "editorial",
+    "aliases": ["诺诺", "ノノ", "Nono"],
+    "sourceRefs": ["cn-standard-character-pool-2026-12-06", "jp-appmedia-nono-2026-12-19"],
+    "note": {
+      "zh-hans": "源千代卡池当期 4★ 陪跑地系「破壊」角色，可作低配破韧与「追い打ち」辅助。",
+      "ja": "源千代ガチャ星4ピックアップの地属性「破壊」キャラ（CV：岩井映美里）。",
+      "en": "4★ Earth Breaker featured on Gen Chiyo’s active banner (CV: Emiri Iwai)."
+    }
+  },
+  {
+    "id": "peipei",
+    "zh": "佩佩",
+    "ja": "ペイペイ",
+    "jaStatus": "verified",
+    "en": "Peipei (ペイペイ)",
+    "nameStatus": "editorial",
+    "aliases": ["佩佩", "ペイペイ", "Peipei"],
+    "sourceRefs": ["cn-standard-character-pool-2026-12-06", "jp-appmedia-peipei-2026-12-19"],
+    "note": {
+      "zh-hans": "活动「小小侠客养成记／小さな侠客育成」免费赠送的五星地/光爆发角色（含专武「修行中」），勿用常驻自选兑换。",
+      "ja": "イベント「小さな侠客育成」で本体と専用アニマ「修行中」が無料入手できる星5地・光「爆発」キャラ（CV：小山内怜央）。",
+      "en": "Free event 5★ Earth/Light Burst attacker obtainable with signature 修行中 via 小さな侠客育成 (skip selectors)."
+    }
+  },
+  {
+    "id": "falanta",
+    "zh": "法兰塔",
+    "ja": "ファランタ",
+    "jaStatus": "verified",
+    "en": "Faridah (ファランタ)",
+    "nameStatus": "editorial",
+    "aliases": ["法兰塔", "ファランタ", "Faridah"],
+    "sourceRefs": ["cn-standard-character-pool-2026-12-06", "jp-appmedia-falanta-2026-12-19"],
+    "note": {
+      "zh-hans": "国服常驻五星名单称「法兰塔」，日服称「ファランタ」（风/雷・破壊），主打连续追击破韧与暴伤增益。",
+      "ja": "中国本土恒常星5表では「法兰塔」、日本版は「ファランタ」（星5・風/雷・破壊、CV：生天目仁美）。",
+      "en": "Standard 5★ Wind/Thunder Breaker listed as 法兰塔 in China and ファランタ in Japan (CV: Hitomi Nabatame)."
+    }
+  },
+  {
+    "id": "mitty",
+    "zh": "米蒂",
+    "ja": "ミィティ",
+    "jaStatus": "verified",
+    "en": "Mitty (ミィティ)",
+    "nameStatus": "editorial",
+    "aliases": ["米蒂", "ミィティ", "Mitty"],
+    "sourceRefs": ["cn-home-character-roster-2026-12-06", "jp-appmedia-mitty-2026-12-19"],
+    "note": {
+      "zh-hans": "4★ 雷属性「増幅」弓箭手，主打蓄电重击生成雷球与雷刻印并为全队回星極充能，是末音雷队核心搭档。",
+      "ja": "星4・雷属性の「増幅」弓キャラ（CV：日高里菜）。蓄電3段重撃による雷刻印供給と星極チャージ補助が強み。",
+      "en": "4★ Thunder Amplifier archer supplying Thunder marks and party Star Polar regen (CV: Rina Hidaka)."
+    }
+  },
+  {
+    "id": "katal",
+    "zh": "卡塔露",
+    "ja": "カタル",
+    "jaStatus": "verified",
+    "en": "Katal (カタル)",
+    "nameStatus": "editorial",
+    "aliases": ["卡塔露", "カタル", "Katal"],
+    "sourceRefs": ["cn-standard-character-pool-2026-12-06", "jp-appmedia-katal-2026-12-19"],
+    "note": {
+      "zh-hans": "源千代卡池当期 4★ 陪跑地/火「増幅」护盾辅助，靠防御姿态/弹反与星極传递护盾并缩短星響冷却。",
+      "ja": "源千代ガチャ星4ピックアップの地・火属性「増幅」防御サポーター（CV：宮下早紀）。",
+      "en": "4★ Earth/Fire Amplifier shield support featured on Gen Chiyo’s active banner (CV: Saki Miyashita)."
+    }
+  },
+  {
+    "id": "youeikiri",
+    "zh": "妖影斬り（源千代专武）",
+    "ja": "妖影斬り",
+    "jaStatus": "verified",
+    "en": "妖影斬り (Gen Chiyo signature Anima)",
+    "nameStatus": "editorial",
+    "aliases": ["妖影斬り", "孤剣は鞘へ", "源千代专武"],
+    "sourceRefs": ["jp-appmedia-chiyo-2026-12-18", "jp-game8-chiyo-2026-12-19"],
+    "note": {
+      "zh-hans": "源千代伴生五星限定灵子（日服「孤剣は鞘へ」UP 至 2027-01-05）；国服正式译名以客户端公告为准。",
+      "ja": "源千代モチーフの限定星5アニマ（「孤剣は鞘へ」PU、〜2027年1月5日）。",
+      "en": "Gen Chiyo’s limited 5★ signature Anima featured in 孤剣は鞘へ (Dec 17–Jan 5 in Japan trackers)."
+    }
+  },
+  {
+    "id": "shugyochu",
+    "zh": "修行中（佩佩免费专武）",
+    "ja": "修行中",
+    "jaStatus": "verified",
+    "en": "修行中 (Peipei free signature Anima)",
+    "nameStatus": "editorial",
+    "aliases": ["修行中", "佩佩专武"],
+    "sourceRefs": ["jp-appmedia-peipei-2026-12-19", "jp-appmedia-anima-exchange-2026-12-16"],
+    "note": {
+      "zh-hans": "佩佩专属五星灵子，随活动「小小侠客养成记／小さな侠客育成」免费获取，切勿使用常驻灵子自选兑换。",
+      "ja": "ペイペイの専用星5アニマ。イベント「小さな侠客育成」で無料入手できるため恒常交換非推奨。",
+      "en": "Peipei’s 5★ signature Anima obtained free via the 小さな侠客育成 event—avoid spending selectors on it."
+    }
+  },
+  {
+    "id": "yokudo",
+    "zh": "沃土（农园果树地块）",
+    "ja": "沃土（よくど）",
+    "jaStatus": "verified",
+    "en": "Fertile Soil (沃土)",
+    "nameStatus": "editorial",
+    "aliases": ["沃土", "よくど", "Fertile Soil"],
+    "sourceRefs": ["jp-appmedia-farm-soil-2026-12-19"],
+    "note": {
+      "zh-hans": "农园等级 Lv.18 解锁的果树专用地块（初始 4 格，之后每升 4 级 +4 格），用于种植「星満の果樹」等果树。",
+      "ja": "農園Lv.18で解放される果樹専用枠（初期4枠、以降4レベルごとに+4枠）。",
+      "en": "Farm plot type unlocked at Farm Lv.18 (4 initial plots, +4 every 4 levels) for 1×1 fruit trees."
+    }
   }
 ]

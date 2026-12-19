@@ -141,6 +141,11 @@
       "ja": {
         "title": "中国本土公式：9月の「旅迹测试」事前ダウンロード告知",
         "note": "9月の参加資格制テストの情報です。11月の正式配布先、データ共有、端末制限の根拠にはしません。"
+      },
+      "en": {
+        "title": "China official notice: \"旅迹测试\" beta pre-download opening",
+        "note": "Applies only to the September closed beta and eligible test accounts; does not establish launch downloads, cross-save, or device binding rules.",
+        "publisher": "Azur Promilia China Official Site"
       }
     }
   },
@@ -162,6 +167,11 @@
       "ja": {
         "title": "中国本土公式：「旅迹测试」終了のお知らせ",
         "note": "10月7日のテスト終了とテストサーバー閉鎖の告知です。正式サービスの稼働状況や返金・還元条件全体の根拠ではありません。"
+      },
+      "en": {
+        "title": "China official notice: \"旅迹测试\" beta conclusion",
+        "note": "Documents the end of the closed beta and shutdown of the test server only; does not establish live launch status or refund rules.",
+        "publisher": "Azur Promilia China Official Site"
       }
     }
   },
@@ -261,6 +271,11 @@
       "ja": {
         "title": "アズールプロミリア 事前登録ページ",
         "note": "App Store・Google Playの登録案内を確認。登録は行っていません。報酬の受取条件、PC版の配布先、事前ダウンロード日程は別途確認します。"
+      },
+      "en": {
+        "title": "Japan official preregistration page",
+        "note": "Confirms the Japan iOS/Android preregistration portal snapshot from November 14; does not cover final claim terms or PC launcher schedules.",
+        "publisher": "Manjuu / Yostar — Japan Official Site"
       }
     }
   },
@@ -282,6 +297,11 @@
       "ja": {
         "title": "Google Play：アズールプロミリア（Yostar Limited.）",
         "note": "公式サイトのリンクとアプリIDを照合。今回の表示では登録・インストール操作を確認できていないため、日本のアカウントでの利用可否は保証しません。"
+      },
+      "en": {
+        "title": "Google Play listing: Azur Promilia (Japan)",
+        "note": "Cross-checks the app identity linked from Japan’s official website. Button visibility varies by region and account.",
+        "publisher": "Google Play / Yostar Limited"
       }
     }
   },
@@ -303,6 +323,11 @@
       "ja": {
         "title": "中国本土公式サイト：キャラクターとキボの表示",
         "note": "公式トップのキャラクター・キボ表示を確認。数値、育成素材、強さ、入手場所は補っていません。"
+      },
+      "en": {
+        "title": "China official homepage: character and Kibo showcase",
+        "note": "Records character names, Latin labels, regions, and Kibo categories displayed on the China official site as of November 14.",
+        "publisher": "Azur Promilia China Official Site"
       }
     }
   },
@@ -329,6 +354,10 @@
         "title": "Japan official character catalog: profiles and regional labels",
         "note": "The November 14 snapshot records Japanese names, Latin lettering, profiles and affiliations. It does not establish launch skills or English client names.",
         "publisher": "Manjuu / Yostar — Japan official website"
+      },
+      "ja": {
+        "title": "日本公式キャラクター一覧",
+        "note": "日本語名・英字表記・プロフィール・所属／ゆかりの地を確認した11月14日時点の記録です。正式サービス時のスキル倍率や英語クライアント名は示しません。"
       }
     }
   },
@@ -355,6 +384,10 @@
         "title": "Japan official Kibo catalog: regional names and lettering",
         "note": "The November 14 snapshot records Japanese names, Latin lettering, classification and ecology. It does not establish launch acquisition routes or English client names.",
         "publisher": "Manjuu / Yostar — Japan official website"
+      },
+      "ja": {
+        "title": "日本公式キボ一覧",
+        "note": "日本語名・英字表記・分類・生態紹介を確認した11月14日時点の記録です。捕獲場所や数値仕様は示しません。"
       }
     }
   },
@@ -439,6 +472,11 @@
       "ja": {
         "title": "中国本土公式：正式サービス開始時の特典案内",
         "note": "本文のログイン66連・探索と任務で累計510連以上という区分を確認。即時一括受取、ガチャ確率、コードや日本向け特典はこの告知から確定しません。"
+      },
+      "en": {
+        "title": "China official notice: launch benefit and pull overview",
+        "note": "Summarizes launch login rewards and exploration task totals separately (not instant mail pulls on character creation).",
+        "publisher": "Azur Promilia China Official Site"
       }
     }
   },
@@ -616,6 +654,11 @@
       "ja": {
         "title": "公式YouTube：リリース直前スペシャル！説明文と自動字幕",
         "note": "公式の説明と表示された自動字幕を記録。映像を再生できず、数値・固有名・期間は画面との照合待ちです。日本公開用の編集版であり、中国本土の仕様へ転用しません。"
+      },
+      "en": {
+        "title": "Japan official YouTube: pre-launch special description & caption notes",
+        "note": "Identifies the official Yostar-edited Japan broadcast; auto-caption snippets are kept as reference leads rather than verified final figures.",
+        "publisher": "Azur Promilia Japan Official YouTube / Manjuu & Yostar"
       }
     }
   },
@@ -632,6 +675,11 @@
       "ja": {
         "title": "中国区App Store：配布サイズとOS互換性（11月23日）",
         "note": "中国本土向けアプリ本文の3.9 GB・最低OSを確認。日本版の要件やインストール後の全容量には適用しません。"
+      },
+      "en": {
+        "title": "China App Store: distribution size and iOS compatibility snapshot",
+        "note": "Records the November 23 storefront payload and OS requirements; does not represent full installed size or Japan requirements.",
+        "publisher": "App Store / Manjuu Games"
       }
     },
     "publishedAt": null,
@@ -679,6 +727,11 @@
       "ja": {
         "title": "日本公式：キャバード（CABBIRD）の生態と分類",
         "note": "公式一覧と詳細を照合。分類と紹介文の反応を確認。捕獲地点、操作方法、作業適性や数値は追加しません。"
+      },
+      "en": {
+        "title": "Japan official profile: Cabbird (キャバード) classification and ecology",
+        "note": "Cross-checks Cabbird’s category and flavor description from the Japan official Kibo catalog; does not establish live capture spots or ranch output.",
+        "publisher": "Azur Promilia Japan Official Site / Manjuu & Yostar"
       }
     },
     "publishedAt": null,
@@ -700,6 +753,11 @@
       "ja": {
         "title": "中国本土公式：登録・ストア入口の再確認（11月23日）",
         "note": "ホームで事前登録とApp Store予約リンクを確認。全配布先を網羅した調査やインストールの実測ではありません。"
+      },
+      "en": {
+        "title": "China official homepage: preregistration & store entry snapshot (Nov 23)",
+        "note": "Captures visible homepage links on November 23 without assuming availability across every third-party channel.",
+        "publisher": "Azur Promilia China Official Site"
       }
     },
     "publishedAt": null,
@@ -721,6 +779,11 @@
       "ja": {
         "title": "日本公式：事前登録とストアリンク（11月23日）",
         "note": "公式ホームの登録先とリンクのアプリIDを照合。App Storeの対象本文は取得できず、iOS条件の根拠にしません。"
+      },
+      "en": {
+        "title": "Japan official homepage: mobile preregistration links snapshot (Nov 23)",
+        "note": "Records HTML links observed on November 23; Japan App Store redirected to China Today at the time of inspection.",
+        "publisher": "Azur Promilia Japan Official Site"
       }
     },
     "publishedAt": null,
@@ -742,6 +805,11 @@
       "ja": {
         "title": "Google Play：事前登録表示を確認（11月23日）",
         "note": "アプリIDと配信元、事前登録ボタンを確認。登録やインストールは実行せず、利用資格・動作環境・全容量は確定しません。"
+      },
+      "en": {
+        "title": "Japan Google Play: visible preregistration button snapshot (Nov 23)",
+        "note": "Records a visible preregistration button on November 23; does not certify account eligibility, preload status, or minimum OS specs.",
+        "publisher": "Google Play / Yostar Limited"
       }
     },
     "publishedAt": null,
@@ -872,6 +940,11 @@
       "ja": {
         "title": "中国本土公式：11月24日の入口表示",
         "note": "今回のホームは登録・App Store予約表示で、当日FAQも確認。すべての配布先や個人のインストール可否を網羅した記録ではありません。"
+      },
+      "en": {
+        "title": "China official homepage: entry links and notices snapshot (Nov 24)",
+        "note": "Logs the November 24 homepage state alongside the China App Store listing (3.9 GB download, iOS/iPadOS 15.0).",
+        "publisher": "Azur Promilia China Official Site"
       }
     }
   },
@@ -919,6 +992,11 @@
       "ja": {
         "title": "Google Play：11月24日のアプリ表示",
         "note": "アプリIDと配信元を確認しましたが、今回の表示では登録・インストールボタンを確認できませんでした。すべてのアカウントや端末で利用不可とは判断しません。"
+      },
+      "en": {
+        "title": "Japan Google Play: app listing display snapshot (Nov 24)",
+        "note": "Records listing display on November 24; button visibility varies by device and storefront region.",
+        "publisher": "Google Play / Yostar Limited"
       }
     }
   },
@@ -1226,6 +1304,11 @@
       "ja": {
         "title": "日本公式：世界・地域紹介",
         "note": "5地域の名称と設定を確認。進入・解放条件、攻略順、採集場所の実測ではありません。"
+      },
+      "en": {
+        "title": "Japan official site: world and regions overview",
+        "note": "Documents the five official world regions and lore summaries for the encyclopedia index without implying in-game unlock paths.",
+        "publisher": "Azur Promilia Japan Official Site / Yostar"
       }
     }
   },

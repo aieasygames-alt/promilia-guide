@@ -41,9 +41,9 @@ sourceRefs:
   - jp-appmedia-v11-update-2026-12-18
   - jp-appmedia-maintenance-2026-12-18
   - jp-appmedia-banner-schedule-2026-12-18
-sourceRevision: 23
+sourceRevision: 24
 translationStatus: published
-translatedFromRevision: 23
+translatedFromRevision: 24
 aliases:
   - リソース計画
   - 集まれ！キボの巣穴探索
@@ -144,6 +144,8 @@ reviewer: Codex（按既有开发发布授权进行内容复审）
 reviewedAt: "2026-12-19"
 readerUpdates:
   - date: "2026-12-19"
+    note: "本文の「キボ偵察隊」節を12月17日終了済みの過去記録として明記し、開催中1月5日期限への案内を整理しました。"
+  - date: "2026-12-19"
     note: "2027年1月5日メンテ前チェックリストと引き換えコード状況（12/19時点でVer.1.1予告配信日・新コード未発表）への導線を追加しました。"
   - date: "2026-12-19"
     note: "12/17終了項目を整理し、源千代ガチャ（〜1/5）、12/14朝露ログイン衣装、Ver.1.1改善予定（キボ小屋80軒・3秒保護等）を追記しました。"
@@ -212,6 +214,8 @@ readerUpdates:
 
 <span id="日本予告12月3日開始のキボ偵察隊"></span>
 ## 日本「キボ偵察隊」：12月3日～17日の日程と前提
+
+> **2026年12月17日 04:59 終了済み**：以下は告知アーカイブ記録です。現在開催中の期限は[冒頭の1月5日期限一覧](#december-deadlines)をご確認ください。
 
 [11月30日の公式予告](https://x.com/AzurPromilia_JP/status/2127342167895237117)では「キボ偵察隊」が案内されています。以下はその告知に基づく案内です。現在の対象と受取状態はゲーム内で確認してください。原文の開催期間は**2026年12月3日5:00～12月17日4:59**で、別途のタイムゾーン表記はありません。日本版のイベント画面で確認してください。
 

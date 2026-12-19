@@ -1,5 +1,13 @@
 # 当前交付状态
 
+## 2026-12-19 v1.3.1 审计修补：P0 时态/日志同步 + 低风险 P1（`FAQPage` / 术语表 / 来源多语）
+
+基于 `v1.3.0` 全站重审计结果，完成不干扰 `12/24` GSC 观察窗的 P0 与低风险 P1 修补（本地验收通过，提交并推送至 `origin/main`）：
+- **更新日志与过期口径清理（P0）**：[site-updates.json](file:///Users/robert/Documents/AzurPromilia/src/data/site-updates.json) 顶部补齐 `2026-12-19`（`v1.1`–`v1.3`）三语更新记录；更新 [faq.json](file:///Users/robert/Documents/AzurPromilia/src/data/faq.json) 与 [english-faq.json](file:///Users/robert/Documents/AzurPromilia/src/data/english-faq.json) 的 `first-story-event`（`12/17` 改为已结束并切换至源千代）与英文 `character-skill`（更新为 `19` 名角色）；修正 [en/about.astro](file:///Users/robert/Documents/AzurPromilia/src/pages/en/about.astro) 旧 `Dec 17` 表述；同步刷新三语 `resources.md`（rev `23→24`），将正文「奇波侦查队／キボ偵察隊」标注为 `12/17` 已结束历史归档。
+- **`FAQPage` 结构化数据（P1）**：在 [faq.astro](file:///Users/robert/Documents/AzurPromilia/src/pages/[locale]/faq.astro) 与 [en/faq.astro](file:///Users/robert/Documents/AzurPromilia/src/pages/en/faq.astro) 输出完整 `Organization + WebPage + BreadcrumbList + FAQPage` JSON-LD（仅收录 `available` 问答）。
+- **术语表与来源多语补全（P1）**：[terms.json](file:///Users/robert/Documents/AzurPromilia/src/data/terms.json) 由 `33` 项扩至 **`43` 项**（新增 7 名近期角色 + `妖影斬り`、`修行中`、`沃土`）；[sources.json](file:///Users/robert/Documents/AzurPromilia/src/data/sources.json) 补齐最后 **`2` 条 `ja` 与 `15` 条 `en`** 本地化元数据（未改动任何 `checkedAt`），实现 `178/178` 已核验来源三语元数据 100% 完备。
+- **测试与本地全量验收**：更新 [localization-completion.spec.ts](file:///Users/robert/Documents/AzurPromilia/tests/browser/localization-completion.spec.ts)（`33→43`）；`content:status`（`60/60` 可发布，`0` 待审／待同步，`178/182` 来源）、`astro check`（`0 errors`、`0 warnings`）、单元测试 `81/81`（含 `site-verification.test.mjs` `7/7`）、Playwright **`232/232`**、`build:release`（生产模式 `188` HTML 页）、`audit:copy`（`passed: true`，`failed: []`）。
+
 ## 2026-12-19 v1.3.0：全站角色／系统闭环与 `1/5` 截止清账清单（本地验收通过，发布上线）
 
 依据 2026-12-19 直接抓取核对的 AppMedia 实装攻略（`src/data/sources.json` 新增 4 条 `2026-12-19` 已核验来源：`jp-appmedia-falanta-2026-12-19`、`jp-appmedia-mitty-2026-12-19`、`jp-appmedia-katal-2026-12-19`、`jp-appmedia-codes-2026-12-19`，未改动任何既有来源的 `checkedAt`），完成 `v1.3.0` 全站内容闭环（提交并推送至 `origin/main`）：
