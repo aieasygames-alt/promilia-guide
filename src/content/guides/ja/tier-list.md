@@ -28,12 +28,17 @@ sourceRefs:
   - jp-appmedia-falanta-2026-12-19
   - jp-appmedia-mitty-2026-12-19
   - jp-appmedia-katal-2026-12-19
+  - jp-appmedia-nebulion-2026-12-19
+  - jp-appmedia-gokukimen-2026-12-19
+  - jp-appmedia-kokuhakumuan-2026-12-19
+  - jp-appmedia-mukakyubi-2026-12-19
+  - jp-appmedia-giganshaura-2026-12-19
   - cn-standard-character-pool-2026-12-06
 claimRefs: []
 claimRevisions: {}
-sourceRevision: 4
+sourceRevision: 5
 translationStatus: "published"
-translatedFromRevision: 4
+translatedFromRevision: 5
 reviewer: "Codex（編集・多言語確認済み、独立した実機検証は含みません）"
 reviewedAt: "2026-12-19"
 aliases:
@@ -53,6 +58,8 @@ order: 7
 minutes: 10
 revisions:
   - date: "2026-12-19"
+    note: "新設のネビュリオン・獄鬼面・黒白無安・夢華の九尾・ギガンシャウラの個別攻略リンクを追加。"
+  - date: "2026-12-19"
     note: "新設のファランタ・ミィティ・カタル個別攻略ページへのリンクを追加し、SS〜A評価および源千代ガチャPU枠を網羅。"
   - date: "2026-12-19"
     note: "新設のルビーナ・モーレン・ノノ・ペイペイ個別攻略ページへのリンクを追加。"
@@ -62,6 +69,8 @@ revisions:
     note: "役割別の最強キャラ評価・5大おすすめパーティ編成・12/17源千代実装への連携ガイドを新規公開。"
 checklist: []
 readerUpdates:
+  - date: "2026-12-19"
+    note: "主力戦闘キボ5体（ネビュリオン・獄鬼面・黒白無安・夢華の九尾・ギガンシャウラ）の個別攻略ページへのリンクを追加しました。"
   - date: "2026-12-19"
     note: "ファランタ・ミィティ・カタルの個別攻略リンクを追加し、SS〜A評価と源千代ガチャ星4PUがすべて確認できるようになりました。"
   - date: "2026-12-19"
@@ -101,8 +110,8 @@ AppMediaの評価基準では、**パーティの軸となる主力アタッカ�
 ## 主力・序盤のおすすめ6大パーティ編成
 
 1. **源千代 軸（闇・爆発編成：無凸／1凸で分岐）**
-   - **無凸おすすめ：`源千代 ＋ キャスベル ＋ ルルカ`**（キボ：ネビュリオン／獄鬼面／黒白無安）。無凸時の会心率不足を[ルルカ](/ja/characters/luruka/)で補います。
-   - **1凸以上おすすめ：`源千代 ＋ キャスベル ＋ 蘭香子`**（キボ：[ナイトフォール](/ja/kibo/vespervamp/)／獄鬼面／黒白無安）。1凸で会心率+30%を得られるため会心溢れを避け、[蘭香子](/ja/characters/lanko/)の闇刻印＋バフで火力を伸ばします。代用は同時PU星4の[ノノ](/ja/characters/nono/)（ブレイク）や[カタル](/ja/characters/katal/)（シールド）。
+   - **無凸おすすめ：`源千代 ＋ キャスベル ＋ ルルカ`**（キボ：[ネビュリオン](/ja/kibo/nebulion/)／[獄鬼面](/ja/kibo/gokukimen/)／[黒白無安](/ja/kibo/kokuhakumuan/)）。無凸時の会心率不足を[ルルカ](/ja/characters/luruka/)で補います。
+   - **1凸以上おすすめ：`源千代 ＋ キャスベル ＋ 蘭香子`**（キボ：[ナイトフォール](/ja/kibo/vespervamp/)／[獄鬼面](/ja/kibo/gokukimen/)／[黒白無安](/ja/kibo/kokuhakumuan/)）。1凸で会心率+30%を得られるため会心溢れを避け、[蘭香子](/ja/characters/lanko/)の闇刻印＋バフで火力を伸ばします。代用は同時PU星4の[ノノ](/ja/characters/nono/)（ブレイク）や[カタル](/ja/characters/katal/)（シールド）。
 2. **塗山小玉 軸（風・光EX編成）：`塗山小玉 ＋ 主人公 ＋ メイプル`**
    - **回し方と代用**：[主人公](/ja/characters/protagonist/)の刻印供給と[メイプル](/ja/characters/maple/)の光刻印で[塗山小玉](/ja/characters/xiaoyu/)のEX攻撃を最大化する定番編成。メイプル未所持なら、集敵と回復・風ダメバフを併せ持つ[メーツァ](/ja/characters/metsa/)が有力な代用候補です。
    - **キボ・装備例**：モルフォーレ＋フログレーミ系、装備は[大空の調べ・破陣の勇志](/ja/systems/equipment/)を優先。
@@ -110,11 +119,11 @@ AppMediaの評価基準では、**パーティの軸となる主力アタッカ�
    - **回し方と特徴**：[ルルカ](/ja/characters/luruka/)が水刻印と会心支援を供給し、[アビィ](/ja/characters/abby/)で敵をブレイクさせると、重撃第3形態の「ブレイク中・EX以外の被ダメ増加」が[シャル](/ja/characters/charle/)の強化投げ槍にかみ合います。
    - **キボ例**：イエローアルビ ＋ アズドラーン ＋ [アマルテイア](/ja/kibo/amalthea/)。
 4. **ルビーナ 軸（火・雷編成）：`ルビーナ ＋ 主人公 ＋ キャスベル`**
-   - **特徴と代用**：[ルビーナ](/ja/characters/rubina/)は刻印消費が重すぎず編成自由度が高め。星閃・星極スキルで使う雷の刻印は[キャスベル](/ja/characters/cathbelle/)やキボで補います。代用は高難度向け破壊役の[ファランタ](/ja/characters/falanta/)、または雷刻印を豊富に出せる[ミィティ](/ja/characters/mitty/)。
+   - **特徴と代用**：[ルビーナ](/ja/characters/rubina/)は刻印消費が重すぎず編成自由度が高め。星閃・星極スキルで使う雷の刻印は[キャスベル](/ja/characters/cathbelle/)やキボで補います。代用は高難度向け破壊役の[ファランタ](/ja/characters/falanta/)、または雷刻印を豊富に出せる[ミィティ](/ja/characters/mitty/)。火の刻印支援キボは[夢華の九尾](/ja/kibo/mukakyubi/)が定番です。
 5. **モーレン 軸（雷刻印編成）：`モーレン ＋ ミィティ ＋ キャスベル`**
    - **特徴と代用**：[モーレン](/ja/characters/moren/)は雷刻印の消費量に応じた出力が核。[ミィティ](/ja/characters/mitty/)で雷刻印を継続供給し、キャスベルでブレイクを狙います。耐久が欲しい場合はキャスベルを[メーツァ](/ja/characters/metsa/)へ入れ替える案もあります。
 6. **テララ 軸（星4中心・自己回復編成）：`テララ ＋ 寒悠悠 ＋ メーツァ`**
-   - **特徴**：星5アタッカーが揃う前の序盤〜中盤では、炎舞状態で強靭と毎段HP回復を回せる[テララ](/ja/characters/terara/)を軸に、寒悠悠とメーツァ（未所持なら[アニス](/ja/characters/anais/)）で固めると事故なく進めやすくなります。
+   - **特徴**：星5アタッカーが揃う前の序盤〜中盤では、炎舞状態で強靭と毎段HP回復を回せる[テララ](/ja/characters/terara/)を軸に、寒悠悠とメーツァ（未所持なら[アニス](/ja/characters/anais/)）で固めると事故なく進めやすくなります。なお[ペイペイ](/ja/characters/peipei/)／[ノノ](/ja/characters/nono/)中心の地編成では[ギガンシャウラ](/ja/kibo/giganshaura/)が有力候補です。
 
 ## 源千代実装後の恒常星5交換・アニマ方針
 

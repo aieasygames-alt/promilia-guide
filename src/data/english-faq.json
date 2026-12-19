@@ -74,6 +74,16 @@
         "answer": {
           "en": "No. The language selector changes the guide text. The game edition, publisher, client and account determine the service you use. SEA’s announced English interface and the future English release do not establish English or Chinese text in Japan’s client."
         }
+      },
+      {
+        "id": "ps5-steam-status",
+        "contentId": "platforms",
+        "question": {
+          "en": "Is Azur Promilia available on PS5, PS4, or Steam?"
+        },
+        "answer": {
+          "en": "No. Current live regional services run on Windows PC (regional official launchers), Android, iOS, and China HarmonyOS. As of December 19, 2026, no PS5, PS4, Steam, or native Mac client has been officially announced; macOS browser access applies only to China’s separate cloud gaming service. Rely on official regional announcements rather than third-party store listings."
+        }
       }
     ]
   },
@@ -189,6 +199,26 @@
         },
         "answer": {
           "en": "No. Login, exploration, tasks and web rewards have different dates, eligibility and ticket types, and advertised totals can overlap. Count only eligible rewards you can claim, separate beginner, standard and limited tickets, and keep one-time rewards apart from recurring income."
+        }
+      },
+      {
+        "id": "chiyo-banner-teams",
+        "contentId": "banner-schedule",
+        "question": {
+          "en": "Should I pull Gen Chiyo, and how do 0-dupe vs 1-dupe teams differ?"
+        },
+        "answer": {
+          "en": "Japan’s active Gen Chiyo banner (焔心を秘めし刀) and signature Anima banner (孤剣は鞘へ / 妖影斬り) run through January 5, 2027 (90/80 pity carryover). Gen Chiyo enters as AppMedia’s #1 SS Dark burst carry: at 0 dupes, run Gen Chiyo + Cathbelle + Luruka (Kibo: Nebulion, Gokukimen, Kokuhaku Muan) to cover CRIT Rate; at 1 dupe+ (+30% CRIT Rate), swap Luruka for Lanko to maximize Dark mark uptime without overcapping CRIT."
+        }
+      },
+      {
+        "id": "v11-update-preview",
+        "contentId": "resources",
+        "question": {
+          "en": "What is in the Ver.1.1 optimization preview, and are there new codes?"
+        },
+        "answer": {
+          "en": "The December 14 developer preview outlined Ver.1.1 goals including combat-feel adjustments, capture and ranch quality-of-life updates, and performance/crash fixes. As of December 19, 2026, no official Ver.1.1 release date, livestream schedule, or new redeem code has been announced beyond Japan’s AZPR1126 (expires November 26, 2027 at 23:59). Track official notices alongside our January 5 pre-maintenance checklist."
         }
       }
     ]
@@ -482,6 +512,36 @@
         },
         "answer": {
           "en": "Check the specific multiplayer mode and official regional notices for co-op eligibility and shared reward rules before planning co-op runs."
+        }
+      },
+      {
+        "id": "selector-skip-peipei",
+        "contentId": "reroll",
+        "question": {
+          "en": "Who should I pick with the standard 5★ selector, and why skip Peipei or 修行中?"
+        },
+        "answer": {
+          "en": "Peipei (ペイペイ) and her signature 5★ Anima 修行中 are both obtainable free via the 小さな侠客育成 event, so do not spend a standard selector on either. If you pulled Gen Chiyo, AppMedia’s December 18 guide ranks Lanko first (or Luruka if running 0-dupe without a CRIT buffer). Otherwise prioritize Rubina, Cathbelle, Luruka, or Moren by roster gap, and compare Anima picks against the Battle Pass 破壊大王."
+        }
+      },
+      {
+        "id": "farm-expand-soil",
+        "contentId": "home",
+        "question": {
+          "en": "How do I level up my farm, unlock Fertile Soil (沃土), and avoid 0-XP crops?"
+        },
+        "answer": {
+          "en": "Per Japan’s AppMedia farm guides, avoid fiber crops (繊維) when actively leveling your farm because harvesting them grants 0 farm XP; focus on higher-XP crops and orders instead. Fertile Soil (沃土)—dedicated 1×1 plots for fruit trees such as 星満の果樹—unlocks at Farm Lv.18 with 4 initial plots and adds +4 plots every 4 levels thereafter. Confirm exact localized labels in your client."
+        }
+      },
+      {
+        "id": "kibo-training-priority",
+        "contentId": "kibo-guide",
+        "question": {
+          "en": "What order should I upgrade Kibo: level/evolution, Origin Vein, Bond, or factors?"
+        },
+        "answer": {
+          "en": "Focus resources on active combat partners and planned mounts rather than spreading berries thinly. Per AppMedia’s December 18 guide: prioritize (1) Level & Evolution first (check target form and saddle rules before evolving), (2) Origin Vein (源脈) and Bond Level for long-term main Kibo, and (3) Potential & Factors only after locking in your permanent combat, Kibo Fight, mount, or farm individuals."
         }
       }
     ]

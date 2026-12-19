@@ -1,5 +1,13 @@
 # 当前交付状态
 
+## 2026-12-19 v1.4.0 内容扩展包（P2，本地验收通过，发布上线）
+
+依据 2026-12-19 直接抓取核对的 AppMedia 个体页面（`src/data/sources.json` 新增 5 条 `2026-12-19` 已核验来源：`jp-appmedia-nebulion-2026-12-19`、`jp-appmedia-gokukimen-2026-12-19`、`jp-appmedia-kokuhakumuan-2026-12-19`、`jp-appmedia-mukakyubi-2026-12-19`、`jp-appmedia-giganshaura-2026-12-19`，未改动任何既有来源的 `checkedAt`），完成 P2 内容扩展包：
+- **5 只主力战斗奇波三语实用详情上线（实用奇波 `10→15`，奇波图鉴 `11→16`，全语种实用实体详情 `29→34`）**：新增 **ネビュリオン（`nebulion`，No.199）**、**狱鬼面（`gokukimen`，No.159）**、**黑白无安（`kokuhakumuan`，No.123）**、**梦华九尾（`mukakyubi`，No.183）** 与 **ギガンシャウラ（`giganshaura`，No.162）** 各 5 节完整实用攻略（同步写入 `entities.ts`、`english-entities.json`、`entity-wiki-meta.ts`、`KiboGuideIndex.astro` 与 `en/index.astro`）；`entity-wiki-meta.ts` 新增 `'land'` 坐骑类型，`KiboGuideIndex.astro` 属性筛选补齐 `fire`、`lightning`、`earth`。
+- **三语指南互链、术语表与更新日志**：`tier-list.md`（rev `4→5`）与 `kibo-guide.md`（rev `23→24`）接通 5 只新奇波内链（保持原 `title`/`description` 不变以保护 `12/24` GSC 观察窗）；`terms.json` 增至 **`48` 项**；`site-updates.json` 顶部同步更新至 `v1.1–v1.4`。
+- **三语 FAQ 热搜问答扩充**：`faq.json`（`zh-hans`/`ja`：`33→38`）新增源千代配队、常驻自选避开佩佩与「修行中」、Ver.1.1 优化预告与兑换码、农园扩建与 Lv.18 沃土、奇波养成优先级；`english-faq.json`（`en`：`39→45`）同步新增上述 5 条及 `ps5-steam-status`（PS5/PS4/Steam 现状）。
+- **测试与本地全量验收**：同步更新 9 个测试文件；`content:status`（`60/60` 可发布，`0` 待审／待同步，来源 `183/187` 已核验，事实 `40/43` 已核验）、`content:coverage`（三语 `publishedPracticalEntityDetails: 34`）、`astro check`（`0 errors`、`0 warnings`）、单元测试 `81/81`（含 `site-verification.test.mjs` `7/7`）、Playwright **`232/232`**、`build:release`（生产模式 `203` HTML 页、Pagefind `3` 语种 / `187` 页 / `57084` 词）、`FAQPage` JSON-LD 数量校验（`38`/`38`/`45`）、`audit:copy`（`passed: true`，`failed: []`）。
+
 ## 2026-12-19 v1.3.1 审计修补：P0 时态/日志同步 + 低风险 P1（`FAQPage` / 术语表 / 来源多语）
 
 基于 `v1.3.0` 全站重审计结果，完成不干扰 `12/24` GSC 观察窗的 P0 与低风险 P1 修补（本地验收通过，提交并推送至 `origin/main`）：

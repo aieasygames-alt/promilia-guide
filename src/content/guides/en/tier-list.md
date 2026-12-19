@@ -28,12 +28,17 @@ sourceRefs:
   - jp-appmedia-falanta-2026-12-19
   - jp-appmedia-mitty-2026-12-19
   - jp-appmedia-katal-2026-12-19
+  - jp-appmedia-nebulion-2026-12-19
+  - jp-appmedia-gokukimen-2026-12-19
+  - jp-appmedia-kokuhakumuan-2026-12-19
+  - jp-appmedia-mukakyubi-2026-12-19
+  - jp-appmedia-giganshaura-2026-12-19
   - cn-standard-character-pool-2026-12-06
 claimRefs: []
 claimRevisions: {}
-sourceRevision: 4
+sourceRevision: 5
 translationStatus: "published"
-translatedFromRevision: 4
+translatedFromRevision: 5
 reviewer: "Codex (publication authorized December 19; editorial and translation checks, no independent gameplay or human language review)"
 reviewedAt: "2026-12-19"
 aliases:
@@ -52,6 +57,8 @@ order: 7
 minutes: 10
 revisions:
   - date: "2026-12-19"
+    note: "Added links to five new core combat Kibo guides: Nebulion, Gokukimen, Kokuhaku Muan, Muka Kyubi, and Giganshaura."
+  - date: "2026-12-19"
     note: "Added links to the new Faridah, Mitty, and Katal practical character guides, completing SS–A and active Chiyo banner coverage."
   - date: "2026-12-19"
     note: "Added links to the new Rubina, Moren, Nono, and Peipei practical character guides."
@@ -61,6 +68,8 @@ revisions:
     note: "Published three-language role tiers, five attributed team templates, and Dec 17 Gen Chiyo selector planning."
 checklist: []
 readerUpdates:
+  - date: "2026-12-19"
+    note: "Linked dedicated Kibo guides for Nebulion, Gokukimen, Kokuhaku Muan, Muka Kyubi, and Giganshaura."
   - date: "2026-12-19"
     note: "Linked dedicated practical guides for Faridah, Mitty, and Katal, completing SS–A and active Chiyo banner coverage."
   - date: "2026-12-19"
@@ -100,18 +109,18 @@ AppMedia weighs three priorities: **team-defining main attackers**, **versatile 
 ## Six Proven Team Compositions & Substitutes
 
 1. **Gen Chiyo Dark Burst (0-dupe vs 1-dupe split)**
-   - **0-dupe: `Gen Chiyo + Cathbelle + Luruka`** (Kibo: ネビュリオン + 獄鬼面 + 黒白無安). [Luruka](/en/characters/luruka/) patches tight 0-dupe CRIT Rate while keeping the team alive.
-   - **1-dupe+: `Gen Chiyo + Cathbelle + Lanko`** (Kibo: [ナイトフォール](/en/kibo/vespervamp/) + 獄鬼面 + 黒白無安). Dupe 1 adds up to +30% CRIT Rate, so swapping to [Lanko](/en/characters/lanko/) avoids overcapping CRIT and maximizes Dark mark uptime. Substitute 4★ [Nono](/en/characters/nono/) for Cathbelle or [Katal](/en/characters/katal/) for shield comfort if needed.
+   - **0-dupe: `Gen Chiyo + Cathbelle + Luruka`** (Kibo: [ネビュリオン](/en/kibo/nebulion/) + [獄鬼面](/en/kibo/gokukimen/) + [黒白無安](/en/kibo/kokuhakumuan/)). [Luruka](/en/characters/luruka/) patches tight 0-dupe CRIT Rate while keeping the team alive.
+   - **1-dupe+: `Gen Chiyo + Cathbelle + Lanko`** (Kibo: [ナイトフォール](/en/kibo/vespervamp/) + [獄鬼面](/en/kibo/gokukimen/) + [黒白無安](/en/kibo/kokuhakumuan/)). Dupe 1 adds up to +30% CRIT Rate, so swapping to [Lanko](/en/characters/lanko/) avoids overcapping CRIT and maximizes Dark mark uptime. Substitute 4★ [Nono](/en/characters/nono/) for Cathbelle or [Katal](/en/characters/katal/) for shield comfort if needed.
 2. **Tushan Xiaoyu Wind/Light EX: `Xiaoyu + Protagonist + Maple`**
    - **Loop & substitute**: [Protagonist](/en/characters/protagonist/) and [Maple](/en/characters/maple/) feed Wind and Light marks into [Xiaoyu’s](/en/characters/xiaoyu/) EX bursts. If you lack Maple, substitute [Metsa](/en/characters/metsa/) for grouping, healing, and Wind buffs. Gear priority: [大空の調べ and 破陣の勇志](/en/systems/equipment/).
 3. **Charle Water Break: `Charle + Abby + Luruka`**
    - **Loop & synergy**: [Luruka](/en/characters/luruka/) generates Water marks and off-field healing/CRIT buffs, [Abby](/en/characters/abby/) breaks stance with her 3rd heavy attack (increasing enemy non-EX damage taken while broken), and [Charle](/en/characters/charle/) fires empowered non-EX spear bursts. Kibo example: イエローアルビ + アズドラーン + [Amalthea](/en/kibo/amalthea/).
 4. **Rubina Fire/Thunder: `Rubina + Protagonist + Cathbelle`**
-   - **Flexibility & substitutes**: Low mark drain leaves room for substitutes—swap [Cathbelle](/en/characters/cathbelle/) for [Faridah](/en/characters/falanta/) in tough Break fights or [Mitty](/en/characters/mitty/) for extra Thunder marks during daily farming.
+   - **Flexibility & substitutes**: Low mark drain leaves room for substitutes—swap [Cathbelle](/en/characters/cathbelle/) for [Faridah](/en/characters/falanta/) in tough Break fights or [Mitty](/en/characters/mitty/) for extra Thunder marks during daily farming. For Fire mark support, see [Muka Kyubi](/en/kibo/mukakyubi/).
 5. **Moren Thunder Loop: `Moren + Mitty + Cathbelle`**
    - **Loop & substitute**: [Mitty](/en/characters/mitty/) supplies consistent Thunder marks for [Moren](/en/characters/moren/) while Cathbelle handles Break; swap Cathbelle for [Metsa](/en/characters/metsa/) when you need healing.
 6. **Terara Comfort / Starter: `Terara + Han Youyou + Metsa`**
-   - **When to use**: Before pulling multiple five-star carries, four-star [Terara](/en/characters/terara/) carries comfortably using her interrupt-resistant, self-healing 炎舞 heavy attacks alongside [Metsa](/en/characters/metsa/) (or [Anais](/en/characters/anais/) for healing).
+   - **When to use**: Before pulling multiple five-star carries, four-star [Terara](/en/characters/terara/) carries comfortably using her interrupt-resistant, self-healing 炎舞 heavy attacks alongside [Metsa](/en/characters/metsa/) (or [Anais](/en/characters/anais/) for healing). For Earth teams such as [Peipei](/en/characters/peipei/) and [Nono](/en/characters/nono/), check [Giganshaura](/en/kibo/giganshaura/).
 
 ## Live Gen Chiyo & Selector Planning
 

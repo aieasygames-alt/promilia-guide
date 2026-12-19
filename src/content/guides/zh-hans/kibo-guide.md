@@ -55,7 +55,12 @@ sourceRefs:
   - kr-community-egg-card-2026-11-27
   - tc-community-weekly-materials-2026-11-28
   - jp-appmedia-kibo-training-2026-12-19
-sourceRevision: 23
+  - jp-appmedia-nebulion-2026-12-19
+  - jp-appmedia-gokukimen-2026-12-19
+  - jp-appmedia-kokuhakumuan-2026-12-19
+  - jp-appmedia-mukakyubi-2026-12-19
+  - jp-appmedia-giganshaura-2026-12-19
+sourceRevision: 24
 translationStatus: published
 aliases:
   - 奇波资质
@@ -87,6 +92,8 @@ related:
 order: 13
 minutes: 15
 revisions:
+  - date: "2026-12-19"
+    note: "补充ネビュリオン、狱鬼面、黑白无安、梦华九尾、ギガンシャウラ五只主力战斗奇波独立攻略入口。"
   - date: "2026-12-16"
     note: "新增「专属奇波（専用キボ）」机制与夏儿羁绊解锁ロイレー实例，区分羁绊专属与野外捕获。"
   - date: "2026-12-13"
@@ -156,6 +163,8 @@ claimRevisions:
 reviewer: "Codex (December 9 content update; editorial and translation checks; no independent gameplay or human language review)"
 reviewedAt: "2026-12-19"
 readerUpdates:
+  - date: "2026-12-19"
+    note: "新增ネビュリオン、狱鬼面、黑白无安、梦华九尾、ギガンシャウラ五只主力战斗奇波的直达攻略链接。"
   - date: "2026-12-19"
     note: "新增奇波 6 大养成要素优先级表（升级进化→源脉与羁绊→潜能与因子）及奇波对决投入范围说明。"
   - date: "2026-12-16"
@@ -457,6 +466,13 @@ readerUpdates:
 | **潜能 / 因子** | ★★★☆☆ | 个体专属加成与被动词条；建议等确定用于主队战斗、**奇波对决（キボファイト）**、骑乘或家园分工后再重点投入，因子变异可与日常刷体并行 |
 
 关于百度/日文常搜的「资质皇冠（王冠）能否提升」「因子最佳词条」「异色/闪光概率」，各区服具体上限、重置材料与出现概率均以游戏内奇波养成界面与当前公告为准，本页不推测未公布的固定概率。
+
+**常用主力战斗奇波直达攻略**：
+- [ネビュリオン（No.199）](/zh-hans/kibo/nebulion/)：周一／周四芽吹の谷珍种或「天道の余塵」选蛋，暗伤 +14% 与全队暗攻增益。
+- [狱鬼面（No.159）](/zh-hans/kibo/gokukimen/)：笑般若→Lv.40憤怨坊→Lv.60进化专属，暗属性破韧效率 +25%。
+- [黑白无安（No.123）](/zh-hans/kibo/kokuhakumuan/)：弗利斯捕获或小黒小白 Lv.60 进化，全队常驻暴击率 +9.5% 与暗刻印。
+- [梦华九尾（No.183）](/zh-hans/kibo/mukakyubi/)：青華の幼狐→Lv.40綺華の霊狐→Lv.60进化，火刻印供给与「縁」9 层火伤增益。
+- [ギガンシャウラ（No.162）](/zh-hans/kibo/giganshaura/)：芽吹の谷捕获或「百戦錬磨の栄章」进化，陆行速度 690–907 与地系爆发。
 
 ## 选哪只奇波：先看你需要的用途
 

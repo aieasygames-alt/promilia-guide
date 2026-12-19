@@ -4780,5 +4780,135 @@
         "publisher": "AppMedia"
       }
     }
+  },
+  {
+    "id": "jp-appmedia-nebulion-2026-12-19",
+    "title": "AppMedia：ネビュリオン（No.199）出现条件、选择蛋、暗属性增益与技能",
+    "url": "https://appmedia.jp/azurpromilia/80610046",
+    "kind": "community",
+    "publisher": "AppMedia",
+    "publishedAt": "2026-12-19",
+    "checkedAt": "2026-12-19",
+    "gameVersion": "公测后 / 2026-12-19核对",
+    "gameRegion": "日本版（第三方攻略）",
+    "status": "verified",
+    "excerpt": "ネビュリオン（No.199・闇/雷・成熟期・マウント不可、2026-12-19 18:57更新）。作業適性：元素20〜45／採鉱20〜45／鍛造20〜45、牧場：獣霊の角／ふわふわの綿毛。特性「幽闇のオーラ」特殊スキル後に自身とパートナーの闇与ダメ+14%（15秒）、「カオスネビュラ」20%で毒/裂傷/凍結/麻痺をランダム付与。特殊スキル「ネビュラバースト」（CT18秒）：ミサイル10発×77.3%＋渦最大773.1%（「暗黒星雲」闇被ダメ+0.8%×10層・12秒）＋爆発386.4%、闇味方攻撃力+1.5%（基礎攻撃100毎+0.2%、最大+7.5%・16秒）。入手：芽吹の谷の珍種（月・木曜限定、マップ最大1体、候補10か所）または資源交換「天道の余塵」の恒光のタマゴ・選択→「恒光のネビュリオンのタマゴ」で確定孵化。",
+    "note": "2026-12-19 核对 AppMedia 个体页：整理周一/周四珍种刷新、天道の余塵选蛋与暗属性增伤/易伤技能。",
+    "evidenceFile": "plans/CURRENT-STATUS.md",
+    "localized": {
+      "ja": {
+        "title": "AppMedia：ネビュリオン（No.199）の出現場所・選択タマゴ・スキル",
+        "note": "2026年12月19日確認。芽吹の谷の月・木曜限定珍種（候補10か所）、恒光のネビュリオンのタマゴ、闇与ダメ+14%と攻撃バフを参照。"
+      },
+      "en": {
+        "title": "AppMedia: Nebulion (ネビュリオン / No.199) spawn, egg & Dark buff skills",
+        "note": "Source checked December 19, 2026. Covers Mon/Thu rare spawns in 芽吹の谷 (10 spots), 恒光のネビュリオンのタマゴ exchange, +14% Dark DMG trait, and ATK/vulnerability skill.",
+        "publisher": "AppMedia"
+      }
+    }
+  },
+  {
+    "id": "jp-appmedia-gokukimen-2026-12-19",
+    "title": "AppMedia：狱鬼面（獄鬼面 / No.159）进化路线、暗属性破韧增伤与技能",
+    "url": "https://appmedia.jp/azurpromilia/80625100",
+    "kind": "community",
+    "publisher": "AppMedia",
+    "publishedAt": "2026-12-19",
+    "checkedAt": "2026-12-19",
+    "gameVersion": "公测后 / 2026-12-19核对",
+    "gameRegion": "日本版（第三方攻略）",
+    "status": "verified",
+    "excerpt": "獄鬼面（No.159・闇/火・成熟期・マウント不可、2026-12-19 18:58更新）。作業適性：鍛造10〜70／元素10〜70。特性「闇炎の侵蝕」ダメージ毎攻撃+0.5%＆敵の闇・火被ダメ+0.4%（最大10層・10秒）、「幽剣」刻印1つ毎自身の会心ダメ+2.2%（最大10層）。特殊スキル「獄炎一閃」（CT24秒）：732%＋1098.1%闇ダメージ、命中した敵に「闇属性ブレイク効率アップ・中」（闇被ブレイク効率+25%・16秒）。入手：進化のみ（笑般若→Lv.40憤怨坊→Lv.60獄鬼面）。",
+    "note": "2026-12-19 核对 AppMedia 个体页：整理三段进化路线、闇炎の侵蝕叠层与闇属性破韧效率+25%技能。",
+    "evidenceFile": "plans/CURRENT-STATUS.md",
+    "localized": {
+      "ja": {
+        "title": "AppMedia：獄鬼面（No.159）の進化ルート・闇ブレイク支援・スキル",
+        "note": "2026年12月19日確認。笑般若→憤怨坊→獄鬼面の進化入手、闇炎の侵蝕、闇被ブレイク効率+25%の特殊スキルを参照。"
+      },
+      "en": {
+        "title": "AppMedia: Gokukimen (獄鬼面 / No.159) evolution & Dark Break debuff",
+        "note": "Source checked December 19, 2026. Covers evolution-only route (笑般若→憤怨坊→獄鬼面), stacking Dark/Fire debuff trait, and +25% Dark Break efficiency skill.",
+        "publisher": "AppMedia"
+      }
+    }
+  },
+  {
+    "id": "jp-appmedia-kokuhakumuan-2026-12-19",
+    "title": "AppMedia：黑白无安（黒白無安 / No.123）捕获进化、全队暴击率与暗刻印技能",
+    "url": "https://appmedia.jp/azurpromilia/80624986",
+    "kind": "community",
+    "publisher": "AppMedia",
+    "publishedAt": "2026-12-19",
+    "checkedAt": "2026-12-19",
+    "gameVersion": "公测后 / 2026-12-19核对",
+    "gameRegion": "日本版（第三方攻略）",
+    "status": "verified",
+    "excerpt": "黒白無安（No.123・闇・成熟期・マウント不可、2026-12-19 18:51更新）。作業適性：手作業40〜60／元素40〜60、牧場：凝結した晶核／秘文の円盤。特性「幽火」味方全員の会心率+9.5%。特殊スキル「吸魂結界」（CT24秒）：範囲88.5%闇ダメージ、味方全員の会心ダメ+1.5%（基礎会心率10%毎+0.9%、最大+7.5%・16秒）＆闇の刻印を1つ付与。入手：フリスで野生捕獲、または小黒小白をLv.60で進化。",
+    "note": "2026-12-19 核对 AppMedia 个体页：整理弗利斯捕获/Lv.60进化、全队+9.5%暴击率特性与吸魂結界暗刻印辅助。",
+    "evidenceFile": "plans/CURRENT-STATUS.md",
+    "localized": {
+      "ja": {
+        "title": "AppMedia：黒白無安（No.123）の出現場所・進化・会心支援スキル",
+        "note": "2026年12月19日確認。フリス捕獲・小黒小白Lv.60進化、全体会心率+9.5%の幽火、闇の刻印付与の吸魂結界を参照。"
+      },
+      "en": {
+        "title": "AppMedia: Kokuhaku Muan (黒白無安 / No.123) capture, CRIT aura & Dark mark",
+        "note": "Source checked December 19, 2026. Covers フリス capture / 小黒小白 Lv.60 evolution, +9.5% party CRIT Rate trait, and Dark mark + CRIT DMG skill.",
+        "publisher": "AppMedia"
+      }
+    }
+  },
+  {
+    "id": "jp-appmedia-mukakyubi-2026-12-19",
+    "title": "AppMedia：梦华九尾（夢華の九尾 / No.183）进化路线、火刻印与「縁」叠层技能",
+    "url": "https://appmedia.jp/azurpromilia/80625199",
+    "kind": "community",
+    "publisher": "AppMedia",
+    "publishedAt": "2026-12-19",
+    "checkedAt": "2026-12-19",
+    "gameVersion": "公测后 / 2026-12-19核对",
+    "gameRegion": "日本版（第三方攻略）",
+    "status": "verified",
+    "excerpt": "夢華の九尾（No.183・火/風・成熟期・マウント不可、2026-12-19 18:51更新）。作業適性：点火10〜70、牧場：獣霊の角／ふわふわの綿毛。特性「引火体質」ダメージ時10%で燃焼付与（毎秒4%火・16秒）、「繋がる縁」スキル発動毎味方全員に「縁」（火ダメ+0.3%、基礎EX強度100毎+0.2%、最大3%/層・16秒、9層で「繋がる縁」追加+5%）。特殊スキル「緋霞熾炎」（CT18秒）：炎9×180.9%火ダメージ＋火の刻印1＆「縁」3層付与、「繋がる縁」中は追加3発×251.3%。入手：青華の幼狐→Lv.40綺華の霊狐→Lv.60夢華の九尾。",
+    "note": "2026-12-19 核对 AppMedia 个体页：整理九尾三段进化、縁叠层火伤增幅与火刻印供给机制。",
+    "evidenceFile": "plans/CURRENT-STATUS.md",
+    "localized": {
+      "ja": {
+        "title": "AppMedia：夢華の九尾（No.183）の進化・火刻印と「縁」支援スキル",
+        "note": "2026年12月19日確認。青華の幼狐からの二段進化、縁最大9層＆繋がる縁の火属性支援、点火10〜70適性を参照。"
+      },
+      "en": {
+        "title": "AppMedia: Muka Kyubi (夢華の九尾 / No.183) evolution & Fire mark support",
+        "note": "Source checked December 19, 2026. Covers evolution from 青華の幼狐, Fire mark supply, 縁 stacking Fire DMG buff, and Ignition 10–70 rating.",
+        "publisher": "AppMedia"
+      }
+    }
+  },
+  {
+    "id": "jp-appmedia-giganshaura-2026-12-19",
+    "title": "AppMedia：ギガンシャウラ（No.162）捕获进化、陆行坐骑速度与地系爆发",
+    "url": "https://appmedia.jp/azurpromilia/80625109",
+    "kind": "community",
+    "publisher": "AppMedia",
+    "publishedAt": "2026-12-19",
+    "checkedAt": "2026-12-19",
+    "gameVersion": "公测后 / 2026-12-19核对",
+    "gameRegion": "日本版（第三方攻略）",
+    "status": "verified",
+    "excerpt": "ギガンシャウラ（No.162・地・完全体・陸上マウント、2026-12-19 18:51更新）。速度：基礎690〜825（心得+5%：724〜866、星識Lv.60心得+10%：759〜907）。作業適性：採鉱25〜40／伐採25〜40、牧場：鱗光の薄膜／幽光の鱗。特性「熟練ハンター」ブレイク中攻撃+15%、「剣闘士」ボス攻撃+10%。特殊スキル「ギガンドスマッシュ」（CT24秒）：自身と地パートナー攻撃+1.5%（基礎攻撃100毎+0.2%、最大+7.5%・16秒）後に最大1995.3%地ダメージ。入手：芽吹の谷捕獲またはアイロ→Lv.40トリマンダ→Lv.60＋百戦錬磨の栄章×1で進化。",
+    "note": "2026-12-19 核对 AppMedia 个体页：整理芽吹の谷捕获/百戦錬磨の栄章进化、陆行坐骑690–907速度与地属性高倍率爆发。",
+    "evidenceFile": "plans/CURRENT-STATUS.md",
+    "localized": {
+      "ja": {
+        "title": "AppMedia：ギガンシャウラ（No.162）の出現場所・進化・陸上速度・スキル",
+        "note": "2026年12月19日確認。芽吹の谷捕獲／百戦錬磨の栄章進化、陸上690〜907速度、地パートナー攻撃バフ＋1995.3%叩きつけを参照。"
+      },
+      "en": {
+        "title": "AppMedia: Giganshaura (ギガンシャウラ / No.162) mount speed, evolution & Earth burst",
+        "note": "Source checked December 19, 2026. Covers 芽吹の谷 capture, evolution with 百戦錬磨の栄章, 690–907 land speed, and Earth ATK buff + 1995.3% slam.",
+        "publisher": "AppMedia"
+      }
+    }
   }
 ]

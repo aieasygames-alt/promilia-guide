@@ -28,10 +28,15 @@ sourceRefs:
   - jp-appmedia-falanta-2026-12-19
   - jp-appmedia-mitty-2026-12-19
   - jp-appmedia-katal-2026-12-19
+  - jp-appmedia-nebulion-2026-12-19
+  - jp-appmedia-gokukimen-2026-12-19
+  - jp-appmedia-kokuhakumuan-2026-12-19
+  - jp-appmedia-mukakyubi-2026-12-19
+  - jp-appmedia-giganshaura-2026-12-19
   - cn-standard-character-pool-2026-12-06
 claimRefs: []
 claimRevisions: {}
-sourceRevision: 4
+sourceRevision: 5
 translationStatus: "published"
 reviewer: "Codex（编辑与多语核对，无独立实机游玩验证）"
 reviewedAt: "2026-12-19"
@@ -52,6 +57,8 @@ order: 7
 minutes: 10
 revisions:
   - date: "2026-12-19"
+    note: "接通新增的ネビュリオン、狱鬼面、黑白无安、梦华九尾、ギガンシャウラ五只主力战斗奇波独立攻略内链。"
+  - date: "2026-12-19"
     note: "接入新增的法兰塔、米蒂、卡塔露三名角色独立实用攻略内链，实现常驻五星与 SS/S/A 级及源千代池 UP 全覆盖。"
   - date: "2026-12-19"
     note: "接入新增的红宝石（露比娜）、末音、诺诺、佩佩四名角色独立实用攻略内链。"
@@ -61,6 +68,8 @@ revisions:
     note: "新增三语角色梯度评估与主流配队专题，整合并归纳职责分层、五套实战阵容与 12/17 源千代配队衔接。"
 checklist: []
 readerUpdates:
+  - date: "2026-12-19"
+    note: "新增ネビュリオン、狱鬼面、黑白无安、梦华九尾、ギガンシャウラ五只主力战斗奇波的直达攻略链接。"
   - date: "2026-12-19"
     note: "补齐法兰塔、米蒂、卡塔露三名角色的独立攻略入口，节奏榜 SS/S/A 与当期源千代池 UP 角色现已全部直达。"
   - date: "2026-12-19"
@@ -100,8 +109,8 @@ AppMedia 在评估时优先看**可独立建队的主轴输出**、**能兼容�
 ## 六套主流与开荒实战配队（含替代与奇波）
 
 1. **源千代「暗系爆发队」（0凸／1凸分流）**
-   - **0凸推荐：`源千代 ＋ 姬瑟贝露 ＋ 璐璐卡`**（奇波：ネビュリオン + 獄鬼面 + 黒白無安）。0 凸源千代自身暴击偏紧，由[璐璐卡](/zh-hans/characters/luruka/)补足暴击率与生存。
-   - **1凸+ 推荐：`源千代 ＋ 姬瑟贝露 ＋ 兰香子`**（奇波：[ナイトフォール](/zh-hans/kibo/vespervamp/) + 獄鬼面 + 黒白無安）。1 凸自带最高 +30% 暴击率后换[兰香子](/zh-hans/characters/lanko/)补暗刻印与全队增伤，避免暴击溢出；低星替代可用当期陪跑 4★ [诺诺](/zh-hans/characters/nono/) 替姬瑟贝露，或用[卡塔露](/zh-hans/characters/katal/)补护盾容错。
+   - **0凸推荐：`源千代 ＋ 姬瑟贝露 ＋ 璐璐卡`**（奇波：[ネビュリオン](/zh-hans/kibo/nebulion/) + [獄鬼面](/zh-hans/kibo/gokukimen/) + [黒白無安](/zh-hans/kibo/kokuhakumuan/)）。0 凸源千代自身暴击偏紧，由[璐璐卡](/zh-hans/characters/luruka/)补足暴击率与生存。
+   - **1凸+ 推荐：`源千代 ＋ 姬瑟贝露 ＋ 兰香子`**（奇波：[ナイトフォール](/zh-hans/kibo/vespervamp/) + [獄鬼面](/zh-hans/kibo/gokukimen/) + [黒白無安](/zh-hans/kibo/kokuhakumuan/)）。1 凸自带最高 +30% 暴击率后换[兰香子](/zh-hans/characters/lanko/)补暗刻印与全队增伤，避免暴击溢出；低星替代可用当期陪跑 4★ [诺诺](/zh-hans/characters/nono/) 替姬瑟贝露，或用[卡塔露](/zh-hans/characters/katal/)补护盾容错。
 2. **涂山小玉「风光 EX 队」：`涂山小玉 ＋ 主角 ＋ 枫糖`**
    - **机制与替代**：涂山小玉消耗风/光刻印打 EX 爆发，主角补充风刻印并加攻穿防，枫糖提供光刻印。尚未抽出或培养枫糖时，可用[梅察](/zh-hans/characters/metsa/)替代，同时补齐聚怪、减防与治疗。
    - **奇波参考**：モルフォーレ + フログレーミ系搭档；装备优先准备[大空の調べ](/zh-hans/systems/equipment/)与[破陣の勇志](/zh-hans/systems/equipment/)。
@@ -109,11 +118,11 @@ AppMedia 在评估时优先看**可独立建队的主轴输出**、**能兼容�
    - **机制与衔接**：先由[璐璐卡](/zh-hans/characters/luruka/)召唤精灵提供水刻印与全队暴击/续航，再交由[阿比](/zh-hans/characters/abby/)用派生重击第三形态快速打空敌方韧性，利用其提升「破韧期间非 EX 伤害」的效果，切回[夏儿](/zh-hans/characters/charle/)投出强化长枪完成爆发。
    - **奇波参考**：イエローアルビ + アズドラーン + [アマルテイア](/zh-hans/kibo/amalthea/)。
 4. **露比娜「火雷连携队」：`露比娜 ＋ 主角 ＋ 姬瑟贝露`**
-   - **机制与替代**：[露比娜](/zh-hans/characters/rubina/)本身消耗刻印偏少、组队自由度较高，由主角补足印记并在短轴爆发时切[姬瑟贝露](/zh-hans/characters/cathbelle/)压韧性；没有姬瑟贝露时可用高难向破刃[法兰塔](/zh-hans/characters/falanta/)，或能大量供雷印的[米蒂](/zh-hans/characters/mitty/)轮换日常刷图。
+   - **机制与替代**：[露比娜](/zh-hans/characters/rubina/)本身消耗刻印偏少、组队自由度较高，由主角补足印记并在短轴爆发时切[姬瑟贝露](/zh-hans/characters/cathbelle/)压韧性；没有姬瑟贝露时可用高难向破刃[法兰塔](/zh-hans/characters/falanta/)，或能大量供雷印的[米蒂](/zh-hans/characters/mitty/)轮换日常刷图。火系供印奇波可参考[梦华九尾](/zh-hans/kibo/mukakyubi/)。
 5. **末音「雷印主轴队」：`末音 ＋ 米蒂 ＋ 姬瑟贝露`**
    - **机制与替代**：[末音](/zh-hans/characters/moren/)吃满雷刻印节奏后输出上限可观，推荐由[米蒂](/zh-hans/characters/mitty/)高频率供雷印，[姬瑟贝露](/zh-hans/characters/cathbelle/)承担破刃与辅助；需要治疗兜底时可用[梅察](/zh-hans/characters/metsa/)替代姬瑟贝露。
 6. **忒拉拉「低星高容错开荒队」：`忒拉拉 ＋ 寒悠悠 ＋ 梅察`**
-   - **机制与适用场景**：还没凑齐多名五星主C 时，可用四星[忒拉拉](/zh-hans/characters/terara/)（炎舞派生重击带抗打断与每段自愈）作为前排核心，搭配寒悠悠与梅察稳步推主线与日常副本；若未抽到梅察，也可先用[艾妮丝](/zh-hans/characters/anais/)承担治疗。
+   - **机制与适用场景**：还没凑齐多名五星主C 时，可用四星[忒拉拉](/zh-hans/characters/terara/)（炎舞派生重击带抗打断与每段自愈）作为前排核心，搭配寒悠悠与梅察稳步推主线与日常副本；若未抽到梅察，也可先用[艾妮丝](/zh-hans/characters/anais/)承担治疗。若改组地系队（如[佩佩](/zh-hans/characters/peipei/)／[诺诺](/zh-hans/characters/nono/)），主战奇波优先看[ギガンシャウラ](/zh-hans/kibo/giganshaura/)。
 
 ## 源千代实装后的常驻 50 抽自选衔接
 

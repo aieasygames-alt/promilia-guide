@@ -150,6 +150,51 @@ const rawRows = [
     route: { 'zh-hans':'核对图鉴 No.137、升级进化ブルーシィグナ、特性叠层与浇水；主动战斗技待源站补充。', ja:'図鑑No.137の生息地、ブルーシィグナ進化、特性「飛び散る水しぶき」と水やり適性を確認。', en:'Check No.137 habitats, ブルーシィグナ evolution, Water team buff trait and farm watering role.' },
     scope: { 'zh-hans':'官网双语形态；编号、栖息地与特性来自日本 Game8（主动技準備中）', ja:'日本Game8攻略（No.137・戦闘技は準備中）に基づく整理', en:'Japan Game8 No.137 guide; active skills pending' },
   },
+  {
+    id: 'nebulion',
+    uses: ['support'],
+    acquisition: { 'zh-hans':'芽吹の谷周一／周四珍种（限1体）或「天道の余塵」选蛋', ja:'芽吹の谷の月・木曜珍種（最大1体）／選択タマゴ', en:'芽吹の谷 Mon/Thu rare spawn (max 1) or choice egg' },
+    name: 'ネビュリオン · No.199',
+    purpose: { 'zh-hans':'暗伤 +14% · 暗攻最高 +7.5% · 暗黒星雲易伤', ja:'闇与ダメ+14%・闇攻撃バフ・暗黒星雲デバフ', en:'+14% Dark DMG · Dark ATK buff · Dark vuln' },
+    route: { 'zh-hans':'核对周一／周四 10 个候选点位或换「恒光のネビュリオンのタマゴ」，契合 0 凸源千代。', ja:'月・木曜の10候補地または恒光のネビュリオンのタマゴを確認。無凸源千代編成の軸。', en:'Check Mon/Thu 10 spawn spots or exchange 恒光のネビュリオンのタマゴ for 0-dupe Gen Chiyo.' },
+    scope: { 'zh-hans':'日本向 AppMedia 攻略（暂保留日文原名与编号）', ja:'日本向けAppMedia攻略（No.199）に基づく整理', en:'Japan AppMedia No.199 guide' },
+  },
+  {
+    id: 'gokukimen',
+    uses: ['support', 'farm'],
+    acquisition: { 'zh-hans':'进化专属：笑般若 → Lv.40 憤怨坊 → Lv.60', ja:'進化専用（笑般若→Lv.40憤怨坊→Lv.60）', en:'Evolution only (笑般若 → Lv.40 → Lv.60)' },
+    name: '狱鬼面 / 獄鬼面 · No.159',
+    purpose: { 'zh-hans':'暗破韧效率 +25% · 暗/火易伤 · 锻造/元素 10–70', ja:'闇ブレイク効率+25%・闇火被ダメ増・鍛造／元素10〜70', en:'+25% Dark Break · Dark/Fire vuln · Forge 10–70' },
+    route: { 'zh-hans':'无野外直抓，保留笑般若进化至 Lv.60；适合姬瑟贝露等暗系破韧位。', ja:'野生出現なし。笑般若をLv.60まで進化させ、キャスベル等の破壊枠へ。', en:'No wild spawn—evolve 笑般若 to Lv.60 for Dark Break slots like Cathbelle.' },
+    scope: { 'zh-hans':'日本向 AppMedia 攻略（暂以日汉字与编号对照）', ja:'日本向けAppMedia攻略（No.159）に基づく整理', en:'Japan AppMedia No.159 guide' },
+  },
+  {
+    id: 'kokuhakumuan',
+    uses: ['support', 'farm'],
+    acquisition: { 'zh-hans':'フリス野外捕获，或小黒小白 Lv.60 进化', ja:'フリス捕獲／小黒小白Lv.60進化', en:'フリス wild capture or 小黒小白 Lv.60 evolution' },
+    name: '黑白无安 / 黒白無安 · No.123',
+    purpose: { 'zh-hans':'全队暴击率 +9.5% · 暴伤 & 暗刻印 · 手作业/元素 40–60', ja:'全体会心率+9.5%・会心ダメ＆闇刻印・手作業／元素40〜60', en:'+9.5% party CRIT · Dark mark · Craft/Elem 40–60' },
+    route: { 'zh-hans':'泛用全队暴击光环加暗刻印供给；家园手作业/元素下限高达 40。', ja:'常時会心率バフと闇の刻印供給を両立。農園でも手作業・元素40〜60で安定。', en:'Unconditional party CRIT aura + Dark mark; steady 40–60 farm ratings.' },
+    scope: { 'zh-hans':'日本向 AppMedia 攻略（暂以日汉字与编号对照）', ja:'日本向けAppMedia攻略（No.123）に基づく整理', en:'Japan AppMedia No.123 guide' },
+  },
+  {
+    id: 'mukakyubi',
+    uses: ['support', 'farm'],
+    acquisition: { 'zh-hans':'进化：青華の幼狐 → Lv.40 綺華の霊狐 → Lv.60', ja:'進化（青華の幼狐→Lv.40綺華の霊狐→Lv.60）', en:'Evolution (青華の幼狐 → Lv.40 → Lv.60)' },
+    name: '梦华九尾 / 夢華の九尾 · No.183',
+    purpose: { 'zh-hans':'火刻印 + 「縁」9层火伤增益 · 点火 10–70', ja:'火の刻印＋「縁」9層バフ・点火10〜70', en:'Fire mark + 縁 stacks · Ignition 10–70' },
+    route: { 'zh-hans':'火队主力供印兼 EX 强度缩放增伤，适合露比娜、法兰塔与卡塔露。', ja:'火刻印と「縁」スタックでルビーナ・ファランタ・カタルを支援。', en:'Fire mark & EX-scaling 縁 buffer for Rubina, Faridah, and Katal.' },
+    scope: { 'zh-hans':'日本向 AppMedia 攻略（暂以日汉字与编号对照）', ja:'日本向けAppMedia攻略（No.183）に基づく整理', en:'Japan AppMedia No.183 guide' },
+  },
+  {
+    id: 'giganshaura',
+    uses: ['travel', 'support'],
+    acquisition: { 'zh-hans':'芽吹の谷捕获，或 Lv.60 + 百戦錬磨の栄章进化', ja:'芽吹の谷捕獲／Lv.60＋百戦錬磨の栄章×1で進化', en:'芽吹の谷 capture or Lv.60 + 百戦錬磨の栄章' },
+    name: 'ギガンシャウラ · No.162',
+    purpose: { 'zh-hans':'陆行坐骑 690–907 · 地攻增益 + 1995.3% 爆发', ja:'陸上マウント690〜907・地攻撃バフ＆1995.3%爆発', en:'Land mount 690–907 · Earth ATK buff + 1995.3% slam' },
+    route: { 'zh-hans':'核对心得 +10% 陆速 907 档位及破韧/Boss 特性；契合佩佩与诺诺地队。', ja:'心得+10%で最大907の陸上速度とブレイク／ボス特効を確認。ペイペイ地編成向け。', en:'Check 907 max land speed and Break/Boss traits for Peipei & Nono Earth comps.' },
+    scope: { 'zh-hans':'日本向 AppMedia 攻略（暂保留日文原名与编号）', ja:'日本向けAppMedia攻略（No.162）に基づく整理', en:'Japan AppMedia No.162 guide' },
+  },
 ];
 
 const rows = rawRows.flatMap(row => {
@@ -171,7 +216,7 @@ const rows = rawRows.flatMap(row => {
   }];
 });
 
-const elementOptions: ElementId[] = ['wind', 'light', 'dark', 'water', 'wood'];
+const elementOptions: ElementId[] = ['wind', 'light', 'dark', 'water', 'fire', 'lightning', 'wood', 'earth'];
 ---
 <section class="practical-kibo" aria-labelledby="practical-kibo-title" data-kibo-practical-index data-pagefind-body>
   <h2 id="practical-kibo-title">{c.title}</h2>

@@ -1870,5 +1870,312 @@
       "jp-game8-chiyo-2026-12-19": "2026-12-19",
       "jp-appmedia-anima-pass-2026-12-16": "2026-12-16"
     }
+  },
+  {
+    "id": "nebulion",
+    "name": "Nebulion (ネビュリオン / No.199)",
+    "title": "Nebulion (No.199): Mon/Thu spawn, egg & Dark buff",
+    "description": "No.199 ネビュリオン guide: Monday/Thursday rare spawn in 芽吹の谷 (10 spots), 恒光のネビュリオンのタマゴ choice egg, +14% Dark DMG trait and Gen Chiyo Dark team role.",
+    "scope": "Japan-oriented AppMedia Kibo and Gen Chiyo guides checked December 19, 2026; confirm regional spawn schedules and localized client names in-game.",
+    "intro": "Nebulion (ネビュリオン, No.199, Dark/Lightning, mature, non-mount) is a staple combat support Kibo for Dark teams such as 0-dupe Gen Chiyo. Spawn schedule, egg exchange, and skill multipliers below come from AppMedia’s Japan launch guide.",
+    "imageAlt": "Azur Promilia official Kibo showcase visual (standalone artwork for ネビュリオン is not archived here).",
+    "imageCaption": "Official Kibo showcase visual; standalone official illustration for ネビュリオン is not archived here.",
+    "sections": [
+      {
+        "id": "spawn-schedule",
+        "title": "Monday/Thursday rare spawn and 10 candidate spots",
+        "paragraphs": [
+          "Enable the Rare Kibo (珍種のキボ) map filter to locate spawns. Nebulion appears only on Monday and Thursday in 芽吹の谷, with at most 1 spawn active on the adventure map at a time.",
+          "AppMedia lists 10 candidate landmarks: カルマーナの畔・キングラーガ周辺, 風浴び小道周辺, 霧幻の幽境周辺, 風鳴りの森周辺, 屹湖の湾周辺, 風障りの山砦周辺, 飛翼の高台周辺, グランザロス・鷹の連峰の餌やり場周辺, 招雷の遺跡・簡易ノード周辺, and 影蝕の崖・星脈ノード周辺."
+        ]
+      },
+      {
+        "id": "choice-egg",
+        "title": "Guaranteed egg route: 恒光のネビュリオンのタマゴ",
+        "paragraphs": [
+          "To skip waiting for Mon/Thu spawns, purchase a Radiant Selection Egg (恒光のタマゴ・選択) in Resource Exchange → 天道の余塵, select 恒光のネビュリオンのタマゴ from your bag, and hatch it at your farm.",
+          "Check Star-Sense level, remaining stock, and competing choice-egg priorities (such as Amalthea) before spending 天道の余塵."
+        ]
+      },
+      {
+        "id": "combat-buff",
+        "title": "Dark damage buff and 暗黒星雲 vulnerability",
+        "paragraphs": [
+          "Trait 幽闇のオーラ grants +14% Dark DMG to self and partner for 15s after casting its Special Skill; カオスネビュラ adds a 20% chance to inflict random Poison, Bleed, Freeze, or Paralysis.",
+          "Special Skill ネビュラバースト (Dark, 18s CD) fires 10 missiles (77.3% ATK each), creates a dark vortex (up to 773.1%) applying 暗黒星雲 (+0.8% Dark DMG taken per stack, max 10 stacks, 12s), explodes for 386.4%, and boosts Dark allies’ ATK by +1.5% (+0.2% per 100 base ATK, max +7.5%, 16s)."
+        ]
+      },
+      {
+        "id": "teams",
+        "title": "Best character pairings and Dark team fit",
+        "paragraphs": [
+          "Ideal for 0-dupe Gen Chiyo alongside Gokukimen (Break efficiency) and Kokuhaku Muan (party CRIT Rate + Dark mark). On 1-dupe+ Chiyo, compare Nebulion against Nightfall depending on CRIT caps."
+        ]
+      },
+      {
+        "id": "farm-scope",
+        "title": "Farm ratings, ranch drops and scope limits",
+        "paragraphs": [
+          "Work ratings: Elemental 20–45, Mining 20–45, Forging 20–45. Ranch drops: 獣霊の角 and ふわふわの綿毛. No evolution line.",
+          "No official English client name is verified yet; confirm live multipliers and regional spawn days in-game."
+        ]
+      }
+    ],
+    "sourceLocale": "ja",
+    "status": "published",
+    "revision": 1,
+    "translatedFromRevision": 1,
+    "reviewer": "Codex: source-bounded English editorial and translation check; no independent native-language or gameplay review",
+    "reviewedAt": "2026-12-19",
+    "sourceChecks": {
+      "jp-official-kibo-2026-11-14": "2026-11-14",
+      "jp-appmedia-nebulion-2026-12-19": "2026-12-19",
+      "jp-appmedia-chiyo-2026-12-18": "2026-12-19"
+    }
+  },
+  {
+    "id": "gokukimen",
+    "name": "Gokukimen (獄鬼面 / No.159)",
+    "title": "Gokukimen (No.159): evolution & Dark Break debuff",
+    "description": "No.159 獄鬼面 guide: evolution-only path (笑般若 → Lv.40 憤怨坊 → Lv.60 獄鬼面), +25% Dark Break efficiency debuff, 闇炎の侵蝕 trait and Forging/Elemental 10–70.",
+    "scope": "Japan-oriented AppMedia Kibo and Gen Chiyo guides checked December 19, 2026; confirm regional names and live values in-game.",
+    "intro": "Gokukimen (獄鬼面, No.159, Dark/Fire, mature, non-mount) is an evolution-only Kibo favored on Break slots in Dark teams for its +25% Dark Break efficiency debuff and Forging/Elemental 10–70 ratings.",
+    "imageAlt": "Azur Promilia official Kibo showcase visual (standalone artwork for 獄鬼面 is not archived here).",
+    "imageCaption": "Official Kibo showcase visual; standalone official illustration for 獄鬼面 is not archived here.",
+    "sections": [
+      {
+        "id": "evolution",
+        "title": "Evolution-only path: 笑般若 → 憤怨坊 → 獄鬼面",
+        "paragraphs": [
+          "Gokukimen has no wild direct spawn. Obtain 笑般若, evolve it at Lv.40 into 憤怨坊, and evolve again at Lv.60 into 獄鬼面.",
+          "Lock promising early-stage individuals so they are not accidentally bulk-released."
+        ]
+      },
+      {
+        "id": "break-debuff",
+        "title": "Special Skill 獄炎一閃 and +25% Dark Break efficiency",
+        "paragraphs": [
+          "獄炎一閃 (Dark, 24s CD) deals up to 732% + 1098.1% Dark DMG and applies 闇属性ブレイク効率アップ・中 (+25% Dark Break efficiency taken for 16s).",
+          "That debuff speeds up stance breaks against elites and bosses when paired with Dark Breakers."
+        ]
+      },
+      {
+        "id": "traits",
+        "title": "Traits: 闇炎の侵蝕 and 幽剣",
+        "paragraphs": [
+          "闇炎の侵蝕 increases self ATK by +0.5% and enemy Dark/Fire DMG taken by +0.4% per hit (max 10 stacks, 10s).",
+          "幽剣 grants +2.2% self CRIT DMG per mark (max 10 stacks), adding steady sub-DPS damage in mark-heavy comps."
+        ]
+      },
+      {
+        "id": "teams",
+        "title": "Best character pairings",
+        "paragraphs": [
+          "Typically equipped on Cathbelle inside Gen Chiyo Dark comps alongside Nebulion and Kokuhaku Muan; its Dark/Fire debuff also helps Fire-hybrid setups."
+        ]
+      },
+      {
+        "id": "farm-scope",
+        "title": "Farm ratings and scope limits",
+        "paragraphs": [
+          "Work ratings: Forging 10–70 and Elemental 10–70 (ranch drops were not listed on the referenced AppMedia page).",
+          "English localization is not yet verified from an official English client."
+        ]
+      }
+    ],
+    "sourceLocale": "ja",
+    "status": "published",
+    "revision": 1,
+    "translatedFromRevision": 1,
+    "reviewer": "Codex: source-bounded English editorial and translation check; no independent native-language or gameplay review",
+    "reviewedAt": "2026-12-19",
+    "sourceChecks": {
+      "jp-official-kibo-2026-11-14": "2026-11-14",
+      "jp-appmedia-gokukimen-2026-12-19": "2026-12-19",
+      "jp-appmedia-chiyo-2026-12-18": "2026-12-19"
+    }
+  },
+  {
+    "id": "kokuhakumuan",
+    "name": "Kokuhaku Muan (黒白無安 / No.123)",
+    "title": "Kokuhaku Muan (No.123): CRIT aura & Dark mark",
+    "description": "No.123 黒白無安 guide: フリス wild capture or 小黒小白 Lv.60 evolution, unconditional +9.5% party CRIT Rate trait, Dark mark skill and Crafting/Elemental 40–60.",
+    "scope": "Japan-oriented AppMedia Kibo and Gen Chiyo guides checked December 19, 2026; confirm regional names and capture spots in-game.",
+    "intro": "Kokuhaku Muan (黒白無安, No.123, Dark, mature, non-mount) provides an unconditional +9.5% party CRIT Rate aura, CRIT DMG scaling, and a team-wide Dark mark.",
+    "imageAlt": "Azur Promilia official Kibo showcase visual (standalone artwork for 黒白無安 is not archived here).",
+    "imageCaption": "Official Kibo showcase visual; standalone official illustration for 黒白無安 is not archived here.",
+    "sections": [
+      {
+        "id": "acquisition",
+        "title": "Capture in フリス or evolve 小黒小白 at Lv.60",
+        "paragraphs": [
+          "Catch Kokuhaku Muan directly in フリス, or raise 小黒小白 to Lv.60 to evolve it.",
+          "Because it is not gated by rare Mon/Thu spawns or weekly phantom-beast caps, it is relatively accessible to farm early."
+        ]
+      },
+      {
+        "id": "crit-aura",
+        "title": "Passive trait 幽火: +9.5% party CRIT Rate",
+        "paragraphs": [
+          "幽火 passively boosts all allies’ CRIT Rate by +9.5% regardless of element—especially valuable before endgame gear rolls are finished. Watch for CRIT overcapping on 1-dupe+ Gen Chiyo."
+        ]
+      },
+      {
+        "id": "special-skill",
+        "title": "Special Skill 吸魂結界: CRIT DMG & Dark mark",
+        "paragraphs": [
+          "吸魂結界 (Dark, 24s CD) deals 88.5% AoE Dark DMG, increases all allies’ CRIT DMG by +1.5% (+0.9% per 10% base CRIT Rate, max +7.5%, 16s), and grants 1 Dark mark (闇の刻印) to every ally."
+        ]
+      },
+      {
+        "id": "teams",
+        "title": "Best character pairings",
+        "paragraphs": [
+          "Standard third-slot support Kibo on Luruka or Lanko in Gen Chiyo teams (paired with Nebulion and Gokukimen), and also usable as a flex CRIT buffer across other elements."
+        ]
+      },
+      {
+        "id": "farm-scope",
+        "title": "Farm ratings, ranch drops and scope limits",
+        "paragraphs": [
+          "Work ratings: Crafting 40–60 and Elemental 40–60 (strong 40 floor). Ranch drops: 凝結した晶核 and 秘文の円盤.",
+          "No official English client spelling is confirmed yet; check live regional names in-game."
+        ]
+      }
+    ],
+    "sourceLocale": "ja",
+    "status": "published",
+    "revision": 1,
+    "translatedFromRevision": 1,
+    "reviewer": "Codex: source-bounded English editorial and translation check; no independent native-language or gameplay review",
+    "reviewedAt": "2026-12-19",
+    "sourceChecks": {
+      "jp-official-kibo-2026-11-14": "2026-11-14",
+      "jp-appmedia-kokuhakumuan-2026-12-19": "2026-12-19",
+      "jp-appmedia-chiyo-2026-12-18": "2026-12-19"
+    }
+  },
+  {
+    "id": "mukakyubi",
+    "name": "Muka Kyubi (夢華の九尾 / No.183)",
+    "title": "Muka Kyubi (No.183): evolution & Fire mark buff",
+    "description": "No.183 夢華の九尾 guide: 青華の幼狐 → Lv.40 綺華の霊狐 → Lv.60 evolution, Fire mark supply, 縁 stacking Fire DMG buff and Ignition 10–70.",
+    "scope": "Japan-oriented AppMedia Kibo and Rubina guides checked December 19, 2026; confirm regional names and live values in-game.",
+    "intro": "Muka Kyubi (夢華の九尾, No.183, Fire/Wind, mature, non-mount) is a premier Fire support Kibo that feeds Fire marks and stacking 縁 Fire DMG buffs to carries like Rubina, Faridah, and Katal.",
+    "imageAlt": "Azur Promilia official Kibo showcase visual (standalone artwork for 夢華の九尾 is not archived here).",
+    "imageCaption": "Official Kibo showcase visual; standalone official illustration for 夢華の九尾 is not archived here.",
+    "sections": [
+      {
+        "id": "evolution",
+        "title": "Two-stage evolution: 青華の幼狐 → 綺華の霊狐 → 夢華の九尾",
+        "paragraphs": [
+          "Evolve 青華の幼狐 at Lv.40 into 綺華の霊狐, then evolve again at Lv.60 into 夢華の九尾.",
+          "Because 縁 scales with base EX Strength, pick a well-rolled pre-evolution individual before leveling."
+        ]
+      },
+      {
+        "id": "fire-stacks",
+        "title": "Traits: 引火体質 and 繋がる縁 stacking",
+        "paragraphs": [
+          "引火体質 gives a 10% chance on hit to apply Burn (4% ATK Fire DMG/sec for 16s).",
+          "繋がる縁 grants all allies 縁 on every skill cast: +0.3% Fire DMG per stack (+0.2% per 100 base EX Strength, max +3%/stack, 16s). At 9 stacks, allies gain 繋がる縁 for an extra +5% Fire DMG."
+        ]
+      },
+      {
+        "id": "special-skill",
+        "title": "Special Skill 緋霞熾炎: Fire mark & 3 縁 stacks",
+        "paragraphs": [
+          "緋霞熾炎 (Fire, 18s CD) fires 9 flames for 180.9% Fire DMG each, grants 1 Fire mark (火の刻印) and 3 縁 stacks to all allies, and adds 3 enhanced AoE fox flames (251.3% each) if 繋がる縁 is already active."
+        ]
+      },
+      {
+        "id": "teams",
+        "title": "Best character pairings",
+        "paragraphs": [
+          "Featured across AppMedia’s Rubina, Faridah, and Katal team templates whenever a team needs steady Fire marks and stacked Fire DMG buffs."
+        ]
+      },
+      {
+        "id": "farm-scope",
+        "title": "Farm ratings, ranch drops and scope limits",
+        "paragraphs": [
+          "Work rating: Ignition 10–70. Ranch drops: 獣霊の角 and ふわふわの綿毛.",
+          "Verify official English client names and live multipliers after the English release."
+        ]
+      }
+    ],
+    "sourceLocale": "ja",
+    "status": "published",
+    "revision": 1,
+    "translatedFromRevision": 1,
+    "reviewer": "Codex: source-bounded English editorial and translation check; no independent native-language or gameplay review",
+    "reviewedAt": "2026-12-19",
+    "sourceChecks": {
+      "jp-official-kibo-2026-11-14": "2026-11-14",
+      "jp-appmedia-mukakyubi-2026-12-19": "2026-12-19",
+      "jp-appmedia-rubina-2026-12-19": "2026-12-19"
+    }
+  },
+  {
+    "id": "giganshaura",
+    "name": "Giganshaura (ギガンシャウラ / No.162)",
+    "title": "Giganshaura (No.162): mount speed & Earth burst",
+    "description": "No.162 ギガンシャウラ guide: 芽吹の谷 capture or 百戦錬磨の栄章 evolution, 690–907 land mount speed, boss/Break ATK traits and 1995.3% Earth slam.",
+    "scope": "Japan-oriented AppMedia Kibo and Peipei guides checked December 19, 2026; confirm regional names and evolution materials in-game.",
+    "intro": "Giganshaura (ギガンシャウラ, No.162, Earth, final stage, Land Mount) doubles as a fast land mount (up to 907 speed) and a heavy-hitting partner for Earth comps such as Peipei, Nono, and Katal.",
+    "imageAlt": "Azur Promilia official Kibo showcase visual (standalone artwork for ギガンシャウラ is not archived here).",
+    "imageCaption": "Official Kibo showcase visual; standalone official illustration for ギガンシャウラ is not archived here.",
+    "sections": [
+      {
+        "id": "acquisition",
+        "title": "Capture in 芽吹の谷 or evolve with 百戦錬磨の栄章",
+        "paragraphs": [
+          "Catch Giganshaura directly in 芽吹の谷, or evolve アイロ → Lv.40 トリマンダ → Lv.60 + 百戦錬磨の栄章 ×1.",
+          "Compare wild-caught speed rolls before spending a rare evolution badge."
+        ]
+      },
+      {
+        "id": "mount-speed",
+        "title": "Land mount speed tiers (690–907)",
+        "paragraphs": [
+          "Base land speed ranges from 690–825. With the +5% mastery bonus (Star-Sense Lv.35), it reaches 724–866; at +10% (Star-Sense Lv.60), it reaches 759–907.",
+          "Compare captured individuals under the same mastery bonus tier to judge how close each roll is to max speed."
+        ]
+      },
+      {
+        "id": "combat-burst",
+        "title": "Boss/Break traits & ギガンドスマッシュ (1995.3%)",
+        "paragraphs": [
+          "熟練ハンター grants +15% ATK against broken enemies, and 剣闘士 grants +10% ATK against bosses.",
+          "Special Skill ギガンドスマッシュ (Earth, 24s CD) boosts self and Earth partner ATK by +1.5% (+0.2% per 100 base ATK, max +7.5%, 16s), then slams the area for up to 1995.3% Earth DMG."
+        ]
+      },
+      {
+        "id": "teams",
+        "title": "Best character pairings",
+        "paragraphs": [
+          "Recommended for Peipei (free event 5★), Ponpon, Nono, and Katal Earth teams that capitalize on Break-window burst."
+        ]
+      },
+      {
+        "id": "farm-scope",
+        "title": "Farm ratings, ranch drops and scope limits",
+        "paragraphs": [
+          "Work ratings: Mining 25–40 and Logging 25–40. Ranch drops: 鱗光の薄膜 and 幽光の鱗.",
+          "No official English client spelling is confirmed yet; check live regional names in-game."
+        ]
+      }
+    ],
+    "sourceLocale": "ja",
+    "status": "published",
+    "revision": 1,
+    "translatedFromRevision": 1,
+    "reviewer": "Codex: source-bounded English editorial and translation check; no independent native-language or gameplay review",
+    "reviewedAt": "2026-12-19",
+    "sourceChecks": {
+      "jp-official-kibo-2026-11-14": "2026-11-14",
+      "jp-appmedia-giganshaura-2026-12-19": "2026-12-19",
+      "jp-appmedia-peipei-2026-12-19": "2026-12-19"
+    }
   }
 ]

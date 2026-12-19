@@ -2,14 +2,14 @@
   {
     "date": "2026-12-19",
     "title": {
-      "zh-hans": "v1.1–v1.3：源千代实装切池、新增 7 名三语角色攻略与五大高频指南深化",
-      "ja": "v1.1–v1.3：源千代実装切替、7キャラ個別攻略新設と主要ガイド拡充",
-      "en": "v1.1–v1.3: Live Gen Chiyo banner switch, 7 new character guides & core guide updates"
+      "zh-hans": "v1.1–v1.4：源千代切池、7 名角色 + 5 只主力战斗奇波与三语 FAQ 扩充",
+      "ja": "v1.1–v1.4：源千代切替、7キャラ・主力戦闘キボ5体とFAQ拡充",
+      "en": "v1.1–v1.4: Gen Chiyo switch, 7 characters, 5 combat Kibo & expanded FAQ"
     },
     "note": {
-      "zh-hans": "完成三轮连续更新：卡池日历与首页倒计时切换至当期源千代「焔心を秘めし刀」与「妖影斬り」（12/17～2027-01-05）；上线露比娜（红宝石）、末音、诺诺、佩佩、法兰塔、米蒂、卡塔露 7 名角色独立三语攻略（实用角色 12→19、实体详情 22→29，常驻五星／SS–A 级／源千代池 UP 100% 覆盖）；深化奇波养成、农园扩建与 Lv.18 沃土、掉帧卡顿排查及 Ver.1.1 追踪、PS5/Steam 现状；刷新灵子、装备（全 19 名对齐）、兑换码（AZPR1126 与 1.1 前瞻追踪）及 1/5 维护前必清清单。",
-      "ja": "開催中の源千代「焔心を秘めし刀」・妖影斬り（12/17〜1/5）へ切替。ルビーナ・モーレン・ノノ・ペイペイ・ファランタ・ミィティ・カタルの7名を追加し全19キャラ（恒常星5・SS〜A・源千代PUを網羅）を整備。キボ育成優先度、農園拡張・Lv.18沃土、処理落ち対処とVer.1.1予告、PS5/Steam状況、アニマ・装備（19名分）・引き換えコード・1/5メンテ前チェックリストを更新しました。",
-      "en": "Switched live banner schedule and timers to Gen Chiyo and 妖影斬り (Dec 17–Jan 5); added seven trilingual character guides (Rubina, Moren, Nono, Peipei, Faridah, Mitty, Katal) reaching 19 characters and 10 Kibo (100% standard 5★, SS–A, and Chiyo-banner coverage); deepened Kibo training, farm expansion & Lv.18 Fertile Soil, lag/crash diagnostics & Ver.1.1 tracker, and PS5/Steam status; refreshed Anima, Equipment (19 characters), Redeem Codes, and the Jan 5 pre-maintenance checklist."
+      "zh-hans": "卡池日历与首页倒计时切换至当期源千代「焔心を秘めし刀」与「妖影斬り」（12/17～2027-01-05）；上线露比娜、末音、诺诺、佩佩、法兰塔、米蒂、卡塔露 7 名角色独立三语攻略，以及ネビュリオン、狱鬼面、黑白无安、梦华九尾、ギガンシャウラ 5 只主力战斗奇波三语详情（共 19 名角色 + 15 种奇波）；深化奇波养成、农园扩建与 Lv.18 沃土、掉帧卡顿排查及 Ver.1.1 追踪、PS5/Steam 现状、灵子/装备/兑换码与 1/5 清账清单；同步扩充三语热搜 FAQ 与术语表（48 项）。",
+      "ja": "開催中の源千代「焔心を秘めし刀」・妖影斬り（12/17〜1/5）へ切替。ルビーナら7キャラと主力戦闘キボ5体（ネビュリオン・獄鬼面・黒白無安・夢華の九尾・ギガンシャウラ）の個別ガイドを追加し全19キャラ＋15キボに拡充。キボ育成、農園拡張・Lv.18沃土、処理落ち対処とVer.1.1予告、PS5/Steam状況、アニマ・装備・引き換えコード・1/5チェックリスト、3言語FAQ・用語集（48項目）を更新しました。",
+      "en": "Switched live banner schedule and timers to Gen Chiyo and 妖影斬り (Dec 17–Jan 5); added seven trilingual character guides plus five combat Kibo guides (Nebulion, Gokukimen, Kokuhaku Muan, Muka Kyubi, Giganshaura), reaching 19 characters and 15 Kibo; deepened Kibo training, farm expansion & Lv.18 Fertile Soil, lag/crash diagnostics & Ver.1.1 tracker, PS5/Steam status, Anima, Equipment, Redeem Codes, Jan 5 checklist, glossary (48 terms), and trilingual FAQs."
     },
     "topics": ["banner-schedule", "tier-list", "reroll", "resources", "anima", "equipment", "kibo-guide", "home", "requirements", "support", "platforms", "redeem-codes"]
   },

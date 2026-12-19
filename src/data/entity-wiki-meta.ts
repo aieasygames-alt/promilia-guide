@@ -45,7 +45,7 @@ export interface WikiMeta {
   role?: Record<Locale, string>;
   pool?: Record<Locale, string>;
   mount?: {
-    type: 'flight' | 'hybrid' | 'none';
+    type: 'flight' | 'land' | 'hybrid' | 'none';
     label: Record<Locale, string>;
     speed?: string;
   };
@@ -809,6 +809,151 @@ export const entityWikiMeta: Record<string, WikiMeta> = {
       {
         label: { 'zh-hans': '灵子与1凸', ja: 'アニマ・1凸', en: 'Anima & D1' },
         value: { 'zh-hans': 'かわいい木登り · 1凸护盾永久持续', ja: 'かわいい木登り · 1凸盾永続', en: 'かわいい木登り · D1 permanent shield' },
+      },
+    ],
+  },
+  nebulion: {
+    elements: ['dark', 'lightning'],
+    catalogNo: 'No.199',
+    mount: { type: 'none', label: { 'zh-hans': '成熟期（非坐骑）', ja: '成熟期（非マウント）', en: 'Mature / Non-Mount' } },
+    specialTag: { 'zh-hans': '周一/四珍种 · 选蛋可换', ja: '月・木珍種 / 選択タマゴ', en: 'Mon/Thu Rare · Choice Egg' },
+    workRatings: [
+      { label: { 'zh-hans': '元素 / 元素', ja: '元素', en: 'Elemental' }, min: 20, max: 45, scaleMax: 80 },
+      { label: { 'zh-hans': '采矿 / 採鉱', ja: '採鉱', en: 'Mining' }, min: 20, max: 45, scaleMax: 80 },
+      { label: { 'zh-hans': '锻造 / 鍛造', ja: '鍛造', en: 'Forging' }, min: 20, max: 45, scaleMax: 80 },
+    ],
+    quickCards: [
+      {
+        label: { 'zh-hans': '珍种刷新规律', ja: '出現条件', en: 'Spawn rule' },
+        value: { 'zh-hans': '芽吹の谷 · 周一/周四限1体（10候选点）', ja: '芽吹の谷・月木限定1体（10候補地）', en: '芽吹の谷 · Mon/Thu (max 1, 10 spots)' },
+      },
+      {
+        label: { 'zh-hans': '确定选蛋途径', ja: '選択タマゴ', en: 'Egg exchange' },
+        value: { 'zh-hans': '天道の余塵 → 恒光のネビュリオンのタマゴ', ja: '天道の余塵 → 恒光のネビュリオン', en: '天道の余塵 → Nebulion egg' },
+      },
+      {
+        label: { 'zh-hans': '暗系增益与易伤', ja: '闇支援効果', en: 'Dark buffs' },
+        value: { 'zh-hans': '暗伤+14% · 暗攻最高+7.5% · 暗黒星雲', ja: '闇ダメ+14%・攻撃最大+7.5%・被ダメ増', en: '+14% Dark DMG & +7.5% Dark ATK' },
+      },
+      {
+        label: { 'zh-hans': '核心搭档', ja: '主な相性', en: 'Best pairing' },
+        value: { 'zh-hans': '0凸源千代暗队首选（搭獄鬼面/黒白無安）', ja: '無凸源千代軸（獄鬼面・黒白無安と併用）', en: '0-dupe Gen Chiyo Dark team' },
+        href: { 'zh-hans': '/zh-hans/characters/chiyo/', ja: '/ja/characters/chiyo/', en: '/en/characters/chiyo/' },
+      },
+    ],
+  },
+  gokukimen: {
+    elements: ['dark', 'fire'],
+    catalogNo: 'No.159',
+    mount: { type: 'none', label: { 'zh-hans': '成熟期（非坐骑）', ja: '成熟期（非マウント）', en: 'Mature / Non-Mount' } },
+    specialTag: { 'zh-hans': '暗破韧+25% · 锻造70', ja: '闇ブレイク+25% / 鍛造70', en: 'Dark Break +25% · Forge 70' },
+    workRatings: [
+      { label: { 'zh-hans': '锻造 / 鍛造', ja: '鍛造', en: 'Forging' }, min: 10, max: 70, scaleMax: 80 },
+      { label: { 'zh-hans': '元素 / 元素', ja: '元素', en: 'Elemental' }, min: 10, max: 70, scaleMax: 80 },
+    ],
+    quickCards: [
+      {
+        label: { 'zh-hans': '进化专属路线', ja: '進化ルート', en: 'Evolution only' },
+        value: { 'zh-hans': '笑般若 → Lv.40 憤怨坊 → Lv.60 獄鬼面', ja: '笑般若→Lv.40憤怨坊→Lv.60獄鬼面', en: '笑般若 → Lv.40 → Lv.60 獄鬼面' },
+      },
+      {
+        label: { 'zh-hans': '暗破韧效率', ja: '特殊スキル', en: 'Break debuff' },
+        value: { 'zh-hans': '獄炎一閃：暗属性被破韧效率+25%（16秒）', ja: '獄炎一閃：闇被ブレイク効率+25%', en: '+25% Dark Break efficiency (16s)' },
+      },
+      {
+        label: { 'zh-hans': '易伤与副C', ja: '固有特性', en: 'Traits' },
+        value: { 'zh-hans': '闇炎の侵蝕10层 · 幽剣暴伤+2.2%/印', ja: '闇炎の侵蝕（闇火増）＆幽剣会心ダメ', en: 'Dark/Fire vuln stacks & CRIT DMG' },
+      },
+      {
+        label: { 'zh-hans': '推荐搭档', ja: '主な相性', en: 'Best pairing' },
+        value: { 'zh-hans': '暗队破韧位姬瑟贝露（キャスベル）', ja: '源千代編成のキャスベル枠', en: 'Cathbelle on Chiyo Dark team' },
+        href: { 'zh-hans': '/zh-hans/characters/cathbelle/', ja: '/ja/characters/cathbelle/', en: '/en/characters/cathbelle/' },
+      },
+    ],
+  },
+  kokuhakumuan: {
+    elements: ['dark'],
+    catalogNo: 'No.123',
+    mount: { type: 'none', label: { 'zh-hans': '成熟期（非坐骑）', ja: '成熟期（非マウント）', en: 'Mature / Non-Mount' } },
+    specialTag: { 'zh-hans': '全队暴击+9.5% · 暗刻印', ja: '全体会心率+9.5% / 闇刻印', en: '+9.5% Party CRIT · Dark Mark' },
+    workRatings: [
+      { label: { 'zh-hans': '手作业 / 手作業', ja: '手作業', en: 'Crafting' }, min: 40, max: 60, scaleMax: 80 },
+      { label: { 'zh-hans': '元素 / 元素', ja: '元素', en: 'Elemental' }, min: 40, max: 60, scaleMax: 80 },
+    ],
+    quickCards: [
+      {
+        label: { 'zh-hans': '捕获与进化', ja: '入手方法', en: 'Acquisition' },
+        value: { 'zh-hans': 'フリス捕获，或小黒小白 Lv.60 进化', ja: 'フリス捕獲／小黒小白Lv.60進化', en: 'フリス wild or 小黒小白 Lv.60' },
+      },
+      {
+        label: { 'zh-hans': '常驻暴击光环', ja: '特性「幽火」', en: 'Passive aura' },
+        value: { 'zh-hans': '全队暴击率 +9.5%（跨属性通用）', ja: '味方全員の会心率+9.5%', en: '+9.5% unconditional party CRIT' },
+      },
+      {
+        label: { 'zh-hans': '暗刻印与暴伤', ja: '吸魂結界', en: 'Special skill' },
+        value: { 'zh-hans': '全队暴伤最高+7.5% ＋ 暗の刻印 1 枚', ja: '会心ダメ最大+7.5%＋闇の刻印1個', en: 'Up to +7.5% CRIT DMG + Dark mark' },
+      },
+      {
+        label: { 'zh-hans': '家园与搭档', ja: '適性・相性', en: 'Farm & pairing' },
+        value: { 'zh-hans': '手作业/元素 40–60 · 搭璐璐卡/兰香子', ja: '手作業・元素40〜60／ルルカ・蘭香子', en: 'Craft/Elem 40–60 · Luruka/Lanko' },
+        href: { 'zh-hans': '/zh-hans/characters/lanko/', ja: '/ja/characters/lanko/', en: '/en/characters/lanko/' },
+      },
+    ],
+  },
+  mukakyubi: {
+    elements: ['fire', 'wind'],
+    catalogNo: 'No.183',
+    mount: { type: 'none', label: { 'zh-hans': '成熟期（非坐骑）', ja: '成熟期（非マウント）', en: 'Mature / Non-Mount' } },
+    specialTag: { 'zh-hans': '火刻印 + 縁9层 · 点火70', ja: '火刻印＋縁9層 / 点火70', en: 'Fire Mark + 縁 · Ignition 70' },
+    workRatings: [
+      { label: { 'zh-hans': '点火 / 点火', ja: '点火', en: 'Ignition' }, min: 10, max: 70, scaleMax: 80 },
+    ],
+    quickCards: [
+      {
+        label: { 'zh-hans': '二段进化链', ja: '進化ルート', en: 'Evolution path' },
+        value: { 'zh-hans': '青華の幼狐 → Lv.40 綺華 → Lv.60 九尾', ja: '青華の幼狐→Lv.40綺華→Lv.60九尾', en: '青華の幼狐 → Lv.40 → Lv.60' },
+      },
+      {
+        label: { 'zh-hans': '「縁」火伤叠层', ja: '繋がる縁', en: 'Fire DMG stacks' },
+        value: { 'zh-hans': '每层最高+3%（EX强缩放）· 9层再+5%', ja: '1層最大+3%・9層で追加火ダメ+5%', en: 'Up to +3%/stack; +5% at 9 stacks' },
+      },
+      {
+        label: { 'zh-hans': '火刻印供给', ja: '緋霞熾炎', en: 'Special skill' },
+        value: { 'zh-hans': 'CT18秒 · 火刻印1枚＋縁3層＋追加炎3击', ja: '火の刻印1＋縁3層（強化炎3発追加）', en: '1 Fire mark + 3 縁 stacks (18s CD)' },
+      },
+      {
+        label: { 'zh-hans': '推荐搭档', ja: '主な相性', en: 'Best pairing' },
+        value: { 'zh-hans': '露比娜 / 法兰塔 / 卡塔露（点火 10–70）', ja: 'ルビーナ・ファランタ・カタル', en: 'Rubina / Faridah / Katal' },
+        href: { 'zh-hans': '/zh-hans/characters/rubina/', ja: '/ja/characters/rubina/', en: '/en/characters/rubina/' },
+      },
+    ],
+  },
+  giganshaura: {
+    elements: ['earth'],
+    catalogNo: 'No.162',
+    mount: { type: 'land', label: { 'zh-hans': '完全体（陆行坐骑）', ja: '完全体（陸上マウント）', en: 'Land Mount' }, speed: '690–907' },
+    specialTag: { 'zh-hans': '陆速 907 · 地攻爆发', ja: '陸上907 / 地攻撃バフ', en: 'Land 907 · Earth Burst' },
+    workRatings: [
+      { label: { 'zh-hans': '采矿 / 採鉱', ja: '採鉱', en: 'Mining' }, min: 25, max: 40, scaleMax: 80 },
+      { label: { 'zh-hans': '伐木 / 伐採', ja: '伐採', en: 'Logging' }, min: 25, max: 40, scaleMax: 80 },
+    ],
+    quickCards: [
+      {
+        label: { 'zh-hans': '捕获与进化素材', ja: '入手・進化素材', en: 'Acquisition' },
+        value: { 'zh-hans': '芽吹の谷捕获 / Lv.60 + 百戦錬磨の栄章', ja: '芽吹の谷／百戦錬磨の栄章×1で進化', en: '芽吹の谷 or Lv.60 + 栄章 ×1' },
+      },
+      {
+        label: { 'zh-hans': '陆行速度上限', ja: '陸上速度', en: 'Mount speed' },
+        value: { 'zh-hans': '基础690–825 · 心得+10%最高 907', ja: '基礎690〜825・心得+10%で最大907', en: '690–825 base · 907 (+10%)' },
+      },
+      {
+        label: { 'zh-hans': '地攻与爆发技', ja: '特殊スキル', en: 'Combat burst' },
+        value: { 'zh-hans': '地攻最高+7.5% ＋ 1995.3% 范围重击', ja: '地攻撃最大+7.5%＋1995.3%地ダメ', en: '+7.5% Earth ATK + 1995.3% slam' },
+      },
+      {
+        label: { 'zh-hans': '推荐搭档', ja: '主な相性', en: 'Best pairing' },
+        value: { 'zh-hans': '佩佩（免费五星）/ 诺诺 / 卡塔露', ja: 'ペイペイ・ノノ・カタル編成', en: 'Peipei / Nono / Katal Earth team' },
+        href: { 'zh-hans': '/zh-hans/characters/peipei/', ja: '/ja/characters/peipei/', en: '/en/characters/peipei/' },
       },
     ],
   },

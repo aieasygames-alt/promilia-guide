@@ -730,8 +730,16 @@
     "jaStatus": "verified",
     "en": "Rubina (ルビーナ)",
     "nameStatus": "editorial",
-    "aliases": ["红宝石", "露比娜", "ルビーナ", "Rubina"],
-    "sourceRefs": ["cn-standard-character-pool-2026-12-06", "jp-appmedia-rubina-2026-12-19"],
+    "aliases": [
+      "红宝石",
+      "露比娜",
+      "ルビーナ",
+      "Rubina"
+    ],
+    "sourceRefs": [
+      "cn-standard-character-pool-2026-12-06",
+      "jp-appmedia-rubina-2026-12-19"
+    ],
     "note": {
       "zh-hans": "国服常驻五星名单称「红宝石」，日服称「ルビーナ」（火/雷・猛攻），AppMedia 12/19 评为 SS 级。",
       "ja": "中国本土恒常星5表では「红宝石」、日本版は「ルビーナ」（星5・火/雷・猛攻、CV：水樹奈々）。",
@@ -745,8 +753,15 @@
     "jaStatus": "verified",
     "en": "Moren (モーレン)",
     "nameStatus": "editorial",
-    "aliases": ["末音", "モーレン", "Moren"],
-    "sourceRefs": ["cn-standard-character-pool-2026-12-06", "jp-appmedia-moren-2026-12-19"],
+    "aliases": [
+      "末音",
+      "モーレン",
+      "Moren"
+    ],
+    "sourceRefs": [
+      "cn-standard-character-pool-2026-12-06",
+      "jp-appmedia-moren-2026-12-19"
+    ],
     "note": {
       "zh-hans": "国服常驻五星名单称「末音」，日服称「モーレン」（雷/风・猛攻），高耗雷印主C。",
       "ja": "中国本土恒常星5表では「末音」、日本版は「モーレン」（星5・雷/風・猛攻、CV：佐倉綾音）。",
@@ -760,8 +775,15 @@
     "jaStatus": "verified",
     "en": "Nono (ノノ)",
     "nameStatus": "editorial",
-    "aliases": ["诺诺", "ノノ", "Nono"],
-    "sourceRefs": ["cn-standard-character-pool-2026-12-06", "jp-appmedia-nono-2026-12-19"],
+    "aliases": [
+      "诺诺",
+      "ノノ",
+      "Nono"
+    ],
+    "sourceRefs": [
+      "cn-standard-character-pool-2026-12-06",
+      "jp-appmedia-nono-2026-12-19"
+    ],
     "note": {
       "zh-hans": "源千代卡池当期 4★ 陪跑地系「破壊」角色，可作低配破韧与「追い打ち」辅助。",
       "ja": "源千代ガチャ星4ピックアップの地属性「破壊」キャラ（CV：岩井映美里）。",
@@ -775,8 +797,15 @@
     "jaStatus": "verified",
     "en": "Peipei (ペイペイ)",
     "nameStatus": "editorial",
-    "aliases": ["佩佩", "ペイペイ", "Peipei"],
-    "sourceRefs": ["cn-standard-character-pool-2026-12-06", "jp-appmedia-peipei-2026-12-19"],
+    "aliases": [
+      "佩佩",
+      "ペイペイ",
+      "Peipei"
+    ],
+    "sourceRefs": [
+      "cn-standard-character-pool-2026-12-06",
+      "jp-appmedia-peipei-2026-12-19"
+    ],
     "note": {
       "zh-hans": "活动「小小侠客养成记／小さな侠客育成」免费赠送的五星地/光爆发角色（含专武「修行中」），勿用常驻自选兑换。",
       "ja": "イベント「小さな侠客育成」で本体と専用アニマ「修行中」が無料入手できる星5地・光「爆発」キャラ（CV：小山内怜央）。",
@@ -790,8 +819,15 @@
     "jaStatus": "verified",
     "en": "Faridah (ファランタ)",
     "nameStatus": "editorial",
-    "aliases": ["法兰塔", "ファランタ", "Faridah"],
-    "sourceRefs": ["cn-standard-character-pool-2026-12-06", "jp-appmedia-falanta-2026-12-19"],
+    "aliases": [
+      "法兰塔",
+      "ファランタ",
+      "Faridah"
+    ],
+    "sourceRefs": [
+      "cn-standard-character-pool-2026-12-06",
+      "jp-appmedia-falanta-2026-12-19"
+    ],
     "note": {
       "zh-hans": "国服常驻五星名单称「法兰塔」，日服称「ファランタ」（风/雷・破壊），主打连续追击破韧与暴伤增益。",
       "ja": "中国本土恒常星5表では「法兰塔」、日本版は「ファランタ」（星5・風/雷・破壊、CV：生天目仁美）。",
@@ -805,8 +841,15 @@
     "jaStatus": "verified",
     "en": "Mitty (ミィティ)",
     "nameStatus": "editorial",
-    "aliases": ["米蒂", "ミィティ", "Mitty"],
-    "sourceRefs": ["cn-home-character-roster-2026-12-06", "jp-appmedia-mitty-2026-12-19"],
+    "aliases": [
+      "米蒂",
+      "ミィティ",
+      "Mitty"
+    ],
+    "sourceRefs": [
+      "cn-home-character-roster-2026-12-06",
+      "jp-appmedia-mitty-2026-12-19"
+    ],
     "note": {
       "zh-hans": "4★ 雷属性「増幅」弓箭手，主打蓄电重击生成雷球与雷刻印并为全队回星極充能，是末音雷队核心搭档。",
       "ja": "星4・雷属性の「増幅」弓キャラ（CV：日高里菜）。蓄電3段重撃による雷刻印供給と星極チャージ補助が強み。",
@@ -820,8 +863,15 @@
     "jaStatus": "verified",
     "en": "Katal (カタル)",
     "nameStatus": "editorial",
-    "aliases": ["卡塔露", "カタル", "Katal"],
-    "sourceRefs": ["cn-standard-character-pool-2026-12-06", "jp-appmedia-katal-2026-12-19"],
+    "aliases": [
+      "卡塔露",
+      "カタル",
+      "Katal"
+    ],
+    "sourceRefs": [
+      "cn-standard-character-pool-2026-12-06",
+      "jp-appmedia-katal-2026-12-19"
+    ],
     "note": {
       "zh-hans": "源千代卡池当期 4★ 陪跑地/火「増幅」护盾辅助，靠防御姿态/弹反与星極传递护盾并缩短星響冷却。",
       "ja": "源千代ガチャ星4ピックアップの地・火属性「増幅」防御サポーター（CV：宮下早紀）。",
@@ -835,8 +885,15 @@
     "jaStatus": "verified",
     "en": "妖影斬り (Gen Chiyo signature Anima)",
     "nameStatus": "editorial",
-    "aliases": ["妖影斬り", "孤剣は鞘へ", "源千代专武"],
-    "sourceRefs": ["jp-appmedia-chiyo-2026-12-18", "jp-game8-chiyo-2026-12-19"],
+    "aliases": [
+      "妖影斬り",
+      "孤剣は鞘へ",
+      "源千代专武"
+    ],
+    "sourceRefs": [
+      "jp-appmedia-chiyo-2026-12-18",
+      "jp-game8-chiyo-2026-12-19"
+    ],
     "note": {
       "zh-hans": "源千代伴生五星限定灵子（日服「孤剣は鞘へ」UP 至 2027-01-05）；国服正式译名以客户端公告为准。",
       "ja": "源千代モチーフの限定星5アニマ（「孤剣は鞘へ」PU、〜2027年1月5日）。",
@@ -850,8 +907,14 @@
     "jaStatus": "verified",
     "en": "修行中 (Peipei free signature Anima)",
     "nameStatus": "editorial",
-    "aliases": ["修行中", "佩佩专武"],
-    "sourceRefs": ["jp-appmedia-peipei-2026-12-19", "jp-appmedia-anima-exchange-2026-12-16"],
+    "aliases": [
+      "修行中",
+      "佩佩专武"
+    ],
+    "sourceRefs": [
+      "jp-appmedia-peipei-2026-12-19",
+      "jp-appmedia-anima-exchange-2026-12-16"
+    ],
     "note": {
       "zh-hans": "佩佩专属五星灵子，随活动「小小侠客养成记／小さな侠客育成」免费获取，切勿使用常驻灵子自选兑换。",
       "ja": "ペイペイの専用星5アニマ。イベント「小さな侠客育成」で無料入手できるため恒常交換非推奨。",
@@ -865,12 +928,128 @@
     "jaStatus": "verified",
     "en": "Fertile Soil (沃土)",
     "nameStatus": "editorial",
-    "aliases": ["沃土", "よくど", "Fertile Soil"],
-    "sourceRefs": ["jp-appmedia-farm-soil-2026-12-19"],
+    "aliases": [
+      "沃土",
+      "よくど",
+      "Fertile Soil"
+    ],
+    "sourceRefs": [
+      "jp-appmedia-farm-soil-2026-12-19"
+    ],
     "note": {
       "zh-hans": "农园等级 Lv.18 解锁的果树专用地块（初始 4 格，之后每升 4 级 +4 格），用于种植「星満の果樹」等果树。",
       "ja": "農園Lv.18で解放される果樹専用枠（初期4枠、以降4レベルごとに+4枠）。",
       "en": "Farm plot type unlocked at Farm Lv.18 (4 initial plots, +4 every 4 levels) for 1×1 fruit trees."
+    }
+  },
+  {
+    "id": "nebulion",
+    "zh": "ネビュリオン（No.199）",
+    "ja": "ネビュリオン",
+    "jaStatus": "verified",
+    "en": "Nebulion (ネビュリオン / No.199)",
+    "nameStatus": "editorial",
+    "aliases": [
+      "ネビュリオン",
+      "Nebulion",
+      "星云",
+      "No.199"
+    ],
+    "sourceRefs": [
+      "jp-appmedia-nebulion-2026-12-19"
+    ],
+    "note": {
+      "zh-hans": "暗/雷属性战斗支援奇波（芽吹の谷周一/周四珍种或选蛋），提供暗伤 +14% 与暗攻增益，契合 0 凸源千代。",
+      "ja": "芽吹の谷の月・木曜限定珍種（または選択タマゴ）。闇与ダメ+14%と攻撃バフで無凸源千代に最適。",
+      "en": "Dark/Lightning support Kibo (Mon/Thu rare spawn or choice egg); +14% Dark DMG & ATK buff for 0-dupe Gen Chiyo."
+    }
+  },
+  {
+    "id": "gokukimen",
+    "zh": "狱鬼面（獄鬼面 / No.159）",
+    "ja": "獄鬼面",
+    "jaStatus": "verified",
+    "en": "Gokukimen (獄鬼面 / No.159)",
+    "nameStatus": "editorial",
+    "aliases": [
+      "獄鬼面",
+      "狱鬼面",
+      "Gokukimen",
+      "No.159"
+    ],
+    "sourceRefs": [
+      "jp-appmedia-gokukimen-2026-12-19"
+    ],
+    "note": {
+      "zh-hans": "暗/火属性进化专属奇波（笑般若→Lv.60），特殊技提供暗属性被破韧效率 +25%，锻造/元素 10–70。",
+      "ja": "笑般若からの進化専用キボ。特殊スキルで闇被ブレイク効率+25%、鍛造・元素適性10〜70。",
+      "en": "Evolution-only Dark/Fire Kibo; +25% Dark Break efficiency debuff and Forging/Elemental 10–70."
+    }
+  },
+  {
+    "id": "kokuhakumuan",
+    "zh": "黑白无安（黒白無安 / No.123）",
+    "ja": "黒白無安",
+    "jaStatus": "verified",
+    "en": "Kokuhaku Muan (黒白無安 / No.123)",
+    "nameStatus": "editorial",
+    "aliases": [
+      "黒白無安",
+      "黑白无安",
+      "Kokuhaku Muan",
+      "No.123"
+    ],
+    "sourceRefs": [
+      "jp-appmedia-kokuhakumuan-2026-12-19"
+    ],
+    "note": {
+      "zh-hans": "暗属性泛用暴击支援奇波（弗利斯捕获或小黒小白 Lv.60），特性常驻全队暴击率 +9.5% 并供暗刻印。",
+      "ja": "フリス捕獲または小黒小白Lv.60進化。特性で全体会心率+9.5%、特殊スキルで闇の刻印付与。",
+      "en": "Dark support Kibo with unconditional +9.5% party CRIT Rate aura and Dark mark supply."
+    }
+  },
+  {
+    "id": "mukakyubi",
+    "zh": "梦华九尾（夢華の九尾 / No.183）",
+    "ja": "夢華の九尾",
+    "jaStatus": "verified",
+    "en": "Muka Kyubi (夢華の九尾 / No.183)",
+    "nameStatus": "editorial",
+    "aliases": [
+      "夢華の九尾",
+      "梦华九尾",
+      "九尾",
+      "Muka Kyubi",
+      "No.183"
+    ],
+    "sourceRefs": [
+      "jp-appmedia-mukakyubi-2026-12-19"
+    ],
+    "note": {
+      "zh-hans": "火/风属性进化奇波（青華の幼狐→Lv.60），供火刻印并叠「縁」火伤增益，适合露比娜等火系阵容。",
+      "ja": "青華の幼狐からの進化キボ。火の刻印と「縁」9層火ダメ支援、点火適性10〜70。",
+      "en": "Fire/Wind evolution Kibo supplying Fire marks, 9-stack 縁 Fire DMG buffs, and Ignition 10–70."
+    }
+  },
+  {
+    "id": "giganshaura",
+    "zh": "ギガンシャウラ（No.162）",
+    "ja": "ギガンシャウラ",
+    "jaStatus": "verified",
+    "en": "Giganshaura (ギガンシャウラ / No.162)",
+    "nameStatus": "editorial",
+    "aliases": [
+      "ギガンシャウラ",
+      "Giganshaura",
+      "No.162"
+    ],
+    "sourceRefs": [
+      "jp-appmedia-giganshaura-2026-12-19"
+    ],
+    "note": {
+      "zh-hans": "地属性陆行坐骑（690–907）兼爆发奇波，提供地攻增益与 1995.3% 范围重击，契合佩佩与诺诺地队。",
+      "ja": "陸上速度690〜907の地属性マウント兼アタッカー。地攻撃バフと最大1995.3%の地ダメ爆発。",
+      "en": "Earth land mount (690–907 speed) with Earth ATK buff and 1995.3% AoE slam for Peipei/Nono comps."
     }
   }
 ]

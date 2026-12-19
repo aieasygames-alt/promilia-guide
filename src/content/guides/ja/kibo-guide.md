@@ -55,7 +55,12 @@ sourceRefs:
   - kr-community-egg-card-2026-11-27
   - tc-community-weekly-materials-2026-11-28
   - jp-appmedia-kibo-training-2026-12-19
-sourceRevision: 23
+  - jp-appmedia-nebulion-2026-12-19
+  - jp-appmedia-gokukimen-2026-12-19
+  - jp-appmedia-kokuhakumuan-2026-12-19
+  - jp-appmedia-mukakyubi-2026-12-19
+  - jp-appmedia-giganshaura-2026-12-19
+sourceRevision: 24
 translationStatus: published
 aliases:
   - キボ厳選
@@ -88,6 +93,8 @@ related:
 order: 13
 minutes: 15
 revisions:
+  - date: "2026-12-19"
+    note: "主力戦闘キボ5体（ネビュリオン・獄鬼面・黒白無安・夢華の九尾・ギガンシャウラ）の個別ガイドリンクを追加。"
   - date: "2026-12-16"
     note: "「専用キボ」の絆レベル解放仕様とシャルの専用キボ「ロイレー（絆Lv.6）」の解説を追加。"
   - date: "2026-12-13"
@@ -160,10 +167,12 @@ claimRevisions:
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
   jp-preregister-benefits: 1
-translatedFromRevision: 23
+translatedFromRevision: 24
 reviewer: "Codex (December 8 content update; editorial and translation checks; no independent gameplay or human language review)"
 reviewedAt: "2026-12-19"
 readerUpdates:
+  - date: "2026-12-19"
+    note: "主力戦闘キボ5体（ネビュリオン・獄鬼面・黒白無安・夢華の九尾・ギガンシャウラ）の個別攻略ページへのリンクを追加しました。"
   - date: "2026-12-19"
     note: "キボ育成要素6種の優先度（レベル・進化→源脈・絆レベル→潜在能力・因子）とキボファイト向けの絞り込みを追加しました。"
   - date: "2026-12-16"
@@ -472,6 +481,13 @@ readerUpdates:
 | **潜在能力・因子** | ★★★☆☆ | 個体別の上乗せやパッシブ追加・変更。戦闘や **キボファイト** で使い続ける個体が決まってから集中し、因子変異は日常のスタミナ消費と並行 |
 
 王冠（個体資格）の引き上げ可否や厳密な確率表記は、最新ゲーム内のキボ育成画面・告知をご確認ください。
+
+**主な主力戦闘キボ 個別ガイド**：
+- [ネビュリオン（No.199）](/ja/kibo/nebulion/)：月・木曜限定の芽吹の谷珍種／選択タマゴ。闇与ダメ+14%と攻撃バフ。
+- [獄鬼面（No.159）](/ja/kibo/gokukimen/)：笑般若→憤怨坊→Lv.60進化専用。闇被ブレイク効率+25%。
+- [黒白無安（No.123）](/ja/kibo/kokuhakumuan/)：フリス捕獲／小黒小白Lv.60進化。全体会心率+9.5%と闇の刻印。
+- [夢華の九尾（No.183）](/ja/kibo/mukakyubi/)：青華の幼狐→綺華の霊狐→Lv.60進化。火の刻印と「縁」9層支援。
+- [ギガンシャウラ（No.162）](/ja/kibo/giganshaura/)：芽吹の谷捕獲／百戦錬磨の栄章進化。陸上速度690〜907と地属性爆発。
 
 ## どのキボを使う？目的から選ぶ
 

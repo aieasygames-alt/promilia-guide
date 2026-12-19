@@ -54,6 +54,11 @@ sourceRefs:
   - kr-community-egg-card-2026-11-27
   - tc-community-weekly-materials-2026-11-28
   - jp-appmedia-kibo-training-2026-12-19
+  - jp-appmedia-nebulion-2026-12-19
+  - jp-appmedia-gokukimen-2026-12-19
+  - jp-appmedia-kokuhakumuan-2026-12-19
+  - jp-appmedia-mukakyubi-2026-12-19
+  - jp-appmedia-giganshaura-2026-12-19
 claimRefs:
   - cn-rewards-conditions
   - jp-kibo-web-rewards
@@ -68,8 +73,8 @@ claimRevisions:
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
   jp-preregister-benefits: 1
-sourceRevision: 23
-translatedFromRevision: 23
+sourceRevision: 24
+translatedFromRevision: 24
 translationStatus: published
 reviewer: "Codex (December 9 content update; publication authorized in conversation; editorial and translation checks; no independent gameplay or human language review)"
 reviewedAt: "2026-12-19"
@@ -98,6 +103,8 @@ related:
 order: 13
 minutes: 15
 revisions:
+  - date: "2026-12-19"
+    note: "Added direct links to five new core combat Kibo guides: Nebulion, Gokukimen, Kokuhaku Muan, Muka Kyubi, and Giganshaura."
   - date: "2026-12-16"
     note: "Added a dedicated Companion Kibo (専用キボ) section explaining bond-level unlocks vs wild captures with the verified Charle/Royle example."
   - date: "2026-12-13"
@@ -139,6 +146,8 @@ revisions:
   - date: "2026-11-28"
     note: Added attributed launch material, exchange and teleport routes from Traditional Chinese posts and screenshots, with regional limits. Published under standing development and deployment authorization; no independent gameplay or language review claimed.
 readerUpdates:
+  - date: "2026-12-19"
+    note: "Linked dedicated Kibo guides for Nebulion, Gokukimen, Kokuhaku Muan, Muka Kyubi, and Giganshaura."
   - date: "2026-12-19"
     note: "Added the 6-pillar Kibo progression priority table (Level/Evolution, Origin Vein/Bond, Potential/Factors) with Kibo Fight notes."
   - date: "2026-12-16"
@@ -445,6 +454,13 @@ China’s nest event ends at **December 31, 2026, 12:00 UTC+8** and separately u
 | **Potential & Factors (`潜在能力・因子`)** | ★★★☆☆ | Individual stats and passive perks; wait until you pick permanent combat, **Kibo Fight (`キボファイト`)**, mount, or farm individuals, and farm factor mutations alongside normal stamina runs |
 
 Verify any crown/qualification upgrade caps and exact mutation rates inside your live client’s Kibo menu.
+
+**Featured combat Kibo guides**:
+- [Nebulion (No.199)](/en/kibo/nebulion/): Mon/Thu rare spawn in 芽吹の谷 or choice egg; +14% Dark DMG and ATK buff.
+- [Gokukimen (No.159)](/en/kibo/gokukimen/): Evolution-only (笑般若 → Lv.60); +25% Dark Break efficiency debuff.
+- [Kokuhaku Muan (No.123)](/en/kibo/kokuhakumuan/): フリス capture or 小黒小白 Lv.60; +9.5% party CRIT Rate & Dark mark.
+- [Muka Kyubi (No.183)](/en/kibo/mukakyubi/): 青華の幼狐 → Lv.60 evolution; Fire mark & 9-stack 縁 Fire DMG buff.
+- [Giganshaura (No.162)](/en/kibo/giganshaura/): 芽吹の谷 capture or 百戦錬磨の栄章 evolution; 690–907 land speed & Earth burst.
 
 ## What can Kibo do after you obtain them?
 
