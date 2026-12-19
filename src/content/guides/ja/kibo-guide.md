@@ -7,7 +7,7 @@ title: "アズプロ キボ攻略｜珍種のキボ・モルフォーレ鞍・�
 description: "アズールプロミリアのキボ攻略。珍種のキボ（モフリーネ）の地図検索、セレーシャ／アマルテイアの週枠、モルフォーレ（森彩灵蝶）の捕獲・鞍製作、潜能訓練の交換先を地域別に案内。"
 author: Promilia Guide 編集部
 publishedAt: "2026-11-21"
-updatedAt: "2026-12-16"
+updatedAt: "2026-12-19"
 gameVersion: 正式サービス版
 gameRegion: 日本・中国本土、韓国・繁体字版の投稿は別記
 verification: editorial
@@ -54,9 +54,13 @@ sourceRefs:
   - kr-community-capture-budget-2026-11-27
   - kr-community-egg-card-2026-11-27
   - tc-community-weekly-materials-2026-11-28
-sourceRevision: 22
+  - jp-appmedia-kibo-training-2026-12-19
+sourceRevision: 23
 translationStatus: published
 aliases:
+  - キボ厳選
+  - キボ進化
+  - キボファイト
   - 珍種のキボ
   - 専用キボ
   - アズプロ 専用キボ
@@ -156,10 +160,12 @@ claimRevisions:
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
   jp-preregister-benefits: 1
-translatedFromRevision: 22
+translatedFromRevision: 23
 reviewer: "Codex (December 8 content update; editorial and translation checks; no independent gameplay or human language review)"
-reviewedAt: "2026-12-09"
+reviewedAt: "2026-12-19"
 readerUpdates:
+  - date: "2026-12-19"
+    note: "キボ育成要素6種の優先度（レベル・進化→源脈・絆レベル→潜在能力・因子）とキボファイト向けの絞り込みを追加しました。"
   - date: "2026-12-16"
     note: "専用キボの仕組みとシャルの絆Lv.6専用キボ「ロイレー」の入手手順を追記しました。"
   - date: "2026-12-13"
@@ -452,6 +458,20 @@ readerUpdates:
 | 野外のキボ | 現在の図鑑、任務、入手元、前提 | 特典から野外座標や捕獲成功を推測しない |
 
 受取時は添付の原名と所持数を確認してください。添付アイテムの使い方はゲームの案内に従ってください。「星彩」や無料入手だけで戦闘性能、育成費、農園適性も判断しません。[特典・未着時の確認](/ja/guides/resources/)で条件を調べてください。
+
+<span id="kibo-progression-priority"></span>
+## キボ育成要素と優先度：進化・源脈・絆・潜在能力・因子
+
+**序盤は全体に素材を散らさず、普段の戦闘キボや騎乗したい進化先キボへ絞って育成するのが効率的です。** [AppMedia 12月18日のキボ育成ガイド](https://appmedia.jp/azurpromilia/80588704)に基づく6要素の優先度は以下の通りです。
+
+| 育成要素 | 優先度 | 強化内容と進め方 |
+| --- | --- | --- |
+| **レベル・進化** | ★★★★★ | 餌やり実で基礎ステータス上昇。進化でスキル・特性・移動性能が変わるため、**進化前に進化先と鞍条件を確認** |
+| **源脈** | ★★★★☆ | ステータス強化と段階突破によるスキルLv上昇。主力として長く使う個体から回響を集める |
+| **絆レベル** | ★★★★☆ | 主力キャラと一緒に冒険するだけで編成時の補正が上昇 |
+| **潜在能力・因子** | ★★★☆☆ | 個体別の上乗せやパッシブ追加・変更。戦闘や **キボファイト** で使い続ける個体が決まってから集中し、因子変異は日常のスタミナ消費と並行 |
+
+王冠（個体資格）の引き上げ可否や厳密な確率表記は、最新ゲーム内のキボ育成画面・告知をご確認ください。
 
 ## どのキボを使う？目的から選ぶ
 

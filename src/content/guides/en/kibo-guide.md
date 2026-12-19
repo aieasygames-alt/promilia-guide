@@ -7,7 +7,7 @@ title: "Azur Promilia Kibo Guide: Butterfly Capture, Saddle & Training"
 description: "Follow an attributed China launch route to capture 森彩灵蝶, craft its saddle and equip it for riding. Also covers capture-card spending, potential training and regional rewards."
 author: Promilia Guide
 publishedAt: "2026-11-28"
-updatedAt: "2026-12-16"
+updatedAt: "2026-12-19"
 gameVersion: Launch version
 gameRegion: China capture and riding route; China/Japan rewards; Korean and Traditional Chinese reports attributed separately
 verification: editorial
@@ -53,6 +53,7 @@ sourceRefs:
   - kr-community-capture-budget-2026-11-27
   - kr-community-egg-card-2026-11-27
   - tc-community-weekly-materials-2026-11-28
+  - jp-appmedia-kibo-training-2026-12-19
 claimRefs:
   - cn-rewards-conditions
   - jp-kibo-web-rewards
@@ -67,12 +68,15 @@ claimRevisions:
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
   jp-preregister-benefits: 1
-sourceRevision: 22
-translatedFromRevision: 22
+sourceRevision: 23
+translatedFromRevision: 23
 translationStatus: published
 reviewer: "Codex (December 9 content update; publication authorized in conversation; editorial and translation checks; no independent gameplay or human language review)"
-reviewedAt: "2026-12-09"
+reviewedAt: "2026-12-19"
 aliases:
+  - Kibo tier list
+  - Kibo evolution
+  - Kibo factors
   - 异色 星彩 闪光
   - Kibo variants
   - 柯瑞夏
@@ -135,6 +139,8 @@ revisions:
   - date: "2026-11-28"
     note: Added attributed launch material, exchange and teleport routes from Traditional Chinese posts and screenshots, with regional limits. Published under standing development and deployment authorization; no independent gameplay or language review claimed.
 readerUpdates:
+  - date: "2026-12-19"
+    note: "Added the 6-pillar Kibo progression priority table (Level/Evolution, Origin Vein/Bond, Potential/Factors) with Kibo Fight notes."
   - date: "2026-12-16"
     note: "Added a section explaining Companion Kibo (専用キボ) bond unlocks and linking to Charle's Lv.6 companion Royle."
   - date: "2026-12-13"
@@ -425,6 +431,20 @@ The official reward lists describe several different routes. Keep them separate 
 Japan’s [nest event rules](https://kiboadventure.azurpromilia.jp/) set the event end at **December 31, 2026, 13:00 JST**, and assign earned items to the participating Yostar ID’s first created character. The receipt period is within **365 days of first game login**. This does not automatically apply to Japan’s separate preregistration gift.
 
 China’s nest event ends at **December 31, 2026, 12:00 UTC+8** and separately uses the first character under the participating Manjuu account. Do not move these conditions to another regional publisher. If mail is missing, first compare the exact event, account and reward name using [the rewards guide](/en/guides/resources/) before recreating a character.
+
+<span id="kibo-progression-priority"></span>
+## Kibo Progression Priority: Evolution, Origin Vein, Bond & Factors
+
+**Early on, focus materials on your active combat companions and mount evolutions rather than spreading resources evenly.** Per Japan’s December 18 [AppMedia Kibo training guide](https://appmedia.jp/azurpromilia/80588704), prioritize the six upgrade pillars in this order:
+
+| Pillar | Priority | What it upgrades & practical rule |
+| --- | --- | --- |
+| **Level & Evolution** | ★★★★★ | Raise core stats with feed berries; **check skill, trait, mount speed, and saddle changes before evolving** |
+| **Origin Vein (`源脈`)** | ★★★★☆ | Boosts stats and raises skill levels at breakthrough tiers; farm echoes for long-term main Kibo |
+| **Bond Level (`絆レベル`)** | ★★★★☆ | Grows passively by adventuring alongside your main character, strengthening pairing bonuses |
+| **Potential & Factors (`潜在能力・因子`)** | ★★★☆☆ | Individual stats and passive perks; wait until you pick permanent combat, **Kibo Fight (`キボファイト`)**, mount, or farm individuals, and farm factor mutations alongside normal stamina runs |
+
+Verify any crown/qualification upgrade caps and exact mutation rates inside your live client’s Kibo menu.
 
 ## What can Kibo do after you obtain them?
 

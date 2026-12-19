@@ -7,7 +7,7 @@ title: アズールプロミリアのPC版・対応機種｜PS5・Steam・デー
 description: 日本公式FAQはPC・Android・iOSの同一アカウントでのプレイデータ共有を案内。Yostarランチャー、Steam・PS5、地域と有償通貨の確認範囲を整理。
 author: Promilia Guide 編集部
 publishedAt: "2026-11-14"
-updatedAt: "2026-12-05"
+updatedAt: "2026-12-19"
 gameVersion: 正式サービス版
 gameRegion: 中国本土・日本（地域別に記載）
 verification: official
@@ -36,7 +36,7 @@ sourceRefs:
   - jp-preload-open-2026-11-24
   - jp-pc-download-page-2026-11-24
   - cn-cloud-launch-2026-11-26
-sourceRevision: 14
+sourceRevision: 15
 translationStatus: published
 aliases:
   - 蓝色星原
@@ -93,7 +93,7 @@ revisions:
     note: 补入中国大陆官方云游戏与Mac网页方式，区分云配置、原生客户端及日本版本。项目负责人本轮继续开发及既有部署授权适用当前修订，不声称登录或独立语言审核。
   - date: "2026-11-28"
     note: 読者向け表現・地域別の順序を修正。既存の公開指示に基づく編集更新であり、独立言語校閲やゲーム実機検証の記録ではありません。
-translatedFromRevision: 14
+translatedFromRevision: 15
 claimRefs:
   - cn-ios-store
   - cn-ios-compatibility
@@ -135,8 +135,10 @@ claimRevisions:
   jp-public-launch-platform-rules: 1
   cn-cloud-gaming-launch: 1
 reviewer: Codex（按既有开发发布授权进行内容复审）
-reviewedAt: "2026-12-05"
+reviewedAt: "2026-12-19"
 readerUpdates:
+  - date: "2026-12-19"
+    note: "冒頭付近に PS5・Steam 対応状況の即答案内を追加しました。"
   - date: "2026-12-05"
     note: "最新のお知らせ時期や日付情報、関連ガイド間の案内を整理し、現行バージョンに合わせて更新しました。"
   - date: "2026-11-28"
@@ -157,6 +159,8 @@ readerUpdates:
 それぞれ[日本FAQ](https://azurpromilia.jp/contact)と[中国本土FAQ](https://azurpromilia.manjuu.com/home/news/detail/912070871064121344/)を出典としています。今回はログインを行っておらず、実際の端末切り替えの成功記録ではありません。
 
 上の早見表は日本・中国本土のPC、Android、iPhone/iPadの6行です。中国本土FAQの鴻蒙は独立項目で、Android用リンクを代用しません。
+
+> **PS5・家庭用ゲーム機／Steam の対応状況**：現行の公式FAQに記載されている対応機種は **PC（Windows）・Android・iOS（中国本土は鴻蒙を含む）** のみで、**PS5・PS4・Steam版は未発表**です。英語グローバル版の目標時期や地域別の違いは[配信地域・公式入口](/ja/guides/global-release/)と下記の[よくある質問](#pcsteamps5のよくある質問)をご確認ください。
 
 ## Mac・容量不足と中国本土のクラウド版
 

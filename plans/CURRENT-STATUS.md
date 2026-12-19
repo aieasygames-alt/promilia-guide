@@ -1,5 +1,13 @@
 # 当前交付状态
 
+## 2026-12-19 v1.2.0：4 名核心角色扩展与五大高频指南深化（本地验收通过，发布上线）
+
+依据 2026-12-19 直接抓取核对的 AppMedia 实装攻略（`src/data/sources.json` 新增 8 条 `2026-12-19` 已核验来源：`jp-appmedia-rubina-2026-12-19`、`jp-appmedia-moren-2026-12-19`、`jp-appmedia-nono-2026-12-19`、`jp-appmedia-peipei-2026-12-19`、`jp-appmedia-kibo-training-2026-12-19`、`jp-appmedia-farm-expand-2026-12-19`、`jp-appmedia-farm-level-2026-12-19`、`jp-appmedia-farm-soil-2026-12-19`，未改动任何既有来源的 `checkedAt`），完成 `v1.2.0` 内容扩展与指南深化（提交并推送至 `origin/main`）：
+- **4 名新角色三语实用详情上线（实用角色 `12→16`，全语种实用实体详情 `22→26`）**：在 `entities.ts`、`english-entities.json`、`entity-wiki-meta.ts`、`CharacterGuideIndex.astro` 与 `en/index.astro` 新增 **红宝石（`rubina`，水树奈奈）**、**墨染（`moren`，佐仓绫音）**、**诺诺（`nono`，岩井映美里）** 与 **佩佩（`peipei`，小山内怜央）** 各 5 节完整实用攻略，并同步更新三语 `tier-list`（rev `2→3`）榜单互链。
+- **五大高频三语指南深化（共 15 篇）**：`kibo-guide`（rev `22→23`，新增 `#kibo-progression-priority` 六维奇波养成优先级表与奇波斗技说明）；`home`（rev `13→14`，新增 `#farm-expansion-and-soil` 农园扩建、升级与纤维 0 经验避坑、Lv.18 沃土解锁）；`requirements`（rev `18→19`，新增掉帧／卡顿／发热／黑屏排查表与 Ver.1.1 优化预告追踪）；`support`（rev `6→7`，新增工单提交前跳转性能排查清单与 Ver.1.1 追踪）；`platforms`（rev `14→15`，开头补充 PS5／主机与 Steam 现状直答）。
+- **测试同步**：更新 `tests/english-entities.test.mjs`、`tests/browser/wiki-ui.spec.ts`、`tests/browser/character-practical.spec.ts`、`tests/browser/content-hubs.spec.ts`、`tests/browser/localization-completion.spec.ts` 与 `tests/browser/site.spec.ts` 断言。
+- **本地全量验收结果**：`content:status`（`60/60` 可发布，`0` 待审／待同步，来源 `174/178` 已核验，事实 `40/43` 已核验）、`content:coverage`（三语 `publishedPracticalEntityDetails: 26`）、`astro check`（`0 errors`、`0 warnings`）、单元测试 `81/81`（含 `site-verification.test.mjs`）、Playwright 浏览器测试 `232/232`（desktop + mobile，全绿通过）、`build:release`（生产模式 `179` HTML 页、Pagefind `3` 语种 / `163` 页 / `54224` 词）、`audit:copy`（`passed: true`，`failed: []`）。
+
 ## 2026-12-19 v1.1.0：12/17 源千代正式切池、实装攻略转正与三语节奏榜／自选更新
 
 依据 2026-12-18～19 直接抓取核对的 Game8 与 AppMedia 实装资料（`src/data/sources.json` 新增 7 条 `2026-12-19` 已核验来源：`jp-game8-chiyo-2026-12-19`、`jp-appmedia-chiyo-2026-12-18`、`jp-appmedia-tier-list-2026-12-19`、`jp-appmedia-banner-schedule-2026-12-18`、`jp-appmedia-standard-selector-2026-12-18`、`jp-appmedia-maintenance-2026-12-18`、`jp-appmedia-v11-update-2026-12-18`，未改动任何既有来源的 `checkedAt`），完成 `v1.1.0` 正式切池与实装内容升级：

@@ -630,4 +630,108 @@ export const entityWikiMeta: Record<string, WikiMeta> = {
       },
     ],
   },
+  rubina: {
+    rarity: 5,
+    elements: ['fire', 'lightning'],
+    role: { 'zh-hans': '猛攻（火雷普攻主C · SS）', ja: '猛攻（火雷アタッカー・SS）', en: 'Onslaught (Fire/Lightning · SS)' },
+    pool: { 'zh-hans': '国服常驻五星名单', ja: '星5キャラ（AppMedia SS評価）', en: '5★ (CN Standard Pool)' },
+    specialTag: { 'zh-hans': '强化普攻12连 · 1凸＞专武', ja: '強化通常12連撃・1凸優先', en: '12-Hit Normals · Dupe 1 First' },
+    quickCards: [
+      {
+        label: { 'zh-hans': '核心机制', ja: '運用の核', en: 'Core mechanic' },
+        value: { 'zh-hans': '耗刻印与弹药打12连强化普攻（冲刺不断连）', ja: '弾薬＆刻印消費の強化通常12連撃', en: '12-hit empowered normals (dash keeps chain)' },
+      },
+      {
+        label: { 'zh-hans': '主流配队', ja: '推奨編成', en: 'Featured team' },
+        value: { 'zh-hans': '露比娜 ＋ 主人公 ＋ 姬瑟贝露', ja: 'ルビーナ ＋ 主人公 ＋ キャスベル', en: 'Rubina + Protagonist + Cathbelle' },
+        href: { 'zh-hans': '/zh-hans/characters/cathbelle/', ja: '/ja/characters/cathbelle/', en: '/en/characters/cathbelle/' },
+      },
+      {
+        label: { 'zh-hans': '毕业套装', ja: '装備セット', en: 'Gear sets' },
+        value: { 'zh-hans': '反復の楽章 → 秘刃の破勢 4件（暴击+8%/暴伤叠加）', ja: '反復の楽章 → 秘刃の破勢4セット', en: '反復の楽章 → 秘刃の破勢 4-pc' },
+      },
+      {
+        label: { 'zh-hans': '灵子与投入', ja: 'アニマ・優先度', en: 'Anima & priority' },
+        value: { 'zh-hans': '月下の秘儀（1凸＞专武）· ドラグブレイズ', ja: '月下の秘儀（1凸＞モチーフ）', en: '月下の秘儀 (Dupe 1 > Signature)' },
+      },
+    ],
+  },
+  moren: {
+    rarity: 5,
+    elements: ['lightning', 'wind'],
+    role: { 'zh-hans': '猛攻（雷风EX主C · S）', ja: '猛攻（雷風EXアタッカー・S）', en: 'Onslaught (Thunder/Wind · S)' },
+    pool: { 'zh-hans': '国服常驻五星名单', ja: '星5キャラ（AppMedia S評価）', en: '5★ (CN Standard Pool)' },
+    specialTag: { 'zh-hans': '高频雷刻印EX连发', ja: '雷EX連発・2+2混成', en: 'Thunder EX · 2+2 Gear' },
+    quickCards: [
+      {
+        label: { 'zh-hans': '核心连招', ja: '基本ループ', en: 'Core loop' },
+        value: { 'zh-hans': '星響/星閃拿煌めき → 直连普攻4段EX与5段补印', ja: '煌めき→通常4段EX→5段で雷刻印補充', en: '煌めき → normal 4 EX → 5 mark' },
+      },
+      {
+        label: { 'zh-hans': '主流配队', ja: '推奨編成', en: 'Featured team' },
+        value: { 'zh-hans': '末音 ＋ 米蒂 ＋ 姬瑟贝露（可用梅察奶）', ja: 'モーレン ＋ ミィティ ＋ キャスベル', en: 'Moren + Mitty + Cathbelle' },
+        href: { 'zh-hans': '/zh-hans/characters/cathbelle/', ja: '/ja/characters/cathbelle/', en: '/en/characters/cathbelle/' },
+      },
+      {
+        label: { 'zh-hans': '毕业套装', ja: '装備セット', en: 'Gear sets' },
+        value: { 'zh-hans': '大空の調べ 4件 → 大空2＋破陣2（EX强度+240）', ja: '大空の調べ2 ＋ 破陣の勇志2', en: '大空の調べ 2-pc + 破陣の勇志 2-pc' },
+      },
+      {
+        label: { 'zh-hans': '灵子与奇波', ja: 'アニマ・キボ', en: 'Anima & Kibo' },
+        value: { 'zh-hans': 'キッチンの秘密 · エレキカッター', ja: 'キッチンの秘密 · エレキカッター', en: 'キッチンの秘密 · エレキカッター' },
+      },
+    ],
+  },
+  nono: {
+    rarity: 4,
+    elements: ['earth'],
+    role: { 'zh-hans': '破壊（4★地系破韧）', ja: '破壊（星4地ブレイカー）', en: 'Breaker (4★ Earth)' },
+    pool: { 'zh-hans': '源千代池 4★ 陪跑 / 常驻', ja: '源千代ガチャ星4PU / 恒常', en: 'Chiyo Banner 4★ / Standard' },
+    specialTag: { 'zh-hans': '源千代陪跑 · 追い打ち', ja: '源千代代用・追い打ち付与', en: 'Chiyo F2P Break Sub' },
+    quickCards: [
+      {
+        label: { 'zh-hans': '快捷破韧', ja: '短縮コンボ', en: 'Break combo' },
+        value: { 'zh-hans': '星響后直连3阶蓄力重击叠「追い打ち」', ja: '星響後すぐ3段重撃→追い打ち付与', en: 'Star Resonance → stage-3 charge' },
+      },
+      {
+        label: { 'zh-hans': '推荐队伍', ja: '推奨編成', en: 'Example teams' },
+        value: { 'zh-hans': '源千代低配破韧位 ／ 诺诺＋佩佩＋芃芃', ja: '源千代代用 ／ ノノ＋ペイペイ＋ポンポン', en: 'Chiyo sub / Peipei Earth team' },
+        href: { 'zh-hans': '/zh-hans/characters/chiyo/', ja: '/ja/characters/chiyo/', en: '/en/characters/chiyo/' },
+      },
+      {
+        label: { 'zh-hans': '装备套装', ja: '装備セット', en: 'Gear set' },
+        value: { 'zh-hans': '反復の楽章 4件套', ja: '反復の楽章4セット', en: '反復の楽章 4-pc' },
+      },
+      {
+        label: { 'zh-hans': '灵子与6凸', ja: 'アニマ・6凸', en: 'Anima & D6' },
+        value: { 'zh-hans': 'チシキは力なり / 破壊大王 · 6凸全队+15%攻', ja: 'チシキは力なり / 破壊大王', en: 'チシキは力なり / 破壊大王' },
+      },
+    ],
+  },
+  peipei: {
+    rarity: 5,
+    elements: ['earth', 'light'],
+    role: { 'zh-hans': '爆発（活动免费地光主C · A）', ja: '爆発（配布地光アタッカー・A）', en: 'Burst (Free 5★ Earth/Light · A)' },
+    pool: { 'zh-hans': '活动免费赠送（勿自选）', ja: 'イベント配布（交換非推奨）', en: 'Free Event 5★ (Skip Selector)' },
+    specialTag: { 'zh-hans': '送本体+专武修行中', ja: '本体＆修行中 無料配布', en: 'Free + Signature 修行中' },
+    quickCards: [
+      {
+        label: { 'zh-hans': '避坑提醒', ja: '交換注意', en: 'Selector tip' },
+        value: { 'zh-hans': '活动免费领本体与专武「修行中」，切勿自选', ja: '小さな侠客育成で無料入手のため交換NG', en: 'Free via 小さな侠客育成; skip selector' },
+      },
+      {
+        label: { 'zh-hans': '核心连段', ja: '運用の核', en: 'Core mechanic' },
+        value: { 'zh-hans': '星響聚敌获陰陽合一 → 脱手4段强化重击', ja: '星響集敵→陰陽合一の強化重撃4段', en: 'Pull → 陰陽合一 4-stage charge' },
+      },
+      {
+        label: { 'zh-hans': '装备套装', ja: '装備セット', en: 'Gear set' },
+        value: { 'zh-hans': '反復の楽章 4件套', ja: '反復の楽章4セット', en: '反復の楽章 4-pc' },
+      },
+      {
+        label: { 'zh-hans': '灵子与搭档', ja: 'アニマ・キボ', en: 'Anima & Kibo' },
+        value: { 'zh-hans': '修行中（免费）· ギガンシャウラ / セレーシャ', ja: '修行中 · ギガンシャウラ / セレーシャ', en: '修行中 · ギガンシャウラ / Krisha' },
+        href: { 'zh-hans': '/zh-hans/kibo/krisha/', ja: '/ja/kibo/krisha/', en: '/en/kibo/krisha/' },
+      },
+    ],
+  },
 };

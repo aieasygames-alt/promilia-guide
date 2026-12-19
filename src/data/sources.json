@@ -4385,5 +4385,213 @@
         "publisher": "AppMedia"
       }
     }
+  },
+  {
+    "id": "jp-appmedia-rubina-2026-12-19",
+    "title": "AppMedia：红宝石／露比娜（ルビーナ）SS级火雷猛攻攻略",
+    "url": "https://appmedia.jp/azurpromilia/80593477",
+    "kind": "community",
+    "publisher": "AppMedia",
+    "publishedAt": "2026-12-19",
+    "checkedAt": "2026-12-19",
+    "gameVersion": "公测后 / 2026-12-19核对",
+    "gameRegion": "日本版（第三方攻略）",
+    "status": "verified",
+    "excerpt": "ルビーナ（★5・猛攻・火/雷・専用キボ「滅びゆく光のスターミィ」・CV水樹奈々・SS評価、2026-12-19 08:21更新）。刻印消費から強化通常攻撃（最大12連撃・弾薬消費・ダッシュで途切れない）へ繋ぐ主軸。編成：ルビーナ＋主人公＋キャスベル（キボ：ドラグブレイズ／ラディーバ／夢華の九尾；代用ファランタ・ミィティ）。装備：反復の楽章→秘刃の破勢4セット。アニマ：月下の秘儀（会心ダメ50.0%、火刻印消費で通常会心率+20%/20秒・通常ごと会心ダメ+12%×5）、代用イタズラ大作戦・鋭き矢の威光・焔境の霊。優先度：1凸＞モチーフ武器（1凸で強化通常7段目開始＆会心ダメ+20%）。",
+    "note": "记录露比娜（国服名：红宝石）实装攻略：强化普攻12连击机制、秘刃の破勢4件套、专武月下の秘儀与1凸优先级、搭档主人公与姬瑟贝露及声优水树奈奈。",
+    "evidenceFile": "plans/CURRENT-STATUS.md",
+    "localized": {
+      "ja": {
+        "title": "AppMedia：ルビーナ SS評価・編成・装備・アニマ攻略",
+        "note": "2026年12月19日確認。強化通常12連撃、秘刃の破勢4セット、月下の秘儀、1凸優先度、CV水樹奈々を参照。"
+      },
+      "en": {
+        "title": "AppMedia: Rubina (ルビーナ) SS build, teams, gear & dupes",
+        "note": "Source checked December 19, 2026. Covers 12-hit empowered normals, 秘刃の破勢 4-pc, 月下の秘儀 Anima, dupe 1 priority, and CV Nana Mizuki.",
+        "publisher": "AppMedia"
+      }
+    }
+  },
+  {
+    "id": "jp-appmedia-moren-2026-12-19",
+    "title": "AppMedia：末音（モーレン）S级雷风猛攻攻略",
+    "url": "https://appmedia.jp/azurpromilia/80593462",
+    "kind": "community",
+    "publisher": "AppMedia",
+    "publishedAt": "2026-12-19",
+    "checkedAt": "2026-12-19",
+    "gameVersion": "公测后 / 2026-12-19核对",
+    "gameRegion": "日本版（第三方攻略）",
+    "status": "verified",
+    "excerpt": "モーレン（★5・猛攻・雷/風・専用キボ「アザレイ」・CV佐倉綾音・S評価、2026-12-19 08:26更新）。星響（2チャージ・CT15秒）や星閃追撃で「煌めき」獲得→通常4段EX→5段で雷刻印補充、雷刻印消費が非常に激しい。編成：モーレン＋ミィティ＋キャスベル（キボ：エレキカッター／ラディーバ／フルネフィ）。装備：大空の調べ4セット→上級は大空の調べ2＋破陣の勇志2。アニマ：キッチンの秘密（EX強度270、星響でEX強度+15%×3/20秒）、代用星夜の追憶・待ちきれなくて・一進一退の攻防！・疑心。1凸雷ダメ+25%＆通常4–5段よろけ耐性；2凸EX命中でEX強度+20%＆星極+3。",
+    "note": "记录末音实装攻略：煌めき与普攻4/5段雷EX循环、大空の調べ＋破陣の勇志2+2混搭、专武キッチンの秘密、搭档米蒂/姬瑟贝露及声优佐仓绫音。",
+    "evidenceFile": "plans/CURRENT-STATUS.md",
+    "localized": {
+      "ja": {
+        "title": "AppMedia：モーレン S評価・編成・装備・アニマ攻略",
+        "note": "2026年12月19日確認。煌めきと通常4〜5段ループ、大空の調べ＋破陣の勇志、キッチンの秘密、CV佐倉綾音を参照。"
+      },
+      "en": {
+        "title": "AppMedia: Moren (モーレン) S-tier Thunder build, teams & Anima",
+        "note": "Source checked December 19, 2026. Covers Thunder EX loop, 大空の調べ + 破陣の勇志 2+2 gear, キッチンの秘密 Anima, and CV Ayane Sakura.",
+        "publisher": "AppMedia"
+      }
+    }
+  },
+  {
+    "id": "jp-appmedia-nono-2026-12-19",
+    "title": "AppMedia：诺诺（ノノ）四星地系破韧与陪跑实用攻略",
+    "url": "https://appmedia.jp/azurpromilia/80593513",
+    "kind": "community",
+    "publisher": "AppMedia",
+    "publishedAt": "2026-12-19",
+    "checkedAt": "2026-12-19",
+    "gameVersion": "公测后 / 2026-12-19核对",
+    "gameRegion": "日本版（第三方攻略）",
+    "status": "verified",
+    "excerpt": "ノノ（★4・破壊・地・専用キボ「ブルル」・CV岩井映美里・B評価；源千代ガチャ星4PU）。星響（CT16秒・移動可能・地刻印+1）から3段階最大チャージ重撃へ直結し、地刻印消費でEX＆ブレイク効率上昇＋「追い打ち」（最大6層・ブレイク中非EX被ダメ+10%/層）を付与。編成例：ノノ＋ペイペイ＋ポンポン（ブローモル／ギガンシャウラ）、および源千代編成の星4ブレイク代用。装備：反復の楽章4セット。アニマ：チシキは力なり（ブレイク135、重撃後ブレイク効率+24%/10秒）、代用破壊大王・火力強化・森境の霊。キボ：ブローモル・ヘヴィーロ。6凸EX命中で全体攻撃+5%×3/24秒。",
+    "note": "记录诺诺（源千代池4★陪跑）实装攻略：星響直连3段重击叠「追い打ち」、反復の楽章4件套、专武チシキは力なり/破壊大王及声优岩井映美里。",
+    "evidenceFile": "plans/CURRENT-STATUS.md",
+    "localized": {
+      "ja": {
+        "title": "AppMedia：ノノ 編成・装備・アニマ攻略（源千代PU星4）",
+        "note": "2026年12月19日確認。3段重撃と「追い打ち」付与、反復の楽章4セット、チシキは力なり／破壊大王、CV岩井映美里を参照。"
+      },
+      "en": {
+        "title": "AppMedia: Nono (ノノ) 4-star Breaker build, teams & Anima",
+        "note": "Source checked December 19, 2026. Covers stage-3 charged break, 追い打ち debuff, 反復の楽章 4-pc, チシキは力なり / 破壊大王, and CV Emiri Iwai.",
+        "publisher": "AppMedia"
+      }
+    }
+  },
+  {
+    "id": "jp-appmedia-peipei-2026-12-19",
+    "title": "AppMedia：佩佩（ペイペイ）五星地光爆发攻略",
+    "url": "https://appmedia.jp/azurpromilia/80593486",
+    "kind": "community",
+    "publisher": "AppMedia",
+    "publishedAt": "2026-12-19",
+    "checkedAt": "2026-12-19",
+    "gameVersion": "公测后 / 2026-12-19核对",
+    "gameRegion": "日本版（第三方攻略）",
+    "status": "verified",
+    "excerpt": "ペイペイ（★5・爆発・地/光・専用キボ「ー」・CV小山内怜央・A評価；イベント「小さな侠客育成」で本体＋修行中を無料入手）。星響で集敵＋地刻印+1＋「陰陽合一」（15秒）獲得し、最大4段強化チャージ攻撃（地・光ダメ、コンボ・交代で中断されない）へ派生；地/光刻印2以上で地ダメ+20%。編成：ペイペイ＋ポンポン＋カタル（ギガンシャウラ／夢華の九尾）。装備：反復の楽章4セット。アニマ：修行中（会心ダメ50.0%、地ダメ後光ダメ+50%/5秒、光ダメ後チャージ+40%/5秒）、代用はじめてのおつかい・碧水の激浪・鋭き矢の威光。キボ：ギガンシャウラ・セレーシャ。1凸星響命中防御-20%＆自身攻撃+20%。",
+    "note": "记录佩佩实装攻略：星響聚敌接「陰陽合一」4段强化重击、反復の楽章4件套、活动免费专武修行中及声优小山内怜央。",
+    "evidenceFile": "plans/CURRENT-STATUS.md",
+    "localized": {
+      "ja": {
+        "title": "AppMedia：ペイペイ A評価・編成・装備・修行中攻略",
+        "note": "2026年12月19日確認。陰陽合一の強化重撃4段、反復の楽章4セット、無料入手の修行中、CV小山内怜央を参照。"
+      },
+      "en": {
+        "title": "AppMedia: Peipei (ペイペイ) A-tier Earth/Light build & Anima",
+        "note": "Source checked December 19, 2026. Covers free-event Peipei & 修行中, 陰陽合一 4-stage charged attack, 反復の楽章 4-pc, and CV Reo Osanai.",
+        "publisher": "AppMedia"
+      }
+    }
+  },
+  {
+    "id": "jp-appmedia-kibo-training-2026-12-19",
+    "title": "AppMedia：奇波养成 6 大要素与优先级（进化/源脉/羁绊/潜能/因子）",
+    "url": "https://appmedia.jp/azurpromilia/80588704",
+    "kind": "community",
+    "publisher": "AppMedia",
+    "publishedAt": "2026-12-18",
+    "checkedAt": "2026-12-19",
+    "gameVersion": "公测后 / 2026-12-19核对",
+    "gameRegion": "日本版（第三方攻略）",
+    "status": "verified",
+    "excerpt": "キボの育成要素6種と優先度（2026-12-18更新）：★★★★★レベル・進化（餌やり実で強化、進化前にスキル変化・騎乗速度・鞍条件を確認）、★★★★☆源脈（ステ強化＆段階突破でスキルLvUP、主力から回響収集）・絆レベル（主力キャラと同伴冒険で補正UP）、★★★☆☆潜在能力・因子（戦闘・キボファイト・騎乗・農園の役割を決めた個体に絞って育成；因子変異はスタミナ消費と並行）。",
+    "note": "记录日服奇波养成优先级框架：先升级进化、再源脉与羁绊、最后集中给主力战斗/奇波对决个体刷潜能与因子。",
+    "evidenceFile": "plans/CURRENT-STATUS.md",
+    "localized": {
+      "ja": {
+        "title": "AppMedia：キボの育成要素6種と優先度まとめ",
+        "note": "2026年12月19日確認。レベル・進化→源脈・絆レベル→潜在能力・因子の優先度とキボファイト向けの絞り込みを参照。"
+      },
+      "en": {
+        "title": "AppMedia: Kibo progression pillars & upgrade priority",
+        "note": "Source checked December 19, 2026. Ranks Level & Evolution, Origin Vein & Bond Level, and Potential & Factors with Kibo Fight notes.",
+        "publisher": "AppMedia"
+      }
+    }
+  },
+  {
+    "id": "jp-appmedia-farm-expand-2026-12-19",
+    "title": "AppMedia：农园扩建解锁条件与「農園拡張許可」购买流程",
+    "url": "https://appmedia.jp/azurpromilia/80606887",
+    "kind": "community",
+    "publisher": "AppMedia",
+    "publishedAt": "2026-12-18",
+    "checkedAt": "2026-12-19",
+    "gameVersion": "公测后 / 2026-12-19核对",
+    "gameRegion": "日本版（第三方攻略）",
+    "status": "verified",
+    "excerpt": "農園拡張条件と手順（2026-12-18更新）：星辰レベル20以上で解放→農園本部「煌めく珍品」で「農園拡張許可」を輝くコイン10万で購入→農園のリリカに話しかけ「農園拡張・1」で納品。高額なため、畑や設備の設置スペースが不足してから購入でOK。",
+    "note": "记录日服农园扩建门槛（星辰Lv.20+）、商店位置（煌めく珍品 10万輝くコイン）与交付 NPC リリカ及购买时机建议。",
+    "evidenceFile": "plans/CURRENT-STATUS.md",
+    "localized": {
+      "ja": {
+        "title": "AppMedia：農園拡張の解放条件・農園拡張許可の入手手順",
+        "note": "2026年12月19日確認。星辰Lv.20・輝くコイン10万で農園拡張許可を購入しリリカへ納品する流れを参照。"
+      },
+      "en": {
+        "title": "AppMedia: Farm expansion unlock & permit purchase steps",
+        "note": "Source checked December 19, 2026. Details Star-Sense Lv.20 requirement, 100,000-coin permit in 煌めく珍品, and delivery to リリカ.",
+        "publisher": "AppMedia"
+      }
+    }
+  },
+  {
+    "id": "jp-appmedia-farm-level-2026-12-19",
+    "title": "AppMedia：农园等级高效提升、纤维作物零经验避坑与自动化排查",
+    "url": "https://appmedia.jp/azurpromilia/80587234",
+    "kind": "community",
+    "publisher": "AppMedia",
+    "publishedAt": "2026-12-18",
+    "checkedAt": "2026-12-19",
+    "gameVersion": "公测后 / 2026-12-19核对",
+    "gameRegion": "日本版（第三方攻略）",
+    "status": "verified",
+    "excerpt": "農園レベルの効率的な上げ方（2026-12-18更新）：成熟時間が短い作物の収穫＋畑小屋による自動化を最優先（装備・ステラカード用の繊維系作物には農園経験値が入らないものがあるため注意）。資源設備をすべて設置してキボ配置し、農園本部で一括回収すると経験値獲得（倉庫溢れなし）。停止時は精密派遣・種倉庫・キボの食堂の食材を確認。農園Lv上昇で設備枠・キボ派遣枠・食堂料理枠・農園エリアが拡張。",
+    "note": "记录日服农园升级要点：短周期作物+畑小屋自动化、纤维作物零农园经验避坑、农园本部批量回收与卡停排查清单。",
+    "evidenceFile": "plans/CURRENT-STATUS.md",
+    "localized": {
+      "ja": {
+        "title": "AppMedia：農園レベルの効率的な上げ方と自動化チェック",
+        "note": "2026年12月19日確認。短時間作物・畑小屋自動化・繊維作物の経験値注意・農園本部の一括回収・停止時チェックを参照。"
+      },
+      "en": {
+        "title": "AppMedia: Fast farm leveling, fiber crop warning & automation",
+        "note": "Source checked December 19, 2026. Covers short-cycle crops, 畑小屋 automation, fiber crop zero-EXP caveat, and HQ batch collection.",
+        "publisher": "AppMedia"
+      }
+    }
+  },
+  {
+    "id": "jp-appmedia-farm-soil-2026-12-19",
+    "title": "AppMedia：农园沃土（よくど）解锁等级与果树种植用途",
+    "url": "https://appmedia.jp/azurpromilia/80642452",
+    "kind": "community",
+    "publisher": "AppMedia",
+    "publishedAt": "2026-12-18",
+    "checkedAt": "2026-12-19",
+    "gameVersion": "公测后 / 2026-12-19核对",
+    "gameRegion": "日本版（第三方攻略）",
+    "status": "verified",
+    "excerpt": "農園の沃土(よくど)（2026-12-18更新）：農園レベル18で解放（初期4枠）、以降農園レベルが4上がるごとに上限+4枠（次はLv.22）。通常の畑に植えられない「星満の果樹」など果樹（1×1マス）を育てるために必要。",
+    "note": "记录沃土解锁门槛（农园 Lv.18 初始 4 格，之后每升 4 级 +4 格）及用于种植星満の果樹等果树的说明。",
+    "evidenceFile": "plans/CURRENT-STATUS.md",
+    "localized": {
+      "ja": {
+        "title": "AppMedia：沃土（よくど）の解放条件と枠の増やし方",
+        "note": "2026年12月19日確認。農園Lv.18で初期4枠解放、4レベルごとに+4枠、星満の果樹など果樹栽培に必要。"
+      },
+      "en": {
+        "title": "AppMedia: Fertile Soil (沃土) unlock level & fruit tree plots",
+        "note": "Source checked December 19, 2026. Unlocks 4 plots at Farm Lv.18 (+4 every 4 levels) for 1×1 fruit trees like 星満の果樹.",
+        "publisher": "AppMedia"
+      }
+    }
   }
 ]

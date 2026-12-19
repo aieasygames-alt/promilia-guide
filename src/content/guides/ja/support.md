@@ -7,7 +7,7 @@ title: アズールプロミリアの問い合わせ先｜ログイン・不具�
 description: 日本の公式窓口と中国本土のゲーム内経路を区別し、ログイン、不具合、チャネルのアカウント問題を整理。問い合わせ前の情報と日本語テンプレートを掲載します。
 author: Promilia Guide 編集部
 publishedAt: "2026-11-25"
-updatedAt: "2026-12-13"
+updatedAt: "2026-12-19"
 gameVersion: 正式サービス版
 gameRegion: 中国本土・日本（地域別に記載）
 verification: editorial
@@ -20,6 +20,7 @@ sourceRefs:
   - jp-account-terms-2026-11-24
   - jp-pc-download-page-2026-11-24
   - cn-thanks-download-update-2026-11-27
+  - jp-appmedia-v11-update-2026-12-18
 claimRefs:
   - cn-public-launch-platform-rules
   - jp-public-launch-platform-rules
@@ -32,8 +33,8 @@ claimRevisions:
   cn-login-support-rules: 1
   cn-launch-troubleshooting: 1
   jp-launch-troubleshooting: 1
-sourceRevision: 6
-translatedFromRevision: 6
+sourceRevision: 7
+translatedFromRevision: 7
 translationStatus: published
 aliases:
   - アズールプロミリア 引き継ぎ
@@ -59,6 +60,8 @@ related:
 order: 14
 minutes: 9
 revisions:
+  - date: "2026-12-19"
+    note: "処理落ち・発熱・クラッシュの問い合わせ前に確認できる動作環境トラブルシュート表と Ver.1.1 最適化予告への案内を追加。"
   - date: "2026-12-13"
     note: "アカウント連携変更・削除の不可逆条件と、Yostar公式Windowsランチャーおよび中国本土PCクライアントの切り分け手順を追記。"
   - date: "2026-12-05"
@@ -78,8 +81,10 @@ revisions:
   - date: "2026-11-28"
     note: 読者向け表現・地域別の順序を修正。既存の公開指示に基づく編集更新であり、独立言語校閲やゲーム実機検証の記録ではありません。
 reviewer: Codex（按既有开发发布授权进行内容复审）
-reviewedAt: "2026-12-05"
+reviewedAt: "2026-12-19"
 readerUpdates:
+  - date: "2026-12-19"
+    note: "処理落ち・強制終了を問い合わせる前に参照できる動作環境チェックと Ver.1.1 最適化予告への案内を追加しました。"
   - date: "2026-12-13"
     note: "アカウント連携変更・削除の注意点とYostar公式ランチャーの対処順を追加しました。"
   - date: "2026-12-05"
@@ -121,7 +126,7 @@ readerUpdates:
 
 中国本土FAQ第1節は実名認証と未成年者の制限を説明していますが、認証手順の全体、失敗原因、変更方法、処理時間はこの条項では確認できません。再作成・連携変更・端末変更で解決するとも、日本に同じ要件があるともしていません。
 
-PCの検証エラーでは、日本FAQは**ランチャー**、中国本土FAQは**クライアント**の再起動を案内しています。プレイ中の強制終了はまず**端末**の再起動です。「何度も再起動した」だけでなく、対象と結果を分けて書くと状況を伝えやすくなります。
+PCの検証エラーでは、日本FAQは**ランチャー**、中国本土FAQは**クライアント**の再起動を案内しています。プレイ中の強制終了はまず**端末**の再起動です。「何度も再起動した」だけでなく、対象と結果を分けて書くと状況を伝えやすくなります。PC・スマホでの処理落ち、発熱、暗転が続く場合は、[推奨スペック・不具合切り分けと Ver.1.1 最適化状況](/ja/guides/requirements/)で症状と設定を整理してから問い合わせてください。
 
 ## 端末を変えたらキャラクターが見つからない時
 

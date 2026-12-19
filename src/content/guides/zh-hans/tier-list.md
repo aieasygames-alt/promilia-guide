@@ -21,10 +21,14 @@ sourceRefs:
   - jp-appmedia-standard-selector-2026-12-18
   - jp-game8-chiyo-2026-12-10
   - jp-game8-chiyo-2026-12-19
+  - jp-appmedia-rubina-2026-12-19
+  - jp-appmedia-moren-2026-12-19
+  - jp-appmedia-nono-2026-12-19
+  - jp-appmedia-peipei-2026-12-19
   - cn-standard-character-pool-2026-12-06
 claimRefs: []
 claimRevisions: {}
-sourceRevision: 2
+sourceRevision: 3
 translationStatus: "published"
 reviewer: "Codex（编辑与多语核对，无独立实机游玩验证）"
 reviewedAt: "2026-12-19"
@@ -45,11 +49,15 @@ order: 7
 minutes: 10
 revisions:
   - date: "2026-12-19"
+    note: "接入新增的红宝石（露比娜）、末音、诺诺、佩佩四名角色独立实用攻略内链。"
+  - date: "2026-12-19"
     note: "同步 AppMedia 12/19 最新节奏榜：源千代 SS 首位入榜，调整佩佩/阿比/诺诺与 C 级分层，并补充源千代 0凸/1凸暗系配队与最新自选建议。"
   - date: "2026-12-16"
     note: "新增三语角色梯度评估与主流配队专题，整合并归纳职责分层、五套实战阵容与 12/17 源千代配队衔接。"
 checklist: []
 readerUpdates:
+  - date: "2026-12-19"
+    note: "补齐红宝石（露比娜）、末音、诺诺、佩佩四名角色的独立攻略直达入口。"
   - date: "2026-12-19"
     note: "更新至 12/19 源千代实装版节奏榜（SS 首位），新增源千代 0凸璐璐卡／1凸兰香子暗系配队，并同步 A/B/C 分级变化。"
   - date: "2026-12-16"
@@ -67,17 +75,17 @@ AppMedia 在评估时优先看**可独立建队的主轴输出**、**能兼容�
 | **SS / Tier 0** | 源千代（暗 / 爆发） | 新晋榜单首位：靠「业火」触发高频「鬼手」追击与高倍率星極爆发，暗系全环境泛用 | [源千代攻略](/zh-hans/characters/chiyo/) |
 | **SS / Tier 0** | 涂山小玉（风·光 / 猛攻） | 高倍率 EX 与优秀清杂范围，星极接强化普攻与重击爆发突出 | [涂山小玉攻略](/zh-hans/characters/xiaoyu/) |
 | **SS / Tier 0** | 主角·星临者（无 / 增幅） | 自由复制并供给当前队伍刚需的属性刻印，全队加攻与穿防兼备 | [主角攻略](/zh-hans/characters/protagonist/) |
-| **SS / Tier 0** | 露比娜 ルビーナ（火·雷 / 猛攻） | 消耗火/雷刻印打出高频强化普攻，天赋与专武堆叠暴击收益极高 | — |
+| **SS / Tier 0** | 露比娜 ルビーナ（火·雷 / 猛攻） | 消耗火/雷刻印打出高频强化普攻，天赋与专武堆叠暴击收益极高 | [红宝石／露比娜攻略](/zh-hans/characters/rubina/) |
 | **S / Tier 1** | 姬瑟贝露 キャスベル（暗·风 / 破坏） | 高频削韧与护盾/抗性压制能力强，可兼容多套属性体系 | [姬瑟贝露攻略](/zh-hans/characters/cathbelle/) |
 | **S / Tier 1** | 璐璐卡 ルルカ（水·冰 / 支援） | 召唤持续攻击、嘲讽与后台治疗精灵，兼顾全队暴击率与暴伤增益 | [璐璐卡攻略](/zh-hans/characters/luruka/) |
-| **S / Tier 1** | 末音 モーレン（雷·光 / 猛攻） | 依赖雷刻印持续爆发，配好雷系供印手即可在多场景稳居主力 | — |
+| **S / Tier 1** | 末音 モーレン（雷·光 / 猛攻） | 依赖雷刻印持续爆发，配好雷系供印手即可在多场景稳居主力 | [末音攻略](/zh-hans/characters/moren/) |
 | **S / Tier 1** | 梅察 メーツァ（木·风 / 增幅） | 聚怪、减防、群体回复与风系增伤兼顾，开荒与过渡泛用度高 | [梅察攻略](/zh-hans/characters/metsa/) |
 | **A / Tier 2** | 兰香子 蘭香子（暗·冰 / 增幅） | 强化木棺后脱手后台输出与全队加攻，1凸+ 源千代暗队首选拼图 | [兰香子攻略](/zh-hans/characters/lanko/) |
 | **A / Tier 2** | 阿比 アビィ（水·木 / 破坏） | 二段重击聚怪、三段重击高效破韧并提高破韧期非 EX 受击伤害 | [阿比攻略](/zh-hans/characters/abby/) |
 | **A / Tier 2** | 夏儿 シャル（水·光 / 猛攻） | 蓄满三枚水/光刻印后的强化投枪单体/精英战爆发优异 | [夏儿攻略](/zh-hans/characters/charle/) |
 | **A / Tier 2** | 枫糖 メイプル（光·木 / 增幅） | 高效补充光刻印并提升全队伤害，涂山小玉阵容标准搭档 | [枫糖攻略](/zh-hans/characters/maple/) |
-| **A / Tier 2** | 佩佩 ペイペイ · 法兰塔 · 米蒂 | 佩佩活动免费可拿；法兰塔擅长高难破刃；米蒂稳定补充雷刻印 | — |
-| **B / Tier 3** | 诺诺 ノノ · 艾妮丝 · 卡塔露 · 忒拉拉 · 寒悠悠 | 诺诺为当期四星破韧陪跑；艾妮丝重击辅助；忒拉拉霸体回血开荒舒适 | [艾妮丝](/zh-hans/characters/anais/) · [忒拉拉](/zh-hans/characters/terara/) |
+| **A / Tier 2** | 佩佩 ペイペイ · 法兰塔 · 米蒂 | 佩佩活动免费可拿；法兰塔擅长高难破刃；米蒂稳定补充雷刻印 | [佩佩攻略](/zh-hans/characters/peipei/) |
+| **B / Tier 3** | 诺诺 ノノ · 艾妮丝 · 卡塔露 · 忒拉拉 · 寒悠悠 | 诺诺为当期四星破韧陪跑；艾妮丝重击辅助；忒拉拉霸体回血开荒舒适 | [诺诺](/zh-hans/characters/nono/) · [艾妮丝](/zh-hans/characters/anais/) · [忒拉拉](/zh-hans/characters/terara/) |
 | **C / Tier 4** | 西芙莉雅 シンフォーリア · 莉莉 · 邦邦 | 特定场景与收集过渡可选 | — |
 
 *注：日文原名、中文与英文对照可随时在[三语术语对照表](/zh-hans/glossary/)查证；四星或 B 级角色在缺对应位置时仍经常是最顺手的拼图。*

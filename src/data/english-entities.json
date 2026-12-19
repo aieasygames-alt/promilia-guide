@@ -1419,5 +1419,266 @@
       "jp-appmedia-anima-exchange-2026-12-16": "2026-12-16",
       "jp-appmedia-anima-pass-2026-12-16": "2026-12-16"
     }
+  },
+  {
+    "id": "rubina",
+    "name": "Rubina (ルビーナ / 红宝石)",
+    "cv": "Nana Mizuki (水樹奈々, per AppMedia)",
+    "title": "Rubina guide: Fire/Thunder SS DPS, gear & dupe 1",
+    "description": "5-star Fire/Thunder Onslaught guide: 12-hit empowered normals, Protagonist + Cathbelle team, 秘刃の破勢 4-pc gear, 月下の秘儀 Anima, and dupe 1 > signature priority.",
+    "scope": "China’s standard-pool notice confirms 红宝石; SS rating, 12-hit loop, 秘刃の破勢 gear, 月下の秘儀 Anima, dupe 1 priority, and CV follow AppMedia checked December 19, 2026.",
+    "intro": "Rubina (ルビーナ / 红宝石) is a 5-star Fire/Thunder Onslaught carry ranked SS (Tier 0) on AppMedia’s December 19 list. She spends marks and ammo to unleash rapid 12-hit empowered normal attacks backed by high innate CRIT scaling.",
+    "imageAlt": "Azur Promilia official character ensemble visual (standalone portrait for ルビーナ is not archived here).",
+    "imageCaption": "Official character ensemble visual; standalone portrait for ルビーナ is not archived here.",
+    "sections": [
+      {
+        "id": "role",
+        "title": "SS-tier Fire/Thunder carry",
+        "paragraphs": [
+          "Rubina combines sustained on-field DPS with relatively light mark consumption, making her one of the more flexible main carries to build around.",
+          "Her talents naturally boost CRIT stats, giving high returns from CRIT-focused gear and her signature Anima."
+        ]
+      },
+      {
+        "id": "rotation",
+        "title": "12-hit empowered normals & mark flow",
+        "paragraphs": [
+          "With ammo loaded, normal step 3 or a charged attack chains into up to 12 empowered normal hits; brief dash attacks do not interrupt the sequence.",
+          "Star Resonance (16s CD) consumes Fire marks and Star Flash (24s CD) consumes Thunder marks. Build Fire marks first, swap to teammates for Thunder marks and Break, then return to unload empowered normals."
+        ]
+      },
+      {
+        "id": "teams",
+        "title": "Example team: Rubina + Protagonist + Cathbelle",
+        "paragraphs": [
+          "AppMedia pairs Rubina (ドラグブレイズ) with Protagonist (ラディーバ) and Cathbelle (夢華の九尾).",
+          "Swap Cathbelle for Faridah in high-difficulty Break fights (note Faridah cannot supply Thunder marks) or Mitty for extra Thunder marks in daily farming."
+        ]
+      },
+      {
+        "id": "equipment",
+        "title": "Gear (秘刃の破勢), 月下の秘儀 & dupe 1 priority",
+        "paragraphs": [
+          "Progress from midgame 反復の楽章 4-pc to endgame 秘刃の破勢 4-pc (+8% CRIT Rate; +3.5% CRIT DMG per CRIT hit, up to 10 stacks).",
+          "Signature Anima 月下の秘儀 (CRIT DMG 50.0%; +20% normal CRIT Rate after spending Fire mark, +12% normal CRIT DMG ×5) is best; alternatives include イタズラ大作戦, 鋭き矢の威光, and 焔境の霊. AppMedia prioritizes dupe 1 over her signature Anima."
+        ]
+      },
+      {
+        "id": "kibo-scope",
+        "title": "Kibo pairing and source boundaries",
+        "paragraphs": [
+          "Top Kibo pick is Fire evolution ドラグブレイズ (+8% CRIT Rate and +15% CRIT DMG to Fire partners); use any Fire-mark Kibo while hatching and evolving it.",
+          "Japanese CV is Nana Mizuki (水樹奈々). Confirm any latest regional patch notes on dupe/chord adjustments in-game."
+        ]
+      }
+    ],
+    "sourceLocale": "ja",
+    "status": "published",
+    "revision": 1,
+    "translatedFromRevision": 1,
+    "reviewer": "Codex: source-bounded English editorial and translation check; no independent native-language or gameplay review",
+    "reviewedAt": "2026-12-19",
+    "sourceChecks": {
+      "cn-standard-character-pool-2026-12-06": "2026-12-06",
+      "jp-appmedia-rubina-2026-12-19": "2026-12-19",
+      "jp-appmedia-teams-2026-12-16": "2026-12-16",
+      "jp-appmedia-anima-exchange-2026-12-16": "2026-12-16"
+    }
+  },
+  {
+    "id": "moren",
+    "name": "Moren (モーレン / 末音)",
+    "cv": "Ayane Sakura (佐倉綾音, per AppMedia)",
+    "title": "Moren guide: Thunder EX loop, gear & Anima",
+    "description": "5-star Thunder/Wind Onslaught guide: 煌めき & normal 4–5 loop, Mitty + Cathbelle team, 大空の調べ + 破陣の勇志 2+2 gear, and キッチンの秘密 Anima.",
+    "scope": "China’s standard-pool notice confirms 末音; S-tier EX loop, 2+2 gear set, キッチンの秘密 Anima, エレキカッター Kibo and CV follow AppMedia checked December 19, 2026.",
+    "intro": "Moren (モーレン / 末音) is a 5-star Thunder/Wind Onslaught carry ranked S (Tier 1) on AppMedia’s December 19 list. She chains follow-ups into rapid Thunder EX hits, thriving alongside dedicated Thunder mark suppliers.",
+    "imageAlt": "Azur Promilia official character ensemble visual (standalone portrait for モーレン is not archived here).",
+    "imageCaption": "Official character ensemble visual; standalone portrait for モーレン is not archived here.",
+    "sections": [
+      {
+        "id": "role",
+        "title": "S-tier Thunder EX carry",
+        "paragraphs": [
+          "Moren uses Star Resonance (2 charges, 15s CD) and Star Flash follow-ups to trigger rapid Thunder EX damage.",
+          "Because her Thunder mark drain is very steep, reliable mark suppliers matter more than raw solo stats."
+        ]
+      },
+      {
+        "id": "rotation",
+        "title": "煌めき & normal-chain steps 4–5",
+        "paragraphs": [
+          "Following up Star Resonance or Star Flash grants 煌めき (8s), spends a Thunder mark for EX damage, and jumps straight to normal step 4.",
+          "Step 4 spends another Thunder mark for EX damage while step 5 restores 1 Thunder mark; charged hits with a Thunder mark restore Star Polar charge."
+        ]
+      },
+      {
+        "id": "teams",
+        "title": "Example team: Moren + Mitty + Cathbelle",
+        "paragraphs": [
+          "AppMedia pairs Moren (エレキカッター) with Mitty (ラディーバ) and Cathbelle (フルネフィ).",
+          "Swap Cathbelle for Metsa when you need healing and enemy grouping."
+        ]
+      },
+      {
+        "id": "equipment",
+        "title": "Gear (大空の調べ + 破陣の勇志) & Anima",
+        "paragraphs": [
+          "Run 4-piece 大空の調べ in midgame, shifting to 2-pc 大空の調べ + 2-pc 破陣の勇志 (+240 total EX Strength) endgame.",
+          "Signature Anima キッチンの秘密 (EX Strength 270; +15% EX Strength ×3 after Star Resonance) leads alternatives like 星夜の追憶 and 待ちきれなくて. Dupe 1 boosts Thunder DMG +25% and stagger resistance; dupe 2 boosts EX Strength +20% and Star Polar charge."
+        ]
+      },
+      {
+        "id": "kibo-scope",
+        "title": "Kibo pairing and source boundaries",
+        "paragraphs": [
+          "Pair with エレキカッター (Thunder DMG, EX CRIT Rate, +1 Thunder mark) and ラディーバ (vulnerability debuff + Thunder mark).",
+          "Japanese CV is Ayane Sakura (佐倉綾音). Verify live regional multipliers in-game."
+        ]
+      }
+    ],
+    "sourceLocale": "ja",
+    "status": "published",
+    "revision": 1,
+    "translatedFromRevision": 1,
+    "reviewer": "Codex: source-bounded English editorial and translation check; no independent native-language or gameplay review",
+    "reviewedAt": "2026-12-19",
+    "sourceChecks": {
+      "cn-standard-character-pool-2026-12-06": "2026-12-06",
+      "jp-appmedia-moren-2026-12-19": "2026-12-19",
+      "jp-appmedia-teams-2026-12-16": "2026-12-16",
+      "jp-appmedia-anima-exchange-2026-12-16": "2026-12-16"
+    }
+  },
+  {
+    "id": "nono",
+    "name": "Nono (ノノ / 诺诺)",
+    "cv": "Emiri Iwai (岩井映美里, per AppMedia)",
+    "title": "Nono guide: 4★ Breaker, Chiyo sub & gear",
+    "description": "4-star Earth Breaker guide (active Chiyo banner rate-up): stage-3 charged break, 追い打ち debuff, 反復の楽章 4-pc gear, and チシキは力なり / 破壊大王 Anima.",
+    "scope": "China’s standard-pool notice confirms 诺诺; boosted 4★ status on Chiyo’s banner, break loop, gear, Anima and CV come from AppMedia and Game8 checked December 19, 2026.",
+    "intro": "Nono (ノノ / 诺诺) is a 4-star Earth Breaker (破壊) currently boosted on Gen Chiyo’s banner (Dec 17–Jan 5). She jumps straight into stage-3 charged attacks from Star Resonance to shred stance bars and apply 追い打ち.",
+    "imageAlt": "Azur Promilia official character ensemble visual (standalone portrait for ノノ is not archived here).",
+    "imageCaption": "Official character ensemble visual; standalone portrait for ノノ is not archived here.",
+    "sections": [
+      {
+        "id": "role",
+        "title": "Accessible 4-star Breaker & 追い打ち",
+        "paragraphs": [
+          "Her stage-3 charged hit consumes Earth marks to stack 追い打ち (up to 6 stacks, +10% non-EX damage taken per stack while broken), boosting carries like Gen Chiyo and Peipei.",
+          "As an active rate-up four-star on Chiyo’s banner, dupe 6 adds +5% team ATK per EX hit (up to 3 stacks, 24s)."
+        ]
+      },
+      {
+        "id": "rotation",
+        "title": "Star Resonance to stage-3 charged attack",
+        "paragraphs": [
+          "Cast Star Resonance (16s CD, usable while moving, +1 Earth mark) and tap normal attack shortly after to jump directly to charged stage 3.",
+          "Dupe 2 adds +2 Earth marks and +20% Break efficiency after Star Flash."
+        ]
+      },
+      {
+        "id": "teams",
+        "title": "Example teams: Peipei & Chiyo substitute",
+        "paragraphs": [
+          "AppMedia pairs Nono (ブローモル) with Peipei (ギガンシャウラ) and Ponpon (ギガンシャウラ).",
+          "Game8 also lists Nono as the top F2P substitute for Cathbelle on Gen Chiyo Dark squads."
+        ]
+      },
+      {
+        "id": "equipment",
+        "title": "Gear (反復の楽章) & Break Anima",
+        "paragraphs": [
+          "Equip 4-piece 反復の楽章 (+12% ATK on entry; +8% ATK hitting broken enemies) from midgame through endgame.",
+          "Top four-star Anima is チシキは力なり (+24% Break efficiency for 10s after charged attacks), with Battle Pass 破壊大王 (+30% team ATK after Break) as a strong universal upgrade."
+        ]
+      },
+      {
+        "id": "kibo-scope",
+        "title": "Kibo pairing and source boundaries",
+        "paragraphs": [
+          "Recommended Earth Kibo are ブローモル (Earth mark + Break efficiency) and ヘヴィーロ (raises enemy Earth break vulnerability).",
+          "Japanese CV is Emiri Iwai (岩井映美里). Confirm live regional text in-game."
+        ]
+      }
+    ],
+    "sourceLocale": "ja",
+    "status": "published",
+    "revision": 1,
+    "translatedFromRevision": 1,
+    "reviewer": "Codex: source-bounded English editorial and translation check; no independent native-language or gameplay review",
+    "reviewedAt": "2026-12-19",
+    "sourceChecks": {
+      "cn-standard-character-pool-2026-12-06": "2026-12-06",
+      "jp-appmedia-nono-2026-12-19": "2026-12-19",
+      "jp-game8-chiyo-2026-12-19": "2026-12-19",
+      "jp-appmedia-anima-pass-2026-12-16": "2026-12-16"
+    }
+  },
+  {
+    "id": "peipei",
+    "name": "Peipei (ペイペイ / 佩佩)",
+    "cv": "Reo Osanai (小山内怜央, per AppMedia)",
+    "title": "Peipei guide: free 5★, 修行中 & charged combo",
+    "description": "5-star Earth/Light Burst guide: obtainable free with signature Anima 修行中 via 小さな侠客育成, grouping Star Resonance, 陰陽合一 charged combos, and 反復の楽章.",
+    "scope": "Official CN/JP homepages include 佩佩 / ペイペイ; A-tier rating, free event note, 陰陽合一 loop, 修行中 Anima, and CV follow AppMedia checked December 19, 2026.",
+    "intro": "Peipei (ペイペイ / 佩佩) is a 5-star Earth/Light Burst carry obtainable free alongside her signature Anima 修行中 via the 小さな侠客育成 event—do not spend your standard 5★ selector on her.",
+    "imageAlt": "Azur Promilia official character ensemble visual (standalone portrait for ペイペイ is not archived here).",
+    "imageCaption": "Official character ensemble visual; standalone portrait for ペイペイ is not archived here.",
+    "sections": [
+      {
+        "id": "role",
+        "title": "Free A-tier 5★ & selector warning",
+        "paragraphs": [
+          "Although listed in the permanent five-star pool, both Peipei and her signature Anima 修行中 are awarded through the launch event, making her a strong F2P carry without spending selector tickets.",
+          "She rose to A (Tier 2) in AppMedia’s December 19 tier list thanks to enemy grouping and strong charged combos."
+        ]
+      },
+      {
+        "id": "rotation",
+        "title": "Star Resonance pull & 陰陽合一 4-stage charge",
+        "paragraphs": [
+          "Star Resonance pulls nearby enemies in, grants 1 Earth mark, and activates 陰陽合一 (15s) even if you swap out.",
+          "While 陰陽合一 is active, holding and releasing attack triggers a 4-stage Earth/Light empowered charged combo that preserves hit chains and finishes even after switching characters."
+        ]
+      },
+      {
+        "id": "teams",
+        "title": "Example team: Peipei + Ponpon + Katal",
+        "paragraphs": [
+          "AppMedia lists Peipei (ギガンシャウラ) + Ponpon (ギガンシャウラ) + Katal (夢華の九尾).",
+          "Pair with Nono for heavier Earth Break or Metsa for healing and DEF shred."
+        ]
+      },
+      {
+        "id": "equipment",
+        "title": "Gear (反復の楽章) & free signature 修行中",
+        "paragraphs": [
+          "Equip 4-piece 反復の楽章 from midgame into endgame.",
+          "Use her free signature Anima 修行中 (CRIT DMG 50.0%; +50% Light DMG after Earth hit and +40% charged DMG after Light hit). Alternatives include はじめてのおつかい, 碧水の激浪, and 鋭き矢の威光. Dupe 1 adds 20% DEF shred and +20% self ATK on Star Resonance hit."
+        ]
+      },
+      {
+        "id": "kibo-scope",
+        "title": "Kibo pairing and source boundaries",
+        "paragraphs": [
+          "Recommended Kibo include ギガンシャウラ (Earth ATK buff + heavy slam) and phantom beast Krisha / セレーシャ (heal, ATK buff, revive).",
+          "Japanese CV is Reo Osanai (小山内怜央). Verify regional event claim windows directly in-game."
+        ]
+      }
+    ],
+    "sourceLocale": "ja",
+    "status": "published",
+    "revision": 1,
+    "translatedFromRevision": 1,
+    "reviewer": "Codex: source-bounded English editorial and translation check; no independent native-language or gameplay review",
+    "reviewedAt": "2026-12-19",
+    "sourceChecks": {
+      "jp-home-character-roster-2026-12-06": "2026-12-06",
+      "cn-standard-character-pool-2026-12-06": "2026-12-06",
+      "jp-appmedia-peipei-2026-12-19": "2026-12-19",
+      "jp-appmedia-standard-selector-2026-12-18": "2026-12-19",
+      "jp-appmedia-anima-exchange-2026-12-16": "2026-12-16"
+    }
   }
 ]

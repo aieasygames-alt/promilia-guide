@@ -7,7 +7,7 @@ title: 蓝色星原容量与配置要求：手机、iPad和PC确认表
 description: 11月24日两地官方FAQ：手机建议预留55GB以上、PC120GB以上。列日本与国服最低/推荐配置、鸿蒙差异，并区分商店包体、追加资源和实际安装占用。
 author: Promilia Guide 编辑部
 publishedAt: "2026-11-14"
-updatedAt: "2026-12-05"
+updatedAt: "2026-12-19"
 gameVersion: 公测正式版
 gameRegion: 中国大陆、日本（分地区说明）
 verification: official
@@ -38,9 +38,12 @@ sourceRefs:
   - sea-official-faq-2026-11-28
   - kr-official-launch-2026-11-28
   - tc-official-launch-2026-11-28
-sourceRevision: 18
+  - jp-appmedia-v11-update-2026-12-18
+sourceRevision: 19
 translationStatus: published
 aliases:
+  - 蓝色星原优化
+  - 蓝色星原卡顿
   - 蓝色星原
   - 藍色星原
   - Azur Promilia
@@ -137,8 +140,10 @@ claimRevisions:
   cn-login-support-rules: 1
   cn-cloud-gaming-launch: 1
 reviewer: Codex（按既有开发发布授权进行内容复审）
-reviewedAt: "2026-12-05"
+reviewedAt: "2026-12-19"
 readerUpdates:
+  - date: "2026-12-19"
+    note: "补充 PC/手机掉帧、启动器黑屏与低内存 4 类排查表，以及 Ver.1.1 加载与容量减负预告追踪。"
   - date: "2026-12-05"
     note: "同步更新近期公告时间线、各地区路线链接与区服说明，方便按当前版本查找。"
   - date: "2026-12-01"
@@ -280,4 +285,15 @@ iOS机型与内存是公告分别列出的字段，本页按原文并列保留�
 
 排查时先区分画面帧率下降、网络延迟、资源加载停顿与闪退。保留当前帧率上限／垂直同步设置、分辨率、渲染比例、CPU/GPU/RAM、驱动、电源模式、是否使用独立显卡及实际场景。用同一地点和相近视角，每次只改一个设置并记录变化，避免把换场景误认为某开关的效果。这是编辑排查建议，不保证某项设置能修复。
 
-满足最低配置不等于任意画质都稳定运行；官方推荐SSD也不等于存储介质能解释所有掉帧。持续异常请附版本、时间、录屏和设置给[官方客服](/zh-hans/guides/support/)，追加下载问题另见[下载排查](/zh-hans/guides/download/)。未取得独立修复公告前不标“已修复”或承诺补偿。
+满足最低配置不等于任意画质都稳定运行；官方推荐SSD也不等于存储介质能解释所有掉帧。持续异常请附版本、时间、录屏和设置给[官方客服](/zh-hans/guides/support/)，追加下载问题另见[下载排查](/zh-hans/guides/download/)。
+
+### 常见性能与启动异常排查对照 & Ver.1.1 优化追踪
+
+| 常见症状 | 优先自查方向 | 后续入口 |
+| --- | --- | --- |
+| PC 掉帧 / 瞬时卡顿 | 确认独立显卡、SSD 目标盘与最新显卡驱动，逐项下调阴影/渲染倍率并对比同一场景 | [客服工单模板](/zh-hans/guides/support/) |
+| PC 启动器点击无反应 / 黑屏 | 先核对地区客户端来源与启动器版本，按本区官方提示重启启动器/客户端后再试 | [下载与校验排查](/zh-hans/guides/download/) |
+| 手机发热 / 内存吃紧闪退 | 清理后台、关闭高负载特效并留足 55GB 以上剩余空间；空间不足可先看云游戏 | [云游戏与 Mac](/zh-hans/guides/cloud-gaming/) |
+| 反复重下追加资源 | 记录失败阶段、错误提示与网络环境，切勿直接删号重置 | [官方客服入口](/zh-hans/guides/support/) |
+
+据[AppMedia 12月18日整理的项目组来信](https://appmedia.jp/azurpromilia/80645725)，官方已将**大世界探索/切战斗加载卡顿、连续战斗掉帧与安装包容量减负**列入 **Ver.1.1 优化计划**（上线时间尚未官宣，当前不标为已全面修复）。

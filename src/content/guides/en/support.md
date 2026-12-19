@@ -22,6 +22,7 @@ sourceRefs:
   - jp-account-terms-2026-11-24
   - jp-pc-download-page-2026-11-24
   - cn-thanks-download-update-2026-11-27
+  - jp-appmedia-v11-update-2026-12-18
 order: 7
 aliases:
   - Azur Promilia missing character
@@ -37,7 +38,7 @@ related:
   - getting-started
 author: Promilia Guide
 publishedAt: "2026-11-26"
-updatedAt: "2026-12-13"
+updatedAt: "2026-12-19"
 gameVersion: Launch version
 gameRegion: Japan and mainland China, described separately
 verification: editorial
@@ -51,13 +52,15 @@ claimRevisions:
   cn-opening-time: 4
   jp-opening-time: 2
   jp-account-deletion-terms: 1
-sourceRevision: 6
-translatedFromRevision: 6
+sourceRevision: 7
+translatedFromRevision: 7
 translationStatus: published
 reviewer: Codex (content review; publication authorized in conversation)
-reviewedAt: "2026-12-05"
+reviewedAt: "2026-12-19"
 minutes: 10
 revisions:
+  - date: "2026-12-19"
+    note: "Added a link to the performance troubleshooting checklist and Ver.1.1 optimization tracker before filing PC or mobile lag/crash tickets."
   - date: "2026-12-13"
     note: "Added a dedicated section covering account rebinding routes, irreversible account deletion terms, and Yostar vs China PC launcher troubleshooting."
   - date: "2026-12-12"
@@ -83,6 +86,8 @@ revisions:
       authorized by the project owner’s current request and standing deployment
       instruction. No independent language review or gameplay test claimed.
 readerUpdates:
+  - date: "2026-12-19"
+    note: "Added a shortcut to the PC/mobile stutter and crash checklist and Ver.1.1 optimization tracker for ticket preparation."
   - date: "2026-12-13"
     note: "Added guidance on regional account rebinding routes, irreversible account deletion rules, and Yostar/China PC launcher restarts."
   - date: "2026-12-12"
@@ -183,7 +188,7 @@ For test-payment returns, preserve the original paying account. Do not use accou
 
 ## Restart the right program
 
-Japan's FAQ advises restarting the **launcher** for persistent file-verification problems after following the retry instructions. China's corresponding advice names the **client**. Additional-resource failures and crashes have their own instructions; a crash during play starts with restarting the **device** before launching the game again.
+Japan's FAQ advises restarting the **launcher** for persistent file-verification problems after following the retry instructions. China's corresponding advice names the **client**. Additional-resource failures and crashes have their own instructions; a crash during play starts with restarting the **device** before launching the game again. For ongoing PC or mobile stutter, overheating or black screens, run through the [performance checklist and Ver.1.1 optimization tracker](/en/guides/requirements/) first and include those details with your ticket.
 
 Follow the regional steps in the [download guide](/en/guides/download/) and write down which program you restarted. “I restarted it” leaves support unable to distinguish a launcher retry from a device reboot. These are official suggestions, not repairs tested by this site.
 

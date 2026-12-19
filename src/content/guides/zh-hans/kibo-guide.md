@@ -7,7 +7,7 @@ title: "蓝色星原奇波攻略：森彩灵蝶捕获、鞍具与潜能培养"
 description: "森彩灵蝶在哪抓、抓到为什么不能飞？按公测作者原图整理雾叶密林捕获、珍贵的星结卡、工作台鞍具和轮盘装备步骤，附潜能补给与活动领取。"
 author: Promilia Guide 编辑部
 publishedAt: "2026-11-21"
-updatedAt: "2026-12-16"
+updatedAt: "2026-12-19"
 gameVersion: 公测正式版
 gameRegion: 中国大陆、日本；韩语／繁中社区记录分区说明
 verification: editorial
@@ -54,9 +54,14 @@ sourceRefs:
   - kr-community-capture-budget-2026-11-27
   - kr-community-egg-card-2026-11-27
   - tc-community-weekly-materials-2026-11-28
-sourceRevision: 22
+  - jp-appmedia-kibo-training-2026-12-19
+sourceRevision: 23
 translationStatus: published
 aliases:
+  - 奇波资质
+  - 奇波进化
+  - 奇波因子
+  - 奇波对决
   - 异色 星彩 闪光
   - Kibo variants
   - 柯瑞夏
@@ -149,8 +154,10 @@ claimRevisions:
   jp-store-home-kibo-overview: 1
   jp-preregister-benefits: 1
 reviewer: "Codex (December 9 content update; editorial and translation checks; no independent gameplay or human language review)"
-reviewedAt: "2026-12-09"
+reviewedAt: "2026-12-19"
 readerUpdates:
+  - date: "2026-12-19"
+    note: "新增奇波 6 大养成要素优先级表（升级进化→源脉与羁绊→潜能与因子）及奇波对决投入范围说明。"
   - date: "2026-12-16"
     note: "补充专属奇波（専用キボ）的羁绊解锁机制与夏儿 Lv.6 解锁ロイレー说明。"
   - date: "2026-12-13"
@@ -436,6 +443,20 @@ readerUpdates:
 | 游戏内野外奇波 | 当前图鉴、任务、来源提示及前置 | 从活动奖励反推野外坐标或捕获必成 |
 
 收到邮件后，核对附件名称与道具增加；附件的使用方式以游戏提示为准。奇波的养成成本、战斗表现、岗位适性同样不能由“星彩”或免费领取推定。更多领取条件见[福利与未到账排查](/zh-hans/guides/resources/)。
+
+<span id="kibo-progression-priority"></span>
+## 奇波养成优先级：升级进化、源脉、羁绊与潜能因子
+
+**前期资源有限，优先把喂食果实与突破投入给「主力出战奇波」和「准备进化的坐骑奇波」，不要平均铺开。** 依据日本 [AppMedia 12 月 18 日奇波养成指南](https://appmedia.jp/azurpromilia/80588704)，六大养成要素与推荐先后顺序如下：
+
+| 养成要素 | 推荐优先级 | 主要提升内容与实操建议 |
+| --- | --- | --- |
+| **等级 / 进化** | ★★★★★ | 喂食升级直接提升攻防血；进化可能改变技能、特性与坐骑移动表现，**进化前先核对目标形态与鞍具条件** |
+| **源脉** | ★★★★☆ | 提升基础属性并在突破阶段提高技能等级；集中给长期留队的主力战斗奇波刷取回响 |
+| **羁绊等级** | ★★★★☆ | 随主力角色一起出战冒险自然提升，增强角色与奇波的配对属性加成 |
+| **潜能 / 因子** | ★★★☆☆ | 个体专属加成与被动词条；建议等确定用于主队战斗、**奇波对决（キボファイト）**、骑乘或家园分工后再重点投入，因子变异可与日常刷体并行 |
+
+关于百度/日文常搜的「资质皇冠（王冠）能否提升」「因子最佳词条」「异色/闪光概率」，各区服具体上限、重置材料与出现概率均以游戏内奇波养成界面与当前公告为准，本页不推测未公布的固定概率。
 
 ## 选哪只奇波：先看你需要的用途
 

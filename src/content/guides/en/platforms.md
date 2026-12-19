@@ -9,7 +9,7 @@ description: Check PC/mobile cross-save for Japan and China, channel-account
   and a native client.
 author: Promilia Guide
 publishedAt: "2026-11-28"
-updatedAt: "2026-12-06"
+updatedAt: "2026-12-19"
 gameVersion: Launch version
 gameRegion: Japan and mainland China, described separately
 verification: official
@@ -62,12 +62,12 @@ claimRevisions:
   jp-preload-status: 6
   jp-opening-time: 2
   jp-official-entry: 2
-sourceRevision: 14
-translatedFromRevision: 14
+sourceRevision: 15
+translatedFromRevision: 15
 translationStatus: published
 reviewer: Codex (content review; publication authorized in conversation; English distribution wording and dependency checks; no
   installation, gameplay or independent native-language review)
-reviewedAt: "2026-12-06"
+reviewedAt: "2026-12-19"
 aliases:
   - Azur Promilia cross save
   - Azur Promilia Steam
@@ -80,6 +80,8 @@ related:
 order: 4
 minutes: 6
 revisions:
+  - date: "2026-12-19"
+    note: "Added an upfront PS5, console, and Steam status callout to clarify current launch platform scope."
   - date: "2026-12-06"
     note: Added the English Japan/China region and device filter, retaining
       source-region time zones, no-JavaScript access and verified claim
@@ -92,6 +94,8 @@ revisions:
       development and deployment authorization. No independent language review
       or gameplay test is claimed.
 readerUpdates:
+  - date: "2026-12-19"
+    note: "Added an upfront summary covering current PS5, console, and Steam availability."
   - date: "2026-12-06"
     note: Added a region and device filter for Japan and mainland China, with original time zones and official source links.
   - date: "2026-12-05"
@@ -132,6 +136,8 @@ Japan provides a [PC download page](https://azurpromilia.jp/PCdownload). Follow 
 The regional FAQs recommend **at least 120GB free space on PC and 55GB on mobile**. Those are storage recommendations, not RAM requirements or measured download payloads. Check the drive actually selected for the game, and compare the operating system, processor, graphics and memory with the [requirements guide](/en/guides/requirements/).
 
 China’s FAQ says the old **旅迹测试** client cannot update directly into the release client: uninstall that old test client and install the current official release. Removing old software is different from deleting a game account. Do not apply Japan’s irreversible account-deletion option as an installation repair.
+
+> **Quick answer on PS5 & Steam**: As of now, neither Japan nor mainland China official launch FAQs announce a **PS5, PS4, or Steam** release—confirmed platforms are Windows PC, Android, iOS (plus HarmonyOS in China). The English global version targets Summer 2027 (subject to change); see [regional release information](/en/guides/global-release/).
 
 ## Is Azur Promilia on Steam or PS5?
 

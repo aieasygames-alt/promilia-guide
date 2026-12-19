@@ -7,7 +7,7 @@ title: 蓝色星原客服怎么联系：登录、渠道账号与问题反馈
 description: 按国服、日本及渠道账号选择官方客服，核对实名登录要求、游戏内入口和故障信息；附可直接整理的反馈模板，区分玩法卡点与技术异常。
 author: Promilia Guide 编辑部
 publishedAt: "2026-11-25"
-updatedAt: "2026-12-13"
+updatedAt: "2026-12-19"
 gameVersion: 公测正式版
 gameRegion: 中国大陆、日本（分地区说明）
 verification: editorial
@@ -20,6 +20,7 @@ sourceRefs:
   - jp-account-terms-2026-11-24
   - jp-pc-download-page-2026-11-24
   - cn-thanks-download-update-2026-11-27
+  - jp-appmedia-v11-update-2026-12-18
 claimRefs:
   - cn-public-launch-platform-rules
   - jp-public-launch-platform-rules
@@ -32,7 +33,7 @@ claimRevisions:
   cn-login-support-rules: 1
   cn-launch-troubleshooting: 1
   jp-launch-troubleshooting: 1
-sourceRevision: 6
+sourceRevision: 7
 translationStatus: published
 aliases:
   - 蓝色星原换设备角色不见
@@ -78,8 +79,10 @@ revisions:
   - date: "2026-11-28"
     note: 按本轮用户要求审计并改写玩家正文与本地化表达；沿用既有开发上线授权，不记为独立语言审校或游戏实测。
 reviewer: Codex（按既有开发发布授权进行内容复审）
-reviewedAt: "2026-12-05"
+reviewedAt: "2026-12-19"
 readerUpdates:
+  - date: "2026-12-19"
+    note: "补充性能卡顿／闪退提交前跳转配置排查表与 Ver.1.1 优化预告说明。"
   - date: "2026-12-13"
     note: "补充账号换绑入口、账号注销不可逆提醒以及国服/日服PC启动器排错说明。"
   - date: "2026-12-05"
@@ -119,7 +122,7 @@ readerUpdates:
 
 国服FAQ第1节只确认登录前需实名认证、未成年人限制按规定执行，没有在该条公布完整认证操作、失败原因或处理时限。不能由此承诺改绑、重建或换设备能解决，也不将该条套用于日本版。
 
-日本PC校验失败的官方建议是重启**启动器**，国服相应条款写重启**客户端**。游玩中闪退又是先重启**设备**。反馈时写明实际重启了什么；只写“已经重启很多次”，客服仍难以知道失败发生在哪一层。
+日本PC校验失败的官方建议是重启**启动器**，国服相应条款写重启**客户端**。游玩中闪退又是先重启**设备**。反馈时写明实际重启了什么；只写“已经重启很多次”，客服仍难以知道失败发生在哪一层。若属于 PC/手机掉帧、发热或黑屏，可先对照[性能排查与 Ver.1.1 优化追踪](/zh-hans/guides/requirements/)整理症状与设置后再提交工单。
 
 ## 换设备后角色不见：先对照原来的登录环境
 

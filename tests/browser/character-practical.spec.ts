@@ -5,8 +5,8 @@ for (const locale of ['zh-hans', 'ja', 'en']) {
     await page.setViewportSize({ width: 320, height: 850 });
     await page.goto(`/${locale}/characters/`);
     const index = page.locator('[data-character-practical-index]');
-    await expect(index.locator('[data-character-guide]')).toHaveCount(12);
-    for (const id of ['xiaoyu', 'maple', 'protagonist', 'charle', 'cathbelle', 'lanko', 'chiyo', 'terara', 'abby', 'luruka']) {
+    await expect(index.locator('[data-character-guide]')).toHaveCount(16);
+    for (const id of ['xiaoyu', 'maple', 'protagonist', 'charle', 'cathbelle', 'lanko', 'chiyo', 'terara', 'abby', 'luruka', 'rubina', 'moren', 'nono', 'peipei']) {
       const href = `/${locale}/characters/${id}/`;
       await index.locator(`[data-character-guide="${id}"] a[href="${href}"]`).click();
       if (locale === 'en') {
@@ -20,6 +20,10 @@ for (const locale of ['zh-hans', 'ja', 'en']) {
         if (id === 'terara') { await expect(page.locator('#rotation')).toBeVisible(); await expect(page.locator('#equipment')).toBeVisible(); }
         if (id === 'abby') { await expect(page.locator('#equipment')).toContainText('隙をつく影'); await expect(page.locator('[data-entity-cv]')).toContainText('長縄まりあ'); }
         if (id === 'luruka') { await expect(page.locator('#equipment')).toContainText('慈悲の光'); await expect(page.locator('[data-entity-cv]')).toContainText('指出毬亜'); }
+        if (id === 'rubina') { await expect(page.locator('#equipment')).toContainText('秘刃の破勢'); await expect(page.locator('[data-entity-cv]')).toContainText('水樹奈々'); }
+        if (id === 'moren') { await expect(page.locator('#equipment')).toContainText('大空の調べ'); await expect(page.locator('[data-entity-cv]')).toContainText('佐倉綾音'); }
+        if (id === 'nono') { await expect(page.locator('#equipment')).toContainText('反復の楽章'); await expect(page.locator('[data-entity-cv]')).toContainText('岩井映美里'); }
+        if (id === 'peipei') { await expect(page.locator('#equipment')).toContainText('修行中'); await expect(page.locator('[data-entity-cv]')).toContainText('小山内怜央'); }
         await page.locator('.language-selector summary').click();
         await expect(page.locator(`.language-selector a[href="/ja/characters/${id}/"]`)).toBeVisible();
       } else {
@@ -33,6 +37,10 @@ for (const locale of ['zh-hans', 'ja', 'en']) {
         if (id === 'terara') { await expect(page.locator('#rotation')).toContainText('炎舞'); await expect(page.locator('#equipment')).toContainText('大空の調べ'); await expect(page.locator('[data-entity-cv]')).toContainText('ファイルーズあい'); }
         if (id === 'abby') { await expect(page.locator('#equipment')).toContainText('隙をつく影'); await expect(page.locator('[data-entity-cv]')).toContainText(/[长長][縄绳]/); }
         if (id === 'luruka') { await expect(page.locator('#equipment')).toContainText('慈悲の光'); await expect(page.locator('[data-entity-cv]')).toContainText(/指出/); }
+        if (id === 'rubina') { await expect(page.locator('#equipment')).toContainText('秘刃の破勢'); await expect(page.locator('[data-entity-cv]')).toContainText(/水[樹树]奈[々奈]/); }
+        if (id === 'moren') { await expect(page.locator('#equipment')).toContainText('大空の調べ'); await expect(page.locator('[data-entity-cv]')).toContainText(/佐[倉仓][綾绫]音/); }
+        if (id === 'nono') { await expect(page.locator('#equipment')).toContainText('反復の楽章'); await expect(page.locator('[data-entity-cv]')).toContainText(/岩井映美里/); }
+        if (id === 'peipei') { await expect(page.locator('#equipment')).toContainText('修行中'); await expect(page.locator('[data-entity-cv]')).toContainText(/小山内怜央/); }
         const img = page.locator('.entity-image');
         await expect.poll(() => img.evaluate((i: HTMLImageElement) => i.complete && i.naturalWidth > 0)).toBe(true);
         if (id === 'xiaoyu' || id === 'maple') {

@@ -21,12 +21,16 @@ sourceRefs:
   - jp-appmedia-standard-selector-2026-12-18
   - jp-game8-chiyo-2026-12-10
   - jp-game8-chiyo-2026-12-19
+  - jp-appmedia-rubina-2026-12-19
+  - jp-appmedia-moren-2026-12-19
+  - jp-appmedia-nono-2026-12-19
+  - jp-appmedia-peipei-2026-12-19
   - cn-standard-character-pool-2026-12-06
 claimRefs: []
 claimRevisions: {}
-sourceRevision: 2
+sourceRevision: 3
 translationStatus: "published"
-translatedFromRevision: 2
+translatedFromRevision: 3
 reviewer: "Codex (publication authorized December 19; editorial and translation checks, no independent gameplay or human language review)"
 reviewedAt: "2026-12-19"
 aliases:
@@ -45,11 +49,15 @@ order: 7
 minutes: 10
 revisions:
   - date: "2026-12-19"
+    note: "Added links to the new Rubina, Moren, Nono, and Peipei practical character guides."
+  - date: "2026-12-19"
     note: "Synced AppMedia Dec 19 tier list with Gen Chiyo entering at SS #1, updated A/B/C rows, and added live 0-dupe vs 1-dupe Chiyo Dark teams."
   - date: "2026-12-16"
     note: "Published three-language role tiers, five attributed team templates, and Dec 17 Gen Chiyo selector planning."
 checklist: []
 readerUpdates:
+  - date: "2026-12-19"
+    note: "Linked the new dedicated practical guides for Rubina, Moren, Nono, and Peipei."
   - date: "2026-12-19"
     note: "Updated to the Dec 19 Gen Chiyo tier list (SS #1), added 0-dupe Luruka and 1-dupe Lanko Chiyo comps, and refreshed A/B/C tiers."
   - date: "2026-12-16"
@@ -67,17 +75,17 @@ AppMedia weighs three priorities: **team-defining main attackers**, **versatile 
 | **SS / Tier 0** | Gen Chiyo (`源千代` · Dark · Burst) | New SS #1 pick: Karma Flame & 鬼手 follow-ups plus strong Dark burst across content | [Chiyo guide](/en/characters/chiyo/) |
 | **SS / Tier 0** | Tushan Xiaoyu (`塗山小玉` · Wind/Light · Onslaught) | High EX multipliers and AoE clear; empowers normals & heavies after Star Polar | [Xiaoyu guide](/en/characters/xiaoyu/) |
 | **SS / Tier 0** | Protagonist (`主人公` · None · Amplifier) | Copies recent element marks for nearly any comp while buffing ATK & DEF ignore | [Protagonist guide](/en/characters/protagonist/) |
-| **SS / Tier 0** | Rubina (`ルビーナ` · Fire/Thunder · Onslaught) | Rapid enhanced normal attacks fueled by marks; strong CRIT scaling | — |
+| **SS / Tier 0** | Rubina (`ルビーナ` · Fire/Thunder · Onslaught) | Rapid enhanced normal attacks fueled by marks; strong CRIT scaling | [Rubina guide](/en/characters/rubina/) |
 | **S / Tier 1** | Cathbelle (`キャスベル` · Dark/Wind · Breaker) | Fast stance break plus grouping/utility that fits multiple elemental teams | [Cathbelle guide](/en/characters/cathbelle/) |
 | **S / Tier 1** | Luruka (`ルルカ` · Water/Ice · Support) | Summons attack, taunt, and off-field healing spirits with CRIT rate & DMG buffs | [Luruka guide](/en/characters/luruka/) |
-| **S / Tier 1** | Moren (`モーレン` · Thunder/Light · Onslaught) | Sustained Thunder attacker scaling well with reliable Thunder mark suppliers | — |
+| **S / Tier 1** | Moren (`モーレン` · Thunder/Light · Onslaught) | Sustained Thunder attacker scaling well with reliable Thunder mark suppliers | [Moren guide](/en/characters/moren/) |
 | **S / Tier 1** | Metsa (`メーツァ` · Wood/Wind · Amplifier) | Combines enemy pull, DEF shred, healing, and Wind buffs in one slot | [Metsa guide](/en/characters/metsa/) |
 | **A / Tier 2** | Lanko (`蘭香子` · Dark/Ice · Amplifier) | Off-field coffin hits after enhancement plus Dark marks and ATK buffs for 1d+ Chiyo | [Lanko guide](/en/characters/lanko/) |
 | **A / Tier 2** | Abby (`アビィ` · Water/Wood · Breaker) | 2nd heavy groups enemies; 3rd heavy & Star Polar shred stance + boost non-EX hits | [Abby guide](/en/characters/abby/) |
 | **A / Tier 2** | Charle (`シャル` · Water/Light · Onslaught) | Heavy burst from 3-mark empowered spear throws during enemy Break windows | [Charle guide](/en/characters/charle/) |
 | **A / Tier 2** | Maple (`メイプル` · Light/Wood · Amplifier) | Fast Light mark generation and team buffs tailored for Xiaoyu rotations | [Maple guide](/en/characters/maple/) |
-| **A / Tier 2** | Peipei · Faridah (`ファランタ`) · Mitty (`ミィティ`) | Peipei is free via event; Faridah excels in high-difficulty Break; Mitty adds Thunder marks | — |
-| **B / Tier 3** | Nono · Anais · Kataru · Terara · Han Youyou | Boosted 4★ Breaker Nono pairs with Chiyo; Terara shines in early comfort play | [Anais](/en/characters/anais/) · [Terara](/en/characters/terara/) |
+| **A / Tier 2** | Peipei · Faridah (`ファランタ`) · Mitty (`ミィティ`) | Peipei is free via event; Faridah excels in high-difficulty Break; Mitty adds Thunder marks | [Peipei guide](/en/characters/peipei/) |
+| **B / Tier 3** | Nono · Anais · Kataru · Terara · Han Youyou | Boosted 4★ Breaker Nono pairs with Chiyo; Terara shines in early comfort play | [Nono](/en/characters/nono/) · [Anais](/en/characters/anais/) · [Terara](/en/characters/terara/) |
 | **C / Tier 4** | Symphoria · Lily · Ponpon | Niche or collection options while building out core squads | — |
 
 *Tip: Use the [Three-Language Glossary](/en/glossary/) to match Japanese, Chinese, and English character labels while checking regional banners.*

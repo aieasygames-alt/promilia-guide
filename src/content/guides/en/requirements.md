@@ -7,7 +7,7 @@ title: "Azur Promilia PC & Mobile Requirements: File Size & Specs"
 description: "Azur Promilia official recommended free space (120GB PC / 55GB mobile for JP & CN; 160GB / ~85GB installed for KR), minimum specs, and storage checks."
 author: Promilia Guide
 publishedAt: "2026-11-25"
-updatedAt: "2026-12-12"
+updatedAt: "2026-12-19"
 gameVersion: Launch version
 gameRegion: Japan and mainland China, described separately
 verification: official
@@ -21,6 +21,7 @@ sourceRefs:
   - sea-official-faq-2026-11-28
   - kr-official-launch-2026-11-28
   - tc-official-launch-2026-11-28
+  - jp-appmedia-v11-update-2026-12-18
 claimRefs:
   - cn-ios-compatibility
   - cn-platform-details
@@ -49,12 +50,14 @@ claimRevisions:
   cn-launch-troubleshooting: 1
   cn-login-support-rules: 1
   cn-cloud-gaming-launch: 1
-sourceRevision: 18
-translatedFromRevision: 18
+sourceRevision: 19
+translatedFromRevision: 19
 translationStatus: published
 reviewer: Codex (content review; publication authorized in conversation)
-reviewedAt: "2026-12-05"
+reviewedAt: "2026-12-19"
 aliases:
+  - Azur Promilia lag
+  - Azur Promilia stutter
   - Azur Promilia
   - azurpromilia
   - azure promilia
@@ -114,6 +117,8 @@ revisions:
 order: 3
 minutes: 8
 readerUpdates:
+  - date: "2026-12-19"
+    note: "Added a 4-symptom PC/mobile performance troubleshooting table and Ver.1.1 optimization tracking notes."
   - date: "2026-12-12"
     note: "Highlighted official regional free-space and Korea installed-size figures in the search title and summary."
   - date: "2026-12-05"
@@ -286,4 +291,15 @@ A [TapTap report by kelinton](https://www.taptap.cn/moment/875181885217573464), 
 
 Separate low frame rate, network latency, resource-loading pauses and crashes. Record the frame cap, vertical synchronization, resolution, render scale, CPU/GPU/RAM, driver, power mode, selected GPU and exact scene. Compare the same place and a similar viewpoint, changing one setting at a time and recording the result. These are editorial diagnostic suggestions, not a tested fix.
 
-Meeting minimum requirements does not promise stable performance at every setting. An SSD recommendation also cannot explain every frame drop. If the issue persists, send the version, time, settings and a short recording to [official support](/en/guides/support/). Repeated resource downloads have a separate [download checklist](/en/guides/download/). The sources checked here do not establish an official post-launch fix or compensation for these reports.
+Meeting minimum requirements does not promise stable performance at every setting. An SSD recommendation also cannot explain every frame drop. If the issue persists, send the version, time, settings and a short recording to [official support](/en/guides/support/). Repeated resource downloads have a separate [download checklist](/en/guides/download/).
+
+### Quick symptom checks & Ver.1.1 optimization roadmap
+
+| Symptom | First check | Next step |
+| --- | --- | --- |
+| PC stutter / FPS drops | Confirm discrete GPU, SSD install drive, and latest drivers; adjust shadows or render scale one step at a time | [Support template](/en/guides/support/) |
+| Launcher fails to start / black screen | Confirm regional client source and restart the launcher/client per official instructions | [Download checks](/en/guides/download/) |
+| Mobile overheating / crashes | Close background apps and verify 55GB+ free storage (see cloud options where available) | [Cloud & Mac guide](/en/guides/cloud-gaming/) |
+| Repeated resource downloads | Record stage, exact error text, and network conditions; never delete your account to retry | [Official support](/en/guides/support/) |
+
+Per [AppMedia's December 18 summary of the dev letter](https://appmedia.jp/azurpromilia/80645725), **exploration/combat loading stutter fixes, consecutive battle FPS stability, and reduced download/install size** are listed for **Ver.1.1** (release date unannounced).

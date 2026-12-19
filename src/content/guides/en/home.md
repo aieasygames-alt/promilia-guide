@@ -8,7 +8,7 @@ description: "Plan a useful home production chain: recipe unlocks, farmland, see
   orders, market previews and currency priorities, with regional menu references."
 author: Promilia Guide
 publishedAt: "2026-11-28"
-updatedAt: "2026-12-16"
+updatedAt: "2026-12-19"
 gameVersion: Launch version
 gameRegion: China and Japan official information; Traditional Chinese, China and Korean community reports attributed separately
 verification: editorial
@@ -29,6 +29,9 @@ sourceRefs:
   - jp-public-launch-2026-11-26
   - kr-community-auto-seeds-2026-11-27
   - tc-community-home-yamou-2026-11-26
+  - jp-appmedia-farm-expand-2026-12-19
+  - jp-appmedia-farm-level-2026-12-19
+  - jp-appmedia-farm-soil-2026-12-19
 claimRefs:
   - cn-rewards-conditions
   - cn-store-home-kibo-overview
@@ -37,12 +40,14 @@ claimRevisions:
   cn-rewards-conditions: 1
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
-sourceRevision: 13
-translatedFromRevision: 13
+sourceRevision: 14
+translatedFromRevision: 14
 translationStatus: published
 reviewer: "Codex (publication authorized December 9; editorial and translation checks, no independent gameplay or human language review)"
-reviewedAt: "2026-12-09"
+reviewedAt: "2026-12-19"
 aliases:
+  - Azur Promilia farm expansion
+  - Fertile Soil
   - Azur Promilia farm
   - Azur Promilia home
   - Azur Promilia seeds
@@ -82,6 +87,8 @@ revisions:
     note: Expanded with an attributed launch-day Traditional Chinese community route. Published under
       standing authorization; no independent language review or gameplay test claimed.
 readerUpdates:
+  - date: "2026-12-19"
+    note: "Added farm expansion steps (Star-Sense Lv.20 / 100k coins), leveling efficiency (fiber crop zero-EXP warning), and Lv.18 Fertile Soil (沃土) unlocks."
   - date: "2026-12-16"
     note: "Added farm mining guidance for Topaz / 黄玉 crafting ores and expanded cooking recipes across feeding, coin sales, capture aid, and boss combat buffs."
   - date: "2026-12-09"
@@ -311,6 +318,18 @@ When shipping processed goods or dishes for coins, open **行商の手記** from
 - **Station progression (`調理鍋` → `調理場`)**: Craft a starter `調理鍋` at your workbench, place it in the homestead, select a recipe and quantity, and start production. Once `工作工房` unlocks at Star-Sense **Lv.35**, build `調理場` for higher-rarity recipes including Lv.40 `ポカポカポトフ`.
 - **Combat buff dishes for bosses & Phantom Beasts**: Routine fights rarely need food; save ingredients to craft **ATK / primary Element DMG** dishes when slightly short on boss DPS, or **DEF dishes** when struggling to survive heavy hits.
 - **Workforce rations & wild capture**: Keep working Kibo fed cheaply with 4-ingredient `ポポクッキー（小）`, eat `友愛団子` before lowering tough wild Kibo HP (prevents drops below 1% for 30s), and eat `幸運の蒸しパン` right before throwing Stella Cards for a 60s capture-rate boost.
+
+<span id="farm-expansion-and-soil"></span>
+## Farm Expansion, Leveling & Fertile Soil (沃土)
+
+Based on Japan’s December 18 AppMedia guides for [farm expansion](https://appmedia.jp/azurpromilia/80606887), [farm leveling](https://appmedia.jp/azurpromilia/80587234), and [Fertile Soil (`沃土`)](https://appmedia.jp/azurpromilia/80642452):
+
+1. **Farm Expansion (`農園拡張`)**: Unlock at **Star-Sense / 星辰 Lv.20** → open Farm HQ → `煌めく珍品` → purchase **`農園拡張許可` (100,000 `輝くコイン`)** → deliver to **Lilika (`リリカ`)** under `農園拡張・1`. Because it is expensive, wait until you actually run out of placement space.
+2. **Efficient Farm Leveling**:
+   - Grow **short-cycle crops** and prioritize unlocking **`畑小屋`** for full automation. Note that **some fiber crops used for gear/cards give zero Farm EXP**.
+   - Place all unlocked resource facilities with assigned Kibo and use **Farm HQ batch collection (`一括回収`)** regularly (items do not overflow storage).
+   - If work stops, check **dedicated assignment (`精密派遣`)**, seed storage inside `畑小屋`, and food stock in the Kibo canteen. Leveling up expands facility caps, Kibo slots, canteen dishes, and buildable area.
+3. **Fertile Soil (`沃土`)**: Unlocks at **Farm Lv.18 (4 plots)**, adding **+4 plots every 4 Farm Levels** (next at Lv.22). Required for planting 1×1 fruit trees such as `星満の果樹`.
 
 ## Farm Mining Facilities & Crafting Ores (黄玉)
 

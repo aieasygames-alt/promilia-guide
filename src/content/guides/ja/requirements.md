@@ -7,7 +7,7 @@ title: アズールプロミリアの容量・推奨スペック｜スマホ・P
 description: 日本公式FAQはスマホ55GB以上・PC120GB以上の空き容量を推奨。最低・推奨スペック、iPhone・iPadの確認点、ストアサイズと追加データの違いを解説。
 author: Promilia Guide 編集部
 publishedAt: "2026-11-14"
-updatedAt: "2026-12-05"
+updatedAt: "2026-12-19"
 gameVersion: 正式サービス版
 gameRegion: 中国本土・日本（地域別に記載）
 verification: official
@@ -38,9 +38,12 @@ sourceRefs:
   - sea-official-faq-2026-11-28
   - kr-official-launch-2026-11-28
   - tc-official-launch-2026-11-28
-sourceRevision: 18
+  - jp-appmedia-v11-update-2026-12-18
+sourceRevision: 19
 translationStatus: published
 aliases:
+  - アズプロ 重い
+  - アズプロ 落ちる
   - 蓝色星原
   - 藍色星原
   - Azur Promilia
@@ -105,7 +108,7 @@ revisions:
     note: 地域・言語、公式ギフト、コード告知、DL最適化の該当箇所を更新。会話内の開発・公開承認に基づき、独立した言語校閲や実機検証は示しません。
   - date: "2026-11-28"
     note: 読者向け表現・地域別の順序を修正。既存の公開指示に基づく編集更新であり、独立言語校閲やゲーム実機検証の記録ではありません。
-translatedFromRevision: 18
+translatedFromRevision: 19
 claimRefs:
   - cn-opening-time
   - jp-opening-time
@@ -141,8 +144,10 @@ claimRevisions:
   cn-login-support-rules: 1
   cn-cloud-gaming-launch: 1
 reviewer: Codex（按既有开发发布授权进行内容复审）
-reviewedAt: "2026-12-05"
+reviewedAt: "2026-12-19"
 readerUpdates:
+  - date: "2026-12-19"
+    note: "PC・スマホの重い／カクつき／起動不可の4症状チェック表と、Ver.1.1軽量化予定の追跡欄を追加しました。"
   - date: "2026-12-05"
     note: "最新のお知らせ時期や日付情報、関連ガイド間の案内を整理し、現行バージョンに合わせて更新しました。"
   - date: "2026-12-01"
@@ -284,4 +289,15 @@ iOSの機種名とメモリーは原文の別々の項目をそのまま記載�
 
 画面のフレーム低下、通信遅延、リソース読込みの停止、強制終了を分けて記録してください。フレーム上限、垂直同期、解像度、描画倍率、CPU・GPU・RAM、ドライバー、電源モード、使用GPUと場所を残し、同じ場所・近い視点で設定を1つずつ変更すると比較しやすくなります。これは編集上の切り分け案で、修復を保証しません。
 
-最低条件を満たしても、すべての画質で安定するとは限りません。SSD推奨だけですべての原因も説明できません。続く場合は版、日時、設定、映像を[公式サポート](/ja/guides/support/)へ。追加DLは[ダウンロード案内](/ja/guides/download/)で別に扱います。確認できた修正告知や補償の情報は今回の資料にはありません。
+最低条件を満たしても、すべての画質で安定するとは限りません。SSD推奨だけですべての原因も説明できません。続く場合は版、日時、設定、映像を[公式サポート](/ja/guides/support/)へ。追加DLは[ダウンロード案内](/ja/guides/download/)で別に扱います。
+
+### 主な動作不良チェックと Ver.1.1 軽量化予定
+
+| 症状 | 優先して確認すること | 関連ガイド |
+| --- | --- | --- |
+| PCでカクつく・FPSが落ちる | 使用GPU・SSD・ドライバーを確認し、同じ場所で影・描画倍率を1つずつ調整して比較 | [公式サポート](/ja/guides/support/) |
+| ランチャーから起動しない・黒画面 | 対象地域クライアントとランチャー版を確認し、公式手順どおりランチャーを再起動 | [ダウンロード確認](/ja/guides/download/) |
+| スマホ発熱・強制終了 | バックグラウンドアプリ整理と55GB以上の空き容量確認（低容量環境はクラウド案も比較） | [クラウド版案内](/ja/guides/cloud-gaming/) |
+| 追加データを繰り返しDLする | 失敗段階・エラー全文・通信環境を記録し、アカウント削除は行わない | [問い合わせ準備](/ja/guides/support/) |
+
+[AppMedia 12月18日整理の「開発チームからのお便り」](https://appmedia.jp/azurpromilia/80645725)によれば、**探索や戦闘開始時の引っかかり軽減、連戦時のフレームレート低下改善、ダウンロード容量削減**が **Ver.1.1 改善予定**（配信日未発表）に含まれています。

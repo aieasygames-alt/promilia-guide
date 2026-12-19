@@ -7,7 +7,7 @@ title: 蓝色星原PC与手机平台：Windows、PS5、Steam和进度互通
 description: 11月24日FAQ确认日本PC/Android/iOS同账号进度共享，国服官方服另含鸿蒙；区分渠道服、实际安装器、Steam/PS5与付费权益边界。
 author: Promilia Guide 编辑部
 publishedAt: "2026-11-14"
-updatedAt: "2026-12-05"
+updatedAt: "2026-12-19"
 gameVersion: 公测正式版
 gameRegion: 中国大陆、日本（分地区说明）
 verification: official
@@ -36,7 +36,7 @@ sourceRefs:
   - jp-preload-open-2026-11-24
   - jp-pc-download-page-2026-11-24
   - cn-cloud-launch-2026-11-26
-sourceRevision: 14
+sourceRevision: 15
 translationStatus: published
 aliases:
   - 蓝色星原
@@ -130,8 +130,10 @@ claimRevisions:
   jp-public-launch-platform-rules: 1
   cn-cloud-gaming-launch: 1
 reviewer: Codex（按既有开发发布授权进行内容复审）
-reviewedAt: "2026-12-05"
+reviewedAt: "2026-12-19"
 readerUpdates:
+  - date: "2026-12-19"
+    note: "在开头补充 PS5 / 主机与 Steam 现状直答，明确当前公测平台范围。"
   - date: "2026-12-05"
     note: "同步更新近期公告时间线、各地区路线链接与区服说明，方便按当前版本查找。"
   - date: "2026-11-28"
@@ -150,6 +152,8 @@ readerUpdates:
 两行分别来自[日本FAQ](https://azurpromilia.jp/contact)和[国服FAQ](https://azurpromilia.manjuu.com/home/news/detail/912070871064121344/)。同账号进度共享按上述官方规则执行，付费货币和跨地区转移另查对应条款。
 
 上方设备速查仍覆盖国服/日本的PC、Android、iPhone/iPad六行；鸿蒙单列在国服FAQ，不使用Android操作链接代替它。
+
+> **PS5 / 主机与 Steam 现状直答**：截至目前，中日官方公测 FAQ 仅列出 **PC（Windows）、Android、iOS（国服另含鸿蒙）**；**尚未公布 PS5、PS4 或 Steam 上线计划**。英文全球版目标为 2027 年夏季（可能调整），详见[地区与官方入口](/zh-hans/guides/global-release/)与下方[常见问题](#pcsteam与ps5常见问题)。
 
 ## Mac与容量不足：新增官方云游戏方式
 
