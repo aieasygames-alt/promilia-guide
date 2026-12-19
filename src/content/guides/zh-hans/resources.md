@@ -41,7 +41,7 @@ sourceRefs:
   - jp-appmedia-v11-update-2026-12-18
   - jp-appmedia-maintenance-2026-12-18
   - jp-appmedia-banner-schedule-2026-12-18
-sourceRevision: 22
+sourceRevision: 23
 translationStatus: published
 aliases:
   - 开荒资源
@@ -136,6 +136,8 @@ reviewer: Codex（按既有开发发布授权进行内容复审）
 reviewedAt: "2026-12-19"
 readerUpdates:
   - date: "2026-12-19"
+    note: "关联 2027-01-05 维护前必清检查清单与兑换码页面，明确截至 12/19 尚未公布 Ver.1.1 前瞻直播日期与新兑换码。"
+  - date: "2026-12-19"
     note: "更新12月17日已结束项与源千代档期至1/5截止汇总，新增12/14朝露登录装扮福利与Ver.1.1开发组优化预告。"
   - date: "2026-12-09"
     note: "在12月活动期限节增加前往12月17日源千代与常青卡池日历的直达链接。"
@@ -170,7 +172,7 @@ readerUpdates:
 | 国服：普罗米利亚游记 | 2027年1月5日03:59（UTC+8） | 本周点数、游记等级、已解锁奖励和任务刷新 |
 | 国服／日服：涂山小玉首期卡池与奇波侦查队 | 2026年12月17日（已结束） | 未出五星计数已继承至同类限定池 |
 
-此外，据[AppMedia 12月18日整理的项目组来信](https://appmedia.jp/azurpromilia/80645725)，官方预告 **Ver.1.1（上线日期未官宣）** 将重点推进：**奇波小屋上限 20 → 80、特殊奇波低血量 3 秒保护、好友农园访问与俯视建造模式、联机快速匹配、加载与安装容量减负**；当期已先行推出连续剧情一键跳过、主线/日常满状态进入等体验优化。
+此外，据[AppMedia 12月18日整理的项目组来信](https://appmedia.jp/azurpromilia/80645725)，官方预告 **Ver.1.1（上线日期未官宣）** 将重点推进：**奇波小屋上限 20 → 80、特殊奇波低血量 3 秒保护、好友农园访问与俯视建造模式、联机快速匹配、加载与安装容量减负**；当期已先行推出连续剧情一键跳过、主线/日常满状态进入等体验优化。**截至 2026 年 12 月 19 日，Ver.1.1 前瞻直播日期与新兑换码尚未公布**；1 月 5 日维护前的完整核对项（含 12/11 五星自选、朝露外观、游记/感谢礼与卡池切换）请对照[2027-01-05 必清检查清单](/zh-hans/guides/banner-schedule/#jan5-checklist)与[兑换码页](/zh-hans/guides/redeem-codes/)。
 
 卡池时间依据[国服角色公告](https://azurpromilia.manjuu.com/home/news/detail/912104344520888320)、[国服灵子公告](https://azurpromilia.manjuu.com/home/news/detail/912105412612984832)及[日本正式服务公告](https://azurpromilia.jp/news/5225)。国服与日服首期卡池的上述截止是同一时刻，日服侦查队原帖未另注时区。实际推进时请注意限定卡池、剧情活动与兑换商店各自拥有独立计时器，互不替代。
 

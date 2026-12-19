@@ -7,8 +7,8 @@ title: "Azur Promilia Anima Guide: 5-Star & Battle Pass Picks"
 description: "Choose 5-star Anima selectors (main attacker first, skip ペイペイ 修行中 free from events), compare Battle Pass Anima like 破壊大王, and check 80-pull banner rules."
 author: "Promilia Guide"
 publishedAt: "2026-12-16"
-updatedAt: "2026-12-16"
-gameVersion: "Launch version (Dec 16, 2026)"
+updatedAt: "2026-12-19"
+gameVersion: "Launch version (Dec 19, 2026)"
 gameRegion: "Official China 80-pull rules and Japan exchange guides kept separate"
 verification: "editorial"
 status: "published"
@@ -20,13 +20,18 @@ sourceRefs:
   - jp-appmedia-abby-2026-12-16
   - jp-appmedia-luruka-2026-12-16
   - jp-appmedia-charle-2026-12-09
+  - jp-appmedia-chiyo-2026-12-18
+  - jp-appmedia-rubina-2026-12-19
+  - jp-appmedia-moren-2026-12-19
+  - jp-appmedia-peipei-2026-12-19
+  - jp-appmedia-falanta-2026-12-19
 claimRefs: []
 claimRevisions: {}
-sourceRevision: 1
+sourceRevision: 2
 translationStatus: "published"
-translatedFromRevision: 1
+translatedFromRevision: 2
 reviewer: "Codex (publication authorized December 16; editorial and translation checks, no independent gameplay or human language review)"
-reviewedAt: "2026-12-16"
+reviewedAt: "2026-12-19"
 aliases:
   - "Azur Promilia Anima"
   - "Anima tier list"
@@ -42,10 +47,14 @@ related:
 order: 9
 minutes: 9
 revisions:
+  - date: "2026-12-19"
+    note: "Updated Gen Chiyo / 妖影斬り to live active-banner status and linked all 10 standard 5-star characters including Rubina, Moren, Faridah, and Peipei."
   - date: "2026-12-16"
     note: "Published the three-language Anima priority guide covering 80-pull guarantees, standard 5-star selectors, and 5 Battle Pass Anima."
 checklist: []
 readerUpdates:
+  - date: "2026-12-19"
+    note: "Updated to live active Gen Chiyo / 妖影斬り (Dec 17–Jan 5) wording and linked all 10 standard 5-star signature Anima owners."
   - date: "2026-12-16"
     note: "Added standard 5-star signature Anima pairs, a warning to skip 修行中 (free via event), and full stats for Battle Pass Anima led by 破壊大王."
 ---
@@ -57,26 +66,26 @@ readerUpdates:
 Per mainland China’s official Anima banner announcement and probability table:
 
 - **80-pull hard pity, 100% rate-up**: Five-star base rate is `1.200%` (`2.141%` consolidated), guaranteed to be the featured limited Anima with **no 50/50 loss**. Soft pity rises by `+2.000%` per pull from pulls 61–70 and `+8.000%` per pull from 71–79, guaranteeing completion by pull **80**.
-- **Shared carry-over within Anima banners**: Pity counts carry across consecutive limited Anima banners (separate from character banners). Check the Dec 17 [Gen Chiyo](/en/characters/chiyo/) companion Anima `妖影斬り` schedule in the [Banner Schedule](/en/guides/banner-schedule/) and [Banner Rules](/en/guides/banner-rules/).
+- **Shared carry-over within Anima banners**: Pity counts carry across consecutive limited Anima banners (separate from character banners). Check the active Dec 17–Jan 5 [Gen Chiyo](/en/characters/chiyo/) companion Anima `妖影斬り` schedule in the [Banner Schedule](/en/guides/banner-schedule/) and [Banner Rules](/en/guides/banner-rules/).
 
 ## Standard 5-Star Anima Selector Priorities
 
-1. **First priority — owned main attackers**: Exchange for **Rubina (`月下の秘儀`)**, **[Charle](/en/characters/charle/) (`夜に羽ばたく想い`)**, or **Moren (`キッチンの秘密`)** if you run them without their signature Anima.
+1. **First priority — owned main attackers**: Exchange for **[Rubina](/en/characters/rubina/) (`月下の秘儀`)**, **[Charle](/en/characters/charle/) (`夜に羽ばたく想い`)**, or **[Moren](/en/characters/moren/) (`キッチンの秘密`)** if you run them without their signature Anima.
 2. **Second priority — core team supports**: Once your main carry has a strong Anima, target **[Metsa](/en/characters/metsa/) (`新生`)**, **[Luruka](/en/characters/luruka/) (`霊の呼び声`)**, or **[Lanko](/en/characters/lanko/) (`千朔の夢`)**.
-3. **Avoid & wait rule**: **Do NOT pick Peipei’s `修行中`**, which is obtainable free from the `小さな侠客育成` event. Because the selector has no expiry date, hold it if you plan to pull on Dec 17 first.
+3. **Avoid & wait rule**: **Do NOT pick [Peipei](/en/characters/peipei/)’s `修行中`**, which is obtainable free from the `小さな侠客育成` event. Because the selector has no expiry date, hold it until you finish your active Dec 17–Jan 5 pulls.
 
 | Standard 5★ Character | Signature Anima (JP Label) | Priority Note | Character Page |
 | --- | --- | --- | --- |
-| Rubina (`ルビーナ`) | 月下の秘儀 | High priority if used as main carry | — |
+| Rubina (`ルビーナ`) | 月下の秘儀 | High priority if used as main carry | [Rubina](/en/characters/rubina/) |
 | Charle (`シャル`) | 夜に羽ばたく想い | High priority if used as main carry | [Charle](/en/characters/charle/) |
-| Moren (`モーレン`) | キッチンの秘密 | High priority if used as main carry | — |
+| Moren (`モーレン`) | キッチンの秘密 | High priority if used as main carry | [Moren](/en/characters/moren/) |
 | Metsa (`メーツァ`) | 新生 | Secondary (versatile team support) | [Metsa](/en/characters/metsa/) |
 | Luruka (`ルルカ`) | 霊の呼び声 | Secondary (HP +30%, party heal 26% & ATK +26%) | [Luruka](/en/characters/luruka/) |
 | Lanko (`蘭香子`) | 千朔の夢 | Secondary (team ATK stack on Dark hits) | [Lanko](/en/characters/lanko/) |
 | Abby (`アビィ`) | エネルギー補給 | Break 180; boosts charged break & party heavy DMG | [Abby](/en/characters/abby/) |
 | Cathbelle (`キャスベル`) | 徹底掃除！ | Signature pick for Dark/Wind Breaker | [Cathbelle](/en/characters/cathbelle/) |
-| Faridah (`ファランタ`) | 碧き空の下で | Signature pick for high-difficulty Break | — |
-| Peipei (`ペイペイ`) | 修行中 | **Skip**: free reward in event `小さな侠客育成` | — |
+| Faridah (`ファランタ`) | 碧き空の下で | Signature pick for high-difficulty Break | [Faridah](/en/characters/falanta/) |
+| Peipei (`ペイペイ`) | 修行中 | **Skip**: free reward in event `小さな侠客育成` | [Peipei](/en/characters/peipei/) |
 
 ## Battle Pass (`漫遊記`) Anima Picks — Best Universal Choice
 

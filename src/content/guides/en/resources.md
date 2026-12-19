@@ -58,8 +58,8 @@ claimRevisions:
   jp-kibo-web-rewards: 1
   cn-kibo-web-rewards: 1
   cn-preregister-mail-benefits: 1
-sourceRevision: 22
-translatedFromRevision: 22
+sourceRevision: 23
+translatedFromRevision: 23
 translationStatus: published
 reviewer: "Codex (publication authorized December 9; no independent native-language review or gameplay test)"
 reviewedAt: "2026-12-19"
@@ -99,6 +99,8 @@ revisions:
       instruction. No independent language review or gameplay test claimed.
 readerUpdates:
   - date: "2026-12-19"
+    note: "Added cross-links to the Jan 5 pre-maintenance checklist and redeem-code tracker (Ver.1.1 livestream and codes not yet announced as of Dec 19)."
+  - date: "2026-12-19"
     note: "Marked Dec 17 items closed, added Jan 5 Gen Chiyo deadlines, Dec 14 login outfits, and Ver.1.1 QoL preview notes."
   - date: "2026-12-09"
     note: "Added direct cross-link from December deadlines to the Dec 17 Gen Chiyo and evergreen banner schedule page."
@@ -134,7 +136,7 @@ readerUpdates:
 | China: 普罗米利亚游记 travel pass | January 5, 2027, 03:59 UTC+8 | Weekly points, pass level and unlocked rewards |
 | China & Japan: Launch Xiaoyu banners & Kibo Scout | December 17, 2026 (Ended) | Non-5★ limited pity carried forward automatically |
 
-Per [AppMedia's December 18 summary of the dev letter](https://appmedia.jp/azurpromilia/80645725), **Ver.1.1 (date unannounced)** plans to expand **Kibo cabins from 20 to 80**, add **3-second low-HP protection for special Kibo**, launch **friend farm visits & top-down building mode**, add **multiplayer quick match**, and trim loading/storage footprint. Current-patch QoL updates include batch story skipping and full-HP stage starts.
+Per [AppMedia's December 18 summary of the dev letter](https://appmedia.jp/azurpromilia/80645725), **Ver.1.1 (date unannounced)** plans to expand **Kibo cabins from 20 to 80**, add **3-second low-HP protection for special Kibo**, launch **friend farm visits & top-down building mode**, add **multiplayer quick match**, and trim loading/storage footprint. Current-patch QoL updates include batch story skipping and full-HP stage starts. **As of December 19, 2026, no Ver.1.1 livestream date or new codes have been announced**; review every expiring reward (including selectors and Dec 14 outfits) in the [Jan 5 Pre-Maintenance Checklist](/en/guides/banner-schedule/#jan5-checklist) and [redeem codes tracker](/en/guides/redeem-codes/).
 
 Banner dates come from the [China character notice](https://azurpromilia.manjuu.com/home/news/detail/912104344520888320), [China anima notice](https://azurpromilia.manjuu.com/home/news/detail/912105412612984832) and [Japan launch notice](https://azurpromilia.jp/news/5225). Banner expiry, story-event deadlines, and exchange-shop closing times use separate timers—check each countdown directly in-game.
 

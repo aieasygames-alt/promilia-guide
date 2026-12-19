@@ -4593,5 +4593,109 @@
         "publisher": "AppMedia"
       }
     }
+  },
+  {
+    "id": "jp-appmedia-falanta-2026-12-19",
+    "title": "AppMedia：法兰塔（ファランタ）实装攻略、锋碎套装、专武与声优",
+    "url": "https://appmedia.jp/azurpromilia/80593465",
+    "kind": "community",
+    "publisher": "AppMedia",
+    "publishedAt": "2026-12-19",
+    "checkedAt": "2026-12-19",
+    "gameVersion": "公测后 / 2026-12-19核对",
+    "gameRegion": "日本版（第三方攻略）",
+    "status": "verified",
+    "excerpt": "ファランタ（★5・破壊・風/雷・専用キボ「パモーラ」・所属「風隠れ岩」・CV生天目仁美・A評価、2026-12-19 16:23更新）。連続追撃で敵体勢ゲージを削り、天賦で追撃ごとに操作キャラ会心ダメ+8%（最大6層/24秒）。編成：ファランタ＋ルビーナ＋主人公（夢華の九尾／ドラグブレイズ／ラディーバ）。装備：鋒砕き4セット。アニマ：碧き空の下で（ブレイク値180、通常で威勢+20%×2/3秒、風刻印消費で2層消費し全体攻撃+20%/24秒）、代用：帰還・破壊大王・火力強化・森境の霊。キボ：スカイホーク・蒜鳥・ルルネフィ・フルネフィ。1凸：星極/星響後20秒間最大6回追撃確定＆追撃倍率+20%；2凸：追撃命中で最大HP10%シールド(CT10秒)＆シールド中ブレイク効率+20%；6凸：EX命中で敵該当属性被ダメ+4%×5(20秒)。",
+    "note": "记录法兰塔实装攻略：风/雷5★破坏定位、连续追撃破韧与暴伤增益、鋒砕き4件套、碧き空の下で、关键命座1/2/6凸及声优生天目仁美。",
+    "evidenceFile": "plans/CURRENT-STATUS.md",
+    "localized": {
+      "ja": {
+        "title": "AppMedia：ファランタの評価・編成・装備・アニマ・凸・声優",
+        "note": "2026年12月19日確認。連続追撃ブレイクと天賦会心ダメ支援、鋒砕き4セット、碧き空の下で、1・2・6凸、CV生天目仁美を参照。"
+      },
+      "en": {
+        "title": "AppMedia: Faridah (ファランタ) build, 鋒砕き gear, Anima & CV",
+        "note": "Source checked December 19, 2026. Covers follow-up Break loop, CRIT DMG talent, 鋒砕き 4-pc, 碧き空の下で, dupes 1/2/6, and CV Hitomi Nabatame.",
+        "publisher": "AppMedia"
+      }
+    }
+  },
+  {
+    "id": "jp-appmedia-mitty-2026-12-19",
+    "title": "AppMedia：米蒂（ミィティ）实装攻略、破陣の勇志、雷印辅助与声优",
+    "url": "https://appmedia.jp/azurpromilia/80593504",
+    "kind": "community",
+    "publisher": "AppMedia",
+    "publishedAt": "2026-12-19",
+    "checkedAt": "2026-12-19",
+    "gameVersion": "公测后 / 2026-12-19核对",
+    "gameRegion": "日本版（第三方攻略）",
+    "status": "verified",
+    "excerpt": "ミィティ（★4・増幅・雷・専用キボ「フラミー」・所属「風隠れ岩」・CV日高里菜・A評価、2026-12-19 16:27更新）。雷球と跳ね返る矢で複数敵を攻める弓キャラ。星響で「蓄電」獲得→最大チャージ重撃で追加矢・雷球・雷刻印を生成；天賦で星響後に味方全員の星極チャージ1/秒回復（10秒）＆自身攻撃+10%（24秒・交代引継ぎ）。編成：ミィティ＋モーレン＋メーツァ（ラディーバ／エレキカッター／フルネフィ；キャスベル編成でも活躍）。装備：破陣の勇志4セット。アニマ：飛行訓練（EX強度205、雷刻印2以上でチャージ命中毎に全体雷ダメ+5.6%×5/12秒）、代用：夜に棲む梟の声・熱気あふれる・畑仕事の時間・太古の鍵。キボ：ラディーバ・ルルネフィ・ララッポ・グルマンク。1凸：蓄電中3段チャージ矢1本命中で自身星極チャージ+2＆星響倍率+8%；2凸：星閃命中で敵雷被ダメ+15%(24秒)。",
+    "note": "记录米蒂实装攻略：4★雷属性増幅弓箭定位、蓄电重击产雷印与星极充能、破陣の勇志4件套、飛行訓練、1/2凸及声优日高里菜。",
+    "evidenceFile": "plans/CURRENT-STATUS.md",
+    "localized": {
+      "ja": {
+        "title": "AppMedia：ミィティの評価・編成・装備・アニマ・凸・声優",
+        "note": "2026年12月19日確認。蓄電→3段重撃の雷刻印供給、全体星極チャージ補助、破陣の勇志4セット、飛行訓練、CV日高里菜を参照。"
+      },
+      "en": {
+        "title": "AppMedia: Mitty (ミィティ) build, 破陣の勇志 gear, Anima & CV",
+        "note": "Source checked December 19, 2026. Covers charged Thunder mark loop, party Star Polar regen, 破陣の勇志 4-pc, 飛行訓練, dupes 1/2, and CV Rina Hidaka.",
+        "publisher": "AppMedia"
+      }
+    }
+  },
+  {
+    "id": "jp-appmedia-katal-2026-12-19",
+    "title": "AppMedia：卡塔露（カタル）实装攻略、护盾辅助、旅路の錬磨与声优",
+    "url": "https://appmedia.jp/azurpromilia/80593507",
+    "kind": "community",
+    "publisher": "AppMedia",
+    "publishedAt": "2026-12-19",
+    "checkedAt": "2026-12-19",
+    "gameVersion": "公测后 / 2026-12-19核对",
+    "gameRegion": "日本版（第三方攻略）",
+    "status": "verified",
+    "excerpt": "カタル（★4・増幅・地/火・専用キボ「キクギ」・所属「シャルル村」・CV宮下早紀・B評価・源千代ガチャ星4PU、2026-12-19 12:21更新）。重撃防御姿勢・ジャストパリィや星極で高耐久シールドを張り交代先を守る防御サポーター；シールド保持時の退場攻撃で敵被ダメ増；天賦でチャージ/ジャストガード/星極によるシールド獲得時に全体星響CT-1秒(CT10秒)。編成：カタル＋ペイペイ＋ポンポン（夢華の九尾／ギガンシャウラ）。装備：旅路の錬磨4セット。アニマ：かわいい木登り（防御18.0%、フィールドでシールド獲得時に全体攻撃+20%/20秒）、代用：夜に棲む梟の声・熱気あふれる・畑仕事の時間・太古の鍵。キボ：夢華の九尾・クリムゾル・ブローモル。1凸：スキルシールド永続＆シールド中ブレイク効率+10%；2凸：シールド中操作キャラ与ダメ+10%；6凸：星響被ダメ増20%＆星閃攻撃増幅が基礎防御40%分。",
+    "note": "记录卡塔露实装攻略：源千代池4★陪跑地/火増幅护盾辅助、弾反/退場增伤、旅路の錬磨4件套、かわいい木登り、1/2/6凸及声优宫下早纪。",
+    "evidenceFile": "plans/CURRENT-STATUS.md",
+    "localized": {
+      "ja": {
+        "title": "AppMedia：カタルの評価・編成・装備・アニマ・凸・声優",
+        "note": "2026年12月19日確認。源千代ガチャ星4PU、防御姿勢＆ジャストパリィのシールド支援、旅路の錬磨4セット、かわいい木登り、CV宮下早紀を参照。"
+      },
+      "en": {
+        "title": "AppMedia: Katal (カタル) build, 旅路の錬磨 gear, Anima & CV",
+        "note": "Source checked December 19, 2026. Covers Chiyo-banner 4★ shield support, parry/exit debuff, 旅路の錬磨 4-pc, かわいい木登り, dupes 1/2/6, and CV Saki Miyashita.",
+        "publisher": "AppMedia"
+      }
+    }
+  },
+  {
+    "id": "jp-appmedia-codes-2026-12-19",
+    "title": "AppMedia：日服兑换码（引き換えコード）最新一览与AZPR1126实测奖励",
+    "url": "https://appmedia.jp/azurpromilia/80600278",
+    "kind": "community",
+    "publisher": "AppMedia",
+    "publishedAt": "2026-12-19",
+    "checkedAt": "2026-12-19",
+    "gameVersion": "公测后 / 2026-12-19核对",
+    "gameRegion": "日本版（第三方攻略）",
+    "status": "verified",
+    "excerpt": "引き換えコード一覧と入力方法（2026-12-19 12:25更新）：現在利用可能なコードは「AZPR1126」（期限〜2027/11/26 23:59）の1個。AppMedia掲載報酬：秘虹晶×300・風通の星脈結晶×30・ユニ×6,000（ゲーム内メール受取）。入力方法：ESC/メニュー→歯車（設定）→アカウント→引き換えコード入力。",
+    "note": "2026-12-19 复核日服有效兑换码仍仅 AZPR1126；奖励数值来自第三方媒体记录，官方原帖未列具体数量。",
+    "evidenceFile": "plans/CURRENT-STATUS.md",
+    "localized": {
+      "ja": {
+        "title": "AppMedia：引き換えコード一覧と入力方法（12月19日確認）",
+        "note": "2026年12月19日確認。掲載有効コードは「AZPR1126」（期限2027/11/26 23:59）の1件、報酬目安は秘虹晶×300・風通の星脈結晶×30・ユニ×6,000。"
+      },
+      "en": {
+        "title": "AppMedia: Active redeem codes & AZPR1126 reward report (Dec 19)",
+        "note": "Source checked December 19, 2026. Lists AZPR1126 as the sole active code (expires Nov 26, 2027) with reported mail rewards of 300 秘虹晶, 30 風通の星脈結晶, and 6,000 ユニ.",
+        "publisher": "AppMedia"
+      }
+    }
   }
 ]

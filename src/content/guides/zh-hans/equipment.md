@@ -7,7 +7,7 @@ title: "蓝色星原装备获取与继承攻略：武器工房制作、套装与
 description: "整理日服与国服装备获取、紫装过渡、星识Lv.20农园武器工房制作、同名高品级装备继承步骤，以及涂山小玉、メーツァ、兰香子等角色套装索引。"
 author: "Promilia Guide 编辑部"
 publishedAt: "2026-12-13"
-updatedAt: "2026-12-16"
+updatedAt: "2026-12-19"
 gameVersion: "公测正式版"
 gameRegion: "日本向攻略流程与国服示例分别标注"
 verification: "editorial"
@@ -25,12 +25,22 @@ sourceRefs:
   - jp-appmedia-charle-2026-12-09
   - jp-appmedia-cathbelle-2026-12-09
   - jp-appmedia-terara-2026-12-10
+  - jp-game8-chiyo-2026-12-19
+  - jp-appmedia-abby-2026-12-16
+  - jp-appmedia-luruka-2026-12-16
+  - jp-appmedia-rubina-2026-12-19
+  - jp-appmedia-moren-2026-12-19
+  - jp-appmedia-nono-2026-12-19
+  - jp-appmedia-peipei-2026-12-19
+  - jp-appmedia-falanta-2026-12-19
+  - jp-appmedia-mitty-2026-12-19
+  - jp-appmedia-katal-2026-12-19
 claimRefs: []
 claimRevisions: {}
-sourceRevision: 1
+sourceRevision: 2
 translationStatus: "published"
-reviewer: "项目负责人（会话发布确认）"
-reviewedAt: "2026-12-13"
+reviewer: "Codex（编辑与多语核对，无独立实机游玩验证）"
+reviewedAt: "2026-12-19"
 aliases:
   - "蓝色星原装备"
   - "蓝色星原装备继承"
@@ -53,12 +63,16 @@ related:
 order: 8
 minutes: 9
 revisions:
+  - date: "2026-12-19"
+    note: "补齐源千代、阿比、璐璐卡、露比娜、末音、诺诺、佩佩、法兰塔、米蒂、卡塔露十名角色的套装对照与六大套装链接（19 名角色全对齐）。"
   - date: "2026-12-16"
     note: "新增六大常用套装独立条目与触发速查，并补充武器与套装部位的区分说明。"
   - date: "2026-12-13"
     note: "新建装备获取与继承专题：汇总日常装备副本部位查询、紫装过渡、星识Lv.20武器工房制作、同名装备继承步骤及已收录角色的套装对照。"
 checklist: []
 readerUpdates:
+  - date: "2026-12-19"
+    note: "扩充角色套装速查表至全部 19 名已收录角色（新增源千代、露比娜、末音、法兰塔、米蒂、阿比、璐璐卡、佩佩、诺诺、卡塔露）。"
   - date: "2026-12-16"
     note: "补充大空の調べ、破陣の勇志等六大套装速查与武器／套装部位区分说明。"
   - date: "2026-12-13"
@@ -114,6 +128,16 @@ readerUpdates:
 | **兰香子（Lanko）** | 日本（AppMedia） | 中期 **反復の楽章** → 上级 **破陣の勇志**（4件） | 破陣の勇志：2件 EX 强度 +120；4件施放**星極**后全队 EX 伤害 +20%（30秒） | [兰香子攻略](/zh-hans/characters/lanko/) |
 | **夏儿（シャル）** | 日本（AppMedia） | 中期 **反復の楽章** → 上级 **秘刃の破勢**（4件） | 秘刃の破勢：2件暴击率 +8%；4件暴击伤害时叠层提升暴伤（最多10层） | [夏儿攻略](/zh-hans/characters/charle/) |
 | **姬瑟贝露（キャスベル）** | 日本（AppMedia） | 中/上级 **鋒砕き**（4件） | 2件破韧效率 +15%；4件普攻或蓄力后为全队叠 2.5% 增伤（最多6层，30秒） | [姬瑟贝露攻略](/zh-hans/characters/cathbelle/) |
+| **源千代** | 日本（Game8 / AppMedia） | 上级 **秘刃の破勢**（4件） | 围绕暗伤、暴击率与暴伤输出，搭配专武「妖影斬り」 | [源千代攻略](/zh-hans/characters/chiyo/) |
+| **阿比（アビィ）** | 日本（AppMedia） | 中/上级 **隙をつく影**（4件） | 围绕破韧效率与破韧期全队/自身伤害 | [阿比攻略](/zh-hans/characters/abby/) |
+| **璐璐卡（ルルカ）** | 日本（AppMedia） | 中/上级 **慈悲の光**（4件） | 强化精灵后台治疗与受治疗队友攻击增益 | [璐璐卡攻略](/zh-hans/characters/luruka/) |
+| **红宝石（露比娜）** | 日本（AppMedia） | 中期 **反復の楽章** → 上级 **秘刃の破勢**（4件） | 2件暴击率+8%，4件暴击叠暴伤，契合12连击强化普攻 | [露比娜攻略](/zh-hans/characters/rubina/) |
+| **末音（モーレン）** | 日本（AppMedia） | 中期 **大空の調べ** → 上级 **大空2＋破陣2** | 双2件套直接拉满 EX 强度 +240，适配雷 EX 连发 | [末音攻略](/zh-hans/characters/moren/) |
+| **诺诺（ノノ）** | 日本（AppMedia） | 中/上级 **反復の楽章**（4件） | 登场加攻 +12%、命中破韧敌人再 +8% | [诺诺攻略](/zh-hans/characters/nono/) |
+| **佩佩（ペイペイ）** | 日本（AppMedia） | 中/上级 **反復の楽章**（4件） | 兼顾登场爆发与活动免费专武「修行中」交替强化重击 | [佩佩攻略](/zh-hans/characters/peipei/) |
+| **法兰塔（ファランタ）** | 日本（AppMedia） | 中/上级 **鋒砕き**（4件） | 连续追击破韧叠加全队 2.5%×6 增伤 | [法兰塔攻略](/zh-hans/characters/falanta/) |
+| **米蒂（ミィティ）** | 日本（AppMedia） | 中/上级 **破陣の勇志**（4件） | 施放星極后全队 EX 伤害 +20%（30秒） | [米蒂攻略](/zh-hans/characters/mitty/) |
+| **卡塔露（カタル）** | 日本（AppMedia） | 中/上级 **旅路の錬磨**（4件） | 施放星響后全队全属性伤害 +25%（30秒） | [卡塔露攻略](/zh-hans/characters/katal/) |
 
 ## 热门装备套装速查与武器区分
 
@@ -124,19 +148,19 @@ readerUpdates:
 - **国服帖子示例**：时差公测图中的「长空协奏」（星云同声／心之回响／翠华响／琉璃卷云）标注 2 件超限强度 +110、4 件消耗印记时超限伤害 +7%（15 秒，最多 3 层），请勿与日本攻略数值混用。
 
 ### 破陣の勇志
-- **日本攻略参数**：2 件 EX 强度 +120；4 件在施放**星極**后使全队 EX 伤害 +20%（持续 30 秒）。适合后台或全队 EX 支援型角色，详见 [兰香子攻略](/zh-hans/characters/lanko/)。
+- **日本攻略参数**：2 件 EX 强度 +120；4 件在施放**星極**后使全队 EX 伤害 +20%（持续 30 秒）。适合后台或全队 EX 支援型角色，详见 [兰香子](/zh-hans/characters/lanko/)、[米蒂](/zh-hans/characters/mitty/)；[末音](/zh-hans/characters/moren/)毕业向推荐与「大空の調べ」2+2 混搭。
 
 ### 旅路の錬磨
-- **日本攻略参数**：2 件攻击力 +10%；4 件在施放**星響**后使全队全属性伤害 +25%（持续 30 秒）。适合 [主人公（星临者）](/zh-hans/characters/protagonist/)，也是 [艾妮丝](/zh-hans/characters/anais/) 与 [メーツァ](/zh-hans/characters/metsa/) 的中期过渡套装。
+- **日本攻略参数**：2 件攻击力 +10%；4 件在施放**星響**后使全队全属性伤害 +25%（持续 30 秒）。适合 [主人公（星临者）](/zh-hans/characters/protagonist/) 与 [卡塔露](/zh-hans/characters/katal/)，也是 [艾妮丝](/zh-hans/characters/anais/) 与 [メーツァ](/zh-hans/characters/metsa/) 的中期过渡套装。
 
 ### 慈悲の光
-- **日本攻略参数**：2 件提升治疗效果；4 件在治疗队友后提升受治疗者攻击力。适合后期侧重治疗支援的 [艾妮丝](/zh-hans/characters/anais/) 与 [メーツァ](/zh-hans/characters/metsa/)。
+- **日本攻略参数**：2 件提升治疗效果；4 件在治疗队友后提升受治疗者攻击力。适合后期侧重治疗支援的 [艾妮丝](/zh-hans/characters/anais/)、[メーツァ](/zh-hans/characters/metsa/) 与 [璐璐卡](/zh-hans/characters/luruka/)。
 
 ### 秘刃の破勢
-- **日本攻略参数**：2 件暴击率 +8%；4 件在造成暴击伤害时叠层提升暴伤（最多 10 层）。适合暴击输出路线的 [夏儿（シャル）](/zh-hans/characters/charle/)（中期可用「反復の楽章」过渡）。
+- **日本攻略参数**：2 件暴击率 +8%；4 件在造成暴击伤害时叠层提升暴伤（最多 10 层）。适合暴击输出路线的 [源千代](/zh-hans/characters/chiyo/)、[红宝石（露比娜）](/zh-hans/characters/rubina/) 与 [夏儿（シャル）](/zh-hans/characters/charle/)（中期可用「反復の楽章」过渡）。
 
 ### 鋒砕き
-- **日本攻略参数**：2 件破韧效率 +15%；4 件在每次普攻或蓄力攻击后为全队叠加 2.5% 增伤（最多 6 层，持续 30 秒）。适合站场蓄力削韧的 [姬瑟贝露](/zh-hans/characters/cathbelle/)。
+- **日本攻略参数**：2 件破韧效率 +15%；4 件在每次普攻或蓄力攻击后为全队叠加 2.5% 增伤（最多 6 层，持续 30 秒）。适合站场蓄力或追击削韧的 [姬瑟贝露](/zh-hans/characters/cathbelle/) 与 [法兰塔](/zh-hans/characters/falanta/)。
 
 ### 武器与套装部位怎么区分？
 - **武器栏独立于 4 件套部位**：例如国服小玉攻略图同时列出武器「云啸风吟」与「长空协奏」四件部位（上装、下装、头饰、手饰），凑 4 件套效果时请确认穿戴的是对应防具／饰品部位，不要把武器单独算入防具套装件数。

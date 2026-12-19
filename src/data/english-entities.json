@@ -1680,5 +1680,195 @@
       "jp-appmedia-standard-selector-2026-12-18": "2026-12-19",
       "jp-appmedia-anima-exchange-2026-12-16": "2026-12-16"
     }
+  },
+  {
+    "id": "falanta",
+    "name": "Faridah (ファランタ / 法兰塔)",
+    "cv": "Hitomi Nabatame (生天目仁美, per AppMedia)",
+    "title": "Faridah (ファランタ) Guide: Follow-Up Break, 鋒砕き & Anima",
+    "description": "5-star Wind/Thunder Breaker guide: follow-up stance break, CRIT DMG talent, Rubina + Protagonist team, 鋒砕き 4-pc gear, and 碧き空の下で Anima.",
+    "scope": "China’s standard-pool notice confirms 法兰塔; A rating, follow-up Break loop, 鋒砕き gear, 碧き空の下で Anima, dupes 1/2/6, and CV Hitomi Nabatame follow AppMedia checked December 19, 2026.",
+    "intro": "Faridah (ファランタ / 法兰塔, CV: Hitomi Nabatame, exclusive Kibo: パモーラ) is a 5-star Wind/Thunder Breaker ranked A (Tier 2) on AppMedia’s December 19 list. This guide compiles her follow-up stance break loop, CRIT DMG talent, gear, and Anima options from verified Japan-side documentation.",
+    "sections": [
+      {
+        "id": "role",
+        "title": "High-difficulty Wind Breaker & CRIT DMG support",
+        "paragraphs": [
+          "Faridah (ファランタ) is a 5-star Wind/Thunder Breaker ranked A (Tier 2) on AppMedia’s December 19 list, built around chained follow-up attacks that shred enemy stance bars quickly.",
+          "Her talent boosts the active character’s CRIT DMG by +8% per follow-up (up to 6 stacks, 24s), letting your carry capitalize right after a Break."
+        ]
+      },
+      {
+        "id": "rotation",
+        "title": "Follow-up rhythm & dupes 1 / 2 / 6",
+        "paragraphs": [
+          "Chain timed follow-ups and Star Polar to shatter stance while stacking her CRIT DMG buff, then swap to your main attacker for the Break window.",
+          "Key dupes: Dupe 1 guarantees up to 6 follow-ups for 20s after Star Polar/Resonance with +20% follow-up multiplier; Dupe 2 grants a 10% max HP shield on follow-up hit (10s CD) and +20% Break Efficiency while shielded; Dupe 6 adds +4% elemental DMG taken × 5 (20s) on EX hits."
+        ]
+      },
+      {
+        "id": "teams",
+        "title": "Example team: Faridah + Rubina + Protagonist",
+        "paragraphs": [
+          "AppMedia pairs Faridah with Rubina and Protagonist (Kibo: 夢華の九尾 / ドラグブレイズ / ラディーバ), feeding Break windows and CRIT DMG buffs into Rubina’s normal-attack carry loop.",
+          "She also substitutes cleanly for Cathbelle in demanding Break-focused fights."
+        ]
+      },
+      {
+        "id": "equipment",
+        "title": "Gear (鋒砕き) & signature 碧き空の下で",
+        "paragraphs": [
+          "Equip 4-piece 鋒砕き from midgame into endgame (+15% Break Efficiency; +2.5% party DMG per normal or charged attack, up to 6 stacks for 30s).",
+          "Signature Anima is 碧き空の下で (Break 180; +20% Break Efficiency stacks × 2 on normals, consuming 2 stacks on Wind mark use for +20% party ATK / 24s). Alternatives include 帰還, 破壊大王 (Battle Pass top universal pick), 火力強化, and 森境の霊."
+        ]
+      },
+      {
+        "id": "kibo-scope",
+        "title": "Kibo pairing and source boundaries",
+        "paragraphs": [
+          "Recommended Kibo include スカイホーク (Wind mark + Break Efficiency), 蒜鳥 (Wood poison + Break smoke), ルルネフィ, and フルネフィ.",
+          "Japanese CV is Hitomi Nabatame (生天目仁美). Confirm exact multipliers in your live regional client."
+        ]
+      }
+    ],
+    "sourceLocale": "ja",
+    "status": "published",
+    "revision": 1,
+    "translatedFromRevision": 1,
+    "reviewer": "Codex: source-bounded English editorial and translation check; no independent native-language or gameplay review",
+    "reviewedAt": "2026-12-19",
+    "sourceChecks": {
+      "cn-standard-character-pool-2026-12-06": "2026-12-06",
+      "jp-appmedia-falanta-2026-12-19": "2026-12-19",
+      "jp-appmedia-teams-2026-12-16": "2026-12-16",
+      "jp-appmedia-anima-exchange-2026-12-16": "2026-12-16",
+      "jp-appmedia-anima-pass-2026-12-16": "2026-12-16"
+    }
+  },
+  {
+    "id": "mitty",
+    "name": "Mitty (ミィティ / 米蒂)",
+    "cv": "Rina Hidaka (日高里菜, per AppMedia)",
+    "title": "Mitty (ミィティ) Guide: Thunder Marks, Moren Teams & 破陣の勇志",
+    "description": "4-star Thunder Amplifier bow guide: Charged Thunder mark generation, party Star Polar regen, Moren + Metsa team, 破陣の勇志 4-pc gear, and 飛行訓練 Anima.",
+    "scope": "Official CN/JP home rosters list Mitty; A rating, charged Thunder mark loop, 破陣の勇志 gear, 飛行訓練 Anima, dupes 1/2, and CV Rina Hidaka follow AppMedia checked December 19, 2026.",
+    "intro": "Mitty (ミィティ / 米蒂, CV: Rina Hidaka, exclusive Kibo: フラミー) is a 4-star Thunder Amplifier archer ranked A (Tier 2) on AppMedia’s December 19 list. This guide summarizes her Charged Thunder mark loop, Star Polar party battery, team pairings, and gear.",
+    "sections": [
+      {
+        "id": "role",
+        "title": "AoE Thunder orbs, mark generation & Star Polar battery",
+        "paragraphs": [
+          "Mitty (ミィティ) is a 4-star Thunder Amplifier archer ranked A (Tier 2) on AppMedia’s December 19 list, firing bouncing arrows and Thunder orbs that shine against groups.",
+          "After Star Resonance grants Charged state, her max-charge attack creates extra arrows, orbs, and Thunder marks while her talent restores +1 Star Polar charge/sec to the whole party for 10s (plus +10% self ATK for 24s, carried through swaps)."
+        ]
+      },
+      {
+        "id": "rotation",
+        "title": "Combo flow & dupes 1 / 2",
+        "paragraphs": [
+          "Cast Star Resonance for Charged state, land a stage-3 charged shot to populate Thunder orbs and marks, then swap straight into your Thunder carry.",
+          "Dupe 1 restores +2 self Star Polar charge per Charged stage-3 arrow hit (+8% Star Resonance multiplier). Dupe 2 adds +15% Thunder DMG taken to enemies hit by Star Flash (24s)."
+        ]
+      },
+      {
+        "id": "teams",
+        "title": "Example team: Mitty + Moren + Metsa / Cathbelle",
+        "paragraphs": [
+          "AppMedia pairs Mitty with Moren and Metsa (Kibo: ラディーバ / エレキカッター / フルネフィ) to fuel Moren’s heavy Thunder mark consumption alongside healing and buffs.",
+          "For faster Break pressure, swap Metsa for Cathbelle (Moren + Mitty + Cathbelle)."
+        ]
+      },
+      {
+        "id": "equipment",
+        "title": "Gear (破陣の勇志) & Anima (飛行訓練)",
+        "paragraphs": [
+          "Run 4-piece 破陣の勇志 from midgame into endgame (+120 EX Strength; +20% party EX DMG for 30s after Star Polar).",
+          "Best Anima is 飛行訓練 (EX Strength 205; while holding 2+ Thunder marks, charged hits add +5.6% party Thunder DMG × 5 for 12s). Alternatives include 夜に棲む梟の声, 熱気あふれる, 畑仕事の時間, and 太古の鍵."
+        ]
+      },
+      {
+        "id": "kibo-scope",
+        "title": "Kibo pairing and source boundaries",
+        "paragraphs": [
+          "Recommended Kibo include ラディーバ (Thunder mark + DMG taken debuff), ルルネフィ, ララッポ, and グルマンク.",
+          "Japanese CV is Rina Hidaka (日高里菜). Verify live regional multipliers directly in-game."
+        ]
+      }
+    ],
+    "sourceLocale": "ja",
+    "status": "published",
+    "revision": 1,
+    "translatedFromRevision": 1,
+    "reviewer": "Codex: source-bounded English editorial and translation check; no independent native-language or gameplay review",
+    "reviewedAt": "2026-12-19",
+    "sourceChecks": {
+      "jp-home-character-roster-2026-12-06": "2026-12-06",
+      "jp-appmedia-mitty-2026-12-19": "2026-12-19",
+      "jp-appmedia-teams-2026-12-16": "2026-12-16",
+      "jp-appmedia-anima-pass-2026-12-16": "2026-12-16"
+    }
+  },
+  {
+    "id": "katal",
+    "name": "Katal (カタル / 卡塔露)",
+    "cv": "Saki Miyashita (宮下早紀, per AppMedia)",
+    "title": "Katal (カタル) Guide: Chiyo-Banner 4★ Shield Support & 旅路の錬磨",
+    "description": "4-star Earth/Fire Amplifier shield support featured on Gen Chiyo’s banner: parry shields, exit debuff, Peipei + Ponpon team, 旅路の錬磨 4-pc, and かわいい木登り.",
+    "scope": "China’s standard-pool notice confirms 卡塔露; Chiyo-banner 4★ rate-up, parry/shield kit, 旅路の錬磨 gear, かわいい木登り Anima, dupes 1/2/6, and CV Saki Miyashita follow AppMedia and Game8 checked December 19, 2026.",
+    "intro": "Katal (カタル / 卡塔露, CV: Saki Miyashita, exclusive Kibo: キクギ) is a 4-star Earth/Fire Amplifier defense support featured on Gen Chiyo’s active banner (焔心を秘めし刀). This guide covers her parry shields, Star Resonance cooldown reduction, team examples, and gear.",
+    "sections": [
+      {
+        "id": "role",
+        "title": "Parry shields, swap protection & Star Resonance CD cut",
+        "paragraphs": [
+          "Katal (カタル) is a 4-star Earth/Fire Amplifier defense support currently featured on Gen Chiyo’s banner (焔心を秘めし刀). She raises sturdy shields via charged guard stance, just-parry, and Star Polar.",
+          "Exiting with a shield active applies a DMG-taken debuff to enemies, while her talent shaves 1s off the party’s Star Resonance cooldown (10s CD) whenever she gains a shield from charged guard, just-guard, or Star Polar."
+        ]
+      },
+      {
+        "id": "rotation",
+        "title": "Play loop & dupes 1 / 2 / 6",
+        "paragraphs": [
+          "Catch attacks with guard stance or just-parry to build a shield, trigger the shielded swap attack to weaken the target, and let your main carry burst safely.",
+          "Dupe 1 makes skill shields permanent with +10% Break Efficiency while shielded; Dupe 2 grants +10% DMG to the active shielded ally; Dupe 6 boosts Star Resonance vulnerability to 20% and scales Star Flash ATK buff to 40% of base DEF."
+        ]
+      },
+      {
+        "id": "teams",
+        "title": "Example team: Katal + Peipei + Ponpon",
+        "paragraphs": [
+          "AppMedia pairs Katal with free event 5★ Peipei and Ponpon (Kibo: 夢華の九尾 / ギガンシャウラ) so Peipei completes her 4-stage empowered charged attacks uninterrupted.",
+          "If pulled alongside Nono on Chiyo’s banner, Katal also serves as a dependable early shield support."
+        ]
+      },
+      {
+        "id": "equipment",
+        "title": "Gear (旅路の錬磨) & Anima (かわいい木登り)",
+        "paragraphs": [
+          "Equip 4-piece 旅路の錬磨 from midgame into endgame (+10% ATK; +25% all-element party DMG for 30s after Star Resonance).",
+          "Top Anima is かわいい木登り (DEF 18.0%; +20% party ATK for 20s upon gaining a shield on field). Alternatives include 夜に棲む梟の声, 熱気あふれる, 畑仕事の時間, and 太古の鍵."
+        ]
+      },
+      {
+        "id": "kibo-scope",
+        "title": "Kibo pairing and source boundaries",
+        "paragraphs": [
+          "Recommended Kibo include 夢華の九尾 (Fire mark + Fire DMG stacks), クリムゾル (Fire mark + EX Strength), and ブローモル (Earth mark + DEF-based ATK buff).",
+          "Japanese CV is Saki Miyashita (宮下早紀). Confirm live client multipliers and banner timing in-game."
+        ]
+      }
+    ],
+    "sourceLocale": "ja",
+    "status": "published",
+    "revision": 1,
+    "translatedFromRevision": 1,
+    "reviewer": "Codex: source-bounded English editorial and translation check; no independent native-language or gameplay review",
+    "reviewedAt": "2026-12-19",
+    "sourceChecks": {
+      "cn-standard-character-pool-2026-12-06": "2026-12-06",
+      "jp-appmedia-katal-2026-12-19": "2026-12-19",
+      "jp-game8-chiyo-2026-12-19": "2026-12-19",
+      "jp-appmedia-anima-pass-2026-12-16": "2026-12-16"
+    }
   }
 ]

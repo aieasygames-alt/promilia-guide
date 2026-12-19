@@ -14,6 +14,7 @@ sourceRefs:
   - jp-contact-instructions-2026-11-21
   - jp-redeem-azpr1126-2026-11-26
   - jp-thanks-mail-2026-11-27
+  - jp-appmedia-codes-2026-12-19
 order: 6
 aliases:
   - Azur Promilia codes
@@ -26,7 +27,7 @@ related:
   - support
 author: Promilia Guide
 publishedAt: "2026-11-26"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-19"
 gameVersion: Launch version
 gameRegion: Japan and mainland China, described separately
 verification: editorial
@@ -34,13 +35,15 @@ status: published
 claimRevisions:
   jp-kibo-web-rewards: 1
   cn-kibo-web-rewards: 1
-sourceRevision: 8
-translatedFromRevision: 8
+sourceRevision: 9
+translatedFromRevision: 9
 translationStatus: published
 reviewer: Project owner (publication authorized in conversation)
-reviewedAt: "2026-11-28"
+reviewedAt: "2026-12-19"
 minutes: 8
 revisions:
+  - date: "2026-12-19"
+    note: Re-checked AppMedia's December 19 code list (AZPR1126 remains the sole active code), added attributed reward report details, and noted Ver.1.1 livestream codes are not yet announced.
   - date: "2026-11-26"
     note: Published the English first-session guide following the project owner’s
       multilingual development request and existing deployment authorization.
@@ -56,6 +59,8 @@ revisions:
       authorized by the project owner’s current request and standing deployment
       instruction. No independent language review or gameplay test claimed.
 readerUpdates:
+  - date: "2026-12-19"
+    note: Confirmed AZPR1126 remains the sole listed code as of Dec 19, added attributed mail reward reports, and added a Ver.1.1 livestream code watch note.
   - date: "2026-11-28"
     note: Grouped Japan’s official code, menu path and deadline; separated mail
       gifts from codes.
@@ -107,7 +112,11 @@ The thank-you announcement directs players to game mail. It is separate from the
 
 ### What rewards does AZPR1126 give?
 
-The official post does not list quantities. Read the in-game response and check the destination shown after entering the code.
+The official post does not list quantities. As of December 19, 2026, [AppMedia's code tracker](https://appmedia.jp/azurpromilia/80600278) still lists `AZPR1126` as the sole active code and reports in-game mail rewards of **300 `秘虹晶`, 30 `風通の星脈結晶`, and 6,000 `ユニ`** (third-party report—verify the actual mail attachment in-game).
+
+### Are there any Ver.1.1 livestream codes yet?
+
+As of **December 19, 2026**, neither Japan nor mainland China has announced a Ver.1.1 preview livestream date or issued new codes. Avoid unofficial code generators or unverified rumor lists; this page will update once an official broadcast posts codes.
 
 ### What should I record before contacting support?
 

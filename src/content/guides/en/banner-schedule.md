@@ -32,8 +32,8 @@ sourceRefs:
   - jp-appmedia-maintenance-2026-12-18
   - jp-game8-chiyo-2026-12-19
   - jp-appmedia-standard-selector-2026-12-18
-sourceRevision: 3
-translatedFromRevision: 3
+sourceRevision: 4
+translatedFromRevision: 4
 translationStatus: published
 aliases:
   - Azur Promilia banner schedule
@@ -55,6 +55,8 @@ reviewer: "Codex (publication authorized December 10; no independent native-lang
 reviewedAt: "2026-12-19"
 revisions:
   - date: "2026-12-19"
+    note: "Added a structured Jan 5 pre-maintenance checklist table covering selector timing, Dec 14 outfits, events, and Ver.1.1 livestream status, plus links to Nono and Katal guides."
+  - date: "2026-12-19"
     note: "Switched to active Gen Chiyo (焔心を秘めし刀) and 妖影斬り banners (Dec 17–Jan 5), archived launch Xiaoyu banners, and added boosted 4★ Nono/Katal and live selector notes."
   - date: "2026-12-16"
     note: "Updated title and added a direct Dec 17 rotation & pre-pull checklist for upcoming-banner queries."
@@ -63,6 +65,8 @@ revisions:
   - date: "2026-12-09"
     note: "Added evergreen banner calendar and pity carryover calculator covering the December 17 transition from Xiaoyu to Japan third-party schedule previews for Gen Chiyo."
 readerUpdates:
+  - date: "2026-12-19"
+    note: "Added a Jan 5 pre-maintenance checklist and Ver.1.1 preview watch table, and linked boosted 4-star guides for Nono and Katal."
   - date: "2026-12-19"
     note: "Updated to active Gen Chiyo and 妖影斬り banners (Dec 17–Jan 5) with 4★ Nono/Katal, archived Xiaoyu dates, and live Lanko selector guidance."
   - date: "2026-12-16"
@@ -75,7 +79,7 @@ readerUpdates:
 
 ## Active Gen Chiyo banner schedule & carryover
 
-**The launch banners for Xiaoyu (塗山小玉) and 花ノ舞 ended on December 17, 2026 at 04:59 JST / 03:59 UTC+8.** According to Japan schedule trackers updated December 18–19 (AppMedia and Game8), the active limited rotation is **焔心を秘めし刀** featuring **源千代 (Minamoto Chiyo; boosted 4★: Nono & Katal)** and **孤剣は鞘へ** featuring **妖影斬り** through **January 5, 2027 04:59 JST / 03:59 UTC+8**. Next-phase Ver.1.1 banners are not yet announced.
+**The launch banners for Xiaoyu (塗山小玉) and 花ノ舞 ended on December 17, 2026 at 04:59 JST / 03:59 UTC+8.** According to Japan schedule trackers updated December 18–19 (AppMedia and Game8), the active limited rotation is **焔心を秘めし刀** featuring **源千代 (Minamoto Chiyo; boosted 4★: [Nono](/en/characters/nono/) & [Katal](/en/characters/katal/))** and **孤剣は鞘へ** featuring **妖影斬り** through **January 5, 2027 04:59 JST / 03:59 UTC+8**. Next-phase Ver.1.1 banners are not yet announced.
 
 - **Separate pity counters**: Unclaimed 90-pull limited character pity and 80-pull limited anima pity carry forward separately; keep `煌めく痕跡`, `析光の痕跡`, and `無垢な痕跡` (beginner/standard) distinct.
 - **Standard 5★ selector pick**: Players who pulled Gen Chiyo should prioritize [Lanko](/en/characters/lanko/) for Dark marks and team ATK, while continuing to skip free event `ペイペイ / 佩佩` ([reroll & selector guide](/en/guides/reroll/)).
@@ -109,11 +113,18 @@ Any pulls without a five-star carry directly to the next same-category limited b
 
 Note that the exact 50 / 250 / 450 cumulative standard-selector thresholds come from mainland China's official disclosure; Japanese client selector conditions should always be checked in-game.
 
-## Key deadlines through Jan 5
+<span id="jan5-checklist"></span>
+## Jan 5, 2027 Pre-Maintenance Checklist & Ver.1.1 Watch
 
-The Dec 17 Kibo Scout events (`奇波侦查队` / `キボ偵察隊`) have now closed. Major remaining timers through January 5 include:
+The Dec 17 Kibo Scout events (`奇波侦查队` / `キボ偵察隊`) have now closed. Major items to finish before January 5 maintenance:
 
-- **January 5, 2027 (03:59 UTC+8 / 04:59 JST / before maintenance)**: Gen Chiyo and `妖影斬り` banners, China's `普罗米利亚游记` travel pass period, Japan's Xiaoyu story event `花逢ひの縁契りて` (exchange shop uses its own timer), the ten limited-ticket thank-you mail, and Dec 14 `朝露の贈りもの` login outfits close sequentially. Check claim conditions in [launch rewards and event deadlines](/en/guides/resources/).
+| Item | Cutoff / Status (checked Dec 19, 2026) | Pre-maintenance check |
+| --- | --- | --- |
+| **Gen Chiyo & `妖影斬り` banners** | Jan 5, 2027, 04:59 JST / 03:59 UTC+8 | Finalize pulls; non-5★ counts carry to next same-type limited banner |
+| **Standard 5★ selector (where issued)** | Check regional pre-maintenance notice | Pull on Chiyo first; prioritize [Lanko](/en/characters/lanko/) and skip free [Peipei](/en/characters/peipei/) |
+| **Dec 14 `朝露の贈りもの` outfits** | Active from Dec 14 (verify in-game timer) | Log in to claim character, weapon, and headwear cosmetics |
+| **Story `花逢ひ` / CN Pass / 10-pull mail** | Jan 5, 2027, 04:59 JST / 03:59 UTC+8 / before maint. | Claim unlocked rewards, mail tickets, and shop items (separate timer) |
+| **Ver.1.1 preview stream & codes** | **Not yet announced** as of Dec 19, 2026 | Check [redeem codes](/en/guides/redeem-codes/) & [rewards](/en/guides/resources/)—skip fake rumor lists |
 
 ## Three checks before pulling `妖影斬り` or dupes
 

@@ -734,4 +734,82 @@ export const entityWikiMeta: Record<string, WikiMeta> = {
       },
     ],
   },
+  falanta: {
+    rarity: 5,
+    elements: ['wind', 'lightning'],
+    role: { 'zh-hans': '破壊（5★风雷破韧 · A）', ja: '破壊（星5風雷ブレイカー・A）', en: 'Breaker (5★ Wind/Thunder · A)' },
+    pool: { 'zh-hans': '常驻五星 / 标准池', ja: '恒常星5 / スタンダード', en: 'Standard 5★ Pool' },
+    specialTag: { 'zh-hans': '连续追击 · 暴伤支援', ja: '連続追撃・会心ダメ支援', en: 'Follow-Up Break & CRIT Buff' },
+    quickCards: [
+      {
+        label: { 'zh-hans': '核心天赋', ja: '天賦の核', en: 'Core talent' },
+        value: { 'zh-hans': '追击叠加操作角色暴伤 +8%×6（24秒）', ja: '追撃ごとに操作キャラ会心ダメ+8%×6', en: '+8% active CRIT DMG × 6 on follow-up' },
+      },
+      {
+        label: { 'zh-hans': '推荐队伍', ja: '推奨編成', en: 'Example team' },
+        value: { 'zh-hans': '法兰塔 ＋ 露比娜 ＋ 主角', ja: 'ファランタ ＋ ルビーナ ＋ 主人公', en: 'Faridah + Rubina + Protagonist' },
+        href: { 'zh-hans': '/zh-hans/characters/rubina/', ja: '/ja/characters/rubina/', en: '/en/characters/rubina/' },
+      },
+      {
+        label: { 'zh-hans': '毕业套装', ja: '装備セット', en: 'Gear set' },
+        value: { 'zh-hans': '鋒砕き 4件套', ja: '鋒砕き4セット', en: '鋒砕き 4-pc' },
+      },
+      {
+        label: { 'zh-hans': '灵子与凸数', ja: 'アニマ・凸', en: 'Anima & dupes' },
+        value: { 'zh-hans': '碧き空の下で / 破壊大王 · 1/2/6凸强力', ja: '碧き空の下で / 破壊大王', en: '碧き空の下で / 破壊大王' },
+      },
+    ],
+  },
+  mitty: {
+    rarity: 4,
+    elements: ['lightning'],
+    role: { 'zh-hans': '増幅（4★雷印弓箭 · A）', ja: '増幅（星4雷弓サポ・A）', en: 'Amplifier (4★ Thunder Bow · A)' },
+    pool: { 'zh-hans': '常驻四星 / 官网展示', ja: '恒常星4 / 公式掲載', en: 'Standard 4★ / Roster' },
+    specialTag: { 'zh-hans': '雷印核心 · 星極充能', ja: '雷刻印供給・星極補助', en: 'Thunder Battery & Marks' },
+    quickCards: [
+      {
+        label: { 'zh-hans': '核心机制', ja: '運用の核', en: 'Core mechanic' },
+        value: { 'zh-hans': '蓄電→3段重击产雷印＋全队星極充能', ja: '蓄電→3段重撃で雷刻印＆全体星極回復', en: 'Charged stage-3 marks + party regen' },
+      },
+      {
+        label: { 'zh-hans': '推荐队伍', ja: '推奨編成', en: 'Example team' },
+        value: { 'zh-hans': '米蒂 ＋ 末音 ＋ 梅察／姬瑟贝露', ja: 'ミィティ ＋ モーレン ＋ メーツァ', en: 'Mitty + Moren + Metsa / Cathbelle' },
+        href: { 'zh-hans': '/zh-hans/characters/moren/', ja: '/ja/characters/moren/', en: '/en/characters/moren/' },
+      },
+      {
+        label: { 'zh-hans': '毕业套装', ja: '装備セット', en: 'Gear set' },
+        value: { 'zh-hans': '破陣の勇志 4件套', ja: '破陣の勇志4セット', en: '破陣の勇志 4-pc' },
+      },
+      {
+        label: { 'zh-hans': '推荐灵子', ja: 'アニマ', en: 'Anima' },
+        value: { 'zh-hans': '飛行訓練 / 夜に棲む梟の声', ja: '飛行訓練 / 夜に棲む梟の声', en: '飛行訓練 / 夜に棲む梟の声' },
+      },
+    ],
+  },
+  katal: {
+    rarity: 4,
+    elements: ['earth', 'fire'],
+    role: { 'zh-hans': '増幅（4★地火护盾 · B）', ja: '増幅（星4地火シールド・B）', en: 'Amplifier (4★ Earth/Fire Shield · B)' },
+    pool: { 'zh-hans': '源千代池 4★ 陪跑 / 常驻', ja: '源千代ガチャ星4PU / 恒常', en: 'Chiyo Banner 4★ / Standard' },
+    specialTag: { 'zh-hans': '源千代陪跑 · 弹反护盾', ja: '源千代PU・パリィ盾支援', en: 'Chiyo Banner Shield Support' },
+    quickCards: [
+      {
+        label: { 'zh-hans': '核心机制', ja: '運用の核', en: 'Core mechanic' },
+        value: { 'zh-hans': '防御/弹反叠盾＋星響CD-1秒', ja: 'パリィ・星極シールド＋全体星響CT-1秒', en: 'Parry shields + party CD cut' },
+      },
+      {
+        label: { 'zh-hans': '推荐队伍', ja: '推奨編成', en: 'Example team' },
+        value: { 'zh-hans': '卡塔露 ＋ 佩佩 ＋ 芃芃', ja: 'カタル ＋ ペイペイ ＋ ポンポン', en: 'Katal + Peipei + Ponpon' },
+        href: { 'zh-hans': '/zh-hans/characters/peipei/', ja: '/ja/characters/peipei/', en: '/en/characters/peipei/' },
+      },
+      {
+        label: { 'zh-hans': '毕业套装', ja: '装備セット', en: 'Gear set' },
+        value: { 'zh-hans': '旅路の錬磨 4件套', ja: '旅路の錬磨4セット', en: '旅路の錬磨 4-pc' },
+      },
+      {
+        label: { 'zh-hans': '灵子与1凸', ja: 'アニマ・1凸', en: 'Anima & D1' },
+        value: { 'zh-hans': 'かわいい木登り · 1凸护盾永久持续', ja: 'かわいい木登り · 1凸盾永続', en: 'かわいい木登り · D1 permanent shield' },
+      },
+    ],
+  },
 };

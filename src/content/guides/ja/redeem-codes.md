@@ -7,7 +7,7 @@ title: "アズールプロミリア シリアルコード・引き換えコー�
 description: "アズールプロミリア日本公式のシリアルコード・引き換えコード（引換コード）AZPR1126の入力場所「設定→アカウント→引き換えコード」と告知期限、入力できない時の確認手順を案内。"
 author: Promilia Guide 編集部
 publishedAt: "2026-11-15"
-updatedAt: "2026-12-12"
+updatedAt: "2026-12-19"
 gameVersion: 正式サービス版
 gameRegion: 中国本土・日本（地域別に記載）
 verification: editorial
@@ -18,7 +18,8 @@ sourceRefs:
   - jp-contact-instructions-2026-11-21
   - jp-redeem-azpr1126-2026-11-26
   - jp-thanks-mail-2026-11-27
-sourceRevision: 8
+  - jp-appmedia-codes-2026-12-19
+sourceRevision: 9
 translationStatus: published
 aliases:
   - アズールプロミリア シリアルコード
@@ -37,6 +38,8 @@ related:
 order: 2
 minutes: 6
 revisions:
+  - date: "2026-12-19"
+    note: 12月19日確認のAppMedia引き換えコード一覧（AZPR1126の1件のみ）に基づき、第三者掲載の報酬目安とVer.1.1生放送コード未発表状況を追記。
   - date: "2026-12-12"
     note: 引き換えコード・引換コードの表記に合わせてタイトルと説明を整理しました。
   - date: "2026-12-08"
@@ -63,7 +66,7 @@ revisions:
     note: 地域・言語、公式ギフト、コード告知、DL最適化の該当箇所を更新。会話内の開発・公開承認に基づき、独立した言語校閲や実機検証は示しません。
   - date: "2026-11-28"
     note: 読者向け表現・地域別の順序を修正。既存の公開指示に基づく編集更新であり、独立言語校閲やゲーム実機検証の記録ではありません。
-translatedFromRevision: 8
+translatedFromRevision: 9
 claimRefs:
   - cn-kibo-web-rewards
   - jp-kibo-web-rewards
@@ -71,8 +74,10 @@ claimRevisions:
   cn-kibo-web-rewards: 1
   jp-kibo-web-rewards: 1
 reviewer: 项目负责人（会话发布确认）
-reviewedAt: "2026-11-28"
+reviewedAt: "2026-12-19"
 readerUpdates:
+  - date: "2026-12-19"
+    note: 12/19時点で有効コードはAZPR1126のみであることを再確認し、報酬目安（第三者記録）とVer.1.1生放送コードの状況を追記しました。
   - date: "2026-12-12"
     note: 引き換えコード・引換コードの表記に合わせてタイトルと説明を整理しました。
   - date: "2026-11-28"
@@ -128,6 +133,10 @@ readerUpdates:
 ### 中国本土でも使える？
 
 日本公式の案内であり、他地域での共通利用は未確認です。
+
+### AZPR1126の報酬内容とVer.1.1生放送コードは？
+
+公式原文には報酬数量の記載がありませんが、[AppMedia 12月19日更新のコード一覧](https://appmedia.jp/azurpromilia/80600278)では **秘虹晶×300・風通の星脈結晶×30・ユニ×6,000**（メール受取）と記録されています（第三者情報のため最終内容はゲーム内表示を優先してください）。また **2026年12月19日時点** ではVer.1.1予告生放送や新規コードは未発表のため、非公式のコードまとめや配布ツールにはご注意ください。
 
 ### 感謝ギフトの10枚にもコードが必要？
 

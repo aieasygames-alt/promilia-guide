@@ -71,6 +71,9 @@ const rawRows = [
  { id:'moren', anchor:'moren-dps', name:{ 'zh-hans':'末音／モーレン', ja:'モーレン／末音', en:'Moren (モーレン / 末音)' }, text:{ 'zh-hans':'S 级五星雷／风「猛攻」主C：煌めき连发雷EX，配米蒂＋姬瑟贝露、大空2＋破陣2与キッチンの秘密。', ja:'S評価の星5雷・風「猛攻」：煌めき雷EX連発、大空の調べ2＋破陣の勇志2・キッチンの秘密。', en:'S-tier 5★ Thunder/Wind carry: 煌めき EX loop, 大空の調べ+破陣の勇志 2+2 & キッチンの秘密.' } },
  { id:'nono', anchor:'nono-break', name:{ 'zh-hans':'诺诺／ノノ', ja:'ノノ／诺诺', en:'Nono (ノノ / 诺诺)' }, text:{ 'zh-hans':'源千代池 4★ 陪跑地系「破壊」：星響直连3阶重击叠「追い打ち」，可作低配破韧替位。', ja:'源千代PUの星4地「破壊」：星響→3段重撃で追い打ち付与、反復の楽章・チシキは力なり。', en:'Chiyo banner 4★ Earth Breaker: stage-3 charged 追い打ち debuff, 反復の楽章 & F2P substitute.' } },
  { id:'peipei', anchor:'peipei-dps', name:{ 'zh-hans':'佩佩／ペイペイ', ja:'ペイペイ／佩佩', en:'Peipei (ペイペイ / 佩佩)' }, text:{ 'zh-hans':'活动免费五星地／光「爆発」（含专武修行中，勿自选）：聚敌接陰陽合一4段强化重击。', ja:'配布星5地・光「爆発」（修行中も無料・交換非推奨）：星響集敵→陰陽合一強化重撃4段。', en:'Free event 5★ Earth/Light Burst (incl. 修行中; skip selector): pull into 陰陽合一 4-stage charge.' } },
+ { id:'falanta', anchor:'falanta-break', name:{ 'zh-hans':'法兰塔／ファランタ', ja:'ファランタ／法兰塔', en:'Faridah (ファランタ / 法兰塔)' }, text:{ 'zh-hans':'A 级五星风／雷「破壊」：连续追击破韧并叠暴伤增益，鋒砕き4件套与碧き空の下で。', ja:'A評価の星5風・雷「破壊」：連続追撃ブレイク＆会心ダメ支援、鋒砕き・碧き空の下で。', en:'A-tier 5★ Wind/Thunder Breaker: follow-up break & CRIT DMG talent, 鋒砕き & 碧き空の下で.' } },
+ { id:'mitty', anchor:'mitty-support', name:{ 'zh-hans':'米蒂／ミィティ', ja:'ミィティ／米蒂', en:'Mitty (ミィティ / 米蒂)' }, text:{ 'zh-hans':'A 级四星雷「増幅」弓箭：蓄電3段重击产雷印与全队星極充能，末音雷队核心。', ja:'A評価の星4雷「増幅」弓：蓄電3段重撃で雷刻印＆星極チャージ、破陣の勇志・飛行訓練。', en:'A-tier 4★ Thunder Amplifier bow: charged Thunder marks & Star Polar battery for Moren.' } },
+ { id:'katal', anchor:'katal-shield', name:{ 'zh-hans':'卡塔露／カタル', ja:'カタル／卡塔露', en:'Katal (カタル / 卡塔露)' }, text:{ 'zh-hans':'源千代池 4★ 陪跑地／火「増幅」护盾：防御弹反叠盾＋全队星響CD-1秒，旅路の錬磨。', ja:'源千代PUの星4地・火「増幅」盾：パリィ盾継承＆星響CT短縮、旅路の錬磨・かわいい木登り。', en:'Chiyo banner 4★ Earth/Fire shield support: parry shields, CD cut & 旅路の錬磨.' } },
 ];
 
 const rows = rawRows.flatMap(row => {

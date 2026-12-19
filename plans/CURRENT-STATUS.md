@@ -1,5 +1,13 @@
 # 当前交付状态
 
+## 2026-12-19 v1.3.0：全站角色／系统闭环与 `1/5` 截止清账清单（本地验收通过，发布上线）
+
+依据 2026-12-19 直接抓取核对的 AppMedia 实装攻略（`src/data/sources.json` 新增 4 条 `2026-12-19` 已核验来源：`jp-appmedia-falanta-2026-12-19`、`jp-appmedia-mitty-2026-12-19`、`jp-appmedia-katal-2026-12-19`、`jp-appmedia-codes-2026-12-19`，未改动任何既有来源的 `checkedAt`），完成 `v1.3.0` 全站内容闭环（提交并推送至 `origin/main`）：
+- **3 名新角色三语实用详情上线（实用角色 `16→19`，全语种实用实体详情 `26→29`）**：新增 **法兰塔（`falanta`，生天目仁美）**、**米蒂（`mitty`，日高里菜）** 与 **卡塔露（`katal`，宫下早纪）** 各 5 节完整实用攻略（同步写入 `entities.ts`、`english-entities.json`、`entity-wiki-meta.ts`、`CharacterGuideIndex.astro` 与 `en/index.astro`），实现 **10 名常驻五星 100% 全覆盖、节奏榜 SS/S/A 级 100% 全覆盖、当期源千代池 3 名 UP 100% 全覆盖**。
+- **六组三语核心指南刷新（共 18 篇）**：`tier-list`（rev `3→4`，接通法兰塔/米蒂/卡塔露内链）；`anima`（rev `1→2`，清理 12/17 预览旧措辞并补齐 10 名常驻五星专属表全量内链）；`equipment`（rev `1→2`，角色套装速查表扩充至全部 19 名已收录角色）；`redeem-codes`（rev `8→9`，12/19 复核 `AZPR1126` 第三方实测奖励并新增 Ver.1.1 前瞻兑换码未开播提示）；`banner-schedule`（rev `3→4`，新增 `#jan5-checklist` 维护前必清检查表并链接诺诺/卡塔露）；`resources`（rev `22→23`，关联 `#jan5-checklist` 与兑换码追踪）。
+- **路线图落盘与测试同步**：新建 [VERSION-PLAN-2026-12-19.md](VERSION-PLAN-2026-12-19.md)（固化 `v1.1.0`～`v1.4.0` 与 `12/24` GSC 触发条件）；同步更新 `tests/english-entities.test.mjs`、`wiki-ui.spec.ts`、`character-practical.spec.ts`、`content-hubs.spec.ts`、`localization-completion.spec.ts` 与 `site.spec.ts`。
+- **本地全量验收结果**：`content:status`（`60/60` 可发布，`0` 待审／待同步，来源 `178/182` 已核验，事实 `40/43` 已核验）、`content:coverage`（三语 `publishedPracticalEntityDetails: 29`）、`astro check`（`0 errors`、`0 warnings`）、单元测试 `81/81`（含 `english-entities` `3/3` 与 `site-verification.test.mjs` `7/7`）、Playwright 浏览器测试 **`232/232`**（desktop + mobile，全绿通过）、`build:release`（生产模式 `188` HTML 页、Pagefind `3` 语种 / `172` 页 / `55169` 词）、`audit:copy`（`passed: true`，`failed: []`）。
+
 ## 2026-12-19 v1.2.0：4 名核心角色扩展与五大高频指南深化（本地验收通过，发布上线）
 
 依据 2026-12-19 直接抓取核对的 AppMedia 实装攻略（`src/data/sources.json` 新增 8 条 `2026-12-19` 已核验来源：`jp-appmedia-rubina-2026-12-19`、`jp-appmedia-moren-2026-12-19`、`jp-appmedia-nono-2026-12-19`、`jp-appmedia-peipei-2026-12-19`、`jp-appmedia-kibo-training-2026-12-19`、`jp-appmedia-farm-expand-2026-12-19`、`jp-appmedia-farm-level-2026-12-19`、`jp-appmedia-farm-soil-2026-12-19`，未改动任何既有来源的 `checkedAt`），完成 `v1.2.0` 内容扩展与指南深化（提交并推送至 `origin/main`）：

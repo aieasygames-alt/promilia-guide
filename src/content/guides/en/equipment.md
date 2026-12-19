@@ -7,7 +7,7 @@ title: "Azur Promilia Equipment Guide: Farming, Crafting & Inherit"
 description: "How to farm equipment slots, use purple transition sets, craft gold gear at the Star-Sense Lv.20 Weapon Workshop, inherit upgrades, and check character sets."
 author: "Promilia Guide"
 publishedAt: "2026-12-13"
-updatedAt: "2026-12-16"
+updatedAt: "2026-12-19"
 gameVersion: "Launch version"
 gameRegion: "Japan equipment loop and China build examples kept separate"
 verification: "editorial"
@@ -25,13 +25,23 @@ sourceRefs:
   - jp-appmedia-charle-2026-12-09
   - jp-appmedia-cathbelle-2026-12-09
   - jp-appmedia-terara-2026-12-10
+  - jp-game8-chiyo-2026-12-19
+  - jp-appmedia-abby-2026-12-16
+  - jp-appmedia-luruka-2026-12-16
+  - jp-appmedia-rubina-2026-12-19
+  - jp-appmedia-moren-2026-12-19
+  - jp-appmedia-nono-2026-12-19
+  - jp-appmedia-peipei-2026-12-19
+  - jp-appmedia-falanta-2026-12-19
+  - jp-appmedia-mitty-2026-12-19
+  - jp-appmedia-katal-2026-12-19
 claimRefs: []
 claimRevisions: {}
-sourceRevision: 1
+sourceRevision: 2
 translationStatus: "published"
-translatedFromRevision: 1
+translatedFromRevision: 2
 reviewer: "Codex (publication authorized December 13; editorial and translation checks, no independent gameplay or human language review)"
-reviewedAt: "2026-12-13"
+reviewedAt: "2026-12-19"
 aliases:
   - "Azur Promilia equipment"
   - "Azur Promilia gear guide"
@@ -47,12 +57,16 @@ related:
 order: 8
 minutes: 9
 revisions:
+  - date: "2026-12-19"
+    note: "Added ten characters (Gen Chiyo, Abby, Luruka, Rubina, Moren, Nono, Peipei, Faridah, Mitty, Katal) to complete the 19-character equipment index."
   - date: "2026-12-16"
     note: "Added per-set breakdown cards for six verified equipment sets and clarified weapon versus armor set slots."
   - date: "2026-12-13"
     note: "Added a dedicated three-language guide for equipment farming, Star-Sense Lv.20 Weapon Workshop crafting, same-name gear inheritance, and character set references."
 checklist: []
 readerUpdates:
+  - date: "2026-12-19"
+    note: "Expanded the character equipment index to all 19 published guides including Gen Chiyo, Rubina, Moren, Faridah, Mitty, Abby, Luruka, Peipei, Nono, and Katal."
   - date: "2026-12-16"
     note: "Added quick-reference cards for six verified equipment sets and clarified weapon vs set-slot separation."
   - date: "2026-12-13"
@@ -106,6 +120,16 @@ Below are the set recommendations documented across our published character guid
 | **Lanko (蘭香子)** | Japan (AppMedia) | Midgame **反復の楽章** → Endgame **破陣の勇志** (4-piece) | `破陣の勇志`: 2pc +120 EX Strength; 4pc after **星極**, +20% team EX DMG (30s) | [Lanko guide](/en/characters/lanko/) |
 | **Charle (シャル)** | Japan (AppMedia) | Midgame **反復の楽章** → Endgame **秘刃の破勢** (4-piece) | `秘刃の破勢`: 2pc +8% Crit Rate; 4pc builds Crit DMG stacks on crits (max 10) | [Charle guide](/en/characters/charle/) |
 | **Cathbelle (キャスベル)** | Japan (AppMedia) | Mid/Endgame **鋒砕き** (4-piece) | 2pc: +15% Break Efficiency; 4pc: normal/charged hits add 2.5% team DMG (max 6 stacks, 30s) | [Cathbelle guide](/en/characters/cathbelle/) |
+| **Gen Chiyo (源千代)** | Japan (Game8 / AppMedia) | Endgame **秘刃の破勢** (4-piece) | Prioritizes Dark DMG, CRIT Rate, and CRIT DMG alongside `妖影斬り` | [Chiyo guide](/en/characters/chiyo/) |
+| **Abby (アビィ)** | Japan (AppMedia) | Mid/Endgame **隙をつく影** (4-piece) | Built around stance Break efficiency and Break window buffs | [Abby guide](/en/characters/abby/) |
+| **Luruka (ルルカ)** | Japan (AppMedia) | Mid/Endgame **慈悲の光** (4-piece) | Scales off-field spirit healing and healed-ally ATK buffs | [Luruka guide](/en/characters/luruka/) |
+| **Rubina (ルビーナ)** | Japan (AppMedia) | Midgame **反復の楽章** → Endgame **秘刃の破勢** (4-piece) | 2pc +8% CRIT Rate; 4pc CRIT DMG stacks match 12-hit enhanced normals | [Rubina guide](/en/characters/rubina/) |
+| **Moren (モーレン)** | Japan (AppMedia) | Midgame **大空の調べ** → Endgame **2+2 mix** | 2-pc `大空の調べ` + 2-pc `破陣の勇志` (+240 total EX Strength) | [Moren guide](/en/characters/moren/) |
+| **Nono (ノノ)** | Japan (AppMedia) | Mid/Endgame **反復の楽章** (4-piece) | +12% ATK on entry and +8% against broken targets | [Nono guide](/en/characters/nono/) |
+| **Peipei (ペイペイ)** | Japan (AppMedia) | Mid/Endgame **反復の楽章** (4-piece) | Complements free event signature `修行中` and 4-stage charged hits | [Peipei guide](/en/characters/peipei/) |
+| **Faridah (ファランタ)** | Japan (AppMedia) | Mid/Endgame **鋒砕き** (4-piece) | Stacks +2.5%×6 party DMG through chained follow-up Breaks | [Faridah guide](/en/characters/falanta/) |
+| **Mitty (ミィティ)** | Japan (AppMedia) | Mid/Endgame **破陣の勇志** (4-piece) | +20% party EX DMG for 30s after Star Polar | [Mitty guide](/en/characters/mitty/) |
+| **Katal (カタル)** | Japan (AppMedia) | Mid/Endgame **旅路の錬磨** (4-piece) | +25% all-element party DMG for 30s after Star Resonance | [Katal guide](/en/characters/katal/) |
 
 ## Key Equipment Sets & Weapon Distinction
 
@@ -116,19 +140,19 @@ Use this quick reference to look up verified 2-piece and 4-piece triggers by set
 - **China post separation**: The China launch screenshot for `长空协奏` lists 2pc +110 and 4pc +7% × 3 stacks—keep regional tooltip values separate.
 
 ### 破陣の勇志
-- **Japan guide figures**: 2pc +120 EX Strength; 4pc after casting **星極**, +20% team EX DMG (30s). Recommended for [Lanko](/en/characters/lanko/).
+- **Japan guide figures**: 2pc +120 EX Strength; 4pc after casting **星極**, +20% team EX DMG (30s). Recommended for [Lanko](/en/characters/lanko/) and [Mitty](/en/characters/mitty/), and paired 2+2 with `大空の調べ` on endgame [Moren](/en/characters/moren/).
 
 ### 旅路の錬磨
-- **Japan guide figures**: 2pc +10% ATK; 4pc after casting **星響**, +25% all-element team DMG (30s). Core set for [Protagonist](/en/characters/protagonist/) and midgame option for [Anais](/en/characters/anais/) and [Metsa](/en/characters/metsa/).
+- **Japan guide figures**: 2pc +10% ATK; 4pc after casting **星響**, +25% all-element team DMG (30s). Core set for [Protagonist](/en/characters/protagonist/) and [Katal](/en/characters/katal/), and midgame option for [Anais](/en/characters/anais/) and [Metsa](/en/characters/metsa/).
 
 ### 慈悲の光
-- **Japan guide figures**: 2pc boosts healing output; 4pc raises healed allies' ATK. Endgame healing-support option for [Anais](/en/characters/anais/) and [Metsa](/en/characters/metsa/).
+- **Japan guide figures**: 2pc boosts healing output; 4pc raises healed allies' ATK. Endgame healing-support option for [Anais](/en/characters/anais/), [Metsa](/en/characters/metsa/), and [Luruka](/en/characters/luruka/).
 
 ### 秘刃の破勢
-- **Japan guide figures**: 2pc +8% Crit Rate; 4pc stacks Crit DMG on critical hits (max 10 stacks). Endgame crit set for [Charle](/en/characters/charle/) (midgame transition: `反復の楽章`).
+- **Japan guide figures**: 2pc +8% Crit Rate; 4pc stacks Crit DMG on critical hits (max 10 stacks). Endgame crit set for [Gen Chiyo](/en/characters/chiyo/), [Rubina](/en/characters/rubina/), and [Charle](/en/characters/charle/) (midgame transition: `反復の楽章`).
 
 ### 鋒砕き
-- **Japan guide figures**: 2pc +15% Break Efficiency; 4pc adds +2.5% team DMG per normal/charged attack (max 6 stacks, 30s). Recommended for [Cathbelle](/en/characters/cathbelle/).
+- **Japan guide figures**: 2pc +15% Break Efficiency; 4pc adds +2.5% team DMG per normal/charged attack (max 6 stacks, 30s). Recommended for [Cathbelle](/en/characters/cathbelle/) and [Faridah](/en/characters/falanta/).
 
 ### Weapons vs. Set Equipment Slots
 - **Weapons are separate from 4-piece set counts**: For example, the China Xiaoyu build separates the weapon (`云啸风吟`) from the 4 armor/accessory pieces of `长空协奏`. Always verify which exact slots count toward a 4-piece effect, and gather crafting ores such as `黄玉` from [farm mining facilities](/en/systems/home/) when crafting obtained gold pieces at the Star-Sense Lv.20 Weapon Workshop.

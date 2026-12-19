@@ -5,8 +5,8 @@ for (const locale of ['zh-hans', 'ja', 'en']) {
     await page.setViewportSize({ width: 320, height: 850 });
     await page.goto(`/${locale}/characters/`);
     const index = page.locator('[data-character-practical-index]');
-    await expect(index.locator('[data-character-guide]')).toHaveCount(16);
-    for (const id of ['xiaoyu', 'maple', 'protagonist', 'charle', 'cathbelle', 'lanko', 'chiyo', 'terara', 'abby', 'luruka', 'rubina', 'moren', 'nono', 'peipei']) {
+    await expect(index.locator('[data-character-guide]')).toHaveCount(19);
+    for (const id of ['xiaoyu', 'maple', 'protagonist', 'charle', 'cathbelle', 'lanko', 'chiyo', 'terara', 'abby', 'luruka', 'rubina', 'moren', 'nono', 'peipei', 'falanta', 'mitty', 'katal']) {
       const href = `/${locale}/characters/${id}/`;
       await index.locator(`[data-character-guide="${id}"] a[href="${href}"]`).click();
       if (locale === 'en') {
@@ -24,6 +24,9 @@ for (const locale of ['zh-hans', 'ja', 'en']) {
         if (id === 'moren') { await expect(page.locator('#equipment')).toContainText('大空の調べ'); await expect(page.locator('[data-entity-cv]')).toContainText('佐倉綾音'); }
         if (id === 'nono') { await expect(page.locator('#equipment')).toContainText('反復の楽章'); await expect(page.locator('[data-entity-cv]')).toContainText('岩井映美里'); }
         if (id === 'peipei') { await expect(page.locator('#equipment')).toContainText('修行中'); await expect(page.locator('[data-entity-cv]')).toContainText('小山内怜央'); }
+        if (id === 'falanta') { await expect(page.locator('#equipment')).toContainText('鋒砕き'); await expect(page.locator('[data-entity-cv]')).toContainText('生天目仁美'); }
+        if (id === 'mitty') { await expect(page.locator('#equipment')).toContainText('破陣の勇志'); await expect(page.locator('[data-entity-cv]')).toContainText('日高里菜'); }
+        if (id === 'katal') { await expect(page.locator('#equipment')).toContainText('旅路の錬磨'); await expect(page.locator('[data-entity-cv]')).toContainText('宮下早紀'); }
         await page.locator('.language-selector summary').click();
         await expect(page.locator(`.language-selector a[href="/ja/characters/${id}/"]`)).toBeVisible();
       } else {
@@ -41,6 +44,9 @@ for (const locale of ['zh-hans', 'ja', 'en']) {
         if (id === 'moren') { await expect(page.locator('#equipment')).toContainText('大空の調べ'); await expect(page.locator('[data-entity-cv]')).toContainText(/佐[倉仓][綾绫]音/); }
         if (id === 'nono') { await expect(page.locator('#equipment')).toContainText('反復の楽章'); await expect(page.locator('[data-entity-cv]')).toContainText(/岩井映美里/); }
         if (id === 'peipei') { await expect(page.locator('#equipment')).toContainText('修行中'); await expect(page.locator('[data-entity-cv]')).toContainText(/小山内怜央/); }
+        if (id === 'falanta') { await expect(page.locator('#equipment')).toContainText('鋒砕き'); await expect(page.locator('[data-entity-cv]')).toContainText(/生天目仁美/); }
+        if (id === 'mitty') { await expect(page.locator('#equipment')).toContainText('破陣の勇志'); await expect(page.locator('[data-entity-cv]')).toContainText(/日高里菜/); }
+        if (id === 'katal') { await expect(page.locator('#equipment')).toContainText('旅路の錬磨'); await expect(page.locator('[data-entity-cv]')).toContainText(/[宫宮]下早[纪紀]/); }
         const img = page.locator('.entity-image');
         await expect.poll(() => img.evaluate((i: HTMLImageElement) => i.complete && i.naturalWidth > 0)).toBe(true);
         if (id === 'xiaoyu' || id === 'maple') {

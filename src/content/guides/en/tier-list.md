@@ -25,12 +25,15 @@ sourceRefs:
   - jp-appmedia-moren-2026-12-19
   - jp-appmedia-nono-2026-12-19
   - jp-appmedia-peipei-2026-12-19
+  - jp-appmedia-falanta-2026-12-19
+  - jp-appmedia-mitty-2026-12-19
+  - jp-appmedia-katal-2026-12-19
   - cn-standard-character-pool-2026-12-06
 claimRefs: []
 claimRevisions: {}
-sourceRevision: 3
+sourceRevision: 4
 translationStatus: "published"
-translatedFromRevision: 3
+translatedFromRevision: 4
 reviewer: "Codex (publication authorized December 19; editorial and translation checks, no independent gameplay or human language review)"
 reviewedAt: "2026-12-19"
 aliases:
@@ -49,6 +52,8 @@ order: 7
 minutes: 10
 revisions:
   - date: "2026-12-19"
+    note: "Added links to the new Faridah, Mitty, and Katal practical character guides, completing SS–A and active Chiyo banner coverage."
+  - date: "2026-12-19"
     note: "Added links to the new Rubina, Moren, Nono, and Peipei practical character guides."
   - date: "2026-12-19"
     note: "Synced AppMedia Dec 19 tier list with Gen Chiyo entering at SS #1, updated A/B/C rows, and added live 0-dupe vs 1-dupe Chiyo Dark teams."
@@ -56,6 +61,8 @@ revisions:
     note: "Published three-language role tiers, five attributed team templates, and Dec 17 Gen Chiyo selector planning."
 checklist: []
 readerUpdates:
+  - date: "2026-12-19"
+    note: "Linked dedicated practical guides for Faridah, Mitty, and Katal, completing SS–A and active Chiyo banner coverage."
   - date: "2026-12-19"
     note: "Linked the new dedicated practical guides for Rubina, Moren, Nono, and Peipei."
   - date: "2026-12-19"
@@ -84,8 +91,8 @@ AppMedia weighs three priorities: **team-defining main attackers**, **versatile 
 | **A / Tier 2** | Abby (`アビィ` · Water/Wood · Breaker) | 2nd heavy groups enemies; 3rd heavy & Star Polar shred stance + boost non-EX hits | [Abby guide](/en/characters/abby/) |
 | **A / Tier 2** | Charle (`シャル` · Water/Light · Onslaught) | Heavy burst from 3-mark empowered spear throws during enemy Break windows | [Charle guide](/en/characters/charle/) |
 | **A / Tier 2** | Maple (`メイプル` · Light/Wood · Amplifier) | Fast Light mark generation and team buffs tailored for Xiaoyu rotations | [Maple guide](/en/characters/maple/) |
-| **A / Tier 2** | Peipei · Faridah (`ファランタ`) · Mitty (`ミィティ`) | Peipei is free via event; Faridah excels in high-difficulty Break; Mitty adds Thunder marks | [Peipei guide](/en/characters/peipei/) |
-| **B / Tier 3** | Nono · Anais · Kataru · Terara · Han Youyou | Boosted 4★ Breaker Nono pairs with Chiyo; Terara shines in early comfort play | [Nono](/en/characters/nono/) · [Anais](/en/characters/anais/) · [Terara](/en/characters/terara/) |
+| **A / Tier 2** | Peipei · Faridah (`ファランタ`) · Mitty (`ミィティ`) | Peipei is free via event; Faridah excels in high-difficulty Break; Mitty adds Thunder marks | [Peipei](/en/characters/peipei/) · [Faridah](/en/characters/falanta/) · [Mitty](/en/characters/mitty/) |
+| **B / Tier 3** | Nono · Anais · Katal (`カタル`) · Terara · Han Youyou | Boosted 4★ Nono & Katal run on Chiyo’s banner; Terara shines in early comfort play | [Nono](/en/characters/nono/) · [Anais](/en/characters/anais/) · [Katal](/en/characters/katal/) · [Terara](/en/characters/terara/) |
 | **C / Tier 4** | Symphoria · Lily · Ponpon | Niche or collection options while building out core squads | — |
 
 *Tip: Use the [Three-Language Glossary](/en/glossary/) to match Japanese, Chinese, and English character labels while checking regional banners.*
@@ -94,15 +101,15 @@ AppMedia weighs three priorities: **team-defining main attackers**, **versatile 
 
 1. **Gen Chiyo Dark Burst (0-dupe vs 1-dupe split)**
    - **0-dupe: `Gen Chiyo + Cathbelle + Luruka`** (Kibo: ネビュリオン + 獄鬼面 + 黒白無安). [Luruka](/en/characters/luruka/) patches tight 0-dupe CRIT Rate while keeping the team alive.
-   - **1-dupe+: `Gen Chiyo + Cathbelle + Lanko`** (Kibo: [ナイトフォール](/en/kibo/vespervamp/) + 獄鬼面 + 黒白無安). Dupe 1 adds up to +30% CRIT Rate, so swapping to [Lanko](/en/characters/lanko/) avoids overcapping CRIT and maximizes Dark mark uptime. Substitute 4★ **Nono** for Cathbelle if needed.
+   - **1-dupe+: `Gen Chiyo + Cathbelle + Lanko`** (Kibo: [ナイトフォール](/en/kibo/vespervamp/) + 獄鬼面 + 黒白無安). Dupe 1 adds up to +30% CRIT Rate, so swapping to [Lanko](/en/characters/lanko/) avoids overcapping CRIT and maximizes Dark mark uptime. Substitute 4★ [Nono](/en/characters/nono/) for Cathbelle or [Katal](/en/characters/katal/) for shield comfort if needed.
 2. **Tushan Xiaoyu Wind/Light EX: `Xiaoyu + Protagonist + Maple`**
    - **Loop & substitute**: [Protagonist](/en/characters/protagonist/) and [Maple](/en/characters/maple/) feed Wind and Light marks into [Xiaoyu’s](/en/characters/xiaoyu/) EX bursts. If you lack Maple, substitute [Metsa](/en/characters/metsa/) for grouping, healing, and Wind buffs. Gear priority: [大空の調べ and 破陣の勇志](/en/systems/equipment/).
 3. **Charle Water Break: `Charle + Abby + Luruka`**
    - **Loop & synergy**: [Luruka](/en/characters/luruka/) generates Water marks and off-field healing/CRIT buffs, [Abby](/en/characters/abby/) breaks stance with her 3rd heavy attack (increasing enemy non-EX damage taken while broken), and [Charle](/en/characters/charle/) fires empowered non-EX spear bursts. Kibo example: イエローアルビ + アズドラーン + [Amalthea](/en/kibo/amalthea/).
 4. **Rubina Fire/Thunder: `Rubina + Protagonist + Cathbelle`**
-   - **Flexibility & substitutes**: Low mark drain leaves room for substitutes—swap [Cathbelle](/en/characters/cathbelle/) for Faridah in tough Break fights or Mitty for extra Thunder marks during daily farming.
+   - **Flexibility & substitutes**: Low mark drain leaves room for substitutes—swap [Cathbelle](/en/characters/cathbelle/) for [Faridah](/en/characters/falanta/) in tough Break fights or [Mitty](/en/characters/mitty/) for extra Thunder marks during daily farming.
 5. **Moren Thunder Loop: `Moren + Mitty + Cathbelle`**
-   - **Loop & substitute**: Mitty supplies consistent Thunder marks while Cathbelle handles Break; swap Cathbelle for Metsa when you need healing.
+   - **Loop & substitute**: [Mitty](/en/characters/mitty/) supplies consistent Thunder marks for [Moren](/en/characters/moren/) while Cathbelle handles Break; swap Cathbelle for [Metsa](/en/characters/metsa/) when you need healing.
 6. **Terara Comfort / Starter: `Terara + Han Youyou + Metsa`**
    - **When to use**: Before pulling multiple five-star carries, four-star [Terara](/en/characters/terara/) carries comfortably using her interrupt-resistant, self-healing 炎舞 heavy attacks alongside [Metsa](/en/characters/metsa/) (or [Anais](/en/characters/anais/) for healing).
 

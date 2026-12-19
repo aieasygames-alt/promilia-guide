@@ -7,7 +7,7 @@ title: "蓝色星原兑换码：日服AZPR1126、输入方法与期限"
 description: "日本官方已公布AZPR1126，设置→账号→兑换码输入，原文期限2027年11月26日23:59。区分代码与感谢礼，核对地区与实际兑换结果。"
 author: "Promilia Guide 编辑部"
 publishedAt: "2026-11-15"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-19"
 gameVersion: "公测正式版"
 gameRegion: "中国大陆、日本（分地区说明）"
 verification: "editorial"
@@ -18,9 +18,10 @@ sourceRefs:
     "cn-kibo-adventure-rules-2026-11-21",
     "jp-contact-instructions-2026-11-21",
     jp-redeem-azpr1126-2026-11-26,
-    jp-thanks-mail-2026-11-27
+    jp-thanks-mail-2026-11-27,
+    jp-appmedia-codes-2026-12-19
   ]
-sourceRevision: 8
+sourceRevision: 9
 translationStatus: "published"
 aliases:
   [
@@ -36,6 +37,8 @@ related: [ "requirements", "reroll", "getting-started" ]
 order: 2
 minutes: 6
 revisions:
+  - date: "2026-12-19"
+    note: 复核 12 月 19 日 AppMedia 日服兑换码汇总（仍仅 AZPR1126 一组），补充第三方记录的奖励数值边界与 Ver.1.1 前瞻兑换码追踪位。
   - date: "2026-11-15"
     note: 整理公测预约兑换码规则、兑换入口步骤与格式排查指南；完成双语审核并纳入发布。
   - date: "2026-11-18"
@@ -59,8 +62,10 @@ revisions:
 claimRefs: [ "cn-kibo-web-rewards", "jp-kibo-web-rewards" ]
 claimRevisions: { "cn-kibo-web-rewards": 1, "jp-kibo-web-rewards": 1 }
 reviewer: "项目负责人（会话发布确认）"
-reviewedAt: "2026-11-28"
+reviewedAt: "2026-12-19"
 readerUpdates:
+  - date: "2026-12-19"
+    note: 确认截至 12/19 日服官方有效码仍仅 AZPR1126（补第三方实测奖励说明，标注官方原帖未列数值）及 Ver.1.1 前瞻码未开播提示。
   - date: "2026-11-28"
     note: 日服官方码、输入位置和期限集中展示，区分代码与邮件福利。
 ---
@@ -111,4 +116,8 @@ readerUpdates:
 
 ### 可以领到什么奖励？
 
-官方原帖未列明奖励数量。输入后查看游戏提示和发放位置；社区所说的“300资源”尚无本页可引用的官方说明。
+官方原帖未列明奖励数量。据日本 [AppMedia 12 月 19 日兑换码汇总](https://appmedia.jp/azurpromilia/80600278)记录，通过游戏内邮件发放的参考奖励为 **秘虹晶 ×300、風通の星脈結晶 ×30、ユニ ×6,000**（属第三方攻略整理，实际以游戏内回执为准）。
+
+### Ver.1.1 前瞻直播兑换码有吗？
+
+截至 **2026 年 12 月 19 日**，中日官方均尚未官宣 Ver.1.1 前瞻直播日期或发放新兑换码，目前 AppMedia 汇总页也仅收录 `AZPR1126` 一组有效码。切勿轻信未经官方公告证实的所谓“1.1 通用码”或第三方生成器；待前瞻直播开启后本页将第一时间同步。

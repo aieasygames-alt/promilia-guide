@@ -25,10 +25,13 @@ sourceRefs:
   - jp-appmedia-moren-2026-12-19
   - jp-appmedia-nono-2026-12-19
   - jp-appmedia-peipei-2026-12-19
+  - jp-appmedia-falanta-2026-12-19
+  - jp-appmedia-mitty-2026-12-19
+  - jp-appmedia-katal-2026-12-19
   - cn-standard-character-pool-2026-12-06
 claimRefs: []
 claimRevisions: {}
-sourceRevision: 3
+sourceRevision: 4
 translationStatus: "published"
 reviewer: "Codex（编辑与多语核对，无独立实机游玩验证）"
 reviewedAt: "2026-12-19"
@@ -49,6 +52,8 @@ order: 7
 minutes: 10
 revisions:
   - date: "2026-12-19"
+    note: "接入新增的法兰塔、米蒂、卡塔露三名角色独立实用攻略内链，实现常驻五星与 SS/S/A 级及源千代池 UP 全覆盖。"
+  - date: "2026-12-19"
     note: "接入新增的红宝石（露比娜）、末音、诺诺、佩佩四名角色独立实用攻略内链。"
   - date: "2026-12-19"
     note: "同步 AppMedia 12/19 最新节奏榜：源千代 SS 首位入榜，调整佩佩/阿比/诺诺与 C 级分层，并补充源千代 0凸/1凸暗系配队与最新自选建议。"
@@ -56,6 +61,8 @@ revisions:
     note: "新增三语角色梯度评估与主流配队专题，整合并归纳职责分层、五套实战阵容与 12/17 源千代配队衔接。"
 checklist: []
 readerUpdates:
+  - date: "2026-12-19"
+    note: "补齐法兰塔、米蒂、卡塔露三名角色的独立攻略入口，节奏榜 SS/S/A 与当期源千代池 UP 角色现已全部直达。"
   - date: "2026-12-19"
     note: "补齐红宝石（露比娜）、末音、诺诺、佩佩四名角色的独立攻略直达入口。"
   - date: "2026-12-19"
@@ -84,8 +91,8 @@ AppMedia 在评估时优先看**可独立建队的主轴输出**、**能兼容�
 | **A / Tier 2** | 阿比 アビィ（水·木 / 破坏） | 二段重击聚怪、三段重击高效破韧并提高破韧期非 EX 受击伤害 | [阿比攻略](/zh-hans/characters/abby/) |
 | **A / Tier 2** | 夏儿 シャル（水·光 / 猛攻） | 蓄满三枚水/光刻印后的强化投枪单体/精英战爆发优异 | [夏儿攻略](/zh-hans/characters/charle/) |
 | **A / Tier 2** | 枫糖 メイプル（光·木 / 增幅） | 高效补充光刻印并提升全队伤害，涂山小玉阵容标准搭档 | [枫糖攻略](/zh-hans/characters/maple/) |
-| **A / Tier 2** | 佩佩 ペイペイ · 法兰塔 · 米蒂 | 佩佩活动免费可拿；法兰塔擅长高难破刃；米蒂稳定补充雷刻印 | [佩佩攻略](/zh-hans/characters/peipei/) |
-| **B / Tier 3** | 诺诺 ノノ · 艾妮丝 · 卡塔露 · 忒拉拉 · 寒悠悠 | 诺诺为当期四星破韧陪跑；艾妮丝重击辅助；忒拉拉霸体回血开荒舒适 | [诺诺](/zh-hans/characters/nono/) · [艾妮丝](/zh-hans/characters/anais/) · [忒拉拉](/zh-hans/characters/terara/) |
+| **A / Tier 2** | 佩佩 ペイペイ · 法兰塔 · 米蒂 | 佩佩活动免费可拿；法兰塔擅长高难破刃；米蒂稳定补充雷刻印 | [佩佩](/zh-hans/characters/peipei/) · [法兰塔](/zh-hans/characters/falanta/) · [米蒂](/zh-hans/characters/mitty/) |
+| **B / Tier 3** | 诺诺 ノノ · 艾妮丝 · 卡塔露 · 忒拉拉 · 寒悠悠 | 诺诺／卡塔露为当期四星陪跑；艾妮丝重击辅助；忒拉拉霸体回血开荒舒适 | [诺诺](/zh-hans/characters/nono/) · [艾妮丝](/zh-hans/characters/anais/) · [卡塔露](/zh-hans/characters/katal/) · [忒拉拉](/zh-hans/characters/terara/) |
 | **C / Tier 4** | 西芙莉雅 シンフォーリア · 莉莉 · 邦邦 | 特定场景与收集过渡可选 | — |
 
 *注：日文原名、中文与英文对照可随时在[三语术语对照表](/zh-hans/glossary/)查证；四星或 B 级角色在缺对应位置时仍经常是最顺手的拼图。*
@@ -94,7 +101,7 @@ AppMedia 在评估时优先看**可独立建队的主轴输出**、**能兼容�
 
 1. **源千代「暗系爆发队」（0凸／1凸分流）**
    - **0凸推荐：`源千代 ＋ 姬瑟贝露 ＋ 璐璐卡`**（奇波：ネビュリオン + 獄鬼面 + 黒白無安）。0 凸源千代自身暴击偏紧，由[璐璐卡](/zh-hans/characters/luruka/)补足暴击率与生存。
-   - **1凸+ 推荐：`源千代 ＋ 姬瑟贝露 ＋ 兰香子`**（奇波：[ナイトフォール](/zh-hans/kibo/vespervamp/) + 獄鬼面 + 黒白無安）。1 凸自带最高 +30% 暴击率后换[兰香子](/zh-hans/characters/lanko/)补暗刻印与全队增伤，避免暴击溢出；低星替代可用当期陪跑 4★ **诺诺** 替姬瑟贝露。
+   - **1凸+ 推荐：`源千代 ＋ 姬瑟贝露 ＋ 兰香子`**（奇波：[ナイトフォール](/zh-hans/kibo/vespervamp/) + 獄鬼面 + 黒白無安）。1 凸自带最高 +30% 暴击率后换[兰香子](/zh-hans/characters/lanko/)补暗刻印与全队增伤，避免暴击溢出；低星替代可用当期陪跑 4★ [诺诺](/zh-hans/characters/nono/) 替姬瑟贝露，或用[卡塔露](/zh-hans/characters/katal/)补护盾容错。
 2. **涂山小玉「风光 EX 队」：`涂山小玉 ＋ 主角 ＋ 枫糖`**
    - **机制与替代**：涂山小玉消耗风/光刻印打 EX 爆发，主角补充风刻印并加攻穿防，枫糖提供光刻印。尚未抽出或培养枫糖时，可用[梅察](/zh-hans/characters/metsa/)替代，同时补齐聚怪、减防与治疗。
    - **奇波参考**：モルフォーレ + フログレーミ系搭档；装备优先准备[大空の調べ](/zh-hans/systems/equipment/)与[破陣の勇志](/zh-hans/systems/equipment/)。
@@ -102,9 +109,9 @@ AppMedia 在评估时优先看**可独立建队的主轴输出**、**能兼容�
    - **机制与衔接**：先由[璐璐卡](/zh-hans/characters/luruka/)召唤精灵提供水刻印与全队暴击/续航，再交由[阿比](/zh-hans/characters/abby/)用派生重击第三形态快速打空敌方韧性，利用其提升「破韧期间非 EX 伤害」的效果，切回[夏儿](/zh-hans/characters/charle/)投出强化长枪完成爆发。
    - **奇波参考**：イエローアルビ + アズドラーン + [アマルテイア](/zh-hans/kibo/amalthea/)。
 4. **露比娜「火雷连携队」：`露比娜 ＋ 主角 ＋ 姬瑟贝露`**
-   - **机制与替代**：露比娜本身消耗刻印偏少、组队自由度较高，由主角补足印记并在短轴爆发时切[姬瑟贝露](/zh-hans/characters/cathbelle/)压韧性；没有姬瑟贝露时可用高难向破刃法兰塔，或能大量供雷印的米蒂轮换日常刷图。
+   - **机制与替代**：[露比娜](/zh-hans/characters/rubina/)本身消耗刻印偏少、组队自由度较高，由主角补足印记并在短轴爆发时切[姬瑟贝露](/zh-hans/characters/cathbelle/)压韧性；没有姬瑟贝露时可用高难向破刃[法兰塔](/zh-hans/characters/falanta/)，或能大量供雷印的[米蒂](/zh-hans/characters/mitty/)轮换日常刷图。
 5. **末音「雷印主轴队」：`末音 ＋ 米蒂 ＋ 姬瑟贝露`**
-   - **机制与替代**：末音吃满雷刻印节奏后输出上限可观，推荐由米蒂高频率供雷印，[姬瑟贝露](/zh-hans/characters/cathbelle/)承担破刃与辅助；需要治疗兜底时可用梅察替代姬瑟贝露。
+   - **机制与替代**：[末音](/zh-hans/characters/moren/)吃满雷刻印节奏后输出上限可观，推荐由[米蒂](/zh-hans/characters/mitty/)高频率供雷印，[姬瑟贝露](/zh-hans/characters/cathbelle/)承担破刃与辅助；需要治疗兜底时可用[梅察](/zh-hans/characters/metsa/)替代姬瑟贝露。
 6. **忒拉拉「低星高容错开荒队」：`忒拉拉 ＋ 寒悠悠 ＋ 梅察`**
    - **机制与适用场景**：还没凑齐多名五星主C 时，可用四星[忒拉拉](/zh-hans/characters/terara/)（炎舞派生重击带抗打断与每段自愈）作为前排核心，搭配寒悠悠与梅察稳步推主线与日常副本；若未抽到梅察，也可先用[艾妮丝](/zh-hans/characters/anais/)承担治疗。
 
