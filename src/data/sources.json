@@ -4203,5 +4203,187 @@
         "publisher": "AppMedia"
       }
     }
+  },
+  {
+    "id": "jp-game8-chiyo-2026-12-19",
+    "title": "Game8：源千代实装攻略（装备/灵子「妖影斬り」/1・2凸/育成素材）",
+    "url": "https://game8.jp/azurpromilia/851705",
+    "kind": "community",
+    "publisher": "Game8編集部",
+    "publishedAt": "2026-12-19",
+    "checkedAt": "2026-12-19",
+    "gameVersion": "公测后 / 2026-12-19核对",
+    "gameRegion": "日本版（第三方攻略）",
+    "status": "verified",
+    "excerpt": "2026-12-19 05:49更新。源千代（★5・闇・爆発・太刀・鬼人族・CV：M・A・O）実装攻略：ガチャ「焔心を秘めし刀」（2026/12/17〜2027/1/5 04:59 JST、星4PU：ノノ・カタル）。業火獲得（星響+3/最大チャージ+3/星閃+2/ジャストパリィ+2/星極+4、上限6）、通常3〜5段で消費し最大6回鬼手連撃（回避でも段数継続）、闇刻印2以上で鬼手強化。推奨装備「秘刃の破勢」4セット、推奨キボ「ナイトフォール」「ネビュリオン」、モチーフアニマ「妖影斬り」（HP3600/攻撃650/防御148/会心ダメ50.0%、闇刻印2以上で鋭刃最大4層・会心率+5%＆会心ダメ+14%/層）、代用「碧水の激浪」「鋭き矢の威光」「時雨降る庭」「ふしぎな妖ノ市」。推奨凸1・2凸（1凸：業火獲得ごと会心率+5%×6・星響後通常3段開始；2凸：最大チャージで闇刻印+1＆業火+1＆倍率+100%）。育成合計：ユニ584,000・森の迷夢24・星祝60・元素微粒子12,280。",
+    "note": "记录 Game8 2026-12-19 源千代实装后完整攻略口径：卡池与四星陪跑、业火积攒与消耗、秘刃の破勢4件套、妖影斬り面板与替代、1/2凸与突破素材总量。",
+    "evidenceFile": "plans/CURRENT-STATUS.md",
+    "localized": {
+      "ja": {
+        "title": "Game8：源千代 実装ガイド（装備・妖影斬り・1〜2凸・育成素材）",
+        "note": "2026年12月19日確認。PU星4（ノノ・カタル）、業火サイクル、秘刃の破勢4セット、妖影斬りと代用アニマ、1・2凸効果、育成合計素材を参照。"
+      },
+      "en": {
+        "title": "Game8: Minamoto Chiyo live build (gear, 妖影斬り, dupes & materials)",
+        "note": "Source checked December 19, 2026. Covers live Dec 17–Jan 5 banner (4★ Nono & Katal), Karma Flame cycle, 秘刃の破勢 4-pc, 妖影斬り stats and alternatives, 1–2 dupe upgrades, and ascension totals.",
+        "publisher": "Game8"
+      }
+    }
+  },
+  {
+    "id": "jp-appmedia-chiyo-2026-12-18",
+    "title": "AppMedia：源千代评价SS与0凸/1凸配队分流推荐",
+    "url": "https://appmedia.jp/azurpromilia/80660614",
+    "kind": "community",
+    "publisher": "AppMedia",
+    "publishedAt": "2026-12-18",
+    "checkedAt": "2026-12-19",
+    "gameVersion": "公测后 / 2026-12-19核对",
+    "gameRegion": "日本版（第三方攻略）",
+    "status": "verified",
+    "excerpt": "2026-12-18 20:23更新。源千代評価SS（★5・爆発・闇・専用キボ「薄金鬼」）。闇刻印2つ以上で鬼手ダメージ+50%。無凸は会心率不足のため「源千代＋キャスベル＋ルルカ（ネビュリオン／獄鬼面／黒白無安）」、1凸以降は1凸で会心率+30%を得られるため会心溢れを避け「源千代＋キャスベル＋蘭香子（ナイトフォール／獄鬼面／黒白無安）」を推奨。",
+    "note": "记录 AppMedia 2026-12-18 源千代实装评分、专属奇波「薄金鬼」、暗刻印2枚以上鬼手+50%机制及0凸/1凸两种配队与奇波组合。",
+    "evidenceFile": "plans/CURRENT-STATUS.md",
+    "localized": {
+      "ja": {
+        "title": "AppMedia：源千代 SS評価と無凸・1凸別おすすめ編成",
+        "note": "2026年12月19日確認。専用キボ「薄金鬼」、闇刻印2つ以上で鬼手+50%、無凸ルルカ軸・1凸以降蘭香子軸の編成とキボ例を参照。"
+      },
+      "en": {
+        "title": "AppMedia: Gen Chiyo SS rating & 0-dupe vs 1-dupe team comps",
+        "note": "Source checked December 19, 2026. Covers exclusive Kibo 薄金鬼, +50% spectral-hand damage at 2+ Dark marks, and Luruka (0-dupe) vs Lanko (1-dupe+) pairings.",
+        "publisher": "AppMedia"
+      }
+    }
+  },
+  {
+    "id": "jp-appmedia-tier-list-2026-12-19",
+    "title": "AppMedia：最强角色节奏榜（2026-12-19 源千代实装版）",
+    "url": "https://appmedia.jp/azurpromilia/80549752",
+    "kind": "community",
+    "publisher": "AppMedia",
+    "publishedAt": "2026-12-19",
+    "checkedAt": "2026-12-19",
+    "gameVersion": "公测后 / 2026-12-19核对",
+    "gameRegion": "日本版（第三方攻略）",
+    "status": "verified",
+    "excerpt": "2026-12-19 09:25更新。源千代がSS（Tier0）筆頭として追加（SS：源千代・塗山小玉・ルビーナ・主人公；S：キャスベル・ルルカ・モーレン・メーツァ；A：ペイペイ・蘭香子・アビィ・シャル・ファランタ・メイプル・ミィティ；B：ノノ・アニス・カタル・テララ・寒悠悠；C：シンフォーリア・リリィ・ポンポン）。",
+    "note": "记录 AppMedia 2026-12-19 源千代实装后的 SS–C 全角色分级变化（源千代入 SS 首位，佩佩与阿比调至 A，诺诺调至 B）。",
+    "evidenceFile": "plans/CURRENT-STATUS.md",
+    "localized": {
+      "ja": {
+        "title": "AppMedia：最強キャラランキング・Tier表（12/19源千代反映）",
+        "note": "2026年12月19日確認。源千代のSS筆頭入りおよびペイペイ・アビィ（A）、ノノ（B）等の更新後階層を参照。"
+      },
+      "en": {
+        "title": "AppMedia: Best characters Tier list (Dec 19 Gen Chiyo update)",
+        "note": "Source checked December 19, 2026. Records Gen Chiyo joining SS (Tier 0) alongside Xiaoyu, Rubina and Protagonist, plus updated A/B/C tiers.",
+        "publisher": "AppMedia"
+      }
+    }
+  },
+  {
+    "id": "jp-appmedia-banner-schedule-2026-12-18",
+    "title": "AppMedia：当期卡池日程（12/17～1/5 源千代与妖影斬り）",
+    "url": "https://appmedia.jp/azurpromilia/80590888",
+    "kind": "community",
+    "publisher": "AppMedia",
+    "publishedAt": "2026-12-18",
+    "checkedAt": "2026-12-19",
+    "gameVersion": "公测后 / 2026-12-19核对",
+    "gameRegion": "日本版（第三方攻略）",
+    "status": "verified",
+    "excerpt": "2026-12-18 19:08更新。開催中の星弦の観測「焔心を秘めし刀」（PU：源千代、2026/12/17〜2027/1/5）および絆心の観測「孤剣は鞘へ」（PU：妖影斬り、2026/12/17〜2027/1/5）。次回開催予定ガチャは未発表。天井90/80回すり抜けなし・同種引き継ぎ。",
+    "note": "记录 2026-12-18 AppMedia 卡池日程页已将源千代与妖影斬り切换为举办中（至 2027-01-05），下期预告尚未官宣。",
+    "evidenceFile": "plans/CURRENT-STATUS.md",
+    "localized": {
+      "ja": {
+        "title": "AppMedia：開催中ガチャスケジュール（源千代・妖影斬り）",
+        "note": "2026年12月19日確認。「焔心を秘めし刀」「孤剣は鞘へ」の開催中期間（12/17〜1/5）および次回ガチャ未発表を確認。"
+      },
+      "en": {
+        "title": "AppMedia: Active banner schedule (Dec 17–Jan 5 Gen Chiyo)",
+        "note": "Source checked December 19, 2026. Confirms active 焔心を秘めし刀 and 孤剣は鞘へ banners running Dec 17–Jan 5, with next banners unannounced.",
+        "publisher": "AppMedia"
+      }
+    }
+  },
+  {
+    "id": "jp-appmedia-standard-selector-2026-12-18",
+    "title": "AppMedia：常驻五星自选角色推荐（源千代实装后更新）",
+    "url": "https://appmedia.jp/azurpromilia/80597518",
+    "kind": "community",
+    "publisher": "AppMedia",
+    "publishedAt": "2026-12-18",
+    "checkedAt": "2026-12-19",
+    "gameVersion": "公测后 / 2026-12-19核对",
+    "gameRegion": "日本版（第三方攻略）",
+    "status": "verified",
+    "excerpt": "2026-12-18 17:44更新。恒常星5交換おすすめ：源千代を引いた場合は闇刻印を供給できる「蘭香子」を最優先推奨。塗山小玉所持ならメーツァ・ルルカまたは2人目アタッカー（モーレン・ルビーナ）。相性表：源千代→蘭香子、モーレン/ルビーナ→キャスベル、シャル→アビィ/ルルカ、ペイペイ→メーツァ。ペイペイはイベント「小さな侠客育成」で本体と専用アニマ「修行中」が無料入手できるため交換非推奨。",
+    "note": "记录源千代实装后的常驻五星自选建议：已抽源千代优先补兰香子；保持佩佩及专武修行中活动免费避坑提示。",
+    "evidenceFile": "plans/CURRENT-STATUS.md",
+    "localized": {
+      "ja": {
+        "title": "AppMedia：恒常星5キャラ交換おすすめ（源千代対応版）",
+        "note": "2026年12月19日確認。源千代所持時は蘭香子最優先、小玉所持時は汎用支援または2人目アタッカー、ペイペイは配布のため非推奨。"
+      },
+      "en": {
+        "title": "AppMedia: Standard 5-star selector recommendations (Chiyo update)",
+        "note": "Source checked December 19, 2026. Prioritizes Lanko for Gen Chiyo owners, lists pair-ups by main DPS, and keeps the free-event Peipei warning.",
+        "publisher": "AppMedia"
+      }
+    }
+  },
+  {
+    "id": "jp-appmedia-maintenance-2026-12-18",
+    "title": "AppMedia：12/17 维护更新汇总（07:00～12:00 JST）",
+    "url": "https://appmedia.jp/azurpromilia/80656114",
+    "kind": "community",
+    "publisher": "AppMedia",
+    "publishedAt": "2026-12-18",
+    "checkedAt": "2026-12-19",
+    "gameVersion": "公测后 / 2026-12-19核对",
+    "gameRegion": "日本版（第三方攻略）",
+    "status": "verified",
+    "excerpt": "2026-12-18 16:50更新。2026年12月17日(木) 07:00〜12:00（JST）メンテナンスで新キャラ「源千代」実装、新イベント開催および不具合修正を実施。",
+    "note": "记录日服 2026-12-17 维护时段（07:00–12:00 JST）及源千代实装、新活动与问题修复摘要。",
+    "evidenceFile": "plans/CURRENT-STATUS.md",
+    "localized": {
+      "ja": {
+        "title": "AppMedia：12/17 メンテナンス情報まとめ",
+        "note": "2026年12月19日確認。2026年12月17日 07:00〜12:00（JST）のメンテナンスで源千代実装・新イベント・不具合修正を実施。"
+      },
+      "en": {
+        "title": "AppMedia: Dec 17 maintenance summary (07:00–12:00 JST)",
+        "note": "Source checked December 19, 2026. Records the Dec 17, 2026 maintenance window introducing Gen Chiyo, new events, and bug fixes.",
+        "publisher": "AppMedia"
+      }
+    }
+  },
+  {
+    "id": "jp-appmedia-v11-update-2026-12-18",
+    "title": "AppMedia：12/8 开发组来信整理、12/14 朝露装扮与 Ver.1.1 改善预告",
+    "url": "https://appmedia.jp/azurpromilia/80645725",
+    "kind": "community",
+    "publisher": "AppMedia",
+    "publishedAt": "2026-12-18",
+    "checkedAt": "2026-12-19",
+    "gameVersion": "公测后 / 2026-12-19核对",
+    "gameRegion": "日本版（第三方攻略）",
+    "status": "verified",
+    "excerpt": "2026-12-18 16:50更新。12月8日「開発チームからのお便り」整理：12月14日(月)よりログイン配布「朝露の贈りもの」（シンフォーリア・幽庭の浮き舟、星降りの剣、星輝の環）。現行改修で連続ストーリーまとめスキップ・満全状態開始・鞍製作直結を実施。Ver.1.1予定（配信日未発表）：キボ小屋20→80軒拡張、特殊キボ捕獲3秒保護、フレンド農園訪問＆見下ろし建築モード、マルチクイックマッチ、動作・容量軽量化。",
+    "note": "记录 12月14日朝露登录装扮福利、当期小优化及 Ver.1.1 预告改善（奇波小屋 20→80、3 秒捕获保护、好友农园访问与俯视建造、联机快速匹配、性能容量减负；配信日未官宣）。",
+    "evidenceFile": "plans/CURRENT-STATUS.md",
+    "localized": {
+      "ja": {
+        "title": "AppMedia：開発チームからのお便り・12/14配布・Ver.1.1予定まとめ",
+        "note": "2026年12月19日確認。12/14「朝露の贈りもの」、現行改修、およびVer.1.1予定（キボ小屋80軒・3秒保護・フレンド農園等）を参照。"
+      },
+      "en": {
+        "title": "AppMedia: Dec 8 dev letter, Dec 14 login outfits & Ver.1.1 preview",
+        "note": "Source checked December 19, 2026. Summarizes Dec 14 朝露の贈りもの login outfits, current QoL fixes, and planned Ver.1.1 updates (release date unannounced).",
+        "publisher": "AppMedia"
+      }
+    }
   }
 ]

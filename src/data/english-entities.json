@@ -972,52 +972,68 @@
   {
     "id": "chiyo",
     "name": "Minamoto Chiyo (源千代)",
-    "title": "Gen Chiyo (源千代) Dec 17 Prep: Kit Preview, 妖影斬り & Pity",
-    "description": "Pre-banner guide for 源千代: official Dark/Burst 5★ preview, CV M・A・O, Dec 17 banner & companion anima 妖影斬り, Nov 20 broadcast kit preview, and 90-pull carryover.",
-    "scope": "Official CN/JP homepage listings checked Nov 26 and Dec 6; Dec 17 schedule, companion anima 妖影斬り, CV M・A・O, and Nov 20 broadcast kit preview come from AppMedia (Dec 9) and Game8 (Dec 10) and await official Dec 17 regional notices.",
-    "intro": "Gen Chiyo (源千代 / Minamoto Chiyo) appears on both the mainland China and Japan official homepages (China labels her five-star Dark / Burst). While official Dec 17 maintenance hours are not posted yet, AppMedia and Game8 list her Dec 17 banner 焔心を秘めし刀, companion anima 妖影斬り, CV M・A・O, and Nov 20 broadcast combat preview.",
+    "title": "Gen Chiyo (源千代) Guide: Build, Teams, 妖影斬り & Dupes",
+    "description": "Live guide for 源千代 (SS Dark/Burst DPS): Karma Flame & 鬼手 loop, 秘刃の破勢 gear, 妖影斬り anima, 0-dupe Luruka vs 1-dupe Lanko teams, and ascension totals.",
+    "scope": "Official CN/JP homepage listings checked Nov 26 and Dec 6; live build, team splits, 妖影斬り stats, 1–2 dupe upgrades, and materials come from AppMedia (Dec 18–19) and Game8 (Dec 19).",
+    "intro": "Gen Chiyo (源千代 / Minamoto Chiyo) launched on December 17, 2026 (banner runs through Jan 5, 2027 04:59 JST). She is a five-star Dark / Burst katana DPS ranked SS (Tier 0) on AppMedia’s Dec 19 list, built around spending Karma Flame (業火) for spectral-hand (鬼手) follow-ups.",
     "imageAlt": "Azur Promilia official character ensemble visual (standalone official artwork for 源千代 is not archived here).",
     "imageCaption": "Official character ensemble illustration; standalone official portrait for 源千代 is not archived here.",
     "cv": "M・A・O (JP voice, per Game8)",
     "sections": [
       {
         "id": "overview",
-        "title": "Official role & Nov 20 broadcast combat preview (CV: M・A・O)",
+        "title": "Role, element & live release status (CV: M・A・O)",
         "paragraphs": [
-          "Mainland China’s official website preview displays 源千代 as five-star Dark / Burst, and Japan’s 12-character roster includes 源千代. Game8’s Dec 10 profile also lists Japanese voice actor M・A・O, katana weapon and Oni (鬼人族) lineage, though live summon eligibility always depends on Dec 17 in-game banners.",
-          "Citing the Nov 20 official Japan livestream development preview (multipliers unannounced and subject to change), Game8 summarizes a multi-hit style that summons a spectral hand (鬼手) alongside her blade: normal chain Chaotic Blade: Severing World (乱刀・断界) triggers extra hits on steps 3–5 and preserves combo progress through dodges, while skills (including Star Resonance: Hundred-Slash Flash / 星響・刹那百連斬 +1 Dark mark and Star Polar: Hazy Shadow Draw / 星極・朧影抜刀 +2 Dark marks) and max charged attacks build Karma Flame (業火) stacks to spend for Dark follow-up strikes."
+          "Both the mainland China and Japan official homepages feature 源千代 (five-star Dark / Burst). Game8’s Dec 19 live guide lists Japanese voice actor M・A・O, katana weapon, and Oni (鬼人族) lineage; AppMedia’s Dec 18 profile also notes exclusive Kibo 薄金鬼 and places her at the top of SS (Tier 0) in its Dec 19 ranking.",
+          "Skills, gear, and material totals below come from Japan-server third-party documentation; verify exact localized titles and live numbers in your own regional client."
         ]
       },
       {
-        "id": "schedule",
-        "title": "Dec 17 banner, companion anima 妖影斬り & 90-pull carryover",
+        "id": "rotation",
+        "title": "Karma Flame (業火) & spectral-hand (鬼手) loop",
         "paragraphs": [
-          "Launch banners for Xiaoyu close on December 17, 2026 at 04:59 JST / 03:59 UTC+8. AppMedia and Game8 list Blade Concealing Flame Heart (焔心を秘めし刀, featuring 源千代) and companion anima banner Lone Sword Into the Scabbard (孤剣は鞘へ, featuring limited five-star anima Phantom Slash / 妖影斬り per Game8), alongside story event Clashing Blades! Hunting Festival (刃鳴散る！狩猟の祭典) and outfit Scarlet Night’s Stealth (緋夜の潜行) for Dec 17–Jan 5 04:59 JST.",
-          "Limited character banners guarantee the featured 5★ within 90 pulls and carry non-five-star pity forward within the same category, while limited anima banners carry separately up to 80 pulls. Wait for live Dec 17 stats and localized mainland China titles before finalizing anima pulls."
+          "Gen Chiyo builds up to 6 stacks of Karma Flame (業火) and consumes them during normal-chain steps 3–5 to trigger up to 6 spectral-hand (鬼手) follow-up hits. AppMedia notes that holding 2 or more Dark marks increases 鬼手 damage by 50%, and dodging never interrupts her normal-attack chain.",
+          "Charge time is shortened immediately after hitting a Star Resonance (星響) or Star Polar (星極) skill, or after finishing the 5th normal attack—making max charged attacks the primary way to refill 業火."
+        ],
+        "steps": [
+          "業火 gains: Star Resonance +3, max charged attack +3, Star Flash (entry) +2, just-parry counter +2, Star Polar +4 (cap 6).",
+          "Dark marks: Star Resonance +1, Star Polar +2; keep at least 2 active to empower 鬼手 follow-ups.",
+          "Basic cycle: open with Star Resonance → shortened max charged attack (reaches 6 業火) → tap normal step 3 (spends up to 4) through steps 4–5 (1 each) for 6 total 鬼手 strikes.",
+          "Refill with a shortened max charged attack after normal step 5, dodging freely whenever needed."
+        ]
+      },
+      {
+        "id": "equipment",
+        "title": "Gear sets, signature anima 妖影斬り & Kibo",
+        "paragraphs": [
+          "Game8 recommends the 4-piece 秘刃の破勢 set with Dark damage amplification, ATK, CRIT Rate, and CRIT DMG substats. See the Equipment guide for domain routes and transitional sets.",
+          "Her signature limited anima 妖影斬り (HP 3600 / ATK 650 / DEF 148 / CRIT DMG 50.0%) grants 1/2/3 stacks of Sharp Blade (鋭刃) when hitting charged attacks, Star Resonance, or Star Polar while holding 2+ Dark marks (+5% CRIT Rate and +14% CRIT DMG per stack, max 4 stacks, 12s, 3s CD per trigger). Listed alternatives include 碧水の激浪 (Battle Pass), 鋭き矢の威光, 時雨降る庭, and ふしぎな妖ノ市.",
+          "Top Kibo pairings are Nightfall / ナイトフォール (Dark CRIT Rate buff; see linked guide) and Nebulion / ネビュリオン (Dark ATK & vulnerability), often paired with 獄鬼面 and 黒白無安 on teammates."
         ]
       },
       {
         "id": "selector-prep",
-        "title": "Pre-release dark squad hypotheses & standard 5★ selector",
+        "title": "0-dupe vs 1-dupe teams & standard 5★ selector",
         "paragraphs": [
-          "AppMedia advises players targeting 源千代 to consider holding their standard five-star selector (checking in-game expiry rules) until Dec 17 confirms synergy with 蘭香子 (Lanko), while avoiding free event Peipei (ペイペイ) from 小さな侠客育成.",
-          "Because her spectral-hand (鬼手) follow-ups are previewed as non-EX Dark hits, Game8’s pre-release team hypotheses focus on pairing Break follow-up (追い打ち) teammates: Cathbelle (キャスベル) + Lanko (蘭香子) as the primary pair, 4★ Nono + Protagonist/Katal as F2P substitutes, or Abby + Luluka for break and healing. Verify all hypotheses after Dec 17 launch."
+          "AppMedia’s Dec 18 guide splits her best team by dupes: at 0 dupes, run Gen Chiyo + Cathbelle (キャスベル) + Luruka (ルルカ) to make up for tight CRIT Rate (preferring Nebulion on Chiyo); at 1 dupe+, run Gen Chiyo + Cathbelle + Lanko (蘭香子) because dupe 1 grants up to +30% CRIT Rate and Lanko supplies Dark marks and team ATK without overcapping CRIT.",
+          "For lower-rarity slots, Game8 lists boosted 4★ Nono (ノノ) as a Breaker substitute for Cathbelle, or Protagonist / Katal for Lanko. On the standard 5★ selector, AppMedia ranks Lanko (蘭香子) as the #1 pick for Gen Chiyo owners; keep avoiding free event Peipei (ペイペイ) and her anima 修行中."
         ]
       },
       {
-        "id": "pending",
-        "title": "What to check when Dec 17 goes live",
+        "id": "schedule",
+        "title": "Live banner (Dec 17–Jan 5), 1–2 dupes & materials",
         "paragraphs": [
-          "Once maintenance concludes on December 17, check your in-game patch and banner screens for regional downtime hours, official mainland China banner/anima titles and CN voice credits, the boosted four-star lineup, live skill multipliers for 源千代 and 妖影斬り, and ascension material totals."
+          "Limited character banner 焔心を秘めし刀 (boosted 4★: Nono & Katal) and anima banner 孤剣は鞘へ (featured: 妖影斬り) run from after Dec 17 maintenance (07:00–12:00 JST) through Jan 5, 2027 04:59 JST / 03:59 UTC+8. Hard pity is 90 (character) and 80 (anima) with same-category carryover.",
+          "Game8 highlights dupes 1 and 2 as key stops: dupe 1 adds +1 業火 on Star Flash, +5% CRIT Rate per 業火 gained (max 6 stacks, 15s), and starts normals at step 3 after Star Resonance; dupe 2 adds +1 Dark mark and +1 業火 plus +100% multiplier on max charged attacks, and +2 業火 after step-5 鬼手 hits. Ascension totals (Game8): ユニ 584,000, 森の迷夢 24, 星祝 60, and 元素微粒子 12,280."
         ]
       }
     ],
     "sourceLocale": "ja",
     "status": "published",
-    "revision": 2,
-    "translatedFromRevision": 2,
+    "revision": 3,
+    "translatedFromRevision": 3,
     "reviewer": "Codex: source-bounded English editorial and translation check; no independent native-language or gameplay review",
-    "reviewedAt": "2026-12-10",
+    "reviewedAt": "2026-12-19",
     "sourceChecks": {
       "jp-home-character-roster-2026-12-06": "2026-12-06",
       "cn-character-banner-2026-11-24": "2026-12-06",
@@ -1026,7 +1042,12 @@
       "jp-appmedia-standard-selector-2026-12-09": "2026-12-09",
       "jp-appmedia-lanko-2026-12-09": "2026-12-09",
       "jp-appmedia-cathbelle-2026-12-09": "2026-12-09",
-      "jp-game8-chiyo-2026-12-10": "2026-12-10"
+      "jp-game8-chiyo-2026-12-10": "2026-12-10",
+      "jp-game8-chiyo-2026-12-19": "2026-12-19",
+      "jp-appmedia-chiyo-2026-12-18": "2026-12-19",
+      "jp-appmedia-banner-schedule-2026-12-18": "2026-12-19",
+      "jp-appmedia-standard-selector-2026-12-18": "2026-12-19",
+      "jp-appmedia-maintenance-2026-12-18": "2026-12-19"
     }
   },
   {

@@ -21,7 +21,7 @@ test('post-launch guides expose regional evidence, event dates and community att
   }
 });
 
-test('evergreen banner schedule separates official closing times from Dec 17 Gen Chiyo previews and calculates pity carryover', async ({ page }) => {
+test('evergreen banner schedule shows active Gen Chiyo banners, archives launch Xiaoyu banners and calculates pity carryover', async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 850 });
   for (const locale of ['zh-hans', 'ja', 'en']) {
     await page.goto(`/${locale}/guides/banner-schedule/`);
@@ -31,7 +31,7 @@ test('evergreen banner schedule separates official closing times from Dec 17 Gen
     await expect(board.locator('[data-banner-id="chiyo-char-1"]')).toContainText('源千代');
     await expect(board.locator('[data-banner-id="chiyo-char-1"]')).toContainText('焔心を秘めし刀');
     await expect(board.locator('[data-banner-id="chiyo-anima-1"]')).toContainText('妖影斬り');
-    await expect(board.locator('[data-deadline-strip] [data-deadline-id="kibo-scout"]')).toBeVisible();
+    await expect(board.locator('[data-deadline-strip] [data-deadline-id="chiyo-phase-end"]')).toBeVisible();
     await expect(board.locator('[data-banner-countdown]').first()).toBeVisible();
     await expect(board.locator('[data-banner-countdown]').first()).not.toBeEmpty();
     await expect(board.locator(`a[href="/${locale}/characters/xiaoyu/"]`)).toBeVisible();
@@ -58,7 +58,8 @@ test('evergreen banner schedule separates official closing times from Dec 17 Gen
 
     await page.goto(`/${locale}/characters/chiyo/`);
     await expect(page.locator('[data-entity-cv]')).toContainText('M・A・O');
-    await expect(page.locator('#schedule')).toContainText('妖影斬り');
+    await expect(page.locator('#equipment')).toContainText('妖影斬り');
+    await expect(page.locator('#schedule')).toContainText('焔心を秘めし刀');
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
 
     await page.goto(`/${locale}/`);
@@ -73,7 +74,7 @@ test('countdown badges stay hidden without JavaScript while schedule deadlines r
     const page = await context.newPage();
     await page.goto('/zh-hans/guides/banner-schedule/');
     await expect(page.locator('[data-banner-countdown]').first()).toBeHidden();
-    await expect(page.locator('[data-deadline-strip]')).toContainText('奇波侦查队');
+    await expect(page.locator('[data-deadline-strip]')).toContainText('源千代');
   } finally {
     await context.close();
   }

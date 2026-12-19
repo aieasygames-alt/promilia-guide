@@ -1,5 +1,13 @@
 # 当前交付状态
 
+## 2026-12-19 v1.1.0：12/17 源千代正式切池、实装攻略转正与三语节奏榜／自选更新
+
+依据 2026-12-18～19 直接抓取核对的 Game8 与 AppMedia 实装资料（`src/data/sources.json` 新增 7 条 `2026-12-19` 已核验来源：`jp-game8-chiyo-2026-12-19`、`jp-appmedia-chiyo-2026-12-18`、`jp-appmedia-tier-list-2026-12-19`、`jp-appmedia-banner-schedule-2026-12-18`、`jp-appmedia-standard-selector-2026-12-18`、`jp-appmedia-maintenance-2026-12-18`、`jp-appmedia-v11-update-2026-12-18`，未改动任何既有来源的 `checkedAt`），完成 `v1.1.0` 正式切池与实装内容升级：
+- **卡池日历与首页看板切池**：更新 `src/data/banner-schedule.json`、`BannerSchedule.astro`、`WikiHomeDashboard.astro`、`QuickSearchModal.astro`、`CharacterGuideIndex.astro`、`database.astro` 与英文实体页链接——将 **源千代「焔心を秘めし刀」（4★陪跑：ノノ／カタル）与「孤剣は鞘へ（妖影斬り）」** 切入 `active`（实时倒计时指向 `2027-01-05`），将首期涂山小玉/花之舞归档至 `archived`，移除已结束的 `kibo-scout` 截止项并新增 `chiyo-phase-end`。
+- **源千代三语实用详情转正为实装完整攻略（rev `2→3`，`4→5` 节）**：同步更新 `entities.ts`、`english-entities.json`、`entity-wiki-meta.ts`（含 `xiaoyu`、`lanko`、`chiyo` 徽章与快捷卡片），新增 `#rotation`（业火积攒与鬼手连段、暗刻印 2+ 增伤 +50%、闪避不断连）与 `#equipment`（`秘刃の破勢` 4 件套、`妖影斬り` 面板与 4 组替代、`ナイトフォール`/`ネビュリオン`），补齐 0凸璐璐卡 / 1凸兰香子配队分流、1/2 凸关键节点与突破材料总计。
+- **四组核心三语指南同步刷新（共 12 篇）**：`banner-schedule`（rev `2→3`）、`tier-list`（rev `1→2`，源千代 SS 首位入榜与 6 套阵容）、`reroll`（rev `11→12`，抽源千代优先选兰香子、避开活动免费佩佩）、`resources`（rev `21→22`，补 12/14「朝露の贈りもの」登录装扮、12/17 已截止项整理与 Ver.1.1 预告摘要）。
+- **回归测试更新**：同步更新 `localization-completion.spec.ts`、`character-practical.spec.ts` 与 `post-launch.spec.ts` 断言。
+
 ## 2026-12-10 近期时间节点推进：12/17 源千代情报增补、实时倒计时与 GSC 复核方案（待提交）
 
 先补记前序正式发布记录：Phase 1–3 游戏 Wiki UI/UX 升级已通过提交 `ac2e753` 与 Linux 320px 搜索网格修复 `1df0de3` 部署上线；Cloudflare Pages 已切换至 `1df0de375ed6e2baf8bf17609815d14adefb9c15`，主域名 `site:verify` `142/142`、IndexNow 139 条 URL 与 GitHub Actions `Validate site`（run `48461388981`）均已全绿通过。

@@ -185,11 +185,11 @@ test('P0/P1/P2 content additions cover equipment inheritance, cloud gaming, Cabb
 
 test('2026-12-16 search-intent additions cover Dec 17 next banner, 6 sets, dedicated Kibo, mining ores, and Dec 31 event', async ({ page }) => {
   await page.goto('/ja/guides/banner-schedule/');
-  await expect(page).toHaveTitle(/次のガチャ予定.*12\/17源千代/);
+  await expect(page).toHaveTitle(/ガチャスケジュール.*源千代.*妖影斬り/);
 
   await page.goto('/en/guides/banner-schedule/');
   const enBannerTitle = await page.title();
-  expect(enBannerTitle).toContain('Next Banner & Schedule: Dec 17 Gen Chiyo');
+  expect(enBannerTitle).toContain('Banner Schedule: Live Gen Chiyo & Pity');
   expect([...enBannerTitle].length).toBeLessThanOrEqual(70);
 
   await page.goto('/ja/systems/equipment/');

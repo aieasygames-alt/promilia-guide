@@ -1,6 +1,55 @@
 {
   "active": [
     {
+      "id": "chiyo-char-1",
+      "kind": "character",
+      "pityCap": 90,
+      "verification": "third-party",
+      "entityId": "chiyo",
+      "bannerName": {
+        "zh-hans": "焔心を秘めし刀（日服当期；国服译名待客户端核对）",
+        "ja": "焔心を秘めし刀（開催中・星弦の観測）",
+        "en": "焔心を秘めし刀 (Active · JP Limited Character)"
+      },
+      "featured": {
+        "zh-hans": "五星角色：源千代（暗／爆发 · 4★陪跑：ノノ／カタル）",
+        "ja": "星5キャラ：源千代（闇・爆発 ／ 星4PU：ノノ・カタル）",
+        "en": "5★ Character: 源千代 (Dark / Burst · 4★: Nono / Katal)"
+      },
+      "window": {
+        "zh-hans": "2026-12-17 维护后 ～ 2027-01-05 03:59 (UTC+8) ／ 04:59 (JST)",
+        "ja": "2026年12月17日メンテ後 ～ 2027年1月5日 04:59 (JST)",
+        "en": "Dec 17, 2026 – Jan 5, 2027 04:59 JST / 03:59 UTC+8"
+      },
+      "endIso": "2027-01-05T03:59:00+08:00"
+    },
+    {
+      "id": "chiyo-anima-1",
+      "kind": "anima",
+      "pityCap": 80,
+      "verification": "third-party",
+      "entityId": null,
+      "bannerName": {
+        "zh-hans": "孤剣は鞘へ（日服当期；国服译名待客户端核对）",
+        "ja": "孤剣は鞘へ（開催中・絆心の観測）",
+        "en": "孤剣は鞘へ (Active · JP Limited Anima)"
+      },
+      "featured": {
+        "zh-hans": "五星限定灵子：妖影斬り（源千代专武）",
+        "ja": "限定星5アニマ：妖影斬り（源千代モチーフ）",
+        "en": "5★ Limited Anima: 妖影斬り (Gen Chiyo signature)"
+      },
+      "window": {
+        "zh-hans": "2026-12-17 维护后 ～ 2027-01-05 03:59 (UTC+8) ／ 04:59 (JST)",
+        "ja": "2026年12月17日メンテ後 ～ 2027年1月5日 04:59 (JST)",
+        "en": "Dec 17, 2026 – Jan 5, 2027 04:59 JST / 03:59 UTC+8"
+      },
+      "endIso": "2027-01-05T03:59:00+08:00"
+    }
+  ],
+  "upcoming": [],
+  "archived": [
+    {
       "id": "xiaoyu-char-1",
       "kind": "character",
       "pityCap": 90,
@@ -17,9 +66,9 @@
         "en": "5★ Character: 塗山小玉 / 涂山小玉 (Wind·Light)"
       },
       "window": {
-        "zh-hans": "2026-11-26 开服后 ～ 2026-12-17 03:59 (UTC+8) ／ 04:59 (JST)",
-        "ja": "2026年11月26日開始 ～ 2026年12月17日 04:59 (JST) ／ 03:59 (UTC+8)",
-        "en": "Nov 26, 2026 – Dec 17, 2026 04:59 JST / 03:59 UTC+8"
+        "zh-hans": "2026-11-26 开服后 ～ 2026-12-17 03:59 (UTC+8) ／ 04:59 (JST)（已结束）",
+        "ja": "2026年11月26日開始 ～ 2026年12月17日 04:59 (JST)（終了）",
+        "en": "Nov 26, 2026 – Dec 17, 2026 04:59 JST / 03:59 UTC+8 (Ended)"
       },
       "endIso": "2026-12-17T03:59:00+08:00"
     },
@@ -40,75 +89,27 @@
         "en": "5★ Anima: 花ノ舞 (JP) / 花之舞 (CN)"
       },
       "window": {
-        "zh-hans": "2026-11-26 开服后 ～ 2026-12-17 03:59 (UTC+8) ／ 04:59 (JST)",
-        "ja": "2026年11月26日開始 ～ 2026年12月17日 04:59 (JST) ／ 03:59 (UTC+8)",
-        "en": "Nov 26, 2026 – Dec 17, 2026 04:59 JST / 03:59 UTC+8"
+        "zh-hans": "2026-11-26 开服后 ～ 2026-12-17 03:59 (UTC+8) ／ 04:59 (JST)（已结束）",
+        "ja": "2026年11月26日開始 ～ 2026年12月17日 04:59 (JST)（終了）",
+        "en": "Nov 26, 2026 – Dec 17, 2026 04:59 JST / 03:59 UTC+8 (Ended)"
       },
       "endIso": "2026-12-17T03:59:00+08:00"
     }
   ],
-  "upcoming": [
-    {
-      "id": "chiyo-char-1",
-      "kind": "character",
-      "pityCap": 90,
-      "verification": "third-party",
-      "entityId": "chiyo",
-      "bannerName": {
-        "zh-hans": "焔心を秘めし刀（日服第三方日程；国服池名待官宣）",
-        "ja": "焔心を秘めし刀（AppMedia日程・公式告知待ち）",
-        "en": "焔心を秘めし刀 (Japan third-party schedule; CN title pending)"
-      },
-      "featured": {
-        "zh-hans": "五星角色：源千代（官网：暗属性／爆发 · 日服预览 CV：M・A・O）",
-        "ja": "星5キャラ：源千代（暗属性・爆発 ／ 紹介CV：M・A・O）",
-        "en": "5★ Character: 源千代 (Minamoto Chiyo · Dark/Burst · JP CV: M・A・O)"
-      },
-      "window": {
-        "zh-hans": "预计 2026-12-17 ～ 2027-01-05（具体维护与开池时分待官方公告）",
-        "ja": "予定：2026年12月17日 ～ 2027年1月5日（メンテナンス時刻は公式発表待ち）",
-        "en": "Listed Dec 17, 2026 – Jan 5, 2027 (exact maintenance hours pending official notice)"
-      },
-      "startDate": "2026-12-17"
-    },
-    {
-      "id": "chiyo-anima-1",
-      "kind": "anima",
-      "pityCap": 80,
-      "verification": "third-party",
-      "entityId": null,
-      "bannerName": {
-        "zh-hans": "孤剣は鞘へ（日服第三方日程；国服池名待官宣）",
-        "ja": "孤剣は鞘へ（AppMedia日程・公式告知待ち）",
-        "en": "孤剣は鞘へ (Japan third-party schedule; CN title pending)"
-      },
-      "featured": {
-        "zh-hans": "限定五星灵子／アニマ：妖影斬り（日服 Game8 预览；国服译名与倍率待官宣）",
-        "ja": "限定星5アニマ：妖影斬り（Game8紹介・正式性能は公式発表待ち）",
-        "en": "Featured 5★ Anima: 妖影斬り (JP third-party preview; live stats & CN title pending)"
-      },
-      "window": {
-        "zh-hans": "预计 2026-12-17 ～ 2027-01-05（与角色卡池同档期，待官宣）",
-        "ja": "予定：2026年12月17日 ～ 2027年1月5日（キャラガチャと同時期予定・公式待ち）",
-        "en": "Listed Dec 17, 2026 – Jan 5, 2027 (paired schedule; pending official notice)"
-      },
-      "startDate": "2026-12-17"
-    }
-  ],
   "decemberDeadlines": [
     {
-      "id": "kibo-scout",
-      "date": "2026-12-17",
-      "endIso": "2026-12-17T03:59:00+08:00",
+      "id": "chiyo-phase-end",
+      "date": "2027-01-05",
+      "endIso": "2027-01-05T03:59:00+08:00",
       "title": {
-        "zh-hans": "奇波侦查队 / キボ偵察隊",
-        "ja": "キボ偵察隊 / 奇波侦查队",
-        "en": "Kibo Scout Event (奇波侦查队 / キボ偵察隊)"
+        "zh-hans": "源千代卡池、限定灵子「妖影斬り」与同期活动",
+        "ja": "源千代・妖影斬りガチャおよび同時開催イベント",
+        "en": "Gen Chiyo & 妖影斬り Banners + Paired Events"
       },
       "deadline": {
-        "zh-hans": "国服 12/17 03:59 (UTC+8)；日服原帖 12/17 04:59",
-        "ja": "日本 12月17日 04:59（元投稿時区なし）；中国本土 03:59 (UTC+8)",
-        "en": "CN Dec 17 03:59 UTC+8; JP post Dec 17 04:59"
+        "zh-hans": "2027-01-05 03:59 (UTC+8) ／ 04:59 (JST)（国服活动时分以公告为准）",
+        "ja": "2027年1月5日 04:59 (JST)（AppMedia日程）",
+        "en": "Jan 5, 2027 04:59 JST / 03:59 UTC+8 (AppMedia schedule)"
       }
     },
     {
@@ -116,9 +117,9 @@
       "date": "2027-01-05",
       "endIso": "2027-01-05T03:59:00+08:00",
       "title": {
-        "zh-hans": "普罗米利亚游记（国服）、花逢ひの縁契りて（日服）与三地感谢礼十连",
-        "ja": "花逢ひの縁契りて・各地域の感謝10連メール・中国本土游记",
-        "en": "Story Event 花逢ひの縁契りて, CN Pass & 10-Pull Thank-You Mail"
+        "zh-hans": "游记（国服）、花逢ひ（日服）、十连感谢礼与12/14朝露装扮",
+        "ja": "花逢ひの縁契りて・感謝10連・12/14朝露配布・中国本土游记",
+        "en": "Story Event 花逢ひ, CN Pass, 10-Pull Mail & Dec 14 Login Outfits"
       },
       "deadline": {
         "zh-hans": "2027-01-05 03:59 (UTC+8) / 04:59 (JST) / 维护前",

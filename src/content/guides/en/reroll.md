@@ -8,7 +8,7 @@ description: Choose a China standard five-star around your existing team. Compar
   selector milestones, beginner tickets and account risks before rerolling.
 author: Promilia Guide
 publishedAt: "2026-11-28"
-updatedAt: "2026-12-09"
+updatedAt: "2026-12-19"
 gameVersion: Launch version
 gameRegion: Japan and mainland China, described separately
 verification: editorial
@@ -28,6 +28,8 @@ sourceRefs:
   - jp-public-launch-2026-11-26
   - cn-beginner-probability-2026-11-26
   - jp-appmedia-standard-selector-2026-12-09
+  - jp-appmedia-standard-selector-2026-12-18
+  - jp-appmedia-chiyo-2026-12-18
 claimRefs:
   - cn-banner-rules-system
   - jp-banner-rules-system
@@ -46,11 +48,11 @@ claimRevisions:
   cn-test-recharge-return: 1
   cn-preregister-mail-benefits: 1
   jp-account-deletion-terms: 1
-sourceRevision: 11
-translatedFromRevision: 11
+sourceRevision: 12
+translatedFromRevision: 12
 translationStatus: published
 reviewer: "Codex (publication authorized December 9; no independent native-language review or gameplay test)"
-reviewedAt: "2026-12-09"
+reviewedAt: "2026-12-19"
 aliases:
   - Azur Promilia reroll
   - Azur Promilia selector
@@ -69,6 +71,8 @@ revisions:
     note: Published a localized English guide under the project owner’s standing development and
       deployment authorization. No independent language review or gameplay test is claimed.
 readerUpdates:
+  - date: "2026-12-19"
+    note: "Updated post-Chiyo standard 5★ selector priority: Lanko is #1 for Gen Chiyo owners; keep skipping free event Peipei."
   - date: "2026-12-09"
     note: "Added AppMedia's note to save the selector if targeting Dec 17 Gen Chiyo and to avoid spending it on free event Peipei."
   - date: "2026-11-28"
@@ -106,7 +110,7 @@ Start with the characters you already own, then ask which eligible choice comple
 | Only 夏儿 | Keep your selector decision open while using available teammates | The article mentions 卡塔露 and 艾妮丝 as four-star transition candidates; their effects are not guaranteed equivalents |
 | A 涂山小玉 account | Compare 米砂 against an available 星临者 with 莉莉 or 枫糖 | These are the author’s different investment ideas, not a mandatory companion rule |
 
-The official roster uses **夏儿**; the community article transcribes it as 夏尔. **佩佩 is in the official permanent five-star pool.** Note also [AppMedia's standard selector guide](https://appmedia.jp/azurpromilia/80597518): it advises against choosing **ペイペイ (佩佩)** because she and her anima **修行中** come free from **小さな侠客育成**, and suggests players targeting Dec 17 [源千代](/en/characters/chiyo/) can hold the selector until after launch to check her pairing with [蘭香子 / Lanko](/en/characters/lanko/). See the [banner schedule and selector hold guide](/en/guides/banner-schedule/) for details.
+The official roster uses **夏儿**; the community article transcribes it as 夏尔. **佩佩 is in the official permanent five-star pool.** Per [AppMedia's December 18 standard selector guide](https://appmedia.jp/azurpromilia/80597518), continue avoiding **ペイペイ (佩佩)** because she and her anima **修行中** come free from **小さな侠客育成**; now that [源千代 (Gen Chiyo)](/en/characters/chiyo/) is live, **[蘭香子 / Lanko](/en/characters/lanko/)** is the #1 selector pick for Chiyo owners (compare [Luruka](/en/characters/luruka/) for 0-dupe CRIT needs). See the [banner schedule](/en/guides/banner-schedule/) for live Jan 5 dates.
 
 ## Beginner guarantee: 24 tickets for 30 observations
 

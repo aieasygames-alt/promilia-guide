@@ -134,7 +134,7 @@ test('Phase 3 multi-dimensional catalog views, region focus bar, and starlight d
   await expect(regionBar).toBeVisible();
   await regionBar.locator('[data-region-btn="cn"]').click();
   await expect(regionBar.locator('[data-region-focus-status]')).not.toBeEmpty();
-  await expect(page.locator('h2[id*="12月活动期限"]')).toBeVisible();
+  await expect(page.locator('h2[id*="12月与1月活动期限"]')).toBeVisible();
   await expect(page.locator('h2[id*="日服首期活动"]')).not.toBeVisible();
   await regionBar.locator('[data-region-btn="all"]').click();
   await expect(regionBar.locator('[data-region-focus-status]')).toBeEmpty();

@@ -11,12 +11,12 @@ for (const locale of ['zh-hans', 'ja', 'en']) {
       await index.locator(`[data-character-guide="${id}"] a[href="${href}"]`).click();
       if (locale === 'en') {
         await expect(page.locator('html')).toHaveAttribute('lang', 'en');
-        if (id !== 'chiyo') await expect(page.locator('#rotation')).toBeVisible();
+        await expect(page.locator('#rotation')).toBeVisible();
         if (id === 'protagonist') await expect(page.locator('#equipment')).toBeVisible();
         if (id === 'charle') await expect(page.locator('#kibo-royle')).toBeVisible();
         if (id === 'cathbelle') await expect(page.locator('#equipment')).toBeVisible();
         if (id === 'lanko') await expect(page.locator('#rotation')).toBeVisible();
-        if (id === 'chiyo') { await expect(page.locator('#schedule')).toBeVisible(); await expect(page.locator('#selector-prep')).toBeVisible(); }
+        if (id === 'chiyo') { await expect(page.locator('#equipment')).toBeVisible(); await expect(page.locator('#schedule')).toBeVisible(); await expect(page.locator('#selector-prep')).toBeVisible(); }
         if (id === 'terara') { await expect(page.locator('#rotation')).toBeVisible(); await expect(page.locator('#equipment')).toBeVisible(); }
         if (id === 'abby') { await expect(page.locator('#equipment')).toContainText('隙をつく影'); await expect(page.locator('[data-entity-cv]')).toContainText('長縄まりあ'); }
         if (id === 'luruka') { await expect(page.locator('#equipment')).toContainText('慈悲の光'); await expect(page.locator('[data-entity-cv]')).toContainText('指出毬亜'); }
@@ -29,7 +29,7 @@ for (const locale of ['zh-hans', 'ja', 'en']) {
         if (id === 'charle') await expect(page.locator('#kibo-royle')).toContainText('ロイレー');
         if (id === 'cathbelle') await expect(page.locator('#equipment')).toContainText('鋒砕き');
         if (id === 'lanko') await expect(page.locator('#rotation')).toContainText('木棺');
-        if (id === 'chiyo') { await expect(page.locator('#schedule')).toContainText('焔心を秘めし刀'); await expect(page.locator('#selector-prep')).toContainText('蘭香子'); }
+        if (id === 'chiyo') { await expect(page.locator('#rotation')).toBeVisible(); await expect(page.locator('#equipment')).toContainText('妖影斬り'); await expect(page.locator('#schedule')).toContainText('焔心を秘めし刀'); await expect(page.locator('#selector-prep')).toContainText('蘭香子'); }
         if (id === 'terara') { await expect(page.locator('#rotation')).toContainText('炎舞'); await expect(page.locator('#equipment')).toContainText('大空の調べ'); await expect(page.locator('[data-entity-cv]')).toContainText('ファイルーズあい'); }
         if (id === 'abby') { await expect(page.locator('#equipment')).toContainText('隙をつく影'); await expect(page.locator('[data-entity-cv]')).toContainText(/[长長][縄绳]/); }
         if (id === 'luruka') { await expect(page.locator('#equipment')).toContainText('慈悲の光'); await expect(page.locator('[data-entity-cv]')).toContainText(/指出/); }

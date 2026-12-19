@@ -59,7 +59,7 @@ export const entityWikiMeta: Record<string, WikiMeta> = {
     rarity: 5,
     elements: ['wind', 'light'],
     role: { 'zh-hans': '猛攻（EX输出）', ja: '猛攻（EXアタッカー）', en: 'Assailant / EX DPS' },
-    pool: { 'zh-hans': '首期限定（12/17 03:59 截止）', ja: '初回限定（12/17 04:59 終了）', en: 'First Limited (Ends Dec 17)' },
+    pool: { 'zh-hans': '首期限定（已于 12/17 截档）', ja: '第1弾限定（12/17 終了）', en: 'Launch Limited (Ended Dec 17)' },
     quickCards: [
       {
         label: { 'zh-hans': '推荐队伍', ja: '推奨編成例', en: 'Starter team' },
@@ -75,8 +75,8 @@ export const entityWikiMeta: Record<string, WikiMeta> = {
         value: { 'zh-hans': '蓄力／星極攒满100縁結び并消耗风光刻印', ja: '縁結び100到達と風・光の刻印消費', en: '100 縁結び & wind/light marks' },
       },
       {
-        label: { 'zh-hans': '下期对比', ja: '次回比較', en: 'Dec 17 check' },
-        value: { 'zh-hans': '对比 12/17 源千代与90抽保底继承', ja: '12/17 源千代予定と90回引き継ぎ確認', en: 'Compare with Dec 17 Gen Chiyo' },
+        label: { 'zh-hans': '当期对比', ja: '現行比較', en: 'Current check' },
+        value: { 'zh-hans': '对比当期源千代与90抽保底继承', ja: '開催中の源千代と90回引き継ぎ確認', en: 'Compare with live Gen Chiyo' },
         href: { 'zh-hans': '/zh-hans/guides/banner-schedule/', ja: '/ja/guides/banner-schedule/', en: '/en/guides/banner-schedule/' },
       },
     ],
@@ -247,8 +247,8 @@ export const entityWikiMeta: Record<string, WikiMeta> = {
         value: { 'zh-hans': '千朔の夢（暗伤叠层加全队攻击）', ja: '千朔の夢（闇攻撃で全体攻撃力上昇）', en: '千朔の夢 (team ATK on Dark)' },
       },
       {
-        label: { 'zh-hans': '12/17 关注点', ja: '12/17 注目点', en: 'Dec 17 synergy' },
-        value: { 'zh-hans': 'AppMedia 提示可作为 12/17 源千代暗队拼图', ja: '12/17 源千代（闇）候補として注目', en: 'Noted for Dec 17 Gen Chiyo prep' },
+        label: { 'zh-hans': '源千代暗队首选', ja: '源千代闇編成の筆頭', en: 'Top Gen Chiyo pair' },
+        value: { 'zh-hans': 'AppMedia 12/18 推荐源千代 1凸以上首选兰香子', ja: '1凸以上の源千代編成・恒常交換の最優先候補', en: 'Top standard selector for Gen Chiyo' },
         href: { 'zh-hans': '/zh-hans/characters/chiyo/', ja: '/ja/characters/chiyo/', en: '/en/characters/chiyo/' },
       },
     ],
@@ -256,27 +256,28 @@ export const entityWikiMeta: Record<string, WikiMeta> = {
   chiyo: {
     rarity: 5,
     elements: ['dark'],
-    role: { 'zh-hans': '爆発（官网暗属性展示）', ja: '爆発（中国本土公式表示）', en: 'Burst (Official CN Preview)' },
-    pool: { 'zh-hans': '12/17 预告「焔心を秘めし刀」（待官宣）', ja: '12/17予定「焔心を秘めし刀」（公式待ち）', en: 'Dec 17 Preview Schedule (Pending)' },
-    specialTag: { 'zh-hans': '12/17 伴生「妖影斬り」', ja: '12/17 限定アニマ「妖影斬り」', en: 'Dec 17 + 妖影斬り' },
+    role: { 'zh-hans': '爆发（暗属性主C · SS）', ja: '爆発（闇アタッカー・SS）', en: 'Burst (Dark DPS · SS)' },
+    pool: { 'zh-hans': '当期限定（12/17～1/5）', ja: '開催中限定（12/17〜1/5）', en: 'Active Limited (Dec 17–Jan 5)' },
+    specialTag: { 'zh-hans': 'SS 暗爆发 · 妖影斬り', ja: 'SS 闇爆発 · 妖影斬り', en: 'SS Dark · 妖影斬り' },
     quickCards: [
       {
-        label: { 'zh-hans': '预告档期与灵子', ja: '予定期間・アニマ', en: 'Preview banner & anima' },
-        value: { 'zh-hans': '12/17～1/5 · 伴生限定「妖影斬り」（80保底）', ja: '12/17〜1/5 · 限定アニマ「妖影斬り」（80天井）', en: 'Dec 17–Jan 5 · Companion 妖影斬り' },
+        label: { 'zh-hans': '当期档期与陪跑', ja: '開催期間・星4PU', en: 'Active banner & 4★' },
+        value: { 'zh-hans': '12/17～1/5 · 妖影斬り（80保底）· 陪跑诺诺/卡塔露', ja: '12/17〜1/5 · 妖影斬り · 星4PU：ノノ・カタル', en: 'Dec 17–Jan 5 · 妖影斬り · 4★ Nono/Katal' },
         href: { 'zh-hans': '/zh-hans/guides/banner-schedule/', ja: '/ja/guides/banner-schedule/', en: '/en/guides/banner-schedule/' },
       },
       {
-        label: { 'zh-hans': '11/20 直播机制预览', ja: '11/20生放送仕様', en: 'Nov 20 kit preview' },
-        value: { 'zh-hans': '鬼手协同・攒業火追击・闪避不断普攻连段', ja: '鬼手追撃・業火消費・回避でコンボ継続', en: '鬼手 + 業火 follow-ups, dodge keeps combo' },
-      },
-      {
-        label: { 'zh-hans': '常驻自选与配队', ja: '恒常交換・予想編成', en: 'Selector & team pairs' },
-        value: { 'zh-hans': '暂留50抽自选观望兰香子 / 姬瑟贝露', ja: '実装後の蘭香子・キャスベル相性待ち温存', en: 'Hold selector for Lanko / Cathbelle check' },
+        label: { 'zh-hans': '配队分流（0凸/1凸）', ja: '編成目安（無凸/1凸）', en: '0-dupe vs 1-dupe team' },
+        value: { 'zh-hans': '0凸配姬瑟贝露+璐璐卡；1凸+配姬瑟贝露+兰香子', ja: '無凸：キャスベル＋ルルカ ／ 1凸+：＋蘭香子', en: '0d: Cathbelle+Luruka / 1d+: +Lanko' },
         href: { 'zh-hans': '/zh-hans/characters/lanko/', ja: '/ja/characters/lanko/', en: '/en/characters/lanko/' },
       },
       {
-        label: { 'zh-hans': '尚待 12/17 核实', ja: '12/17 確認待ち', en: 'Pending Dec 17' },
-        value: { 'zh-hans': '技能倍率、维护时刻、国服池名与突破材料', ja: 'スキル倍率・メンテ時刻・育成素材・実戦評価', en: 'Multipliers, downtime hours & CN titles' },
+        label: { 'zh-hans': '装备与推荐奇波', ja: '推奨装備・キボ', en: 'Gear & Kibo' },
+        value: { 'zh-hans': '秘刃の破勢4件 · ナイトフォール ／ ネビュリオン', ja: '秘刃の破勢4セット · ナイトフォール／ネビュリオン', en: '秘刃の破勢 4-pc · Nightfall / Nebulion' },
+        href: { 'zh-hans': '/zh-hans/kibo/vespervamp/', ja: '/ja/kibo/vespervamp/', en: '/en/kibo/vespervamp/' },
+      },
+      {
+        label: { 'zh-hans': '1/2 凸关键节点', ja: 'おすすめ凸（1・2凸）', en: 'Key dupes (1 & 2)' },
+        value: { 'zh-hans': '1凸业火暴击率+30%；2凸满蓄+1暗印且倍率+100%', ja: '1凸会心率+30%・2凸最大チャージ強化', en: 'D1 +30% CRIT / D2 +1 mark & +100% mult' },
       },
     ],
   },
