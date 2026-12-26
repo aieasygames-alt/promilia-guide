@@ -7,7 +7,7 @@ title: "アズプロ キボ攻略｜珍種のキボ・モルフォーレ鞍・�
 description: "アズールプロミリアのキボ攻略。珍種のキボ（モフリーネ）の地図検索、セレーシャ／アマルテイアの週枠、モルフォーレ（森彩灵蝶）の捕獲・鞍製作、潜能訓練の交換先を地域別に案内。"
 author: Promilia Guide 編集部
 publishedAt: "2026-11-21"
-updatedAt: "2026-12-19"
+updatedAt: "2026-12-26"
 gameVersion: 正式サービス版
 gameRegion: 日本・中国本土、韓国・繁体字版の投稿は別記
 verification: editorial
@@ -60,7 +60,8 @@ sourceRefs:
   - jp-appmedia-kokuhakumuan-2026-12-19
   - jp-appmedia-mukakyubi-2026-12-19
   - jp-appmedia-giganshaura-2026-12-19
-sourceRevision: 24
+  - jp-appmedia-starlight-shop-2026-12-26
+sourceRevision: 25
 translationStatus: published
 aliases:
   - キボ厳選
@@ -93,6 +94,8 @@ related:
 order: 13
 minutes: 15
 revisions:
+  - date: "2026-12-26"
+    note: "潜在能力訓練の解放条件（星識Lv.20以上・同種厳選・進化前確認）および先天/後天因子・閃光因子維持の注意点を追記。"
   - date: "2026-12-19"
     note: "主力戦闘キボ5体（ネビュリオン・獄鬼面・黒白無安・夢華の九尾・ギガンシャウラ）の個別ガイドリンクを追加。"
   - date: "2026-12-16"
@@ -167,10 +170,12 @@ claimRevisions:
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
   jp-preregister-benefits: 1
-translatedFromRevision: 24
+translatedFromRevision: 25
 reviewer: "Codex (December 8 content update; editorial and translation checks; no independent gameplay or human language review)"
-reviewedAt: "2026-12-19"
+reviewedAt: "2026-12-26"
 readerUpdates:
+  - date: "2026-12-26"
+    note: "「潜在能力訓練・因子入れ替え注意点」節を追加（星識Lv.20条件、進化前の能力比較、閃光因子の維持、源金の実の活用）。"
   - date: "2026-12-19"
     note: "主力戦闘キボ5体（ネビュリオン・獄鬼面・黒白無安・夢華の九尾・ギガンシャウラ）の個別攻略ページへのリンクを追加しました。"
   - date: "2026-12-19"
@@ -488,6 +493,16 @@ readerUpdates:
 - [黒白無安（No.123）](/ja/kibo/kokuhakumuan/)：フリス捕獲／小黒小白Lv.60進化。全体会心率+9.5%と闇の刻印。
 - [夢華の九尾（No.183）](/ja/kibo/mukakyubi/)：青華の幼狐→綺華の霊狐→Lv.60進化。火の刻印と「縁」9層支援。
 - [ギガンシャウラ（No.162）](/ja/kibo/giganshaura/)：芽吹の谷捕獲／百戦錬磨の栄章進化。陸上速度690〜907と地属性爆発。
+
+<span id="potential-training-rules"></span>
+### 潜在能力訓練・因子の入れ替え注意点
+
+[AppMedia 12月18日のキボ育成ガイド](https://appmedia.jp/azurpromilia/80588704)および[星灯り交換所](https://appmedia.jp/azurpromilia/80606485)に基づき、強化で損をしないための要点をまとめました。
+
+- **星識Lv.20解放と同種相手の確保**：潜在能力訓練は **星識レベル20以上** で解放され、同じ種類で能力の高い個体を相手にして伸ばします。**重複個体を整理する前に潜在能力を確認**し、出現が限られるボス／希少キボは**必要潜在を確認する前に早まって進化させない**のが安全です。
+- **よく使う能力から優先投資**：訓練用の実は限りがあるため、役割で参照するステータスから優先し、全項目の最大値狙いを序盤から無理に行う必要はありません。
+- **先天因子・後天因子と「閃光因子」の維持**：スタミナ消費コンテンツでの因子変異で枠が埋まった場合、**「閃光因子」など残したい効果が入れ替え対象になったら必ず「元の因子を維持」**を選びます。狙った金因子を付けたいときは `星灯り交換所` の **`源金の実`**（1,000個・上限1）など因子の実を活用しましょう。
+- **源脈突破の回響集め**：同種キボのスターリンク成功時や図鑑の調査報酬から集まるため、主力と同種の個体を見かけたら捕獲しておくと効率的です。
 
 ## どのキボを使う？目的から選ぶ
 

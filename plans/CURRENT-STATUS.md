@@ -1,5 +1,13 @@
 # 当前交付状态
 
+## 2026-12-26 v1.5.0 年末双节点与热搜痛点补缺包（本地验收通过，发布上线）
+
+依据 2026-12-26 直接抓取核对的 AppMedia 活动/商店攻略（`src/data/sources.json` 新增 3 条 `2026-12-26` 已核验来源：`jp-appmedia-hanai-event-2026-12-26`、`jp-appmedia-starlight-shop-2026-12-26`、`jp-appmedia-shuryo-event-2026-12-26`，未改动任何既有来源的 `checkedAt`），完成 `v1.5.0` 年末双节点与高热痛点补缺：
+- **12/31 + 1/5 双截止倒计时**：在 [banner-schedule.json](file:///Users/robert/Documents/AzurPromilia/src/data/banner-schedule.json)、[WikiHomeDashboard.astro](file:///Users/robert/Documents/AzurPromilia/src/components/WikiHomeDashboard.astro) 与 [BannerSchedule.astro](file:///Users/robert/Documents/AzurPromilia/src/components/BannerSchedule.astro) 新增 `dec31-web-events`（巢穴探索与日服「キボキャンプ大作戦」12/31 截止），同步保留 `1/5` 源千代/花逢ひ/星灯り交換所/游记截止。
+- **五大核心三语指南深化（15 篇，保持原 `title`/`description` 不变）**：`resources.md`（rev `24→25`，新增 `#hanai-endings`：`花逢ひ` 全 5 结局 S=800 条件、`星灯り交換所` 兑换优先级与 `青華の幼狐 → 梦华九尾` 内链、`刃鳴散る！狩猟の祭典` 3 条要点、Ver.1.1 同步至 `12/26` 未官宣）；`banner-schedule.md`（rev `4→5`，刷新 `#jan5-checklist` 并显式标出日服 12/11 致歉五星自选 `旅仲間の誘い・星輝`）；`kibo-guide.md`（rev `24→25`，新增 `#potential-training-rules` 星识 Lv.20+ 潜能陪练防早进化与 `閃光因子` 保留避坑）；`combat.md`（rev `13→14`，新增 `#abyss-dual-teams` `汐变圜影` 双队备战与无敌帧爆发时机）；`home.md`（rev `14→15`，补记 12/17 维护制粉所上限 `500`/槽、`2,000` 合计与 `ポポクッキー（小）` 调整）。
+- **FAQ、术语表与更新日志同步**：`faq.json`（`38→41`）与 `english-faq.json`（`45→48`）新增 `hanai-five-endings`、`kibo-potential-sparring`、`abyss-reset-teams`；`terms.json` 扩至 **`52` 项**；`site-updates.json` 顶部新增 `2026-12-26` `v1.5.0` 条目。
+- **测试与本地全量验收**：更新 4 个测试文件；`content:status`（`60/60` 可发布，`0` 待审／待同步，来源 `186/190` 已核验，事实 `40/43` 已核验）、`content:coverage`（三语 `publishedPracticalEntityDetails: 34`，`questions: 41/41/48`）、`astro check`（`0 errors`、`0 warnings`）、单元测试 `81/81`（含 `site-verification.test.mjs` `7/7`）、Playwright **`232/232`**、`build:release`（生产模式 `203` HTML 页、Pagefind `3` 语种 / `187` 页 / `58002` 词）、`FAQPage` JSON-LD 校验（`41`/`41`/`48`）、`audit:copy`（`passed: true`，`failed: []`）。
+
 ## 2026-12-19 v1.4.0 内容扩展包（P2，本地验收通过，发布上线）
 
 依据 2026-12-19 直接抓取核对的 AppMedia 个体页面（`src/data/sources.json` 新增 5 条 `2026-12-19` 已核验来源：`jp-appmedia-nebulion-2026-12-19`、`jp-appmedia-gokukimen-2026-12-19`、`jp-appmedia-kokuhakumuan-2026-12-19`、`jp-appmedia-mukakyubi-2026-12-19`、`jp-appmedia-giganshaura-2026-12-19`，未改动任何既有来源的 `checkedAt`），完成 P2 内容扩展包：

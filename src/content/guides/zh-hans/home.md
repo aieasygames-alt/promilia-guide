@@ -7,7 +7,7 @@ title: 蓝色星原家园进阶攻略：心得解锁、种田、订单加工与�
 description: 家园配方锁住、有种子却不种、订单材料不会做？按心得解锁、开地派遣、加工交单、行情和家园币购物梳理公测生产路线，附地区菜单对照。
 author: Promilia Guide 编辑部
 publishedAt: "2026-11-21"
-updatedAt: "2026-12-19"
+updatedAt: "2026-12-26"
 gameVersion: 公测正式版
 gameRegion: 中国大陆、日本；韩语／繁中社区记录分区说明
 verification: editorial
@@ -32,7 +32,8 @@ sourceRefs:
   - jp-appmedia-farm-expand-2026-12-19
   - jp-appmedia-farm-level-2026-12-19
   - jp-appmedia-farm-soil-2026-12-19
-sourceRevision: 14
+  - jp-appmedia-maintenance-2026-12-18
+sourceRevision: 15
 translationStatus: published
 aliases:
   - 农园扩建
@@ -54,6 +55,8 @@ related:
 order: 12
 minutes: 17
 revisions:
+  - date: "2026-12-26"
+    note: "补充日服 12/17 维护家园调整：制粉所加工上限提升至单槽 500／合计 2,000 及「ポポクッキー（小）」饱食度回复调整。"
   - date: "2026-12-16"
     note: "补充农园采掘设施与装备制作矿石「黄玉」说明，并新增按战斗、捕宠、喂食、赚币划分的料理制作与推荐速查。"
   - date: "2026-12-09"
@@ -93,8 +96,10 @@ claimRevisions:
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
 reviewer: "Codex (editorial and translation checks under standing authorization; no independent gameplay or human language review)"
-reviewedAt: "2026-12-19"
+reviewedAt: "2026-12-26"
 readerUpdates:
+  - date: "2026-12-26"
+    note: "在农园扩建与升级节补记日服 12/17 维护改动：制粉所上限提至单槽 500 / 合计 2,000 与ポポクッキー（小）饱食度调整。"
   - date: "2026-12-19"
     note: "新增农园扩建条件与「農園拡張許可」流程、农园等级高效提升（纤维作物零经验避坑）及 Lv.18 沃土果树解锁说明。"
   - date: "2026-12-16"
@@ -336,6 +341,7 @@ TapTap玩家雅中林阁的[11月26日家园1–15级规划](https://www.taptap.
    - **全量铺设资源设施＋批量回收**：把当前能做的果树园、采矿场等设施全部摆出并派驻奇波，定期在「菜单 → 農園本部」一键回收即可拿农园经验（仓库不会溢出）。
    - **若自动耕作停摆**：依次排查「精密派遣」专职岗位、畑小屋种子仓库库存，以及「キボの食堂」食材余量。升级农园可提高设施上限、派遣槽位、食堂料理格与可开发面积。
 3. **沃土（`沃土`）与果树种植**：**农园 Lv.18** 解锁「農園の沃土」（初始 **4 格**），之后**每升 4 级农园增加 4 格上限**（下一节点为 Lv.22）。无法种在普通田地里的 **1×1 果树**（如「星満の果樹」）必须种植在沃土上。
+4. **12/17 日服维护家园便利调整**：日服官方在 12 月 17 日维护后将 **制粉所（`製粉所`）加工上限** 提升至 **单槽 500 个、全槽合计 2,000 个**，并调整了各品质「ポポクッキー（小）」的奇波饱食度回复量；其他区服具体数值请以游戏内界面为准。
 
 ## 农园采掘设施与矿石素材（黄玉等装备制作材料）
 

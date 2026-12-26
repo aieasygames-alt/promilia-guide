@@ -98,6 +98,21 @@
   ],
   "decemberDeadlines": [
     {
+      "id": "dec31-web-events",
+      "date": "2026-12-31",
+      "endIso": "2026-12-31T12:00:00+08:00",
+      "title": {
+        "zh-hans": "巢穴探索与日服「キボキャンプ大作戦」网页活动截止",
+        "ja": "巣穴探索＆Web企画「キボキャンプ大作戦」終了",
+        "en": "Nest Exploration & JP Web Event キボキャンプ大作戦 Cutoff"
+      },
+      "deadline": {
+        "zh-hans": "2026-12-31 12:00 (UTC+8) ／ 日服 13:00 (JST)（网页活动至 12/31）",
+        "ja": "2026年12月31日 13:00 (JST)（キボキャンプ大作戦も 12/31 終了）",
+        "en": "Dec 31, 2026 12:00 UTC+8 / 13:00 JST (web event ends Dec 31)"
+      }
+    },
+    {
       "id": "chiyo-phase-end",
       "date": "2027-01-05",
       "endIso": "2027-01-05T03:59:00+08:00",
@@ -117,9 +132,9 @@
       "date": "2027-01-05",
       "endIso": "2027-01-05T03:59:00+08:00",
       "title": {
-        "zh-hans": "游记（国服）、花逢ひ（日服）、十连感谢礼与12/14朝露装扮",
-        "ja": "花逢ひの縁契りて・感謝10連・12/14朝露配布・中国本土游记",
-        "en": "Story Event 花逢ひ, CN Pass, 10-Pull Mail & Dec 14 Login Outfits"
+        "zh-hans": "游记（国服）、花逢ひ/星灯交换所/刃鸣狩猎（日服）、十连感谢礼与朝露装扮",
+        "ja": "花逢ひの縁契りて・星灯り交換所・刃鳴散る！狩猟の祭典・感謝10連・朝露配布・游记",
+        "en": "Story Events 花逢ひ / 刃鳴散る, 星灯り交換所, CN Pass & Dec 14 Outfits"
       },
       "deadline": {
         "zh-hans": "2027-01-05 03:59 (UTC+8) / 04:59 (JST) / 维护前",

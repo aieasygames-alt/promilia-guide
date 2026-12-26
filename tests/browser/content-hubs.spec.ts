@@ -12,7 +12,7 @@ test('bilingual database and FAQ connect actual profiles, answers and guides on 
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
     await page.goto(`/${locale}/faq/#q-home-unlock`);
     await expect(page.locator('#q-home-unlock')).toHaveAttribute('open', '');
-    await expect(page.locator('[data-faq-id]')).toHaveCount(38);
+    await expect(page.locator('[data-faq-id]')).toHaveCount(41);
     await expect(page.locator('[data-answer-current="false"]')).toHaveCount(0);
     await expect(page.locator('#q-pvp')).toContainText(locale === 'ja' ? '未確認' : '尚不能确认');
     await expect(page.locator('#q-home-unlock')).toContainText(locale === 'ja' ? '未確認' : '尚未确认');

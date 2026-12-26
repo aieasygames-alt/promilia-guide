@@ -7,7 +7,7 @@ title: "蓝色星原奇波攻略：森彩灵蝶捕获、鞍具与潜能培养"
 description: "森彩灵蝶在哪抓、抓到为什么不能飞？按公测作者原图整理雾叶密林捕获、珍贵的星结卡、工作台鞍具和轮盘装备步骤，附潜能补给与活动领取。"
 author: Promilia Guide 编辑部
 publishedAt: "2026-11-21"
-updatedAt: "2026-12-19"
+updatedAt: "2026-12-26"
 gameVersion: 公测正式版
 gameRegion: 中国大陆、日本；韩语／繁中社区记录分区说明
 verification: editorial
@@ -60,7 +60,8 @@ sourceRefs:
   - jp-appmedia-kokuhakumuan-2026-12-19
   - jp-appmedia-mukakyubi-2026-12-19
   - jp-appmedia-giganshaura-2026-12-19
-sourceRevision: 24
+  - jp-appmedia-starlight-shop-2026-12-26
+sourceRevision: 25
 translationStatus: published
 aliases:
   - 奇波资质
@@ -92,6 +93,8 @@ related:
 order: 13
 minutes: 15
 revisions:
+  - date: "2026-12-26"
+    note: "新增奇波潜能陪练（星识 Lv.20+、同阶保留防早进化）与先天/后天因子保留（闪光因子/源金の実）避坑专题。"
   - date: "2026-12-19"
     note: "补充ネビュリオン、狱鬼面、黑白无安、梦华九尾、ギガンシャウラ五只主力战斗奇波独立攻略入口。"
   - date: "2026-12-16"
@@ -161,8 +164,10 @@ claimRevisions:
   jp-store-home-kibo-overview: 1
   jp-preregister-benefits: 1
 reviewer: "Codex (December 9 content update; editorial and translation checks; no independent gameplay or human language review)"
-reviewedAt: "2026-12-19"
+reviewedAt: "2026-12-26"
 readerUpdates:
+  - date: "2026-12-26"
+    note: "新增「奇波潜能陪练与因子保留避坑」节：标明星识 Lv.20 解锁门槛、避免过早进化、闪光因子保留及源金の実来源。"
   - date: "2026-12-19"
     note: "新增ネビュリオン、狱鬼面、黑白无安、梦华九尾、ギガンシャウラ五只主力战斗奇波的直达攻略链接。"
   - date: "2026-12-19"
@@ -473,6 +478,16 @@ readerUpdates:
 - [黑白无安（No.123）](/zh-hans/kibo/kokuhakumuan/)：弗利斯捕获或小黒小白 Lv.60 进化，全队常驻暴击率 +9.5% 与暗刻印。
 - [梦华九尾（No.183）](/zh-hans/kibo/mukakyubi/)：青華の幼狐→Lv.40綺華の霊狐→Lv.60进化，火刻印供给与「縁」9 层火伤增益。
 - [ギガンシャウラ（No.162）](/zh-hans/kibo/giganshaura/)：芽吹の谷捕获或「百戦錬磨の栄章」进化，陆行速度 690–907 与地系爆发。
+
+<span id="potential-training-rules"></span>
+### 奇波潜能陪练（潜在能力訓練）与因子保留避坑
+
+结合日本 [AppMedia 12 月 18 日奇波养成指南](https://appmedia.jp/azurpromilia/80588704)与 12 月 26 日核对的[星灯り交換所](https://appmedia.jp/azurpromilia/80606485)资料，在投入潜能与因子资源前先避开以下常见误区：
+
+- **星识 Lv.20 解锁与同种同阶陪练**：潜能训练（`潜在能力訓練`）需 **星識 Lv.20 及以上** 开放，训练时会选用同种类且目标属性更高的奇波作为陪练对象。**批量放生重复个体前先比较潜能面板**；面对每日刷新有限的首领／稀有奇波，**在确定潜能需求前不要急着提前进化**（避免后续难以补齐同阶陪练个体）。
+- **只拉实战用到的核心属性**：潜能训练补给属于稀缺周限资源，优先点主力战斗奇波真正吃到的攻击／生命／防御／EX 词条，不必强行把每只奇波所有维度都拉满。
+- **先天因子 vs 后天因子与 `閃光因子` 保留**：携带待养奇波消耗体力出战有概率触发因子变异。**因子槽位已满时，若弹窗提示替换目标为 `閃光因子` 等稀缺词条，务必选择维持原因子**；需要定向补金色词条时，可使用活动商店（如 `星灯り交換所` 的 **`源金の実`**，1,000 `流光の欠片` ×1）等途径获取的因子果实。
+- **源脉突破回响**：主要通过捕获（星结）同种类奇波与领取图鉴调查奖励获取，建议平时路过常用主力同种时顺手捕获积累。
 
 ## 选哪只奇波：先看你需要的用途
 

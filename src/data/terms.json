@@ -1051,5 +1051,92 @@
       "ja": "陸上速度690〜907の地属性マウント兼アタッカー。地攻撃バフと最大1995.3%の地ダメ爆発。",
       "en": "Earth land mount (690–907 speed) with Earth ATK buff and 1995.3% AoE slam for Peipei/Nono comps."
     }
+  },
+  {
+    "id": "xibian-huanying",
+    "zh": "汐变圜影（日渡尘影轮替高难）",
+    "ja": "汐变圜影（中国本土・周期高難度）",
+    "jaStatus": "pending",
+    "en": "汐变圜影 (Rotating Endgame)",
+    "nameStatus": "editorial",
+    "aliases": [
+      "汐变圜影",
+      "日渡尘影",
+      "塑流圜影",
+      "恒溯圜影",
+      "圜影遗响"
+    ],
+    "sourceRefs": [
+      "cn-ridu-rules-2026-12-05"
+    ],
+    "note": {
+      "zh-hans": "国服「日渡尘影」常驻前置通关后解锁的双队轮替高难，周期重置敌人、圜影遗响环境加成与集星奖励。",
+      "ja": "中国本土版「日渡尘影」の常設前置クリア後に解放される2編成の周期更新コンテンツ。",
+      "en": "China’s rotating two-team endgame unlocked after clearing 塑流圜影 and 恒溯圜影 inside 日渡尘影."
+    }
+  },
+  {
+    "id": "hanai-event",
+    "zh": "花逢ひの縁契りて（日服首期剧情活动）",
+    "ja": "花逢ひの縁契りて",
+    "jaStatus": "verified",
+    "en": "花逢ひの縁契りて (Bonds Sworn in Blossom)",
+    "nameStatus": "editorial",
+    "aliases": [
+      "花逢ひの縁契りて",
+      "花逢ひ",
+      "Bonds Sworn in Blossom"
+    ],
+    "sourceRefs": [
+      "jp-appmedia-hanai-event-2026-12-26"
+    ],
+    "note": {
+      "zh-hans": "日服开放至 2027-01-05 04:59 JST 的培育向剧情活动，含 5 种结局（S 级 800 分门槛）及真结局「根絶」。",
+      "ja": "2027年1月5日04:59まで開催の育成イベント。勇気・結縁・洞察・法力S（800）で全5結末を解放。",
+      "en": "Japan story-training event running through Jan 5, 2027 with 5 endings unlocked at S rank (800 stats)."
+    }
+  },
+  {
+    "id": "starlight-exchange",
+    "zh": "星灯り交換所（花逢ひ活动商店）",
+    "ja": "星灯り交換所",
+    "jaStatus": "verified",
+    "en": "星灯り交換所 (Event Exchange Shop)",
+    "nameStatus": "editorial",
+    "aliases": [
+      "星灯り交換所",
+      "流光の欠片",
+      "源金の実"
+    ],
+    "sourceRefs": [
+      "jp-appmedia-starlight-shop-2026-12-26"
+    ],
+    "note": {
+      "zh-hans": "解锁弗利斯后从「花逢ひ」进入的活动商店，用「流光の欠片」兑换無垢な痕跡、幻彩のステラカード、源金の実与凪いだ一日等。",
+      "ja": "フリス解放後に「花逢ひ」から開ける交換所。「流光の欠片」で無垢な痕跡・幻彩ステラカード・源金の実等を交換。",
+      "en": "Event shop unlocked via 花逢ひ after reaching フリス; exchanges 流光の欠片 for pulls, capture cards, and 源金の実."
+    }
+  },
+  {
+    "id": "kibo-potential-training",
+    "zh": "奇波潜能训练（潜在能力訓練）",
+    "ja": "潜在能力訓練",
+    "jaStatus": "verified",
+    "en": "Kibo Potential Training (潜在能力訓練)",
+    "nameStatus": "editorial",
+    "aliases": [
+      "潜能训练",
+      "奇波潜能陪练",
+      "潜在能力訓練",
+      "閃光因子"
+    ],
+    "sourceRefs": [
+      "jp-appmedia-kibo-training-2026-12-19"
+    ],
+    "note": {
+      "zh-hans": "星識 Lv.20+ 开放的潜能提升机制，需使用同种且目标属性更高的个体作为陪练，进化前建议先确认潜能规划。",
+      "ja": "星識Lv.20以上で解放される育成機能。同種で能力の高い個体を相手にして伸ばすため、整理・進化前の確認が重要。",
+      "en": "Unlocked at Star-Sense Lv.20+; trains potential using higher-potential individuals of the same species."
+    }
   }
 ]

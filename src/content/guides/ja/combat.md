@@ -7,7 +7,7 @@ title: "アズプロ小玉の編成・装備ガイド｜大空の調べ・キボ
 description: "日本向け塗山小玉のおすすめ装備（大空の調べ4セット）、花ノ舞・代用アニマ、主人公＋メイプル編成と装備の入手・製作・継承手順を整理。中国本土の編成例は分けて掲載。"
 author: "Promilia Guide 編集部"
 publishedAt: "2026-11-14"
-updatedAt: "2026-12-12"
+updatedAt: "2026-12-26"
 gameVersion: "正式サービス版"
 gameRegion: "日本向け・中国本土の編成案を分けて掲載、繁体字版の素材例は別記"
 verification: "editorial"
@@ -36,15 +36,19 @@ sourceRefs:
   - cn-standard-character-pool-2026-11-26
   - tc-community-weekly-materials-2026-11-28
   - tc-community-map-travel-2026-11-28
-sourceRevision: 13
+  - cn-ridu-rules-2026-12-05
+  - jp-appmedia-tier-list-2026-12-19
+sourceRevision: 14
 translationStatus: "published"
 reviewer: "Codex (December 9 authorized implementation; editorial and translation checks, no independent gameplay or human language review)"
-reviewedAt: "2026-12-09"
+reviewedAt: "2026-12-26"
 aliases: [ "蓝色星原", "藍色星原", "Azur Promilia", "azurpromilia", "azure promilia", "azur promillia", "アズールプロミリア" ]
 related: [ "equipment", "reroll", "banner-rules", "getting-started" ]
 order: 7
 minutes: 15
 revisions:
+  - date: "2026-12-26"
+    note: "中国本土の高難度ローテーション「日渡尘影・汐变圜影」の2編成配分・無敵時間対策・主力投資の比較視点を追記。"
   - date: "2026-12-12"
     note: "塗山小玉のおすすめ装備（大空の調べ）・代用アニマと個別ガイドへの導線を冒頭に整理しました。"
   - date: "2026-12-09"
@@ -88,8 +92,10 @@ checklist:
     text: 必要なリソース・クールダウン・状態条件を確認する
   - id: performance
     text: コマ落ちや強制終了がある場合は動作環境ガイドを読む
-translatedFromRevision: 13
+translatedFromRevision: 14
 readerUpdates:
+  - date: "2026-12-26"
+    note: "高難度「汐变圜影」の2編成対策節を追加し、周期更新時の編成配分や投資優先度の見直しポイントを整理しました。"
   - date: "2026-12-12"
     note: "塗山小玉のおすすめ装備（大空の調べ）・代用アニマと個別ガイドへの導線を冒頭に整理しました。"
   - date: "2026-12-09"
@@ -272,6 +278,18 @@ readerUpdates:
 現在のゲーム内チュートリアルとスキル説明を参照してください。**対象、発動条件、消費、持続時間、クールダウン**を読むと、今のステージで使う際の条件を把握できます。
 
 人物紹介の職業や性格だけでは、回復役・攻撃役などの性能は決まりません。演出の色だけで元素反応を判断することも避けましょう。当サイトには正式版の完全な元素表や倍率表はありません。過去のテスト版の攻略は、バージョンを確認してから利用してください。
+
+<span id="abyss-dual-teams"></span>
+## 高難度ローテーション「日渡尘影・汐变圜影」2編成対策
+
+中国本土版で常設前置「塑流圜影」「恒溯圜影」クリア後に解放される **「汐变圜影」**（ルール詳細は[特典・日渡尘影まとめ](/ja/guides/resources/)）は **2編成** が必要で、周期リセットのたびに敵構成・環境バフ「圜影遗响」・星報酬が更新されます。
+
+| チェック項目 | 対策のポイント |
+| --- | --- |
+| **2編成のバランス配分** | 主力・破壊・回復を片側に集中させないこと。例：片側を[源千代](/ja/characters/chiyo/)闇編成、もう片側を[塗山小玉](/ja/characters/xiaoyu/)・[ルビーナ](/ja/characters/rubina/)・[シャル](/ja/characters/charle/)編成に分ける（[おすすめ6編成](/ja/guides/tier-list/)） |
+| **当期の「圜影遗响」を確認** | 前期の編成をそのまま流用せず、ステージ別の敵属性と環境バフに合わせて編成を選ぶ |
+| **移動・無敵時間と爆発タイミング** | 移動や無敵が長いボスでは、ブレイク前を通常・スキルでつなぎ、体勢崩し後に星極と主力キボ（[ギガンシャウラ](/ja/kibo/giganshaura/)・[獄鬼面](/ja/kibo/gokukimen/)等）を合わせる |
+| **育成投資の見極め** | 素材が限られる間は汎用性の高いSS評価主力（源千代・塗山小玉・ルビーナ）を優先し、ブレイク特化型（シャル等）は相方サポーターとセットで計画する |
 
 ## 条件を満たしても動かない場合
 

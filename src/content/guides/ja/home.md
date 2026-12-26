@@ -7,7 +7,7 @@ title: アズールプロミリア農園攻略｜レシピ解放・栽培・注�
 description: レシピが開かない、種があるのに育たない、注文を作れないときに。繁体字版の開拓ルートを参考に、解放条件・畑・加工・相場・通貨の使い方を整理。
 author: Promilia Guide 編集部
 publishedAt: "2026-11-21"
-updatedAt: "2026-12-19"
+updatedAt: "2026-12-26"
 gameVersion: 正式サービス版
 gameRegion: 日本・中国本土、韓国・繁体字版の投稿は別記
 verification: editorial
@@ -32,7 +32,8 @@ sourceRefs:
   - jp-appmedia-farm-expand-2026-12-19
   - jp-appmedia-farm-level-2026-12-19
   - jp-appmedia-farm-soil-2026-12-19
-sourceRevision: 14
+  - jp-appmedia-maintenance-2026-12-18
+sourceRevision: 15
 translationStatus: published
 aliases:
   - 農園拡張
@@ -57,6 +58,8 @@ related:
 order: 12
 minutes: 17
 revisions:
+  - date: "2026-12-26"
+    note: "12月17日メンテナンスの農園調整（製粉所加工上限1枠500／合計2,000、ポポクッキー（小）満腹度回復量調整）を追記。"
   - date: "2026-12-16"
     note: "農園の採掘施設で入手できる装備素材「黄玉」の解説と、調理鍋・調理場の作り方および戦闘・捕獲・金策別の料理用途まとめを追記。"
   - date: "2026-12-09"
@@ -95,10 +98,12 @@ claimRevisions:
   cn-rewards-conditions: 1
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
-translatedFromRevision: 14
+translatedFromRevision: 15
 reviewer: "Codex (editorial and translation checks under standing authorization; no independent gameplay or human language review)"
-reviewedAt: "2026-12-19"
+reviewedAt: "2026-12-26"
 readerUpdates:
+  - date: "2026-12-26"
+    note: "12/17メンテの製粉所上限引き上げ（1枠500／合計2,000）およびポポクッキー（小）満腹度調整を追記しました。"
   - date: "2026-12-19"
     note: "農園拡張（星辰Lv.20・輝くコイン10万）・農園レベル上げ（繊維作物の経験値注意・自動化確認）・沃土（農園Lv.18解放）を追加しました。"
   - date: "2026-12-16"
@@ -338,6 +343,7 @@ TapTapの雅中林阁による[11月26日の農園1～15レベル計画](https:/
    - **資源設備の全設置＆本部一括回収**：果樹園や採鉱場など設置可能な設備を全て置いてキボを配置し、「メニュー→農園本部」で定期回収すると経験値を稼げます（倉庫溢れはありません）。
    - **作業停止時の確認点**：「精密派遣」での専業化、畑小屋の種倉庫、キボの食堂の食材不足を順に確認してください。農園Lv上昇で設備枠・派遣枠・食堂料理枠・拡張エリアが増えます。
 3. **沃土（よくど）と果樹栽培**：**農園Lv.18** で初期 **4枠** 解放され、以降 **4レベルごとに+4枠**（次はLv.22）。通常の畑に植えられない1×1の果樹（「星満の果樹」など）は沃土に植える必要があります。
+4. **12/17メンテでの農園快適化**：公式告知により、**「製粉所」の加工上限が1枠500個・全枠合計2,000個**に引き上げられ、全品質の「ポポクッキー（小）」によるキボ満腹度回復量も調整されました。
 
 ## 農園の採掘施設と「黄玉」など装備素材の集め方
 

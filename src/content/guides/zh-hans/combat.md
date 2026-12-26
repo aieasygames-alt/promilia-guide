@@ -7,7 +7,7 @@ title: "蓝色星原战斗与开荒配队：小玉奇波、灵子与装备"
 description: "小玉怎么配队、选灵子与装备？分别整理国服和日服来源，补刻印触发、替代选择、装备地下城奖励表、农园制作与继承流程。"
 author: "Promilia Guide 编辑部"
 publishedAt: "2026-11-14"
-updatedAt: "2026-12-09"
+updatedAt: "2026-12-26"
 gameVersion: "公测正式版"
 gameRegion: "中国大陆与日本向第三方攻略分别标注，繁中材料另列"
 verification: "editorial"
@@ -36,15 +36,19 @@ sourceRefs:
   - cn-standard-character-pool-2026-11-26
   - tc-community-weekly-materials-2026-11-28
   - tc-community-map-travel-2026-11-28
-sourceRevision: 13
+  - cn-ridu-rules-2026-12-05
+  - jp-appmedia-tier-list-2026-12-19
+sourceRevision: 14
 translationStatus: "published"
 reviewer: "Codex (December 9 authorized implementation; editorial and translation checks, no independent gameplay or human language review)"
-reviewedAt: "2026-12-06"
+reviewedAt: "2026-12-26"
 aliases: [ "蓝色星原", "藍色星原", "Azur Promilia", "azurpromilia", "azure promilia", "azur promillia", "アズールプロミリア" ]
 related: [ "equipment", "reroll", "banner-rules", "getting-started" ]
 order: 7
 minutes: 15
 revisions:
+  - date: "2026-12-26"
+    note: "新增高难轮替「日渡尘影 · 汐变圜影」双队备战、圜影遗响搭配、无敌帧爆发时机与主C投入对比。"
   - date: "2026-12-09"
     note: "接通主人公（星临者）、夏儿／シャル、姬瑟贝露／キャスベル与兰香子独立实用详情。"
   - date: "2026-12-06"
@@ -83,6 +87,8 @@ checklist:
   - id: performance
     text: 遇到卡顿或闪退时查看设备排查指南
 readerUpdates:
+  - date: "2026-12-26"
+    note: "新增「日渡尘影 · 汐变圜影」双队备战与环境应对节，帮助处理周期重置卡星与角色培养取舍。"
   - date: "2026-12-09"
     note: "补充主人公（星临者）、夏儿／シャル、姬瑟贝露／キャスベル与兰香子独立角色攻略链接。"
   - date: "2026-12-06"
@@ -255,6 +261,18 @@ readerUpdates:
 以当前客户端的技能说明和教程为准。查看技能时重点读**作用对象、触发条件、消耗、持续时间和冷却**；这些条件会影响技能在当前关卡能否发挥作用。
 
 官网人物简介中的职业或性格不等于战斗定位，演出颜色也不足以确定元素反应。本站尚无正式版完整元素表与倍率表；旧测试版攻略要先核对版本再使用。
+
+<span id="abyss-dual-teams"></span>
+## 高难轮替「日渡尘影 · 汐变圜影」双队备战与环境应对
+
+完成常驻前置「塑流圜影」「恒溯圜影」后解锁的轮替高难 **「汐变圜影」**（规则详见[资源与日渡尘影说明](/zh-hans/guides/resources/)）需要 **两支队伍** 挑战，且周期重置后会同步刷新敌方阵容、环境加成「圜影遗响」与集星奖励。
+
+| 备战检查项 | 实操建议 |
+| --- | --- |
+| **双队资源均衡分配** | 不要把所有主C、破韧与治疗挤在一队；例如一队以 [源千代](/zh-hans/characters/chiyo/) 暗系爆发为核心，二队搭 [涂山小玉](/zh-hans/characters/xiaoyu/) 风光队、[露比娜](/zh-hans/characters/rubina/) 火雷队或 [夏儿](/zh-hans/characters/charle/) 水系破刃队（参考[六套主流配队](/zh-hans/guides/tier-list/)） |
+| **贴合当期「圜影遗响」** | 编队前先读两间各自敌人属性与当期环境加成，再选择对应增伤／破韧／充能词条，避免只照抄上一期阵容 |
+| **避开无敌帧与乱跑轴** | 高难首领常带位移或无敌相位，先用普攻与常规技能压韧，等目标僵直或破韧窗口再交「星極」与主力奇波爆发（如[ギガンシャウラ](/zh-hans/kibo/giganshaura/)／[狱鬼面](/zh-hans/kibo/gokukimen/)） |
+| **客观评估投入回报** | 资源紧张时先投资跨环境泛用度高的 SS 主C（源千代／涂山小玉／露比娜）；依赖破韧窗口的单体特化角色（如夏儿）建议凑齐破韧与增伤搭档后再重投突破 |
 
 ## 排查后仍然异常
 

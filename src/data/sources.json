@@ -4910,5 +4910,83 @@
         "publisher": "AppMedia"
       }
     }
+  },
+  {
+    "id": "jp-appmedia-hanai-event-2026-12-26",
+    "title": "AppMedia：花逢ひの縁契りて 5种结局达成条件与培育攻略",
+    "url": "https://appmedia.jp/azurpromilia/80605399",
+    "kind": "community",
+    "publisher": "AppMedia",
+    "publishedAt": "2026-12-25",
+    "checkedAt": "2026-12-26",
+    "gameVersion": "公测后 / 2026-12-26核对",
+    "gameRegion": "日本版（第三方攻略）",
+    "status": "verified",
+    "excerpt": "花逢ひの縁契りての攻略とステータスの上げ方（2026-12-25 19:39更新）：3日・4日・5日の育成期間（1日育成3ターン＋巡り合わせ2ターン）。序盤はサポート仲間（折枝選択肢でモフリーネ）を増やしゲージ3本で「奇縁の導き」発動。5種エンディング条件：1周目「敵の退治」（俗世に身を投じるクリア）、2周目「狐拳」（勇気S=800）、3周目「縁解き」（結縁S=800）、4周目「陣破り」（洞察S=800）、5周目「根絶」（他4種達成＋法力S=800）。",
+    "note": "2026-12-26 核对 AppMedia 活动页：整理 3/4/5 天培育循环、早期优先加支援伙伴及全部 5 结局 S 级（800）解锁条件。",
+    "evidenceFile": "plans/CURRENT-STATUS.md",
+    "localized": {
+      "ja": {
+        "title": "AppMedia：花逢ひの縁契りて 全5エンディング条件・ステータス上げ方",
+        "note": "2026年12月26日確認。3・4・5日育成サイクル、序盤の仲間優先・奇縁の導き、勇気/結縁/洞察/法力S（800）の5結末条件を参照。"
+      },
+      "en": {
+        "title": "AppMedia: 花逢ひの縁契りて 5 ending conditions & stat training guide",
+        "note": "Source checked December 26, 2026. Covers the 3/4/5-day training loop, early support ally priority, and all 5 ending thresholds (S rank = 800).",
+        "publisher": "AppMedia"
+      }
+    }
+  },
+  {
+    "id": "jp-appmedia-starlight-shop-2026-12-26",
+    "title": "AppMedia：星灯り交換所 兑换优先级、流光の欠片与进入方式",
+    "url": "https://appmedia.jp/azurpromilia/80606485",
+    "kind": "community",
+    "publisher": "AppMedia",
+    "publishedAt": "2026-12-25",
+    "checkedAt": "2026-12-26",
+    "gameVersion": "公测后 / 2026-12-26核对",
+    "gameRegion": "日本版（第三方攻略）",
+    "status": "verified",
+    "excerpt": "星灯り交換所のおすすめ交換と入り方（2026-12-25 19:41更新）：都市国家フリス解放後「花逢ひの縁契りて」ショップから入場、「修行の旅跡」任務で「流光の欠片」を収集。優先交換：無垢な痕跡120×5（★★★★★）、幻彩のステラカード680×1（★★★★★）、源金の実1,000×1（★★★★☆・金色因子選択）、凪いだ一日1,000×1（★★★★☆・限定アニマ）、永耀の星辰・煌120×6（★★★★☆）、伝説の星祝ボックス60×10（★★★★☆）、青華の幼狐800×1（★★★☆☆・夢華の九尾進化前）。",
+    "note": "2026-12-26 核对 AppMedia 交换所指南：记录弗利斯解锁前置、流光の欠片与 7 项核心兑换优先级及限购价格。",
+    "evidenceFile": "plans/CURRENT-STATUS.md",
+    "localized": {
+      "ja": {
+        "title": "AppMedia：星灯り交換所のおすすめ交換レートと入り方",
+        "note": "2026年12月26日確認。フリス解放後の入場経路、無垢な痕跡・幻彩ステラカード・源金の実・凪いだ一日・青華の幼狐の交換優先度を参照。"
+      },
+      "en": {
+        "title": "AppMedia: 星灯り交換所 priority picks, rates & access guide",
+        "note": "Source checked December 26, 2026. Covers shop access after unlocking フリス, 流光の欠片 currency, and top picks including 無垢な痕跡, 幻彩のステラカード, 源金の実, and 凪いだ一日.",
+        "publisher": "AppMedia"
+      }
+    }
+  },
+  {
+    "id": "jp-appmedia-shuryo-event-2026-12-26",
+    "title": "AppMedia：刃鳴散る！狩猟の祭典 推进技巧、讨伐难度与商店优先级",
+    "url": "https://appmedia.jp/azurpromilia/80671507",
+    "kind": "community",
+    "publisher": "AppMedia",
+    "publishedAt": "2026-12-21",
+    "checkedAt": "2026-12-26",
+    "gameVersion": "公测后 / 2026-12-26核对",
+    "gameRegion": "日本版（第三方攻略）",
+    "status": "verified",
+    "excerpt": "刃鳴散る狩猟の祭典の攻略と進め方（2026-12-21 19:41更新）：遊歴はキボ／サポート仲間増加を最優先。ショップは序盤「集中」回復（金麦パン+30、コーンクラッカー+35）を優先し維持費の重い効率アイテムは見送り。討伐目安：初級（2種以上B）、中級（2種以上A）、上級（2種以上S〜SS）。出征後の返済はボス戦報酬だけで上回るため事前貯め込み不要。",
+    "note": "2026-12-26 核对 AppMedia 源千代主题活动页：整理遊歴选伙伴优先、商店集中回复食品与初/中/上级讨伐属性参考线。",
+    "evidenceFile": "plans/CURRENT-STATUS.md",
+    "localized": {
+      "ja": {
+        "title": "AppMedia：刃鳴散る！狩猟の祭典の攻略・討伐目安・ショップ優先度",
+        "note": "2026年12月26日確認。遊歴の仲間確保優先、集中回復パン活用、初/中/上級討伐ランク目安と返済不要ポイントを参照。"
+      },
+      "en": {
+        "title": "AppMedia: 刃鳴散る！狩猟の祭典 walkthrough, subjugation tiers & shop tips",
+        "note": "Source checked December 26, 2026. Covers ally priority in 遊歴, focus-recovery food items, B/A/S-SS subjugation benchmarks, and post-boss debt coverage.",
+        "publisher": "AppMedia"
+      }
+    }
   }
 ]

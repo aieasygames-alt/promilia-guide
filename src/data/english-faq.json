@@ -220,6 +220,16 @@
         "answer": {
           "en": "The December 14 developer preview outlined Ver.1.1 goals including combat-feel adjustments, capture and ranch quality-of-life updates, and performance/crash fixes. As of December 19, 2026, no official Ver.1.1 release date, livestream schedule, or new redeem code has been announced beyond Japan’s AZPR1126 (expires November 26, 2027 at 23:59). Track official notices alongside our January 5 pre-maintenance checklist."
         }
+      },
+      {
+        "id": "hanai-five-endings",
+        "contentId": "resources",
+        "question": {
+          "en": "How do I unlock all 5 endings in 花逢ひの縁契りて and what should I buy in 星灯り交換所?"
+        },
+        "answer": {
+          "en": "Japan’s 花逢ひの縁契りて runs through January 5, 2027 at 04:59 JST. Run 1 grants 敵の退治 (no stat gate); Runs 2–4 unlock 狐拳, 縁解き, and 陣破り by reaching S rank (800) in 勇気, 結縁, and 洞察 respectively; Run 5 unlocks the true ending 根絶 after clearing all four others plus 法力 at 800. In 星灯り交換所 (unlocked via the event shop after reaching フリス), buy 無垢な痕跡 (120×5) and 幻彩のステラカード (680×1) first, followed by 源金の実 and 凪いだ一日."
+        }
       }
     ]
   },
@@ -542,6 +552,26 @@
         },
         "answer": {
           "en": "Focus resources on active combat partners and planned mounts rather than spreading berries thinly. Per AppMedia’s December 18 guide: prioritize (1) Level & Evolution first (check target form and saddle rules before evolving), (2) Origin Vein (源脈) and Bond Level for long-term main Kibo, and (3) Potential & Factors only after locking in your permanent combat, Kibo Fight, mount, or farm individuals."
+        }
+      },
+      {
+        "id": "kibo-potential-sparring",
+        "contentId": "kibo-guide",
+        "question": {
+          "en": "When does Kibo Potential Training unlock, and why avoid evolving boss Kibo too early?"
+        },
+        "answer": {
+          "en": "Per Japan’s AppMedia training guide, Potential Training (潜在能力訓練) unlocks at Star-Sense Lv.20+ and uses higher-potential individuals of the same species as training partners. Check potential values before bulk-releasing duplicates, and avoid evolving limited or boss Kibo too early before confirming their training plan (evolution is one-way). When factor slots fill up during stamina mutations, always choose Keep original factor if a rare trait like 閃光因子 is targeted; use 源金の実 to target specific gold factors."
+        }
+      },
+      {
+        "id": "abyss-reset-teams",
+        "contentId": "combat",
+        "question": {
+          "en": "How does the rotating 汐变圜影 endgame unlock and how should I split two squads?"
+        },
+        "answer": {
+          "en": "In mainland China, clearing the permanent 塑流圜影 and 恒溯圜影 stages unlocks the rotating 汐变圜影 challenge, which requires two teams and periodically refreshes enemies, 圜影遗响 stage buffs, and star rewards. Balance both squads instead of stacking every carry and healer on Side 1 (for example, Gen Chiyo Dark on one side and Xiaoyu, Rubina, or Charle on the other), match active 圜影遗响 bonuses, and hold Star Polar bursts for post-invulnerability Break windows."
         }
       }
     ]

@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-26",
+    "title": {
+      "zh-hans": "v1.5.0：12/31–1/5 年末双截止、花逢ひ 5 结局、潜能陪练避坑与汐变圜影双队",
+      "ja": "v1.5.0：12/31・1/5期限、花逢ひ5結末・星灯り交換所、潜在訓練・汐变圜影対策",
+      "en": "v1.5.0: Dec 31/Jan 5 deadlines, 花逢ひ 5 endings, Kibo potential tips & dual-team endgame"
+    },
+    "note": {
+      "zh-hans": "新增 3 条 AppMedia 活动攻略来源；卡池日历与首页看板补齐 12/31 巢穴与「キボキャンプ大作戦」截止倒计时；resources 与 banner-schedule 新增「花逢ひの縁契りて」5 结局（S=800）条件表、「星灯り交換所」兑换优先级、「刃鳴散る！狩猟の祭典」要点与日服 12/11 致歉五星自选「旅仲間の誘い・星輝」；kibo-guide 新增星识 Lv.20 潜能陪练与閃光因子保留避坑；combat 新增「汐变圜影」双队备战；home 补记 12/17 制粉所 2,000 上限调整；三语 FAQ 与术语表同步扩充（41/41/48 问答、52 词条）。",
+      "ja": "AppMedia攻略出典3件を追加し、カレンダー・ホームに12/31巣穴＆キボキャンプ大作戦の期限を反映。resources／banner-scheduleに「花逢ひ」5結末（S=800）条件・「星灯り交換所」優先度・「刃鳴散る！狩猟の祭典」要点・お詫び星5交換「旅仲間の誘い・星輝」を追記。kibo-guideに潜在能力訓練と閃光因子維持、combatに「汐变圜影」2編成対策、homeに12/17製粉所2,000上限調整を追加し、3言語FAQ（41/41/48件）と用語集（52項目）を拡充しました。",
+      "en": "Added 3 verified AppMedia event/shop sources and added the Dec 31 Nest & キボキャンプ大作戦 countdown to the banner schedule and homepage dashboard. Deepened resources and banner-schedule with 花逢ひ 5-ending thresholds (S=800), 星灯り交換所 priorities, 刃鳴散る！狩猟の祭典 tips, and JP selector 旅仲間の誘い・星輝; added Kibo Potential Training & 閃光因子 retention notes, rotating 汐变圜影 dual-team strategy, and the Dec 17 Mill 2,000 cap update; expanded FAQs (41/41/48) and glossary (52 terms)."
+    },
+    "topics": ["resources", "banner-schedule", "kibo-guide", "combat", "home"]
+  },
+  {
     "date": "2026-12-19",
     "title": {
       "zh-hans": "v1.1–v1.4：源千代切池、7 名角色 + 5 只主力战斗奇波与三语 FAQ 扩充",

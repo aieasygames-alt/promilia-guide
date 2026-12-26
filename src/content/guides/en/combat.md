@@ -7,7 +7,7 @@ title: "Azur Promilia Combat Guide: Xiaoyu Build, Teams & Kibo"
 description: "Xiaoyu team and anima alternatives, mark triggers and an equipment acquisition-to-inheritance route. Japan and China sources are separated with original client names."
 author: Promilia Guide
 publishedAt: "2026-11-28"
-updatedAt: "2026-12-09"
+updatedAt: "2026-12-26"
 gameVersion: Launch version
 gameRegion: "Japan and China build sources separated; Traditional Chinese material routes separately attributed"
 verification: editorial
@@ -35,13 +35,15 @@ sourceRefs:
   - cn-standard-character-pool-2026-11-26
   - tc-community-weekly-materials-2026-11-28
   - tc-community-map-travel-2026-11-28
+  - cn-ridu-rules-2026-12-05
+  - jp-appmedia-tier-list-2026-12-19
 claimRefs: []
 claimRevisions: {}
-sourceRevision: 13
-translatedFromRevision: 13
+sourceRevision: 14
+translatedFromRevision: 14
 translationStatus: published
 reviewer: "Codex (publication authorized December 9; editorial and translation checks, no independent gameplay or human language review)"
-reviewedAt: "2026-12-09"
+reviewedAt: "2026-12-26"
 aliases:
   - Xiaoyu build
   - 涂山小玉
@@ -56,6 +58,8 @@ related:
 order: 7
 minutes: 15
 revisions:
+  - date: "2026-12-26"
+    note: "Added dual-team preparation guidance for China's rotating endgame 汐变圜影 (buff matching, invulnerability windows, and generalist vs Break-window investment)."
   - date: "2026-12-09"
     note: "Added links to individual Protagonist, Charle, Cathbelle and Lanko practical guides."
   - date: "2026-12-06"
@@ -79,6 +83,8 @@ revisions:
   - date: "2026-11-28"
     note: Added attributed launch material, exchange and teleport routes from Traditional Chinese posts and screenshots, with regional limits. Published under standing development and deployment authorization; no independent gameplay or language review claimed.
 readerUpdates:
+  - date: "2026-12-26"
+    note: "Added a rotating endgame (汐变圜影) dual-team checklist covering team splits, buff matching, burst timing, and carry investment."
   - date: "2026-12-09"
     note: "Linked practical English character guides for Protagonist, Charle, Cathbelle and Lanko."
   - date: "2026-12-06"
@@ -261,6 +267,18 @@ Changing one condition at a time makes the result easier to interpret. A success
 If your character falls quickly, examine available healing, defensive effects and avoidance options before committing everything to damage. Read the replacement character’s actual skills: sharing a broad support label does not make two characters interchangeable. First aim to stay alive long enough to perform the team’s intended actions.
 
 If survival is stable but progress is slow, compare the main damage dealer’s skills with the equipment and teammates you selected. Check whether bonuses serve the same damage method and whether triggers can occur in that encounter. Avoid choosing an attribute solely from a role label or spending on three separate team plans at once.
+
+<span id="abyss-dual-teams"></span>
+## Rotating Endgame (汐变圜影): Dual-Team Preparation
+
+In mainland China, clearing the permanent `塑流圜影` and `恒溯圜影` stages unlocks the rotating **`汐变圜影`** challenge (see [regional rules in rewards & schedules](/en/guides/resources/)). It requires **two separate squads** and periodically refreshes enemies, the `圜影遗响` stage buffs, and star-claim rewards.
+
+| Preparation check | Practical rule |
+| --- | --- |
+| **Balance both squads** | Avoid stacking every carry, Breaker, and healer on Side 1—for example, run [Gen Chiyo](/en/characters/chiyo/) Dark on one side and [Xiaoyu](/en/characters/xiaoyu/), [Rubina](/en/characters/rubina/), or [Charle](/en/characters/charle/) on the other (see [Six Proven Teams](/en/guides/tier-list/)) |
+| **Match active `圜影遗响` buffs** | Check each rotation’s enemy elements and environmental bonuses rather than reusing last cycle’s lineup |
+| **Respect invulnerability phases** | Against mobile or phase-heavy bosses, chip stance first and hold Star Polar plus main Kibo bursts (e.g., [Giganshaura](/en/kibo/giganshaura/) or [Gokukimen](/en/kibo/gokukimen/)) for Break windows |
+| **Weigh carry versatility** | When late-game materials are scarce, invest first in multi-mode SS carries (Gen Chiyo, Xiaoyu, Rubina); Break-window specialists like Charle perform best once paired with dedicated Break and buff supports |
 
 ## Where are elemental reactions and multipliers listed?
 

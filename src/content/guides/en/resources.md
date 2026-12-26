@@ -34,6 +34,9 @@ sourceRefs:
   - jp-appmedia-v11-update-2026-12-18
   - jp-appmedia-maintenance-2026-12-18
   - jp-appmedia-banner-schedule-2026-12-18
+  - jp-appmedia-hanai-event-2026-12-26
+  - jp-appmedia-starlight-shop-2026-12-26
+  - jp-appmedia-shuryo-event-2026-12-26
 order: 5
 aliases:
   - Azur Promilia rewards
@@ -48,7 +51,7 @@ related:
   - banner-rules
 author: Promilia Guide
 publishedAt: "2026-11-26"
-updatedAt: "2026-12-19"
+updatedAt: "2026-12-26"
 gameVersion: Launch version
 gameRegion: Japan, mainland China and Traditional Chinese editions, described separately
 verification: editorial
@@ -58,13 +61,15 @@ claimRevisions:
   jp-kibo-web-rewards: 1
   cn-kibo-web-rewards: 1
   cn-preregister-mail-benefits: 1
-sourceRevision: 24
-translatedFromRevision: 24
+sourceRevision: 25
+translatedFromRevision: 25
 translationStatus: published
 reviewer: "Codex (publication authorized December 9; no independent native-language review or gameplay test)"
-reviewedAt: "2026-12-19"
+reviewedAt: "2026-12-26"
 minutes: 12
 revisions:
+  - date: "2026-12-26"
+    note: "Added Dec 31 Nest & キボキャンプ大作戦 cutoff, JP selector 旅仲間の誘い・星輝, 花逢ひ 5-ending thresholds (S=800), 星灯り交換所 priority table, and 刃鳴散る！狩猟の祭典 tips."
   - date: "2026-12-06"
     note: "Added regional December deadlines, China travel-pass daily/weekly resets and period-task points, and the separate community campaign."
   - date: "2026-12-05"
@@ -98,6 +103,8 @@ revisions:
       authorized by the project owner’s current request and standing deployment
       instruction. No independent language review or gameplay test claimed.
 readerUpdates:
+  - date: "2026-12-26"
+    note: "Added Dec 31 Nest & web event cutoff, 花逢ひ 5-ending (S=800) table, 星灯り交換所 priorities, and 刃鳴散る！狩猟の祭典 summary; updated Ver.1.1 status to Dec 26."
   - date: "2026-12-19"
     note: "Aligned historical Kibo Scout archive notes with the Dec 17 close across all three languages."
   - date: "2026-12-19"
@@ -132,13 +139,43 @@ readerUpdates:
 
 | Regional activity | Announced end / status | Check before the deadline |
 | --- | --- | --- |
+| China & Japan: Nest Exploration & `キボキャンプ大作戦` | December 31, 2026 (Nest 12:00 UTC+8 / 13:00 JST) | Claim earned exploration items (bound to first character) and the web-event Cabbird outfit |
 | Japan: Dec 14 `朝露の贈りもの` login gift | Active from Dec 14 (check in-game end) | Claim `シンフォーリア・幽庭の浮き舟`, weapon skin `星降りの剣`, and headwear `星輝の環` (AppMedia Dec 18 summary) |
+| Japan: Dec 11 apology 5★ selector `旅仲間の誘い・星輝` | Before Jan 5, 2027 maintenance | Pull on active banners first; pick [Lanko](/en/characters/lanko/) and skip free Peipei |
 | Active: Gen Chiyo / `妖影斬り` limited banners | January 5, 2027, 04:59 JST / 03:59 UTC+8 | Boosted 4★ Nono & Katal; 90/80 carryover; see [Gen Chiyo guide](/en/characters/chiyo/) |
-| Japan: 花逢ひの縁契りて story event | January 5, 2027, 04:59 JST | Endings, objective rewards, 流光の欠片 and the exchange shop’s own timer |
+| Japan: `花逢ひの縁契りて` & `刃鳴散る！狩猟の祭典` | January 5, 2027, 04:59 JST | Finish 5 endings, `流光の欠片`, and `星灯り交換所`; see [tables below](#hanai-endings) |
 | China: 普罗米利亚游记 travel pass | January 5, 2027, 03:59 UTC+8 | Weekly points, pass level and unlocked rewards |
 | China & Japan: Launch Xiaoyu banners & Kibo Scout | December 17, 2026 (Ended) | Non-5★ limited pity carried forward automatically |
 
-Per [AppMedia's December 18 summary of the dev letter](https://appmedia.jp/azurpromilia/80645725), **Ver.1.1 (date unannounced)** plans to expand **Kibo cabins from 20 to 80**, add **3-second low-HP protection for special Kibo**, launch **friend farm visits & top-down building mode**, add **multiplayer quick match**, and trim loading/storage footprint. Current-patch QoL updates include batch story skipping and full-HP stage starts. **As of December 19, 2026, no Ver.1.1 livestream date or new codes have been announced**; review every expiring reward (including selectors and Dec 14 outfits) in the [Jan 5 Pre-Maintenance Checklist](/en/guides/banner-schedule/#jan5-checklist) and [redeem codes tracker](/en/guides/redeem-codes/).
+Per [AppMedia's December 18 summary of the dev letter](https://appmedia.jp/azurpromilia/80645725), **Ver.1.1 (date unannounced)** plans to expand **Kibo cabins from 20 to 80**, add **3-second low-HP protection for special Kibo**, launch **friend farm visits & top-down building mode**, add **multiplayer quick match**, and trim loading/storage footprint. Current-patch QoL updates include batch story skipping and full-HP stage starts. **As of December 26, 2026, no Ver.1.1 release date, livestream schedule, or new official codes have been announced**; review every expiring reward in the [Dec 31 / Jan 5 Checklist](/en/guides/banner-schedule/#jan5-checklist) and [redeem codes tracker](/en/guides/redeem-codes/).
+
+<span id="hanai-endings"></span>
+### 花逢ひの縁契りて 5 Endings, 星灯り交換所 & 刃鳴散る！狩猟の祭典
+
+Summary from December 25–26 AppMedia guides ([花逢ひ](https://appmedia.jp/azurpromilia/80605399), [星灯り交換所](https://appmedia.jp/azurpromilia/80606485), [刃鳴散る！狩猟の祭典](https://appmedia.jp/azurpromilia/80671507)) for the active events ending **January 5, 2027**:
+
+- **`花逢ひの縁契りて` 5-ending unlock table** (3/4/5-day training cycles, 3 training + 2 encounters daily; recruit support allies early to trigger `奇縁の導き` at 3 gauges):
+
+| Recommended run | Ending | Unlock condition |
+| --- | --- | --- |
+| Run 1 | `敵の退治` | Clear the `俗世に身を投じる` route (no stat gate) |
+| Run 2 | `狐拳` | **勇気** reaches S rank (**800**) |
+| Run 3 | `縁解き` | **結縁** reaches S rank (**800**) |
+| Run 4 | `陣破り` | **洞察** reaches S rank (**800**) |
+| Run 5 | `根絶` (True Ending) | Clear all 4 other endings + **法力** reaches S rank (**800**) |
+
+- **`星灯り交換所` priority picks** (open from the `花逢ひ` shop after unlocking `フリス`; farm `流光の欠片` in `修行の旅跡`):
+
+| Priority | Item | Cost × Cap | Notes |
+| --- | --- | --- | --- |
+| ★★★★★ | `無垢な痕跡` | 120 × 5 | Up to 5 pulls—buy first |
+| ★★★★★ | `幻彩のステラカード` | 680 × 1 | Guaranteed capture card for rare/low-rate Kibo |
+| ★★★★☆ | `源金の実` | 1,000 × 1 | Selectable gold factor fruit (rare supply) |
+| ★★★★☆ | `凪いだ一日` | 1,000 × 1 | Limited event Anima dupe |
+| ★★★★☆ | `永耀の星辰・煌` / `伝説の星祝ボックス` | 120 × 6 / 60 × 10 | Scarce Kibo & Star-Blessing upgrade mats |
+| ★★★☆☆ | `青華の幼狐` | 800 × 1 | Pre-evolution of [Muka Kyubi](/en/kibo/mukakyubi/) |
+
+- **`刃鳴散る！狩猟の祭典` quick tips**: (1) Prioritize recruiting Kibo/support allies during `遊歴`; (2) buy focus-recovery food early (`金麦パン` +30, `コーンクラッカー` +35) and hold off on upkeep-heavy efficiency items; (3) subjugation benchmarks: Beginner 2+ stats B, Mid 2+ A, Advanced 2+ S–SS—boss rewards cover post-expedition repayment, so no need to hoard `ユニ`.
 
 Banner dates come from the [China character notice](https://azurpromilia.manjuu.com/home/news/detail/912104344520888320), [China anima notice](https://azurpromilia.manjuu.com/home/news/detail/912105412612984832) and [Japan launch notice](https://azurpromilia.jp/news/5225). Banner expiry, story-event deadlines, and exchange-shop closing times use separate timers—check each countdown directly in-game.
 

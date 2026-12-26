@@ -7,7 +7,7 @@ title: "Azur Promilia Kibo Guide: Butterfly Capture, Saddle & Training"
 description: "Follow an attributed China launch route to capture 森彩灵蝶, craft its saddle and equip it for riding. Also covers capture-card spending, potential training and regional rewards."
 author: Promilia Guide
 publishedAt: "2026-11-28"
-updatedAt: "2026-12-19"
+updatedAt: "2026-12-26"
 gameVersion: Launch version
 gameRegion: China capture and riding route; China/Japan rewards; Korean and Traditional Chinese reports attributed separately
 verification: editorial
@@ -59,6 +59,7 @@ sourceRefs:
   - jp-appmedia-kokuhakumuan-2026-12-19
   - jp-appmedia-mukakyubi-2026-12-19
   - jp-appmedia-giganshaura-2026-12-19
+  - jp-appmedia-starlight-shop-2026-12-26
 claimRefs:
   - cn-rewards-conditions
   - jp-kibo-web-rewards
@@ -73,11 +74,11 @@ claimRevisions:
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
   jp-preregister-benefits: 1
-sourceRevision: 24
-translatedFromRevision: 24
+sourceRevision: 25
+translatedFromRevision: 25
 translationStatus: published
 reviewer: "Codex (December 9 content update; publication authorized in conversation; editorial and translation checks; no independent gameplay or human language review)"
-reviewedAt: "2026-12-19"
+reviewedAt: "2026-12-26"
 aliases:
   - Kibo tier list
   - Kibo evolution
@@ -103,6 +104,8 @@ related:
 order: 13
 minutes: 15
 revisions:
+  - date: "2026-12-26"
+    note: "Added Potential Training rules (Star-Sense Lv.20+, same-species sparring, avoid premature evolution) and factor retention tips (keep 閃光因子, use 源金の実)."
   - date: "2026-12-19"
     note: "Added direct links to five new core combat Kibo guides: Nebulion, Gokukimen, Kokuhaku Muan, Muka Kyubi, and Giganshaura."
   - date: "2026-12-16"
@@ -146,6 +149,8 @@ revisions:
   - date: "2026-11-28"
     note: Added attributed launch material, exchange and teleport routes from Traditional Chinese posts and screenshots, with regional limits. Published under standing development and deployment authorization; no independent gameplay or language review claimed.
 readerUpdates:
+  - date: "2026-12-26"
+    note: "Added Potential Training & Factor Retention notes covering Star-Sense Lv.20+, checking duplicates before evolving, preserving 閃光因子, and 源金の実."
   - date: "2026-12-19"
     note: "Linked dedicated Kibo guides for Nebulion, Gokukimen, Kokuhaku Muan, Muka Kyubi, and Giganshaura."
   - date: "2026-12-19"
@@ -461,6 +466,16 @@ Verify any crown/qualification upgrade caps and exact mutation rates inside your
 - [Kokuhaku Muan (No.123)](/en/kibo/kokuhakumuan/): フリス capture or 小黒小白 Lv.60; +9.5% party CRIT Rate & Dark mark.
 - [Muka Kyubi (No.183)](/en/kibo/mukakyubi/): 青華の幼狐 → Lv.60 evolution; Fire mark & 9-stack 縁 Fire DMG buff.
 - [Giganshaura (No.162)](/en/kibo/giganshaura/): 芽吹の谷 capture or 百戦錬磨の栄章 evolution; 690–907 land speed & Earth burst.
+
+<span id="potential-training-rules"></span>
+### Kibo Potential Training & Factor Retention Rules
+
+Based on Japan’s December 18 [AppMedia Kibo training guide](https://appmedia.jp/azurpromilia/80588704) and the [星灯り交換所](https://appmedia.jp/azurpromilia/80606485) shop guide, check these pitfalls before spending rare upgrade items:
+
+- **Star-Sense Lv.20+ & same-species partners**: Potential training (`潜在能力訓練`) unlocks at **Star-Sense Lv.20** and trains against higher-potential individuals of the same species. **Compare potential ratings before releasing duplicates**, and **avoid evolving limited or boss Kibo too early** before confirming their potential training plan (evolution is one-way).
+- **Focus on stats your Kibo actually uses**: Potential berries and supplies are scarce—prioritize stats tied to each Kibo’s combat, mount, or farm role instead of chasing maximum rolls on every line early on.
+- **Innate vs acquired factors (`閃光因子` protection)**: Stamina runs can trigger factor mutations. When factor slots are full, choose **Keep original factor** if a rare trait like **`閃光因子`** is targeted for replacement. Use factor fruits such as **`源金の実`** (`星灯り交換所`, 1,000 `流光の欠片`, cap 1) when targeting a specific gold factor.
+- **Source Vein Echoes (`回響`)**: Earned from same-species captures (star-links) and catalog research rewards—keep catching duplicates of your main combat Kibo while exploring.
 
 ## What can Kibo do after you obtain them?
 

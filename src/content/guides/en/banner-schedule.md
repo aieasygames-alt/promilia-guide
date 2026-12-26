@@ -7,7 +7,7 @@ title: "Azur Promilia Banner Schedule: Live Gen Chiyo & Pity"
 description: "Active banners 焔心を秘めし刀 (Gen Chiyo, 4★ Nono/Katal) & 孤剣は鞘へ (妖影斬り) run Dec 17–Jan 5. Check closed Xiaoyu dates, 90/80 carryover calculator, and selector picks."
 author: Promilia Guide
 publishedAt: "2026-12-09"
-updatedAt: "2026-12-19"
+updatedAt: "2026-12-26"
 gameVersion: Launch version
 gameRegion: Japan and mainland China, described separately
 verification: editorial
@@ -32,8 +32,10 @@ sourceRefs:
   - jp-appmedia-maintenance-2026-12-18
   - jp-game8-chiyo-2026-12-19
   - jp-appmedia-standard-selector-2026-12-18
-sourceRevision: 4
-translatedFromRevision: 4
+  - jp-appmedia-hanai-event-2026-12-26
+  - jp-appmedia-shuryo-event-2026-12-26
+sourceRevision: 5
+translatedFromRevision: 5
 translationStatus: published
 aliases:
   - Azur Promilia banner schedule
@@ -52,8 +54,10 @@ related:
 order: 10
 minutes: 8
 reviewer: "Codex (publication authorized December 10; no independent native-language review or gameplay test)"
-reviewedAt: "2026-12-19"
+reviewedAt: "2026-12-26"
 revisions:
+  - date: "2026-12-26"
+    note: "Refreshed checklist through Dec 26: added Dec 31 Nest/Web cutoff, named JP apology selector 旅仲間の誘い・星輝, and linked 花逢ひ 5-ending / 星灯り交換所 tables."
   - date: "2026-12-19"
     note: "Added a structured Jan 5 pre-maintenance checklist table covering selector timing, Dec 14 outfits, events, and Ver.1.1 livestream status, plus links to Nono and Katal guides."
   - date: "2026-12-19"
@@ -65,6 +69,8 @@ revisions:
   - date: "2026-12-09"
     note: "Added evergreen banner calendar and pity carryover calculator covering the December 17 transition from Xiaoyu to Japan third-party schedule previews for Gen Chiyo."
 readerUpdates:
+  - date: "2026-12-26"
+    note: "Added Dec 31 Nest & キボキャンプ大作戦 cutoff, JP selector 旅仲間の誘い・星輝, and links to 花逢ひ 5-ending and 星灯り交換所 tables."
   - date: "2026-12-19"
     note: "Added a Jan 5 pre-maintenance checklist and Ver.1.1 preview watch table, and linked boosted 4-star guides for Nono and Katal."
   - date: "2026-12-19"
@@ -118,13 +124,14 @@ Note that the exact 50 / 250 / 450 cumulative standard-selector thresholds come 
 
 The Dec 17 Kibo Scout events (`奇波侦查队` / `キボ偵察隊`) have now closed. Major items to finish before January 5 maintenance:
 
-| Item | Cutoff / Status (checked Dec 19, 2026) | Pre-maintenance check |
+| Item | Cutoff / Status (checked Dec 26, 2026) | Pre-maintenance check |
 | --- | --- | --- |
+| **Dec 31 Nest & `キボキャンプ大作戦`** | Dec 31, 2026 (Nest 13:00 JST / 12:00 UTC+8) | Claim earned exploration items & web event Cabbird outfit before year-end |
 | **Gen Chiyo & `妖影斬り` banners** | Jan 5, 2027, 04:59 JST / 03:59 UTC+8 | Finalize pulls; non-5★ counts carry to next same-type limited banner |
-| **Standard 5★ selector (where issued)** | Check regional pre-maintenance notice | Pull on Chiyo first; prioritize [Lanko](/en/characters/lanko/) and skip free [Peipei](/en/characters/peipei/) |
+| **Standard 5★ selector (JP `旅仲間の誘い・星輝`)** | Before Jan 5 maintenance (check regional notice) | Pull on Chiyo first; prioritize [Lanko](/en/characters/lanko/) and skip free [Peipei](/en/characters/peipei/) |
 | **Dec 14 `朝露の贈りもの` outfits** | Active from Dec 14 (verify in-game timer) | Log in to claim character, weapon, and headwear cosmetics |
-| **Story `花逢ひ` / CN Pass / 10-pull mail** | Jan 5, 2027, 04:59 JST / 03:59 UTC+8 / before maint. | Claim unlocked rewards, mail tickets, and shop items (separate timer) |
-| **Ver.1.1 preview stream & codes** | **Not yet announced** as of Dec 19, 2026 | Check [redeem codes](/en/guides/redeem-codes/) & [rewards](/en/guides/resources/)—skip fake rumor lists |
+| **`花逢ひ` 5 endings / `星灯り交換所` / `刃鳴狩猟` / CN Pass** | Jan 5, 2027, 04:59 JST / 03:59 UTC+8 / before maint. | Claim unlocked rewards & shops; see [5-ending & shop tables](/en/guides/resources/#hanai-endings) |
+| **Ver.1.1 preview stream & codes** | **Not yet announced** as of Dec 26, 2026 | Check [redeem codes](/en/guides/redeem-codes/) & [rewards](/en/guides/resources/)—skip fake rumor lists |
 
 ## Three checks before pulling `妖影斬り` or dupes
 
