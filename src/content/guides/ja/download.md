@@ -3,11 +3,11 @@ contentId: download
 locale: ja
 slug: download
 section: guides
-title: アズールプロミリアのダウンロード｜PC・スマホの公式配布先と手順
-description: 日本版PC・Android・iPhoneの公式ダウンロードとインストール手順。Yostarランチャー、追加データ、空き容量、アンインストール・再インストールとアカウント削除の違い、エラー対処を案内。
+title: "アズールプロミリア ダウンロード・アンインストール手順｜PC・スマホ公式配布先"
+description: 日本版PC・Android・iPhoneの公式ダウンロードとインストール手順。Yostarランチャー、追加データ、空き容量、PC・スマホの完全アンインストール・再インストールとアカウント削除の違い、エラー対処を案内。
 author: Promilia Guide 編集部
 publishedAt: "2026-11-14"
-updatedAt: "2026-12-16"
+updatedAt: "2026-12-26"
 gameVersion: 正式サービス版
 gameRegion: 日本・中国本土・繁体字版・韓国・SEA・英語版（地域別に記載）
 verification: official
@@ -56,7 +56,7 @@ sourceRefs:
   - sea-official-news-2026-11-28
   - en-release-window-2026-10-13
   - cn-thanks-download-update-2026-11-27
-sourceRevision: 22
+sourceRevision: 23
 translationStatus: published
 aliases:
   - 蓝色星原
@@ -144,7 +144,7 @@ revisions:
     note: 地域・言語、公式ギフト、コード告知、DL最適化の該当箇所を更新。会話内の開発・公開承認に基づき、独立した言語校閲や実機検証は示しません。
   - date: "2026-11-28"
     note: 読者向け表現・地域別の順序を修正。既存の公開指示に基づく編集更新であり、独立言語校閲やゲーム実機検証の記録ではありません。
-translatedFromRevision: 22
+translatedFromRevision: 23
 claimRefs:
   - cn-launch-date
   - cn-official-entry
@@ -342,7 +342,10 @@ FAQのスマホ55GB以上・PC120GB以上は推奨する空き容量です。ス
 
 1. **本当に削除が必要かを先に切り分ける**：日本FAQではファイル検証エラー時に「画面の再ダウンロード→ランチャー再起動」、ゲーム内データエラー時は「ゲーム再起動→通信確認」が案内されており、事前DL済みデータを丸ごと消す必要はないとされています。中国本土の旧「旅迹测试」クライアントを入れ替える場合のみ完全削除が必要です。
 2. **ログイン先とUIDを控えてから作業する**：利用地域、Yostar IDなどのログイン手段、UIDを事前に控え、アプリ削除と「ゲーム内のアカウント削除（復旧不可）」を混同しないでください。
-3. **OSまたは公式手順で削除・再導入する**：Windows PCではOSの「インストールされているアプリ」やランチャー側の管理手順から削除し、再導入前に保存先ドライブの空き容量（推奨120GB以上）を確認します。iOS・Androidでは端末からアプリを削除したうえで、必ず対象地域の公式ストアから再インストールしてください。
+3. **OSまたは公式手順で削除・再導入する**：
+   - **Windows PC**：OSの「設定 → アプリ → インストールされているアプリ」またはYostar公式ランチャー側の管理手順からアンインストールします。再インストール前に保存先ドライブの空き容量（推奨120GB以上）を確認してください。
+   - **iOS（iPhone・iPad）**：ホーム画面アイコン長押し「アプリを削除」→「Appを削除」で削除後、日本App Store公式ページから再インストールします。
+   - **Android**：端末の「設定 → アプリ」またはホーム画面からアンインストール後、Google Play公式ページから再インストールします。
 
 ## Mac・容量不足と中国本土のクラウド版
 

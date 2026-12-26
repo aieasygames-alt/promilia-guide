@@ -7,7 +7,7 @@ title: アズールプロミリアはMacで遊べる？日本版の対応とク�
 description: 日本版の公式対応機種はWindows・Android・iOS。Mac版の案内は未確認です。macOSブラウザを案内する中国本土クラウド版とは、アカウント・データ・無料時間を分けて解説。
 author: Promilia Guide 編集部
 publishedAt: "2026-11-26"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-26"
 gameVersion: 正式サービス版
 gameRegion: 中国本土の公式クラウドサービス
 verification: official
@@ -19,8 +19,8 @@ claimRefs:
   - cn-cloud-gaming-launch
 claimRevisions:
   cn-cloud-gaming-launch: 1
-sourceRevision: 2
-translatedFromRevision: 2
+sourceRevision: 3
+translatedFromRevision: 3
 translationStatus: published
 reviewer: 项目负责人（会话发布确认）
 reviewedAt: "2026-11-28"

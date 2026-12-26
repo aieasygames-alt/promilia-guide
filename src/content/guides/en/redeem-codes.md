@@ -3,10 +3,8 @@ contentId: redeem-codes
 locale: en
 slug: redeem-codes
 section: guides
-title: "Azur Promilia Codes: AZPR1126, Japan Menu & Deadline"
-description: Japan officially announced AZPR1126. Find its redemption menu and
-  original November 26, 2027 deadline, regional limits and missing-reward
-  checks.
+title: "Azur Promilia Codes: Latest Active List, AZPR1126 & Menu"
+description: "Latest Azur Promilia redeem code check: Japan's official AZPR1126 (Nov 26, 2027 deadline), menu path, Ver.1.1 code watch, regional limits, and missing-reward checks."
 claimRefs:
   - jp-kibo-web-rewards
   - cn-kibo-web-rewards
@@ -27,7 +25,7 @@ related:
   - support
 author: Promilia Guide
 publishedAt: "2026-11-26"
-updatedAt: "2026-12-19"
+updatedAt: "2026-12-26"
 gameVersion: Launch version
 gameRegion: Japan and mainland China, described separately
 verification: editorial
@@ -35,13 +33,15 @@ status: published
 claimRevisions:
   jp-kibo-web-rewards: 1
   cn-kibo-web-rewards: 1
-sourceRevision: 9
-translatedFromRevision: 9
+sourceRevision: 10
+translatedFromRevision: 10
 translationStatus: published
 reviewer: Project owner (publication authorized in conversation)
-reviewedAt: "2026-12-19"
+reviewedAt: "2026-12-26"
 minutes: 8
 revisions:
+  - date: "2026-12-26"
+    note: Updated title, description, and top status summary table to reflect regional code status across JP, CN, TC/KR, and future Global/SEA services.
   - date: "2026-12-19"
     note: Re-checked AppMedia's December 19 code list (AZPR1126 remains the sole active code), added attributed reward report details, and noted Ver.1.1 livestream codes are not yet announced.
   - date: "2026-11-26"
@@ -59,12 +59,22 @@ revisions:
       authorized by the project owner’s current request and standing deployment
       instruction. No independent language review or gameplay test claimed.
 readerUpdates:
+  - date: "2026-12-26"
+    note: Added a quick regional code status table covering Japan, China, TC/KR, and upcoming SEA/Global services.
   - date: "2026-12-19"
     note: Confirmed AZPR1126 remains the sole listed code as of Dec 19, added attributed mail reward reports, and added a Ver.1.1 livestream code watch note.
   - date: "2026-11-28"
     note: Grouped Japan’s official code, menu path and deadline; separated mail
       gifts from codes.
 ---
+
+## Latest code status by region (checked December 2026)
+
+| Region | Verified official code | Notes |
+| --- | --- | --- |
+| **Japan (JP)** | `AZPR1126` | Original deadline Nov 26, 2027 23:59; menu: **設定 → アカウント → 引き換えコード** |
+| **Mainland China / TC / KR** | No cross-region code verified | Do not assume Japan codes work outside Japan; check in-game mail and [rewards](/en/guides/resources/) |
+| **SEA / Global English** | Not live yet | Global targets summer 2027 and SEA has separate preregistration; see [release schedule](/en/guides/global-release/) |
 
 ## Japan code AZPR1126: official menu and deadline
 

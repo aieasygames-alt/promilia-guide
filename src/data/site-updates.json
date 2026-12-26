@@ -2,6 +2,20 @@
   {
     "date": "2026-12-26",
     "title": {
+      "zh-hans": "v1.6.0：装备六大套装速查、卡池/兑换码最新汇总、珍种奇波与PC/手机卸载指南",
+      "ja": "v1.6.0：主要装備6セット早見表、開催中ガチャ・コード更新、珍種キボとアンインストール手順",
+      "en": "v1.6.0: 6-set equipment table, updated banner & code status, rare Kibo & uninstall steps"
+    },
+    "note": {
+      "zh-hans": "装备指南新增主力六大套装（秘刃の破勢／旅路の錬磨／大空の調べ／鋒砕き／隙をつく影／破陣の勇志）一屏速查表；卡池规则页更新开服首期已结束并导向当前源千代档期（12/17–1/5）；兑换码页新增各区服最新现状对照表；区服与国际服页置顶官网入口与客户端语言（中文／日文／英语）速查表；云游戏页补充与 120GB 本地端选择对照与浏览器排查；下载页细化 Windows/iOS/Android 安全卸载与重装步骤并从客服页互链；奇波指南新增珍种奇波出现地点、星期与选蛋速查表；活动指南补充「花逢ひの縁契りて」高分试炼模式切换提醒；同步优化菜鸡、源千代、涂山小玉、メーツァ、梦华九尾、绒心布里尼页面摘要与首页卡片文案。",
+      "ja": "装備ガイドに主要6セット（秘刃の破勢・旅路の錬磨・大空の調べ・鋒砕き・隙をつく影・破陣の勇志）の早見表を追加。ガチャ規則ページの初回終了表記を更新し開催中の源千代（12/17〜1/5）へ連携。引き換えコードに12月確認状況まとめ、ダウンロードにWindows/iOS/Android別のアンインストール・再インストール手順（サポートから相互リンク）、キボ攻略に珍種のキボ出現・曜日・選択タマゴ早見表、イベント攻略に試練タブの注意点を追記しました。キャバード・源千代・塗山小玉・メーツァ・夢華の九尾・モフリーネの概要とホーム表示も最新化しています。",
+      "en": "Added a 6-core-set quick comparison table to Equipment; marked Dec 17 launch banners as ended in Banner Rules and pointed to live Gen Chiyo (Dec 17–Jan 5); added a regional redeem-code status summary table; refined PC/mobile storage and Global vs SEA release summaries; added per-platform Windows/iOS/Android uninstall steps (cross-linked from Support); added a Rare Kibo spawns/schedule/egg-selector table; added a Trial-tab reminder for 花逢ひ high-score missions; and tightened summaries across Cabbird, Gen Chiyo, Xiaoyu, Metsa, Muka Kyubi, and Mofurine plus homepage links."
+    },
+    "topics": ["equipment", "banner-rules", "redeem-codes", "global-release", "cloud-gaming", "download", "support", "kibo-guide", "resources", "combat"]
+  },
+  {
+    "date": "2026-12-26",
+    "title": {
       "zh-hans": "v1.5.0：12/31–1/5 年末双截止、花逢ひ 5 结局、潜能陪练避坑与汐变圜影双队",
       "ja": "v1.5.0：12/31・1/5期限、花逢ひ5結末・星灯り交換所、潜在訓練・汐变圜影対策",
       "en": "v1.5.0: Dec 31/Jan 5 deadlines, 花逢ひ 5 endings, Kibo potential tips & dual-team endgame"

@@ -4,10 +4,10 @@ locale: "en"
 slug: "equipment"
 section: "systems"
 title: "Azur Promilia Equipment Guide: Farming, Crafting & Inherit"
-description: "How to farm equipment slots, use purple transition sets, craft gold gear at the Star-Sense Lv.20 Weapon Workshop, inherit upgrades, and check character sets."
+description: "How to farm equipment slots, craft gold gear at the Star-Sense Lv.20 Weapon Workshop, inherit upgrades, and compare the 6 core sets (秘刃の破勢, 旅路の錬磨, 大空の調べ, 鋒砕き, 隙をつく影, 破陣の勇志)."
 author: "Promilia Guide"
 publishedAt: "2026-12-13"
-updatedAt: "2026-12-19"
+updatedAt: "2026-12-26"
 gameVersion: "Launch version"
 gameRegion: "Japan equipment loop and China build examples kept separate"
 verification: "editorial"
@@ -37,11 +37,11 @@ sourceRefs:
   - jp-appmedia-katal-2026-12-19
 claimRefs: []
 claimRevisions: {}
-sourceRevision: 2
+sourceRevision: 3
 translationStatus: "published"
-translatedFromRevision: 2
+translatedFromRevision: 3
 reviewer: "Codex (publication authorized December 13; editorial and translation checks, no independent gameplay or human language review)"
-reviewedAt: "2026-12-19"
+reviewedAt: "2026-12-26"
 aliases:
   - "Azur Promilia equipment"
   - "Azur Promilia gear guide"
@@ -57,6 +57,8 @@ related:
 order: 8
 minutes: 9
 revisions:
+  - date: "2026-12-26"
+    note: "Added a compact 6-core-set quick comparison table (秘刃の破勢, 旅路の錬磨, 大空の調べ, 鋒砕き, 隙をつく影, 破陣の勇志) at the top of the set reference section."
   - date: "2026-12-19"
     note: "Added ten characters (Gen Chiyo, Abby, Luruka, Rubina, Moren, Nono, Peipei, Faridah, Mitty, Katal) to complete the 19-character equipment index."
   - date: "2026-12-16"
@@ -65,6 +67,8 @@ revisions:
     note: "Added a dedicated three-language guide for equipment farming, Star-Sense Lv.20 Weapon Workshop crafting, same-name gear inheritance, and character set references."
 checklist: []
 readerUpdates:
+  - date: "2026-12-26"
+    note: "Added a quick comparison table for the 6 core equipment sets showing 2-piece effects, 4-piece triggers, and primary wearers."
   - date: "2026-12-19"
     note: "Expanded the character equipment index to all 19 published guides including Gen Chiyo, Rubina, Moren, Faridah, Mitty, Abby, Luruka, Peipei, Nono, and Katal."
   - date: "2026-12-16"
@@ -133,7 +137,16 @@ Below are the set recommendations documented across our published character guid
 
 ## Key Equipment Sets & Weapon Distinction
 
-Use this quick reference to look up verified 2-piece and 4-piece triggers by set name.
+Use this quick reference to look up verified 2-piece and 4-piece triggers by set name (farm missing slots via `デイリー依頼` dungeons; craft previously obtained gold pieces at the Star-Sense Lv.20 `武器工房`).
+
+| Set Name | 2-Piece Bonus | 4-Piece Trigger & Summary | Primary Wearers |
+| --- | --- | --- | --- |
+| **秘刃の破勢** | +8% Crit Rate | Stacks Crit DMG on critical hits (max 10) | [Gen Chiyo](/en/characters/chiyo/), [Rubina](/en/characters/rubina/), [Charle](/en/characters/charle/) |
+| **旅路の錬磨** | +10% ATK | After **星響**, +25% all-element team DMG (30s) | [Protagonist](/en/characters/protagonist/), [Katal](/en/characters/katal/), [Anais](/en/characters/anais/), [Metsa](/en/characters/metsa/) |
+| **大空の調べ** | +120 EX Strength | **On mark consumption**, +8% EX DMG (15s, max 3) | [Xiaoyu](/en/characters/xiaoyu/), [Terara](/en/characters/terara/) |
+| **鋒砕き** | +15% Break Efficiency | Normal/charged hits add +2.5% team DMG (max 6, 30s) | [Cathbelle](/en/characters/cathbelle/), [Faridah](/en/characters/falanta/) |
+| **隙をつく影** | Break Efficiency focus | Amplifies stance Break window damage & support | [Abby](/en/characters/abby/) |
+| **破陣の勇志** | +120 EX Strength | After **星極**, +20% team EX DMG (30s) | [Lanko](/en/characters/lanko/), [Mitty](/en/characters/mitty/), [Moren](/en/characters/moren/) (2+2) |
 
 ### 大空の調べ (China post example: 长空协奏)
 - **Japan guide figures**: 2pc +120 EX Strength; 4pc **on wearer mark consumption**, +8% EX DMG (15s, max 3 stacks). Fits [Xiaoyu](/en/characters/xiaoyu/) and [Terara](/en/characters/terara/).

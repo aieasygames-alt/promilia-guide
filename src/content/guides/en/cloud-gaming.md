@@ -8,7 +8,7 @@ description: "Check Azur Promilia cloud gaming on Mac and mobile: official China
   links, 600 free minutes, daily time, device requirements and regional limits."
 author: Promilia Guide
 publishedAt: "2026-11-26"
-updatedAt: "2026-11-28"
+updatedAt: "2026-12-26"
 gameVersion: Launch version
 gameRegion: Mainland China official cloud service
 verification: official
@@ -19,8 +19,8 @@ claimRefs:
   - cn-cloud-gaming-launch
 claimRevisions:
   cn-cloud-gaming-launch: 1
-sourceRevision: 2
-translatedFromRevision: 2
+sourceRevision: 3
+translatedFromRevision: 3
 translationStatus: published
 reviewer: Project owner (publication authorized in conversation)
 reviewedAt: "2026-11-28"

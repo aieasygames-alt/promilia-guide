@@ -7,7 +7,7 @@ title: アズールプロミリアの海外版｜韓国・繁体字・SEAと英�
 description: 日本・中国本土・繁体字・韓国とSEA版の公式入口を比較。英語版は2027年夏が目標。言語・アカウント・時期を版ごとに確認します。
 author: Promilia Guide 編集部
 publishedAt: "2026-11-14"
-updatedAt: "2026-12-16"
+updatedAt: "2026-12-26"
 gameVersion: 正式サービス版
 gameRegion: 日本・中国本土・繁体字・韓国・SEAと英語版予定（版別）
 verification: official
@@ -42,7 +42,7 @@ sourceRefs:
   - sea-official-home-2026-11-28
   - sea-official-news-2026-11-28
   - en-release-window-2026-10-13
-sourceRevision: 16
+sourceRevision: 17
 translationStatus: published
 aliases:
   - 蓝色星原
@@ -112,7 +112,7 @@ revisions:
     note: 地域・言語、公式ギフト、コード告知、DL最適化の該当箇所を更新。会話内の開発・公開承認に基づき、独立した言語校閲や実機検証は示しません。
   - date: "2026-11-28"
     note: 読者向け表現・地域別の順序を修正。既存の公開指示に基づく編集更新であり、独立言語校閲やゲーム実機検証の記録ではありません。
-translatedFromRevision: 16
+translatedFromRevision: 17
 claimRefs:
   - cn-launch-date
   - cn-ios-store

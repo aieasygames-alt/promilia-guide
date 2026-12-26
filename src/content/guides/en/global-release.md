@@ -4,10 +4,10 @@ locale: en
 slug: global-release
 section: guides
 title: "Azur Promilia Global & SEA Release Date: Summer 2027 Target"
-description: "The official English release targets summer 2027 (subject to change), while SEA has separate preregistration. Compare with Japan, China, Korea and Taiwan."
+description: "Azur Promilia Global targets summer 2027 (subject to change), while SEA (PlayPark) takes preregistrations. Compare JP, CN, KR & TC downloads and play options."
 author: Promilia Guide
 publishedAt: "2026-11-25"
-updatedAt: "2026-12-13"
+updatedAt: "2026-12-26"
 gameVersion: Launch version
 gameRegion: Japan, China, Traditional Chinese, Korea, SEA and English release plan
 verification: official
@@ -64,11 +64,11 @@ claimRevisions:
   jp-public-launch-requirements: 1
   cn-service-status: 1
   jp-service-status: 1
-sourceRevision: 16
-translatedFromRevision: 16
+sourceRevision: 17
+translatedFromRevision: 17
 translationStatus: published
 reviewer: Codex (content review; publication authorized in conversation)
-reviewedAt: "2026-12-05"
+reviewedAt: "2026-12-26"
 aliases:
   - Azur Promilia
   - azurpromilia
@@ -84,6 +84,8 @@ related:
   - resources
   - banner-rules
 revisions:
+  - date: "2026-12-26"
+    note: "Refined search description to clarify Global (summer 2027), separate SEA (PlayPark) preregistration, and currently live regional editions."
   - date: "2026-12-13"
     note: "Clarified regional client language availability and warned against unofficial translation patches or client modifications."
   - date: "2026-12-12"
@@ -122,6 +124,8 @@ revisions:
 order: 1
 minutes: 6
 readerUpdates:
+  - date: "2026-12-26"
+    note: "Sharpened summary around Global Summer 2027 target, PlayPark SEA preregistration, and live JP/CN/KR/TC editions."
   - date: "2026-12-13"
     note: "Clarified client language support across regions and warned against unofficial translation patches."
   - date: "2026-12-12"

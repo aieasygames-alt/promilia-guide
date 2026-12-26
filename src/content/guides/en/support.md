@@ -225,7 +225,7 @@ Use the site's [correction route](/en/#corrections) with the affected guide URL,
 | --- | --- |
 | **Account rebinding / link changes** | Neither Japan nor China FAQs list a universal self-service rebinding flow. For China official servers, check in-game `主页面 → 设置 → 账户 → 用户中心 → 联系客服` or official support; channel accounts must contact that channel's support. For Japan, use [Japan official support](https://azurpromilia.jp/contact) |
 | **Account deletion (irreversible)** | Under Japan's [Terms of Use Art. 4.6](https://azurpromilia.jp/terms/user), account rights terminate immediately upon deletion and cannot be restored even if deleted by mistake. Keep uninstalling the client separate from deleting your game account |
-| **PC launchers (Yostar vs China)** | Japan PC uses the official Yostar launcher from [azurpromilia.jp/PCdownload](https://azurpromilia.jp/PCdownload)—restart the **launcher** first on persistent verification errors and leave room for post-install resources. China's FAQ advises retrying, restarting the **client**, and redownloading from the official site if verification still fails |
+| **PC launchers (Yostar vs China)** | Japan PC uses the official Yostar launcher from [azurpromilia.jp/PCdownload](https://azurpromilia.jp/PCdownload)—restart the **launcher** first on persistent verification errors and leave room for post-install resources. China's FAQ advises retrying, restarting the **client**, and redownloading from the official site if verification still fails. For safe PC/mobile uninstall and reinstall steps, see the [download & uninstall guide](/en/guides/download/) |
 
 <span id="china-download-optimization-is-still-in-progress"></span>
 ## China download improvements: the November 27 notice

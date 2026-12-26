@@ -40,6 +40,27 @@ const intros: Record<string, string> = ja ? {
 } : {
   guides: '按问题查找蓝色星原官方下载、容量配置、公测福利、卡池保底、首抽与登录排查，分别核对国服和日本公告。', systems: '讲清操作、前提与例外，再把机制用到你的旅途中。', characters: '按星级查看国服常驻名单，查找各地区角色名称与官方介绍。', kibo: '按地区整理国服官网24个奇波名称与18份介绍图，区分名称展示和获取状态，并保留已有分类与生态资料。', updates: '记录改了什么、依据是什么，以及适用于哪个地区与版本。', about: '一份玩家自建的星原旅行手册，陪你走好每一次出发。', 'editorial-policy': '让已知有依据，让未知保持清楚，让每次修订都有迹可循。', contact: '如果发现错误或过时内容，可以在这里整理问题与可核对的依据。', search: c.searchHelp,
 };
+const seoDescriptions: Record<string, string> = ja ? {
+  guides: 'アズールプロミリアの初心者攻略一覧。配信地域・公式ダウンロード・PC/スマホ容量と推奨スペック・シリアルコード・特典・リセマラ・ガチャ天井と引き継ぎ・ログイン不具合対処を地域別に整理。',
+  systems: 'アズールプロミリアのシステム攻略一覧。塗山小玉や源千代などキャラ編成・戦闘ガイド、装備の集め方・武器工房製作・継承手順、キボ捕獲・珍種のキボ・農園注文生産の仕組みと計算ツールを掲載。',
+  characters: 'アズールプロミリアのキャラクター一覧と個別攻略。恒常ガチャの星数別名簿、地域ごとの正式名称と公式紹介、塗山小玉・源千代・メーツァ・シャル・アビィなど主力キャラの装備・編成・アニマを案内。',
+  kibo: 'アズールプロミリアのキボ図鑑・攻略一覧。中国本土公式の24名・18枚の紹介画像と、ネビュリオン・夢華の九尾・モフリーネ・キャバード・セレーシャなど入手場所・進化・農園適性を地域別に整理。',
+  updates: 'Promilia Guide（アズールプロミリア非公式攻略）の更新履歴。新キャラ・新キボ・装備セット・ガチャ日程・イベント期限の追加や変更点、対象地域と出典の確認状況を日付順に記録しています。',
+  about: 'Promilia Guide（アズールプロミリア非公式攻略）について。日本・中国本土・繁中・韓国・SEA・英語版の公式情報を地域別に整理する方針と、運営範囲・権利表記・非公式ステータスを案内します。',
+  'editorial-policy': 'Promilia Guideの編集方針。アズールプロミリアの公式告知・検証記録・攻略解説を明確に区別し、日本・中国本土・繁中・韓国・SEA・英語版の名称と数値の混在を防ぐ情報確認ルールを公開しています。',
+  contact: 'Promilia Guideの誤り指摘・情報修正・権利およびプライバシーに関するお問い合わせ窓口。ゲーム内のログイン不具合・決済・アカウント問題は各地域の公式サポートへの連絡方法もあわせて案内します。',
+  search: 'Promilia Guideサイト内検索。アズールプロミリア（アズプロ）のキャラクター名、キボ図鑑、装備セット、シリアルコード、ガチャ天井、農園・ダウンロード攻略を日本語表記ゆれを含めて横断検索できます。',
+} : {
+  guides: '蓝色星原：旅谣开荒攻略总目录，汇总国服与日服官方下载、PC及手机容量配置、公测福利、兑换码、首抽自选、90/80抽卡池保底与继承、云游戏网页版及账号登录排查，按地区独立核对。',
+  systems: '蓝色星原：旅谣系统机制指南，覆盖战斗配队与刻印触发、装备获取与武器工房制作及继承、主力六大套装速查、灵子兑换优先级、奇波捕获与珍种选蛋、家园种田订单加工和内置计算工具。',
+  characters: '蓝色星原：旅谣角色图鉴与个体攻略汇总，按星级整理国服常驻名单与各地区正式译名，并提供涂山小玉、源千代、夏儿、阿比、兰香子、枫糖等角色配队、装备套装、灵子选择与养成材料。',
+  kibo: '蓝色星原：旅谣奇波图鉴与捕捉路线，整理国服官网24个奇波名称与18份官方介绍图，区分纯名称公开与实际获取状态，并收录菜鸡、柯瑞夏、梦华九尾、绒心布里尼等进化、产蛋与位置攻略。',
+  updates: '星原旅伴（蓝色星原：旅谣非官方攻略）更新日志，按日期记录新角色与奇波攻略、装备套装表、卡池日历、活动截止提醒、FAQ 扩充与页面修订详情，明确适用地区与来源核对状态。',
+  about: '关于星原旅伴（Promilia Guide）——面向蓝色星原：旅谣玩家的非官方多语言攻略站，坚持将国服、日服、繁中、韩服、SEA 及英语版信息分区核对，提供清晰的来源边界与独立编辑说明。',
+  'editorial-policy': '星原旅伴编辑规范：说明如何区分蓝色星原官方公告、社区实测与编辑建议，保持国服、日服、繁中、韩服、SEA 及英语版名称与数值独立，并对未核验规则和修订记录保持透明。',
+  contact: '星原旅伴纠错与反馈页面：提交攻略内容勘误、失效链接、名称译法建议以及隐私或版权相关请求；若遇到游戏登录、充值、账号找回或 Bug，请同步查看对应的官方客服入口。',
+  search: '星原旅伴站内搜索：支持输入蓝色星原：旅谣角色别名、奇波编号与俗称、装备套装、兑换码、卡池保底、云游戏、下载安装和家园配方等关键词，快速定位当前语言的对应攻略。',
+};
 const entries = (await visibleGuides(locale)).filter((entry) => page === 'systems' ? entry.data.section === 'systems' : entry.data.section === 'guides');
 const catalog = page === 'guides' || page === 'systems';
 const entityKind = page === 'characters' ? 'character' : page === 'kibo' ? 'kibo' : null;
@@ -67,7 +88,7 @@ const noindex = ['search'].includes(page) || (catalog && entries.filter((e) => i
 const alternateLocales = ['characters', 'kibo', 'updates', 'about', 'editorial-policy', 'contact'].includes(page) ? [...locales, 'en' as const] : locales;
 const alternates = alternateLocales.map((l) => ({ lang: languageTag[l], href: origin + `/${l}/${page}/` })).concat([{ lang: 'x-default', href: origin + `/zh-hans/${page}/` }]);
 ---
-<Base locale={locale} title={seoTitles[page] || labels[page]} description={intros[page]} noindex={noindex} searchable={!['search', 'contact'].includes(page) && (!catalog || entries.length > 0)} alternates={alternates} languageTarget={`/${ja ? 'zh-hans' : 'ja'}/${page}/`}>
+<Base locale={locale} title={seoTitles[page] || labels[page]} description={seoDescriptions[page] || intros[page]} noindex={noindex} searchable={!['search', 'contact'].includes(page) && (!catalog || entries.length > 0)} alternates={alternates} languageTarget={`/${ja ? 'zh-hans' : 'ja'}/${page}/`}>
   <div class="container"><nav class="breadcrumb" aria-label={ja ? 'パンくずリスト' : '面包屑'}><a href={`/${locale}/`}>{c.home}</a><span>/</span>{labels[page]}</nav><header class="page-heading"><p class="eyebrow">PROMILIA FIELD NOTES</p><h1>{labels[page]}</h1><p>{intros[page]}</p></header>
     {catalog && <ContentRoutes locale={locale} entries={entries} section={page === 'systems' ? 'systems' : 'guides'}/>}
     {page === 'systems' && <FeatureVisual id="kibo-companions" locale={locale} priority/>}

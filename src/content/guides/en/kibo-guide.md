@@ -74,8 +74,8 @@ claimRevisions:
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
   jp-preregister-benefits: 1
-sourceRevision: 25
-translatedFromRevision: 25
+sourceRevision: 26
+translatedFromRevision: 26
 translationStatus: published
 reviewer: "Codex (December 9 content update; publication authorized in conversation; editorial and translation checks; no independent gameplay or human language review)"
 reviewedAt: "2026-12-26"
@@ -275,6 +275,16 @@ Before using bulk release, always check the in-game confirmation prompt carefull
 
 <span id="finding-mofurine-and-japan-phantom-beasts"></span>
 ## Finding モフリーネ and Japan phantom beasts
+
+### Rare Kibo Spawns, Schedule & Egg Selectors
+
+Enable the **`珍種のキボ`** filter on the adventure map to check active rare spawn candidates. Here are the verified rare Kibo and guaranteed egg-selector routes documented on this site:
+
+| Kibo (No.) | Verified spawn & schedule | Egg selector / guaranteed route | Guide |
+| --- | --- | --- | --- |
+| **Nebulion (`ネビュリオン`, No.199)** | `芽吹の谷`, **Mon / Thu** (10 candidate points) | Hatch `恒光のネビュリオンのタマゴ` | [Nebulion guide](/en/kibo/nebulion/) |
+| **Mofurine (`モフリーネ`, No.194)** | Adventure map `珍種のキボ` candidates (no fixed weekday confirmed) | Star-Sense Lv.30 `恒光のモフリーネのタマゴ` + farm hatch | [Mofurine guide](/en/kibo/downybrinny/) |
+| **Other rare / variant Kibo** | Verify with in-game map filter and atlas tracker | Universal spawn rates & fixed timers are not officially published | See map limits below |
 
 The <a href="/ja/kibo/downybrinny/" lang="ja">モフリーネ detail (Japanese)</a> now covers the 珍種のキボ map filter and a selection-egg-to-farm-hatching route. The location is a candidate spawn, not a verified fixed weekday schedule. モフリーネ is the Japanese source name; no official English client name is established here. The following phantom-beast route also uses Japan source names, not confirmed English client terms.
 

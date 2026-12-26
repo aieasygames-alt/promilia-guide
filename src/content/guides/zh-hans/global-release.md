@@ -3,11 +3,11 @@ contentId: global-release
 locale: zh-hans
 slug: global-release
 section: guides
-title: 蓝色星原日服与国际服：韩服、繁中、SEA下载和英语版时间
-description: 对照蓝色星原日服、国服、繁中与韩服官方入口及应用ID。SEA独立预约，英语版目标2027年夏且可能调整；核对客户端语言、账号与下载。
+title: "蓝色星原日服与国际服官网入口：中文/语言对照、繁中韩服与SEA"
+description: "汇总蓝色星原：旅谣国服、日服、繁中与韩服官网入口及应用ID，直答日服有没有中文与汉化补丁风险；区分SEA（含英语/简中）独立预约与英语版2027年夏目标时间。"
 author: Promilia Guide 编辑部
 publishedAt: "2026-11-14"
-updatedAt: "2026-12-13"
+updatedAt: "2026-12-26"
 gameVersion: 公测正式版
 gameRegion: 中国大陆、日本、繁中、韩国、SEA及英语版计划（分区）
 verification: official
@@ -42,7 +42,7 @@ sourceRefs:
   - sea-official-home-2026-11-28
   - sea-official-news-2026-11-28
   - en-release-window-2026-10-13
-sourceRevision: 16
+sourceRevision: 17
 translationStatus: published
 aliases:
   - 蓝色星原
@@ -70,6 +70,8 @@ related:
 order: 2
 minutes: 8
 revisions:
+  - date: "2026-12-26"
+    note: "前置各区服官网入口与客户端语言（中文/日文/英语）速查表，优化标题摘要并刷新核对日期。"
   - date: "2026-12-13"
     note: "补充各区服客户端语言范围、英文/繁中支持区别以及非官方日服汉化补丁的账号风险边界。"
   - date: "2026-12-05"
@@ -150,8 +152,10 @@ claimRevisions:
   cn-service-status: 1
   jp-service-status: 1
 reviewer: Codex（按既有开发发布授权进行内容复审）
-reviewedAt: "2026-12-05"
+reviewedAt: "2026-12-26"
 readerUpdates:
+  - date: "2026-12-26"
+    note: "新增官网入口与客户端语言（中文／日文／英语）速查表，直答日服中文支持与国际服（SEA／英语版）区别。"
   - date: "2026-12-13"
     note: "补充各区服语言选项对照与非官方日服汉化补丁风险提醒。"
   - date: "2026-12-05"
@@ -165,6 +169,17 @@ readerUpdates:
 **国服、日本、繁中与韩国官方均已展示11月26日开服信息。SEA由PlayPark独立运营，目前官网为预约；英语官方另将英语版目标定为2027年夏季，并明确可能调整。** 搜索中的“国际服”不能直接确定唯一服务。
 
 新地区入口与公告于11月28日核对；中日正式开服公告保留11月27日核查记录。官方宣布开放与个人账号当前能否登录分别确认，维护状态看目标地区即时公告。
+
+## 各区服官网入口与客户端语言速查表
+
+| 区服／简称 | 当前状态 | 界面语言核对 | 有没有中文／汉化提示 |
+| --- | --- | --- | --- |
+| **国服（大陆官网）** | 已开服 | 简体中文 | 原生中文，实名与渠道服区分 |
+| **日服（日本官网）** | 已开服 | 日语 | 官方未公布中文选项；**请勿使用非官方汉化补丁** |
+| **繁中服** | 已开服 | 繁体中文 | 原生中文，与国服/日服账号不互通 |
+| **韩服（Nexon）** | 已开服 | 韩语 | 独立 Nexon 客户端与账号 |
+| **SEA（PlayPark）** | 独立预约中 | 英语／泰语／印尼语／越南语／简体中文 | 已公布含简体中文与英语，待当地上线 |
+| **英语版（Global）** | 目标 2027 年夏 | 英语（目标计划） | 尚无具体上线日，可能调整 |
 
 ## 地区、运营与官方入口对照
 

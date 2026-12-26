@@ -3,11 +3,11 @@ contentId: requirements
 locale: en
 slug: requirements
 section: guides
-title: "Azur Promilia PC & Mobile Requirements: File Size & Specs"
-description: "Azur Promilia official recommended free space (120GB PC / 55GB mobile for JP & CN; 160GB / ~85GB installed for KR), minimum specs, and storage checks."
+title: "Azur Promilia PC & Mobile Requirements: 55GB/120GB File Size & Specs"
+description: "Azur Promilia file size & specs: 55GB mobile / 120GB PC free space recommended for JP & CN (160GB / ~85GB installed KR), minimum RAM/GPU, and storage checks."
 author: Promilia Guide
 publishedAt: "2026-11-25"
-updatedAt: "2026-12-19"
+updatedAt: "2026-12-26"
 gameVersion: Launch version
 gameRegion: Japan and mainland China, described separately
 verification: official
@@ -50,11 +50,11 @@ claimRevisions:
   cn-launch-troubleshooting: 1
   cn-login-support-rules: 1
   cn-cloud-gaming-launch: 1
-sourceRevision: 19
-translatedFromRevision: 19
+sourceRevision: 20
+translatedFromRevision: 20
 translationStatus: published
 reviewer: Codex (content review; publication authorized in conversation)
-reviewedAt: "2026-12-19"
+reviewedAt: "2026-12-26"
 aliases:
   - Azur Promilia lag
   - Azur Promilia stutter
@@ -73,6 +73,8 @@ related:
   - getting-started
   - support
 revisions:
+  - date: "2026-12-26"
+    note: "Added 55GB/120GB free-space guidance directly to the page title to better match file-size queries while preserving all storage-definition limits."
   - date: "2026-12-12"
     note: "Highlighted official regional free-space and Korea installed-size figures in the search title and summary."
   - date: "2026-12-08"

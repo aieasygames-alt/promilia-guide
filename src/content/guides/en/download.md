@@ -9,7 +9,7 @@ description: Official Japan, Korea, China and Traditional Chinese PC/mobile
   installation and account steps.
 author: Promilia Guide
 publishedAt: "2026-11-25"
-updatedAt: "2026-12-16"
+updatedAt: "2026-12-26"
 gameVersion: Launch version
 gameRegion: Japan, mainland China, Traditional Chinese, Korea, SEA and English
   release, described separately
@@ -84,8 +84,8 @@ claimRevisions:
   cn-launch-troubleshooting: 1
   cn-login-support-rules: 1
   cn-cloud-gaming-launch: 1
-sourceRevision: 22
-translatedFromRevision: 22
+sourceRevision: 23
+translatedFromRevision: 23
 translationStatus: published
 reviewer: Codex (December 8 content update; publication authorized in conversation; reviewed region-scoped uninstall/account distinction; no account recovery, installation, gameplay or independent native-language review)
 reviewedAt: "2026-12-08"
@@ -247,7 +247,10 @@ The sources checked here do not establish that reinstalling automatically restor
 
 1. **Check whether a full uninstall is even needed**: Japan's FAQ advises keeping existing preloaded files and restarting the launcher (or the game for in-game resource errors) before deleting everything; China's uninstall instruction specifically targets removing the old `旅迹测试` beta client.
 2. **Save your region, account, and UID first**: Confirm your Yostar ID, Manjuu Pass, or channel login and UID beforehand—never treat in-game account deletion (irreversible under Japan's Terms Art. 4.6) as a reinstall step.
-3. **Uninstall via OS/launcher and reinstall only from official sources**: On Windows PC, remove via Installed Apps or the launcher flow and re-verify ~120GB free space on the target drive; on iOS/Android, remove the app from the device and reinstall solely from the matching regional official store.
+3. **Uninstall via OS/launcher and reinstall only from official sources**:
+   - **Windows PC**: Remove via `Settings → Apps → Installed apps` or the launcher flow, then re-verify ~120GB free space on the target drive before reinstalling.
+   - **iOS (iPhone/iPad)**: Long-press the icon → `Remove App → Delete App`, then reinstall solely from the matching regional official App Store page.
+   - **Android**: Uninstall via `Settings → Apps` or the home screen, then reinstall solely from the matching regional official store or site.
 
 Japan's FAQ says players who already pre-downloaded do not need to download the whole client again. Follow the prompts for newly added resources instead.
 

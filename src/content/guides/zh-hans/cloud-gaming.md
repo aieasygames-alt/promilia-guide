@@ -3,11 +3,11 @@ contentId: cloud-gaming
 locale: zh-hans
 slug: cloud-gaming
 section: guides
-title: "蓝色星原云游戏怎么玩：云·蓝色星原官网网页版、免费时长与配置"
-description: "蓝色星原云游戏（云·蓝色星原）官方入口与游玩指南：Windows/Mac浏览器网页版、Android 6.0与iOS 15云客户端条件、首次600分钟与每日15分钟免费时长及畅玩卡说明。"
+title: "蓝色星原云游戏怎么玩：云·蓝色星原官网网页版、免费600分钟与配置"
+description: "蓝色星原云游戏（云·蓝色星原）官方入口与实操指南：Windows/Mac浏览器免安装网页版、Android 6.0与iOS 15云客户端、首次600分钟与每日15分钟免费时长、畅玩卡与排队/白屏排查。"
 author: Promilia Guide 编辑部
 publishedAt: "2026-11-26"
-updatedAt: "2026-12-13"
+updatedAt: "2026-12-26"
 gameVersion: 公测正式版
 gameRegion: 中国大陆官方云游戏
 verification: official
@@ -18,10 +18,10 @@ claimRefs:
   - cn-cloud-gaming-launch
 claimRevisions:
   cn-cloud-gaming-launch: 1
-sourceRevision: 2
+sourceRevision: 3
 translationStatus: published
 reviewer: 项目负责人（会话发布确认）
-reviewedAt: "2026-11-28"
+reviewedAt: "2026-12-26"
 aliases:
   - 蓝色星原云游戏
   - 蓝色星原官网云游戏
@@ -38,6 +38,8 @@ related:
 order: 3.5
 minutes: 7
 revisions:
+  - date: "2026-12-26"
+    note: "新增云游戏 vs 120GB 本地客户端选择对照、以及 Mac/浏览器免安装与免费时长使用节奏检查清单。"
   - date: "2026-12-13"
     note: "调整标题与摘要结构，前置国服云游戏官网网页版、手机端入口与免费时长规则，方便直接核对支持设备。"
   - date: "2026-11-26"
@@ -45,6 +47,8 @@ revisions:
   - date: "2026-11-28"
     note: 按本轮用户要求审计并改写玩家正文与本地化表达；沿用既有开发上线授权，不记为独立语言审校或游戏实测。
 readerUpdates:
+  - date: "2026-12-26"
+    note: "补充云玩与 120GB 本地客户端的选择对照表、以及免安装浏览器排查清单。"
   - date: "2026-12-13"
     note: "在标题与摘要前置官方云游戏网页版、安卓/iOS云客户端与免费时长规则。"
   - date: "2026-11-28"
@@ -56,6 +60,17 @@ readerUpdates:
 **11月26日官方公告确认，《云·蓝色星原》Android、iOS及网页端正式上线；网页端限电脑使用，并分别推荐 Windows 与 macOS 浏览器。** 电脑入口是[官方云游戏网页](https://azurpromilia.manjuu.com/cloudgame)，移动端从[官方云游戏下载页](https://azurpromilia.manjuu.com/cloudgame/download)区分云游戏与完整客户端。
 
 本页适合想在 Mac 上玩、手机容量不足，或准备先试云游戏的玩家。依据是[中国大陆官网当天公告](https://azurpromilia.manjuu.com/home/news/detail/912757675975118848/)，不是日本版云游戏公告，也不代表全球英语版上线。本站仅核对公开公告和入口，未登录、排队或实测延迟。
+
+## 云玩 vs 本地完整客户端：怎么选更省心？
+
+| 对比维度 | 云·蓝色星原（国服官方） | 本地完整客户端（PC / 手机） |
+| --- | --- | --- |
+| **存储空间** | 官方称包体小，网页端免下载 | 建议预留 **PC 120GB / 手机 55GB** 以上 |
+| **Mac 电脑** | **支持浏览器网页端（Safari/Chrome等）** | 暂无已确认的原生 Mac 客户端 |
+| **时长与排队** | 首次 600 分钟 + 每日 15 分钟（上限 600 分钟），高峰可能排队 | 无时长限制，按个人设备性能与网络运行 |
+| **适用场景** | 临时做日常、Mac 游玩、手机空间不足、先试玩体验 | 长时间开荒、高帧率稳定体验、免排队 |
+
+**免安装浏览器排查（Windows / Mac）**：若打开网页端白屏或无法加载，先确认浏览器已更新至最新版本并关闭影响脚本/WebGL 的拦截插件，再切换 Chrome / Edge / Safari 复测；仍异常时保留系统版本、浏览器版本与错误截图联系[官方客服](/zh-hans/guides/support/)。
 
 ## 电脑网页与手机云客户端怎样选？
 

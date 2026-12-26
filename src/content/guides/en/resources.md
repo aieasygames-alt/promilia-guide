@@ -164,6 +164,8 @@ Summary from December 25–26 AppMedia guides ([花逢ひ](https://appmedia.jp/a
 | Run 4 | `陣破り` | **洞察** reaches S rank (**800**) |
 | Run 5 | `根絶` (True Ending) | Clear all 4 other endings + **法力** reaches S rank (**800**) |
 
+> **High-score trial tip (including community-asked 20k-point trials)**: Switch to the event's **Trial (`試練`) tab** and select a **high-evaluation saved ending run** instead of retrying inside the Story mode. Repeating the Story track alone can leave players confused why their score stays low.
+
 - **`星灯り交換所` priority picks** (open from the `花逢ひ` shop after unlocking `フリス`; farm `流光の欠片` in `修行の旅跡`):
 
 | Priority | Item | Cost × Cap | Notes |

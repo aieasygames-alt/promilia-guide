@@ -7,7 +7,7 @@ title: 蓝色星原官方下载：国服、日服、繁中与韩国PC手机入�
 description: 查国服、日服、繁中与韩国官方PC、Android、iPhone下载入口，区分SEA预约与英语版计划；按启动器、本体、追加资源和登录核对安装，附空间与故障排查。
 author: Promilia Guide 编辑部
 publishedAt: "2026-11-14"
-updatedAt: "2026-12-16"
+updatedAt: "2026-12-26"
 gameVersion: 公测正式版
 gameRegion: 中国大陆、日本、繁中、韩国、SEA及英语版（分地区说明）
 verification: official
@@ -56,7 +56,7 @@ sourceRefs:
   - sea-official-news-2026-11-28
   - en-release-window-2026-10-13
   - cn-thanks-download-update-2026-11-27
-sourceRevision: 22
+sourceRevision: 23
 translationStatus: published
 aliases:
   - 蓝色星原
@@ -331,7 +331,12 @@ readerUpdates:
 
 1. **先确认是否真的需要卸载**：日服 FAQ 说明校验错误时先按提示重试并重启**启动器**（游戏内资源问题则重启游戏），已预下载数据无需整包删除；国服 FAQ 仅明确要求将旧「旅迹测试」客户端完全卸载后再安装正式版。
 2. **先记好账号与区服信息**：保留当前区服、发行渠道、登录账号（蛮啾通行证 / Yostar ID / 渠道号）与 UID；切勿把游戏内的「注销／删除账号」当作重装步骤（日本规约第 4 条第 6 项规定删除后不可恢复）。
-3. **按平台正常移除并重装**：Windows PC 可通过系统「已安装的应用」或官方启动器卸载，重装前确认目标安装盘留足约 120GB 空间；iOS / Android 通过系统应用管理或桌面卸载后，仅从对应地区的官方商店或官网重新下载安装。
+3. **按平台正常移除并重装**：
+   - **Windows PC**：通过系统「设置 → 应用 → 已安装的应用」或官方启动器卸载；重装前确认目标盘留足约 120GB 空间。
+   - **iOS（iPhone / iPad）**：长按图标选择「移除 App → 删除 App」后，仅从对应地区 App Store 官方页面重新下载。
+   - **Android**：通过系统「设置 → 应用」或桌面卸载后，仅从对应地区官网或官方商店重新安装。
+
+不想在本地保留 120GB / 55GB 客户端、或想在 Mac 上游玩国服，可直接改用[《云·蓝色星原》官方云游戏](/zh-hans/guides/cloud-gaming/)（网页端免安装，含首次 600 分钟＋每日 15 分钟免费时长）。
 
 ## Mac与容量不足：新增官方云游戏方式
 

@@ -3,11 +3,11 @@ contentId: "equipment"
 locale: "ja"
 slug: "equipment"
 section: "systems"
-title: "アズプロ 装備の集め方と継承｜武器工房の製作・おすすめセット"
-description: "アズールプロミリアの装備入手・紫装備の併用、星識Lv.20武器工房での金装備製作、同名高品級への装備継承手順と塗山小玉・メーツァ・蘭香子などキャラ別セットを整理。"
+title: "アズプロ 装備の集め方と継承｜武器工房・秘刃の破勢・旅路の錬磨・鋒砕き"
+description: "アズールプロミリアの装備入手・武器工房（星識Lv.20）・同名高品級への装備継承手順と、秘刃の破勢・旅路の錬磨・大空の調べ・鋒砕き・隙をつく影・破陣の勇志の主要6セット効果とおすすめキャラ一覧を整理。"
 author: "Promilia Guide 編集部"
 publishedAt: "2026-12-13"
-updatedAt: "2026-12-19"
+updatedAt: "2026-12-26"
 gameVersion: "正式サービス版"
 gameRegion: "日本向け攻略中心・中国本土の投稿例は別記"
 verification: "editorial"
@@ -37,11 +37,11 @@ sourceRefs:
   - jp-appmedia-katal-2026-12-19
 claimRefs: []
 claimRevisions: {}
-sourceRevision: 2
+sourceRevision: 3
 translationStatus: "published"
-translatedFromRevision: 2
+translatedFromRevision: 3
 reviewer: "Codex（編集・多言語確認済み、独立した実機検証は含みません）"
-reviewedAt: "2026-12-19"
+reviewedAt: "2026-12-26"
 aliases:
   - "アズプロ 装備"
   - "アズプロ 装備 継承"
@@ -66,6 +66,8 @@ related:
 order: 8
 minutes: 9
 revisions:
+  - date: "2026-12-26"
+    note: "主要6セット（秘刃の破勢・旅路の錬磨・大空の調べ・鋒砕き・隙をつく影・破陣の勇志）の効果早見表を新設し、タイトル・説明文を拡充しました。"
   - date: "2026-12-19"
     note: "源千代・アビィ・ルルカ・ルビーナ・モーレン・ノノ・ペイペイ・ファランタ・ミィティ・カタルの10名を装備一覧とセット別まとめへ追記（全19名対応）。"
   - date: "2026-12-16"
@@ -74,6 +76,8 @@ revisions:
     note: "装備の集め方・星識Lv.20武器工房での製作・同名装備の継承手順とキャラ別おすすめセットをまとめた専用ガイドを新設。"
 checklist: []
 readerUpdates:
+  - date: "2026-12-26"
+    note: "セット名から逆引きしやすい主要6セット（秘刃の破勢・旅路の錬磨・大空の調べ・鋒砕き・隙をつく影・破陣の勇志）早見表を追加しました。"
   - date: "2026-12-19"
     note: "キャラ別おすすめ装備表を全19名（源千代・ルビーナ・モーレン・ファランタ・ミィティ・アビィ・ルルカ・ペイペイ・ノノ・カタル追加）へ拡充しました。"
   - date: "2026-12-16"
@@ -142,7 +146,16 @@ readerUpdates:
 
 ## 主要装備セット別まとめと武器の考え方
 
-セット名から逆引きしやすいよう、個別ガイドで確認済みの主要6セットの発動条件を整理しました。
+セット名から逆引きしやすいよう、個別ガイドで確認済みの主要6セットの発動条件を早見表と各項目で整理しました（入手先は「デイリー依頼」装備ダンジョン、一度入手した金装備は星識Lv.20「武器工房」で製作可能）。
+
+| セット名 | 2セット効果 | 4セット発動条件・効果の目安 | 主な採用キャラ |
+| --- | --- | --- | --- |
+| **秘刃の破勢** | 会心率+8% | 会心ダメ発生時に会心ダメ累積（最大10重複） | [源千代](/ja/characters/chiyo/)・[ルビーナ](/ja/characters/rubina/)・[シャル](/ja/characters/charle/) |
+| **旅路の錬磨** | 攻撃力+10% | **星響**発動後30秒間チーム全属性ダメ+25% | [主人公](/ja/characters/protagonist/)・[カタル](/ja/characters/katal/)・[アニス](/ja/characters/anais/)・[メーツァ](/ja/characters/metsa/) |
+| **大空の調べ** | EX強度+120 | **刻印消費時**EXダメ+8%（15秒・最大3重複） | [塗山小玉](/ja/characters/xiaoyu/)・[テララ](/ja/characters/terara/) |
+| **鋒砕き** | ブレイク効率+15% | 通常・チャージ攻撃で味方与ダメ+2.5%（最大6重複・30秒） | [キャスベル](/ja/characters/cathbelle/)・[ファランタ](/ja/characters/falanta/) |
+| **隙をつく影** | ブレイク効率強化 | ブレイク中の火力支援に特化 | [アビィ](/ja/characters/abby/) |
+| **破陣の勇志** | EX強度+120 | **星極**発動後30秒間チームEXダメ+20% | [蘭香子](/ja/characters/lanko/)・[ミィティ](/ja/characters/mitty/)・[モーレン](/ja/characters/moren/)（2+2） |
 
 ### 大空の調べ（中国本土例：长空协奏）
 - **日本向け効果**：2セットでEX強度+120／4セットで**装着者が刻印を消費したとき**EXダメージ+8%（15秒・最大3スタック）。[塗山小玉](/ja/characters/xiaoyu/)・[テララ](/ja/characters/terara/)に向きます。

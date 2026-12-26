@@ -4,10 +4,10 @@ locale: "zh-hans"
 slug: "equipment"
 section: "systems"
 title: "蓝色星原装备获取与继承攻略：武器工房制作、套装与角色配装"
-description: "整理日服与国服装备获取、紫装过渡、星识Lv.20农园武器工房制作、同名高品级装备继承步骤，以及涂山小玉、メーツァ、兰香子等角色套装索引。"
+description: "整理日服与国服装备获取、紫装过渡、星识Lv.20农园武器工房制作、同名高品级装备继承步骤，以及秘刃の破勢、旅路の錬磨、大空の調べ、鋒砕き、隙をつく影、破陣の勇志六大主力套装速查表。"
 author: "Promilia Guide 编辑部"
 publishedAt: "2026-12-13"
-updatedAt: "2026-12-19"
+updatedAt: "2026-12-26"
 gameVersion: "公测正式版"
 gameRegion: "日本向攻略流程与国服示例分别标注"
 verification: "editorial"
@@ -37,10 +37,10 @@ sourceRefs:
   - jp-appmedia-katal-2026-12-19
 claimRefs: []
 claimRevisions: {}
-sourceRevision: 2
+sourceRevision: 3
 translationStatus: "published"
 reviewer: "Codex（编辑与多语核对，无独立实机游玩验证）"
-reviewedAt: "2026-12-19"
+reviewedAt: "2026-12-26"
 aliases:
   - "蓝色星原装备"
   - "蓝色星原装备继承"
@@ -63,6 +63,8 @@ related:
 order: 8
 minutes: 9
 revisions:
+  - date: "2026-12-26"
+    note: "在热门装备套装节顶部新增六大主力套装（秘刃の破勢／旅路の錬磨／大空の調べ／鋒砕き／隙をつく影／破陣の勇志）一屏速查表。"
   - date: "2026-12-19"
     note: "补齐源千代、阿比、璐璐卡、露比娜、末音、诺诺、佩佩、法兰塔、米蒂、卡塔露十名角色的套装对照与六大套装链接（19 名角色全对齐）。"
   - date: "2026-12-16"
@@ -71,6 +73,8 @@ revisions:
     note: "新建装备获取与继承专题：汇总日常装备副本部位查询、紫装过渡、星识Lv.20武器工房制作、同名装备继承步骤及已收录角色的套装对照。"
 checklist: []
 readerUpdates:
+  - date: "2026-12-26"
+    note: "新增六大主力套装速查表，按套装名直接对照 2/4 件效果、触发条件与适用角色。"
   - date: "2026-12-19"
     note: "扩充角色套装速查表至全部 19 名已收录角色（新增源千代、露比娜、末音、法兰塔、米蒂、阿比、璐璐卡、佩佩、诺诺、卡塔露）。"
   - date: "2026-12-16"
@@ -141,7 +145,16 @@ readerUpdates:
 
 ## 热门装备套装速查与武器区分
 
-以下按套装名称整理站内已核对的 6 套核心装备效果与适用角色，便于直接按套装名反查。
+以下按套装名称整理站内已核对的 6 套核心装备效果与适用角色（副本来源统一先查「デイリー依頼」奖励表，获取过的金装可在星识 Lv.20「武器工房」制作）：
+
+| 套装名称 | 2 件套效果 | 4 件套触发与效果摘要 | 主要适配角色 |
+| --- | --- | --- | --- |
+| **秘刃の破勢** | 暴击率 +8% | 造成暴击伤害时叠层提升暴伤（最多 10 层） | [源千代](/zh-hans/characters/chiyo/)、[露比娜](/zh-hans/characters/rubina/)、[夏儿](/zh-hans/characters/charle/) |
+| **旅路の錬磨** | 攻击力 +10% | 施放**星響**后全队全属性伤害 +25%（30秒） | [主人公](/zh-hans/characters/protagonist/)、[卡塔露](/zh-hans/characters/katal/)、[艾妮丝](/zh-hans/characters/anais/)、[メーツァ](/zh-hans/characters/metsa/) |
+| **大空の調べ** | EX 强度 +120 | **消耗刻印时** EX 伤害 +8%（15秒，最多 3 层） | [涂山小玉](/zh-hans/characters/xiaoyu/)、[忒拉拉](/zh-hans/characters/terara/) |
+| **鋒砕き** | 破韧效率 +15% | 普攻/蓄力为全队叠加 2.5% 增伤（最多 6 层，30秒） | [姬瑟贝露](/zh-hans/characters/cathbelle/)、[法兰塔](/zh-hans/characters/falanta/) |
+| **隙をつく影** | 破韧效率特化 | 强化破韧期输出与支援 | [阿比](/zh-hans/characters/abby/) |
+| **破陣の勇志** | EX 强度 +120 | 施放**星極**后全队 EX 伤害 +20%（30秒） | [兰香子](/zh-hans/characters/lanko/)、[米蒂](/zh-hans/characters/mitty/)、[末音](/zh-hans/characters/moren/)（2+2） |
 
 ### 大空の調べ（国服示例：长空协奏）
 - **日本攻略参数**：2 件 EX 强度 +120；4 件在**装备者消耗刻印时** EX 伤害 +8%（持续 15 秒，最多 3 层）。适用 [涂山小玉](/zh-hans/characters/xiaoyu/)、[忒拉拉](/zh-hans/characters/terara/)。

@@ -4,9 +4,7 @@ locale: en
 slug: banner-rules
 section: guides
 title: "Azur Promilia Pity & Banners: 90 / 80 Guarantees, Rates & Tickets"
-description: "Japan and China Azur Promilia pity rules: 90 for characters, 80
-  for anima, beginner 30 guarantee, carryover, regional ticket names and China
-  base probabilities."
+description: "Azur Promilia 90/80 pity carryover rules, beginner 30 guarantee, ticket names, China base rates, and live Gen Chiyo schedule link after Dec 17 launch pools ended."
 claimRefs:
   - cn-banner-rules-system
   - jp-banner-rules-system
@@ -32,7 +30,7 @@ related:
   - global-release
 author: Promilia Guide
 publishedAt: "2026-11-27"
-updatedAt: "2026-12-09"
+updatedAt: "2026-12-26"
 gameVersion: Launch version
 gameRegion: Japan and mainland China, described separately
 verification: official
@@ -40,13 +38,15 @@ status: published
 claimRevisions:
   cn-banner-rules-system: 4
   jp-banner-rules-system: 2
-sourceRevision: 11
-translatedFromRevision: 11
+sourceRevision: 12
+translatedFromRevision: 12
 translationStatus: published
-reviewer: "Codex (publication authorized December 9; no independent native-language review or gameplay test)"
-reviewedAt: "2026-12-09"
+reviewer: "Codex (publication authorized December 26; no independent native-language review or gameplay test)"
+reviewedAt: "2026-12-26"
 minutes: 10
 revisions:
+  - date: "2026-12-26"
+    note: "Marked launch banners (ended December 17) as concluded and pointed readers to the live Gen Chiyo schedule and carryover calculator."
   - date: "2026-11-28"
     note: "Added the relevant selector or ticket-budget explanation under the standing development and publication authorization; no independent language review or gameplay test is claimed."
   - date: "2026-11-27"
@@ -58,6 +58,8 @@ revisions:
       authorized by the project owner’s current request and standing deployment
       instruction. No independent language review or gameplay test claimed.
 readerUpdates:
+  - date: "2026-12-26"
+    note: "Updated launch banner entries as ended (Dec 17) and linked to the live Gen Chiyo banner schedule."
   - date: "2026-12-09"
     note: "Added links to the evergreen banner calendar and the Dec 17 Gen Chiyo prep page."
   - date: "2026-11-28"
@@ -73,17 +75,17 @@ readerUpdates:
 
 This English guide covers the Japanese and mainland-China services. Original item and banner names help you identify the correct screen; they are not official English localizations. These regional rules do not establish a global English server or English client support. The standard-banner notice was checked again on November 28; the remaining launch sources were checked after service began.
 
-## Japan: current banners and end time
+## Japan: launch banners (ended) and carryover
 
-| Japanese category and banner | Featured five-star | Maximum guarantee | End time |
+| Japanese category and banner | Featured five-star | Maximum guarantee | Period (archive) |
 | --- | --- | --- | --- |
-| 星弦の観測 — 桃花の契り | Character 塗山小玉 | 90 observations; every five-star is featured | December 17, 2026, 04:59 JST |
-| 絆心の観測 — 花霞を胸に | Anima 花ノ舞 | 80 observations; every five-star is featured | December 17, 2026, 04:59 JST |
+| 星弦の観測 — 桃花の契り | Character 塗山小玉 | 90 observations; every five-star is featured | Nov 26 – Dec 17, 2026, 04:59 JST (ended) |
+| 絆心の観測 — 花霞を胸に | Anima 花ノ舞 | 80 observations; every five-star is featured | Nov 26 – Dec 17, 2026, 04:59 JST (ended) |
 | 始源の観測 — beginner banner | Five-star character | Within 30 observations | After completing its cumulative 30 observations |
 
-The [Japan launch announcement](https://azurpromilia.jp/news/5225) says both limited banners begin with service on November 26. The limited categories carry their counts separately to the next limited character or anima banner. Do not add character and anima histories together or assume a count can move between accounts or regions.
+The [Japan launch announcement](https://azurpromilia.jp/news/5225) confirms both limited categories carry their counts separately to the next limited character or anima banner. Do not add character and anima histories together or assume a count can move between accounts or regions.
 
-The end time is early morning in Japan, not the evening of December 17. A maximum guarantee is not an average cost. A five-star being featured does not mean every observation produces a five-star. Check your current history and the banner's own details before committing resources.
+A maximum guarantee is not an average cost. A five-star being featured does not mean every observation produces a five-star. Check your current history and the banner's own details before committing resources.
 
 ## Japan beginner banner: eight tickets for ten observations
 
@@ -119,13 +121,13 @@ Conditional on obtaining a four-star, China's character category gives 50% to th
 
 ## First-banner names, carryover and expiry
 
-China's first banners are [桃笺为契](https://azurpromilia.manjuu.com/home/news/detail/912104344520888320), featuring 涂山小玉, and [绯影入怀](https://azurpromilia.manjuu.com/home/news/detail/912105412612984832), featuring 花之舞. Both end **December 17 at 03:59 UTC+8**. This matches Japan's displayed instant, but Japan's period was verified from its own notice.
+China's launch banners are [桃笺为契](https://azurpromilia.manjuu.com/home/news/detail/912104344520888320), featuring 涂山小玉, and [绯影入怀](https://azurpromilia.manjuu.com/home/news/detail/912105412612984832), featuring 花之舞. Both ended **December 17, 2026 at 03:59 UTC+8**. This matches Japan's displayed end instant, verified separately from Japan's notice.
 
 China’s character banner also boosts four-star characters 枫糖 and 艾妮丝. Its anima banner boosts 折纸寄情, 未来之星 and 一点都不痛, with 折纸寄情 explicitly described as limited. China's disclosures say limited five-stars and their corresponding newly introduced limited four-star anima are not added to the character or anima permanent pools when the event ends. This does not make every boosted four-star a newly limited item. Exchange inventory and purchase limits refresh with the displayed shop countdown; the disclosures do not establish a universal daily reset time.
 
 Pity carryover does not prove that unused tickets last forever. Check the actual ticket expiry, conversion rules, regional account and remaining banner time separately.
 
-To check the Dec 17 transition window, Japan third-party schedule previews for Gen Chiyo (`焔心を秘めし刀`) and our interactive carryover calculator, see the [evergreen banner schedule](/en/guides/banner-schedule/) and [Gen Chiyo pre-banner prep](/en/characters/chiyo/).
+For the live Gen Chiyo schedule (`焔心を秘めし刀`, Dec 17–Jan 5) and our interactive carryover calculator, see the [evergreen banner schedule](/en/guides/banner-schedule/) and [Gen Chiyo guide](/en/characters/chiyo/).
 
 ## China standard five-star selector: 50, 250 and 450 pulls
 

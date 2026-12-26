@@ -7,7 +7,7 @@ title: アズールプロミリアの容量・推奨スペック｜スマホ・P
 description: 日本公式FAQはスマホ55GB以上・PC120GB以上の空き容量を推奨。最低・推奨スペック、iPhone・iPadの確認点、ストアサイズと追加データの違いを解説。
 author: Promilia Guide 編集部
 publishedAt: "2026-11-14"
-updatedAt: "2026-12-19"
+updatedAt: "2026-12-26"
 gameVersion: 正式サービス版
 gameRegion: 中国本土・日本（地域別に記載）
 verification: official
@@ -39,7 +39,7 @@ sourceRefs:
   - kr-official-launch-2026-11-28
   - tc-official-launch-2026-11-28
   - jp-appmedia-v11-update-2026-12-18
-sourceRevision: 19
+sourceRevision: 20
 translationStatus: published
 aliases:
   - アズプロ 重い
@@ -108,7 +108,7 @@ revisions:
     note: 地域・言語、公式ギフト、コード告知、DL最適化の該当箇所を更新。会話内の開発・公開承認に基づき、独立した言語校閲や実機検証は示しません。
   - date: "2026-11-28"
     note: 読者向け表現・地域別の順序を修正。既存の公開指示に基づく編集更新であり、独立言語校閲やゲーム実機検証の記録ではありません。
-translatedFromRevision: 19
+translatedFromRevision: 20
 claimRefs:
   - cn-opening-time
   - jp-opening-time

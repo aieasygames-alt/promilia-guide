@@ -61,7 +61,7 @@ sourceRefs:
   - jp-appmedia-mukakyubi-2026-12-19
   - jp-appmedia-giganshaura-2026-12-19
   - jp-appmedia-starlight-shop-2026-12-26
-sourceRevision: 25
+sourceRevision: 26
 translationStatus: published
 aliases:
   - キボ厳選
@@ -94,6 +94,8 @@ related:
 order: 13
 minutes: 15
 revisions:
+  - date: "2026-12-26"
+    note: "珍種のキボの出現場所・曜日・選択タマゴ早見表を新設し、ネビュリオンとモフリーネへの導線を整理しました。"
   - date: "2026-12-26"
     note: "潜在能力訓練の解放条件（星識Lv.20以上・同種厳選・進化前確認）および先天/後天因子・閃光因子維持の注意点を追記。"
   - date: "2026-12-19"
@@ -170,7 +172,7 @@ claimRevisions:
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
   jp-preregister-benefits: 1
-translatedFromRevision: 25
+translatedFromRevision: 26
 reviewer: "Codex (December 8 content update; editorial and translation checks; no independent gameplay or human language review)"
 reviewedAt: "2026-12-26"
 readerUpdates:
@@ -299,6 +301,16 @@ readerUpdates:
 <span id="downybrinny-route"></span>
 
 ## モフリーネと幻域獣を探す
+
+### 珍種のキボ 出現場所・曜日・選択タマゴ早見表
+
+「珍種のキボ」は冒険マップのフィルターで **「珍種のキボ」** にチェックを入れて確認します。個別ガイドで出現条件・選択タマゴまで確認済みの代表例は以下のとおりです。
+
+| キボ名（No.） | 確認済みの出現・曜日条件 | 選択タマゴ・確定入手ルート | 個別ガイド |
+| --- | --- | --- | --- |
+| **ネビュリオン（No.199）** | 芽吹の谷・**月／木曜**限定（候補10地点） | 「恒光のネビュリオンのタマゴ」で確定孵化 | [ネビュリオン攻略](/ja/kibo/nebulion/) |
+| **モフリーネ（No.194）** | 冒険マップ「珍種のキボ」の候補地域（固定曜日は未確認） | 星識Lv.30「恒光のモフリーネのタマゴ」交換＋農園孵化 | [モフリーネ攻略](/ja/kibo/downybrinny/) |
+| **その他の珍種・異色** | マップフィルター・図鑑の「星臨図志」追跡で確認 | 固定リポップ間隔・全種共通確率は公式未公表 | 下の更新範囲の注意を参照 |
 
 [モフリーネの入手・用途](/ja/kibo/downybrinny/)には、冒険マップ「珍種のキボ」で探す方法と、選択タマゴを農園で孵化する手順をまとめています。候補地点から探すキボで、固定曜日の出現は確認できていません。
 

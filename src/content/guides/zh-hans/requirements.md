@@ -7,7 +7,7 @@ title: 蓝色星原容量与配置要求：手机、iPad和PC确认表
 description: 11月24日两地官方FAQ：手机建议预留55GB以上、PC120GB以上。列日本与国服最低/推荐配置、鸿蒙差异，并区分商店包体、追加资源和实际安装占用。
 author: Promilia Guide 编辑部
 publishedAt: "2026-11-14"
-updatedAt: "2026-12-19"
+updatedAt: "2026-12-26"
 gameVersion: 公测正式版
 gameRegion: 中国大陆、日本（分地区说明）
 verification: official
@@ -39,7 +39,7 @@ sourceRefs:
   - kr-official-launch-2026-11-28
   - tc-official-launch-2026-11-28
   - jp-appmedia-v11-update-2026-12-18
-sourceRevision: 19
+sourceRevision: 20
 translationStatus: published
 aliases:
   - 蓝色星原优化
@@ -61,6 +61,8 @@ related:
 order: 5
 minutes: 8
 revisions:
+  - date: "2026-12-26"
+    note: "补充空间不足时前往国服官方云游戏（免120GB/Mac浏览器网页版）的直达提示。"
   - date: "2026-12-05"
     note: "同步更新近期公告时间线、各地区路线链接与区服说明，方便按当前版本查找。"
   - date: "2026-12-01"
@@ -157,6 +159,8 @@ readerUpdates:
 本页配置及手机55GB／PC120GB建议空间来自中日FAQ。韩国官方容量另见下节；繁中与SEA版本的具体硬件与存储空间要求，请分别以当地最新官方公告为准，先查[地区与官方入口](/zh-hans/guides/global-release/)。
 
 ## 手机要留多少空间？PC要留多少？
+
+> **空间不足或使用 Mac？** 国服玩家不想预留 120GB／55GB 本地空间时，可直接前往[《云·蓝色星原》官方云游戏指南](/zh-hans/guides/cloud-gaming/)（支持 Windows/Mac 浏览器免安装及 Android/iOS 云客户端，首次 600 分钟＋每日 15 分钟免费时长）。
 
 **11月24日国服和日本各自的公测FAQ均建议：Android、iOS预留55GB以上，PC预留120GB以上；PC推荐安装在SSD。** 国服FAQ另列鸿蒙端，建议同样预留55GB以上。它们是官方建议的安装前剩余空间，不能写成“实际下载55GB”或“安装后一定占120GB”。
 

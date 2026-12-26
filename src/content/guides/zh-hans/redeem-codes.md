@@ -3,11 +3,11 @@ contentId: "redeem-codes"
 locale: "zh-hans"
 slug: "redeem-codes"
 section: "guides"
-title: "蓝色星原兑换码：日服AZPR1126、输入方法与期限"
-description: "日本官方已公布AZPR1126，设置→账号→兑换码输入，原文期限2027年11月26日23:59。区分代码与感谢礼，核对地区与实际兑换结果。"
+title: "蓝色星原兑换码最新汇总：日服AZPR1126、国际服/国服现状与输入方法"
+description: "汇总蓝色星原：旅谣最新兑换码动态：日服官方已公布AZPR1126（设置→账号→兑换码，期限2027年11月26日23:59），并说明国服、繁中、韩服及SEA国际服代码现状、感谢礼区别与未到账排查。"
 author: "Promilia Guide 编辑部"
 publishedAt: "2026-11-15"
-updatedAt: "2026-12-19"
+updatedAt: "2026-12-26"
 gameVersion: "公测正式版"
 gameRegion: "中国大陆、日本（分地区说明）"
 verification: "editorial"
@@ -21,7 +21,7 @@ sourceRefs:
     jp-thanks-mail-2026-11-27,
     jp-appmedia-codes-2026-12-19
   ]
-sourceRevision: 9
+sourceRevision: 10
 translationStatus: "published"
 aliases:
   [
@@ -37,6 +37,8 @@ related: [ "requirements", "reroll", "getting-started" ]
 order: 2
 minutes: 6
 revisions:
+  - date: "2026-12-26"
+    note: 补充各区服（日服、国服、繁中、韩服与国际服/SEA）兑换码最新现状速查表，优化标题与摘要以覆盖跨区代码检索。
   - date: "2026-12-19"
     note: 复核 12 月 19 日 AppMedia 日服兑换码汇总（仍仅 AZPR1126 一组），补充第三方记录的奖励数值边界与 Ver.1.1 前瞻兑换码追踪位。
   - date: "2026-11-15"
@@ -62,13 +64,24 @@ revisions:
 claimRefs: [ "cn-kibo-web-rewards", "jp-kibo-web-rewards" ]
 claimRevisions: { "cn-kibo-web-rewards": 1, "jp-kibo-web-rewards": 1 }
 reviewer: "项目负责人（会话发布确认）"
-reviewedAt: "2026-12-19"
+reviewedAt: "2026-12-26"
 readerUpdates:
+  - date: "2026-12-26"
+    note: 顶部新增日服、国服、繁中/韩服及国际服（SEA/英语版）兑换码现状对照表。
   - date: "2026-12-19"
     note: 确认截至 12/19 日服官方有效码仍仅 AZPR1126（补第三方实测奖励说明，标注官方原帖未列数值）及 Ver.1.1 前瞻码未开播提示。
   - date: "2026-11-28"
     note: 日服官方码、输入位置和期限集中展示，区分代码与邮件福利。
 ---
+
+## 各区服兑换码最新现状（2026年12月确认）
+
+| 区服 | 已确认官方兑换码 | 说明与输入提示 |
+| --- | --- | --- |
+| **日服（JP）** | `AZPR1126` | 官方原帖期限 2027年11月26日23:59；路径为 **設定→アカウント→引き換えコード** |
+| **国服（CN）** | 暂未核实通用新码 | 不默认适用日服码；请优先核对游戏内邮件与[国服福利页](/zh-hans/guides/resources/) |
+| **繁中 / 韩服** | 暂未核实通用新码 | 各区公告独立发布，切勿轻信未标注官方原帖的“通用礼包码” |
+| **国际服（SEA / 英语版）** | 尚未开服／无兑换码 | 英语版目标 2027 年夏，SEA 为独立预约，参见[区服与国际服时间](/zh-hans/guides/global-release/) |
 
 ## 日服AZPR1126在哪里输入？
 
