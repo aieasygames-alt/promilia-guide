@@ -7,7 +7,7 @@ title: "蓝色星原首抽与自选建议：已有角色怎么选、刷初始值
 description: "常驻五星自选选谁？按已有末音、红宝石、法兰塔、夏儿等角色比较公测作者配队方案，并说明新手票预算、培养投入与重开账号代价。"
 author: Promilia Guide 编辑部
 publishedAt: "2026-11-15"
-updatedAt: "2026-12-19"
+updatedAt: "2026-12-31"
 gameVersion: 公测正式版
 gameRegion: 中国大陆、日本（分地区说明）
 verification: editorial
@@ -29,7 +29,9 @@ sourceRefs:
   - jp-appmedia-standard-selector-2026-12-09
   - jp-appmedia-standard-selector-2026-12-18
   - jp-appmedia-chiyo-2026-12-18
-sourceRevision: 12
+  - jp-game8-dingxiang-2026-12-31
+  - jp-game8-tier-list-2026-12-31
+sourceRevision: 13
 translationStatus: published
 aliases:
   - 刷初始
@@ -47,6 +49,8 @@ related:
 order: 3
 minutes: 10
 revisions:
+  - date: "2026-12-31"
+    note: "新增 #ver11-selector-check：提醒 1/5 前持有常驻五星自选的玩家结合 12/17 法兰塔修复升阶与 Ver.1.1 丁香（暗·冰破坏）预告决策。"
   - date: "2026-11-28"
     note: "补常驻自选、开局预算与具名公测配队资料；按既有开发上线授权发布，不声称游戏实测或独立语言审校。"
   - date: "2026-11-15"
@@ -92,8 +96,10 @@ claimRevisions:
   cn-preregister-mail-benefits: 1
   jp-account-deletion-terms: 1
 reviewer: 项目负责人（会话发布确认）
-reviewedAt: "2026-12-19"
+reviewedAt: "2026-12-31"
 readerUpdates:
+  - date: "2026-12-31"
+    note: "补充 1/5 前常驻自选复核提醒：12/17 修复后法兰塔升至 Game8 S 级，且 Ver.1.1 丁香预计为第二位暗破韧角色。"
   - date: "2026-12-19"
     note: "更新源千代实装后的常驻五星自选结论：已抽到源千代优先补兰香子（0凸缺暴击可对比璐璐卡），继续避开活动免费佩佩。"
   - date: "2026-12-09"
@@ -119,6 +125,14 @@ readerUpdates:
 | 已有涂山小玉，想围绕她组队 | 米砂是作者候选；也可先比较已有星临者、莉莉／枫糖的方案 |
 
 末音方案只需一位五星，但仍需对应队友。夏儿的三五星方案若缺两人，一次自选也补不齐；四星过渡不保证效果等同。表格不覆盖全部十名常驻五星，也不按强弱排序。角色名单与可选范围以[国服官方公示](https://azurpromilia.manjuu.com/home/news/detail/912772234182004736)及游戏内自选界面为准。**佩佩在官方五星常驻名单中**；据[AppMedia 12月18日常驻五星兑换指南](https://appmedia.jp/azurpromilia/80597518)，佩佩与专属灵子「修行中」可通过活动「小小侠客养成记 / 小さな侠客育成」免费获取，不建议用自选直接换出。同时，**源千代已于 12 月 17 日实装：抽到[源千代](/zh-hans/characters/chiyo/)（暗属性爆发）的玩家，常驻五星自选最优先推荐[兰香子](/zh-hans/characters/lanko/)**（供给暗刻印与全队增伤；0 凸缺暴击时也可对照[璐璐卡](/zh-hans/characters/luruka/)），详见[卡池日历与当期档期](/zh-hans/guides/banner-schedule/)。
+
+<span id="ver11-selector-check"></span>
+## 1/5 前持仓自选核对：法兰塔修复升阶与 Ver.1.1 丁香预告
+
+如果准备在 **2027 年 1 月 5 日维护前** 使用常驻五星自选（含日服致歉「旅仲間の誘い・星輝」），可结合以下两项最新变化再敲定：
+
+- **法兰塔（ファランタ）12/17 修复升阶**：据 [Game8 12/31 节奏榜](https://game8.jp/azurpromilia/844719)，天赋「飛翔」（暴伤 +48%）修复为切人不消失后，法兰塔已由 A 升至 S，已有[露比娜](/zh-hans/characters/rubina/)等普攻主C的玩家可重新提高优先级。
+- **Ver.1.1 丁香（暗·冰破坏）预计登场**：[丁香](/zh-hans/characters/dingxiang/)预计随 1/5 镜花州上线，将成为继[姬瑟贝露](/zh-hans/characters/cathbelle/)之后的第二位暗破韧角色；若你打算抽取丁香，可优先避开重复破韧位，源千代玩家仍以[兰香子](/zh-hans/characters/lanko/)为首选。
 
 ## 材料有限，选完后先培养谁？
 

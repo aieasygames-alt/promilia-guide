@@ -13,6 +13,7 @@ sourceRefs:
   - jp-redeem-azpr1126-2026-11-26
   - jp-thanks-mail-2026-11-27
   - jp-appmedia-codes-2026-12-19
+  - jp-game8-v11-2026-12-31
 order: 6
 aliases:
   - Azur Promilia codes
@@ -25,7 +26,7 @@ related:
   - support
 author: Promilia Guide
 publishedAt: "2026-11-26"
-updatedAt: "2026-12-26"
+updatedAt: "2026-12-31"
 gameVersion: Launch version
 gameRegion: Japan and mainland China, described separately
 verification: editorial
@@ -33,13 +34,15 @@ status: published
 claimRevisions:
   jp-kibo-web-rewards: 1
   cn-kibo-web-rewards: 1
-sourceRevision: 10
-translatedFromRevision: 10
+sourceRevision: 11
+translatedFromRevision: 11
 translationStatus: published
 reviewer: Project owner (publication authorized in conversation)
-reviewedAt: "2026-12-26"
+reviewedAt: "2026-12-31"
 minutes: 8
 revisions:
+  - date: "2026-12-31"
+    note: Refreshed check date to Dec 31, 2026 and added #ver11-code-watch noting Ver.1.1 (est. Jan 5) code verification guidance.
   - date: "2026-12-26"
     note: Updated title, description, and top status summary table to reflect regional code status across JP, CN, TC/KR, and future Global/SEA services.
   - date: "2026-12-19"
@@ -59,6 +62,8 @@ revisions:
       authorized by the project owner’s current request and standing deployment
       instruction. No independent language review or gameplay test claimed.
 readerUpdates:
+  - date: "2026-12-31"
+    note: Updated verification date to Dec 31, 2026 (AZPR1126 remains sole verified JP code) and added a Ver.1.1 code-check reminder.
   - date: "2026-12-26"
     note: Added a quick regional code status table covering Japan, China, TC/KR, and upcoming SEA/Global services.
   - date: "2026-12-19"
@@ -68,13 +73,16 @@ readerUpdates:
       gifts from codes.
 ---
 
-## Latest code status by region (checked December 2026)
+## Latest code status by region (checked December 31, 2026)
 
 | Region | Verified official code | Notes |
 | --- | --- | --- |
 | **Japan (JP)** | `AZPR1126` | Original deadline Nov 26, 2027 23:59; menu: **設定 → アカウント → 引き換えコード** |
 | **Mainland China / TC / KR** | No cross-region code verified | Do not assume Japan codes work outside Japan; check in-game mail and [rewards](/en/guides/resources/) |
 | **SEA / Global English** | Not live yet | Global targets summer 2027 and SEA has separate preregistration; see [release schedule](/en/guides/global-release/) |
+
+<span id="ver11-code-watch"></span>
+> **Ver.1.1 code watch (est. Jan 5, 2027)**: As of December 31, 2026, no new official Ver.1.1 universal redeem code has been verified here. Only trust codes linked to an official regional announcement with stated expiry terms, rather than unverified aggregator lists.
 
 ## Japan code AZPR1126: official menu and deadline
 

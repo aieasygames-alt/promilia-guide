@@ -7,7 +7,7 @@ title: アズールプロミリア農園攻略｜レシピ解放・栽培・注�
 description: レシピが開かない、種があるのに育たない、注文を作れないときに。繁体字版の開拓ルートを参考に、解放条件・畑・加工・相場・通貨の使い方を整理。
 author: Promilia Guide 編集部
 publishedAt: "2026-11-21"
-updatedAt: "2026-12-26"
+updatedAt: "2026-12-31"
 gameVersion: 正式サービス版
 gameRegion: 日本・中国本土、韓国・繁体字版の投稿は別記
 verification: editorial
@@ -33,7 +33,9 @@ sourceRefs:
   - jp-appmedia-farm-level-2026-12-19
   - jp-appmedia-farm-soil-2026-12-19
   - jp-appmedia-maintenance-2026-12-18
-sourceRevision: 15
+  - jp-game8-farm-expand-2026-12-31
+  - jp-official-dev-letter-2026-12-31
+sourceRevision: 16
 translationStatus: published
 aliases:
   - 農園拡張
@@ -58,6 +60,8 @@ related:
 order: 12
 minutes: 17
 revisions:
+  - date: "2026-12-31"
+    note: "#farm-expansion-steps を追加：Game8農園拡張条件（星識Lv.25・農園Lv.30）、リリカ納品手順、Ver.1.1フレンド農園訪問・見下ろし建築モード・自由装飾エリアを追記。"
   - date: "2026-12-26"
     note: "12月17日メンテナンスの農園調整（製粉所加工上限1枠500／合計2,000、ポポクッキー（小）満腹度回復量調整）を追記。"
   - date: "2026-12-16"
@@ -98,10 +102,12 @@ claimRevisions:
   cn-rewards-conditions: 1
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
-translatedFromRevision: 15
+translatedFromRevision: 16
 reviewer: "Codex (editorial and translation checks under standing authorization; no independent gameplay or human language review)"
-reviewedAt: "2026-12-26"
+reviewedAt: "2026-12-31"
 readerUpdates:
+  - date: "2026-12-31"
+    note: "農園拡張許可の解放条件・購入手順・リリカへの納品と、Ver.1.1（1/5予定）のフレンド農園訪問・見下ろし建築モードを追記しました。"
   - date: "2026-12-26"
     note: "12/17メンテの製粉所上限引き上げ（1枠500／合計2,000）およびポポクッキー（小）満腹度調整を追記しました。"
   - date: "2026-12-19"
@@ -344,6 +350,19 @@ TapTapの雅中林阁による[11月26日の農園1～15レベル計画](https:/
    - **作業停止時の確認点**：「精密派遣」での専業化、畑小屋の種倉庫、キボの食堂の食材不足を順に確認してください。農園Lv上昇で設備枠・派遣枠・食堂料理枠・拡張エリアが増えます。
 3. **沃土（よくど）と果樹栽培**：**農園Lv.18** で初期 **4枠** 解放され、以降 **4レベルごとに+4枠**（次はLv.22）。通常の畑に植えられない1×1の果樹（「星満の果樹」など）は沃土に植える必要があります。
 4. **12/17メンテでの農園快適化**：公式告知により、**「製粉所」の加工上限が1枠500個・全枠合計2,000個**に引き上げられ、全品質の「ポポクッキー（小）」によるキボ満腹度回復量も調整されました。
+
+<span id="farm-expansion-steps"></span>
+### 農園拡張許可のチェック手順と Ver.1.1 新機能予定
+
+[Game8 農園拡張ガイド](https://game8.jp/azurpromilia/847846)（11月28日更新）と上記AppMediaの記載を整理すると、拡張手順は以下の通りです。
+
+| 手順 | 場所・条件（第三者確認） | 変化・注意点 |
+| --- | --- | --- |
+| 1. 条件達成 | **星識Lv.25 ＋ 農園Lv.30**（※AppMediaは星辰Lv.20と記載。ショップ表示を要確認） | 条件未達だと許可を購入できません |
+| 2. 許可購入 | 農園本部「**煌めく珍品**」で **10万輝くコイン** を使い **`農園拡張許可`** を購入 | オーダーボード納品・料理売却で工面 |
+| 3. 納品実行 | 農園内の **リリカ** に話しかけ「**農園拡張**」から許可を納品 | 敷地面積が拡大し、本部が石造り本館＆石畳の道へ変化 |
+
+> **Ver.1.1（2027年1月5日予定）農園改善**：[日本公式「開発チームからのお便り」](https://azurpromilia.jp/news/5306)により、**フレンド農園訪問**・**見下ろし建築モード**・**自由装飾エリア**（家具配布予定）・**キボ小屋上限20→80軒**が予告されています。
 
 ## 農園の採掘施設と「黄玉」など装備素材の集め方
 

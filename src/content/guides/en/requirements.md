@@ -7,7 +7,7 @@ title: "Azur Promilia PC & Mobile Requirements: 55GB/120GB File Size & Specs"
 description: "Azur Promilia file size & specs: 55GB mobile / 120GB PC free space recommended for JP & CN (160GB / ~85GB installed KR), minimum RAM/GPU, and storage checks."
 author: Promilia Guide
 publishedAt: "2026-11-25"
-updatedAt: "2026-12-26"
+updatedAt: "2026-12-31"
 gameVersion: Launch version
 gameRegion: Japan and mainland China, described separately
 verification: official
@@ -22,6 +22,8 @@ sourceRefs:
   - kr-official-launch-2026-11-28
   - tc-official-launch-2026-11-28
   - jp-appmedia-v11-update-2026-12-18
+  - jp-official-dev-letter-2026-12-31
+  - jp-game8-v11-2026-12-31
 claimRefs:
   - cn-ios-compatibility
   - cn-platform-details
@@ -50,11 +52,11 @@ claimRevisions:
   cn-launch-troubleshooting: 1
   cn-login-support-rules: 1
   cn-cloud-gaming-launch: 1
-sourceRevision: 20
-translatedFromRevision: 20
+sourceRevision: 21
+translatedFromRevision: 21
 translationStatus: published
 reviewer: Codex (content review; publication authorized in conversation)
-reviewedAt: "2026-12-26"
+reviewedAt: "2026-12-31"
 aliases:
   - Azur Promilia lag
   - Azur Promilia stutter
@@ -73,6 +75,8 @@ related:
   - getting-started
   - support
 revisions:
+  - date: "2026-12-31"
+    note: "Updated Ver.1.1 performance and storage roadmap to est. Jan 5, 2027 with direct JP official Dev Letter citation (news/5306)."
   - date: "2026-12-26"
     note: "Added 55GB/120GB free-space guidance directly to the page title to better match file-size queries while preserving all storage-definition limits."
   - date: "2026-12-12"
@@ -119,6 +123,8 @@ revisions:
 order: 3
 minutes: 8
 readerUpdates:
+  - date: "2026-12-31"
+    note: "Updated Ver.1.1 loading/FPS/storage roadmap to est. Jan 5, 2027 with direct JP official Dev Letter link."
   - date: "2026-12-19"
     note: "Added a 4-symptom PC/mobile performance troubleshooting table and Ver.1.1 optimization tracking notes."
   - date: "2026-12-12"
@@ -304,4 +310,4 @@ Meeting minimum requirements does not promise stable performance at every settin
 | Mobile overheating / crashes | Close background apps and verify 55GB+ free storage (see cloud options where available) | [Cloud & Mac guide](/en/guides/cloud-gaming/) |
 | Repeated resource downloads | Record stage, exact error text, and network conditions; never delete your account to retry | [Official support](/en/guides/support/) |
 
-Per [AppMedia's December 18 summary of the dev letter](https://appmedia.jp/azurpromilia/80645725), **exploration/combat loading stutter fixes, consecutive battle FPS stability, and reduced download/install size** are listed for **Ver.1.1** (release date unannounced).
+Per the [Japan official Dev Letter](https://azurpromilia.jp/news/5306) and [Game8's Ver.1.1 summary](https://game8.jp/azurpromilia/855491) (**est. January 5, 2027**; maintenance hours TBD), **Ver.1.1** plans **loading-stutter reductions, consecutive-battle FPS stability, low-RAM and mobile rendering optimizations, PC startup crash fixes, and reduced download size**. Verify final installed size and smoothness after the Jan 5 client update.

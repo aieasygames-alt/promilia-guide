@@ -573,6 +573,46 @@
         "answer": {
           "en": "In mainland China, clearing the permanent 塑流圜影 and 恒溯圜影 stages unlocks the rotating 汐变圜影 challenge, which requires two teams and periodically refreshes enemies, 圜影遗响 stage buffs, and star rewards. Balance both squads instead of stacking every carry and healer on Side 1 (for example, Gen Chiyo Dark on one side and Xiaoyu, Rubina, or Charle on the other), match active 圜影遗响 bonuses, and hold Star Polar bursts for post-invulnerability Break windows."
         }
+      },
+      {
+        "id": "ver11-launch-changes",
+        "contentId": "resources",
+        "question": {
+          "en": "When is Ver.1.1 expected, and what QoL updates are planned?"
+        },
+        "answer": {
+          "en": "Per Game8 (Dec 28) and the Japan official Dev Letter, Ver.1.1 is targeted for January 5, 2027 (maintenance hours and new codes TBD). It unlocks 鏡花州 (including 吉逸楼 and 壬陽関), previews Furis 終刻の風塁, and delivers Kibo cabin expansion (20→80 with filters/auto-storage), 3s low-HP capture protection for special Kibo, friend farm visits with top-down building & decoration zone, co-op quick match, lowered story unlock levels, loading/low-RAM fixes, and a smaller download footprint."
+        }
+      },
+      {
+        "id": "dingxiang-vs-chiyo",
+        "contentId": "banner-schedule",
+        "question": {
+          "en": "Should I pull Gen Chiyo dupes/妖影斬り before Jan 5, or save for Ver.1.1 Dingxiang?"
+        },
+        "answer": {
+          "en": "If you do not own Gen Chiyo yet and need a main carry, prioritize a 0-dupe copy before Jan 5. If you already own 0-dupe Chiyo and only have ~1 pity saved, hold your tickets until Ver.1.1 Dingxiang (5★ Dark/Ice Breaker, CV 湊みや, est. Jan 5) reveals her live kit. Only push dupe 1 (with Lanko) or 妖影斬り if you have comfortable spare savings."
+        }
+      },
+      {
+        "id": "kibo-shiny-vs-factors",
+        "contentId": "kibo-guide",
+        "question": {
+          "en": "Do shiny Kibo (星彩/異彩) have higher stats than normal Kibo, and how do 8-slot factors work?"
+        },
+        "answer": {
+          "en": "Per Game8, color variants 星彩 (partial glow) and 異彩 (full recolor) are cosmetic only with no base stat boost. Only golden 輝くキボ (stackable as 輝く星彩 / 輝く異彩) carry stronger 輝く因子 such as 迅速果断 (+10% skill CT efficiency, +11% energy regen outside Kibo Fight). Factor mutation triggers via stamina quest chests or 因子の実 grown from 因子の果樹 seeds (リリカ's shop) in 沃土; slots cap at 8, and any 8th+ mutation replaces an existing slot."
+        }
+      },
+      {
+        "id": "farm-expansion-permit",
+        "contentId": "home",
+        "question": {
+          "en": "How do you unlock Farm Expansion and where do you buy 農園拡張許可?"
+        },
+        "answer": {
+          "en": "Per Game8 (Nov 28), Farm Expansion requires Star-Sense Lv.25 and Farm Lv.30 (AppMedia Dec 18 notes Lv.20—verify the shop prompt in-game). Buy 農園拡張許可 at Farm HQ 煌めく珍品 for 100,000 輝くコイン, then speak to リリカ under 農園拡張 to expand buildable land, upgrade HQ to stone, and add paved paths."
+        }
       }
     ]
   }

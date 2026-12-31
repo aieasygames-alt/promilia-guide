@@ -4988,5 +4988,213 @@
         "publisher": "AppMedia"
       }
     }
+  },
+  {
+    "id": "jp-official-dev-letter-2026-12-31",
+    "title": "アズールプロミリア公式：開発チームからのお便り（Ver.1.1 改善方針）",
+    "url": "https://azurpromilia.jp/news/5306",
+    "kind": "official",
+    "publisher": "アズールプロミリア公式",
+    "publishedAt": "2026-12-08",
+    "checkedAt": "2026-12-31",
+    "gameVersion": "公测后 / 2026-12-31核对",
+    "gameRegion": "日本版（官方公告）",
+    "status": "verified",
+    "excerpt": "2026年12月8日公開の公式お知らせ「開発チームからのお便り」。SNSやゲーム内アンケートに寄せられた意見をもとにVer.1.1で予定している改善方針を告知（AppMedia 12/31・Game8 12/28整理：キボ小屋上限20→80軒と一覧・絞り込み・目印自動収納、一部特殊キボの低HP時3秒捕獲保護、フレンド農園訪問・見下ろし建築モード・自由装飾エリア、一部メイン解放Lv低下、マルチクイックマッチと敵HP調整、ボスの暴走確率調整、動作・低メモリ・モバイル描画最適化、PC起動時強制終了修正、ダウンロード容量削減）。",
+    "note": "2026-12-31 确认日本官网公告页可访问并对照 Game8/AppMedia 汇总的开发来信 Ver.1.1 改善条目；正式上线时分与客户端实测体积待 1/5 后核实。",
+    "evidenceFile": "plans/CURRENT-STATUS.md",
+    "localized": {
+      "ja": {
+        "title": "アズールプロミリア公式：開発チームからのお便り（Ver.1.1 改善方針）",
+        "note": "2026年12月31日確認。キボ小屋20→80軒、特殊キボ捕獲保護、フレンド農園訪問・見下ろし建築、マルチ改善、動作軽量化・容量削減方針を告知。"
+      },
+      "en": {
+        "title": "Azur Promilia JP Official: Developer Letter (Ver.1.1 QoL roadmap)",
+        "note": "Official JP notice confirmed December 31, 2026 alongside AppMedia/Game8 breakdowns: Kibo Cabin 20→80, 3s low-HP capture protection, friend farm visits, top-down build mode, co-op quick match, loading/RAM/mobile rendering fixes, PC startup crash fix, and smaller download size.",
+        "publisher": "Azur Promilia Official JP"
+      }
+    }
+  },
+  {
+    "id": "jp-game8-v11-2026-12-31",
+    "title": "Game8：Ver.1.1 1/5 更新预告、鏡花州与終刻の風塁及开发来信汇总",
+    "url": "https://game8.jp/azurpromilia/855491",
+    "kind": "community",
+    "publisher": "Game8",
+    "publishedAt": "2026-12-28",
+    "checkedAt": "2026-12-31",
+    "gameVersion": "公测后 / 2026-12-31核对",
+    "gameRegion": "日本版（第三方攻略）",
+    "status": "verified",
+    "excerpt": "Ver1.1アプデ情報・開発チームからのお便りまとめ（最終更新2026.12.28）：2027年1月5日実装予定（メンテ時間は発表待ち）。新エリア「鏡花州」（鏡花州市街／壬陽関／松煙町／集雲堤／天青閣／吉逸楼）開放、都市国家フリス「終刻の風塁」（守護者アイオリアン、開放日未発表）紹介。新メインストーリー「義を見て為さざるは勇なきなり」（丁香登場）・「墨、君に書す」（魁墨登場）。12/8開発チームからのお便り各項目を整理。",
+    "note": "2026-12-31 核对 Game8 Ver.1.1 汇总页：记录 2027-01-05 实施予定、镜花州 6 地标、終刻の風塁与丁香/魁墨主线预览；维护精确小时与正式池名未公布。",
+    "evidenceFile": "plans/CURRENT-STATUS.md",
+    "localized": {
+      "ja": {
+        "title": "Game8：Ver.1.1アプデ情報（1/5実装予定・鏡花州・開発のお便り）",
+        "note": "2026年12月31日確認。2027年1月5日予定、鏡花州6エリア、終刻の風塁、新メイン2章（丁香・魁墨）と改善項目まとめを参照。"
+      },
+      "en": {
+        "title": "Game8: Ver.1.1 summary (Jan 5 est., 鏡花州, 終刻の風塁 & Dev Letter)",
+        "note": "Source checked December 31, 2026. Tracks the Jan 5, 2027 target, six 鏡花州 sub-areas, Furis 終刻の風塁 preview, new story arcs with 丁香 and 魁墨, and Dec 8 Dev Letter QoL items.",
+        "publisher": "Game8"
+      }
+    }
+  },
+  {
+    "id": "jp-game8-dingxiang-2026-12-31",
+    "title": "Game8：丁香（ちょうこう）1/5 实装予想、暗·冰破坏定位与配队预测",
+    "url": "https://game8.jp/azurpromilia/864718",
+    "kind": "community",
+    "publisher": "Game8",
+    "publishedAt": "2026-12-28",
+    "checkedAt": "2026-12-31",
+    "gameVersion": "公测后 / 2026-12-31核对",
+    "gameRegion": "日本版（第三方攻略）",
+    "status": "verified",
+    "excerpt": "丁香はいつ実装？性能と声優（最終更新2026.12.28）：鏡花州開放の2027年1月5日実装予想（12/27公式X紹介、ガチャ開催日・名称は未発表）。韓国公式紹介画像ベースで星5・闇/氷属性・破壊ロール（実装済み破壊初の氷属性、闇破壊はキャスベルに続き2人目）。CV：湊みや。種族：人間、鏡花州「吉逸楼」看板給仕、新メイン「義を見て為さざるは勇なきなり」登場。編成予想：源千代＋丁香＋蘭香子。スキル・凸・ステータス未発表。",
+    "note": "2026-12-31 核对 Game8 丁香事前页：严格区分已公开的角色介绍/CV/韩服官方图属性与仍未发表的技能倍率、凸数与正式卡池日程。",
+    "evidenceFile": "plans/CURRENT-STATUS.md",
+    "localized": {
+      "ja": {
+        "title": "Game8：丁香の実装日予想・星5闇氷破壊アイコン・CV湊みや",
+        "note": "2026年12月31日確認。1/5実装予想、韓国公式画像の闇・氷・破壊、CV湊みや、源千代＋丁香＋蘭香子予想（詳細性能未発表）を参照。"
+      },
+      "en": {
+        "title": "Game8: Dingxiang (丁香) Jan 5 preview, Dark/Ice Breaker & CV 湊みや",
+        "note": "Source checked December 31, 2026. Expected Jan 5 debut with 鏡花州; 5★ Dark/Ice Breaker per Korean official intro graphic, CV 湊みや, 吉逸楼 background, and predicted 源千代+丁香+蘭香子 team. Skills and JP banner name remain unannounced.",
+        "publisher": "Game8"
+      }
+    }
+  },
+  {
+    "id": "jp-game8-tier-list-2026-12-31",
+    "title": "Game8：最强角色榜与 12/17 技能修复影响（法兰塔 A→S）",
+    "url": "https://game8.jp/azurpromilia/844719",
+    "kind": "community",
+    "publisher": "Game8",
+    "publishedAt": "2026-12-31",
+    "checkedAt": "2026-12-31",
+    "gameVersion": "公测后 / 2026-12-31核对",
+    "gameRegion": "日本版（第三方攻略）",
+    "status": "verified",
+    "excerpt": "最強キャラランキング・tier表（最終更新2026.12.31）：最強は源千代、対複数は塗山小玉。12月17日のスキル修正により、ファランタをA→Sランクへ引き上げ（天賦「飛翔」の会心ダメージ最大+48%が交代後も引き継がれるよう修正され、「追い打ち」ブレイク中非EX被ダメ最大+60%と合わせてルビーナ等通常主軸の火力を大幅強化）。塗山小玉・アビィ・シャル・蘭香子・ルビーナ（調律1上方/4下方）の修正影響も記録（無凸ランク据え置き）。",
+    "note": "2026-12-31 核对 Game8 节奏榜：补入 12/17 修复后法兰塔 A→S 升阶及 5 名角色的修复要点。",
+    "evidenceFile": "plans/CURRENT-STATUS.md",
+    "localized": {
+      "ja": {
+        "title": "Game8：最強キャラランキング（12/17修正でファランタS昇格）",
+        "note": "2026年12月31日確認。12/17修正によるファランタA→S昇格、塗山小玉・アビィ・シャル・蘭香子・ルビーナ調整影響を参照。"
+      },
+      "en": {
+        "title": "Game8: Tier List update (Dec 17 fix promotes Falanta A→S)",
+        "note": "Source checked December 31, 2026. Tracks Falanta's promotion from A to S after talent 飛翔 (+48% CRIT DMG) began persisting on switch, plus Dec 17 fixes for Xiaoyu, Abby, Charle, Lanko, and Rubina dupes 1/4.",
+        "publisher": "Game8"
+      }
+    }
+  },
+  {
+    "id": "jp-game8-factor-mutation-2026-12-31",
+    "title": "Game8：因子变异（因子変異）触发、因子の実与 8 槽上限说明",
+    "url": "https://game8.jp/azurpromilia/847910",
+    "kind": "community",
+    "publisher": "Game8",
+    "publishedAt": "2026-11-29",
+    "checkedAt": "2026-12-31",
+    "gameVersion": "公测后 / 2026-12-31核对",
+    "gameRegion": "日本版（第三方攻略）",
+    "status": "verified",
+    "excerpt": "因子変異のやり方（最終更新2026.11.29）：クエストクリア後にスタミナを消費して宝箱を開けると、編成中キボに因子変異の機会が発生することがある。拠点の沃土に「因子の果樹」の種（リリカの購買店で購入）を植えて収穫する「因子の実」で狙った因子を付与可能。キボ小屋で対象キボを選び右下ボタンから実行。付けられる因子は最大8個（8個目以降は既存因子と入れ替え）。",
+    "note": "2026-12-31 核对 Game8 因子变异页：整理耗体开箱触发、沃土种因子の果樹定向付与与 8 槽替换规则。",
+    "evidenceFile": "plans/CURRENT-STATUS.md",
+    "localized": {
+      "ja": {
+        "title": "Game8：因子変異のやり方（因子の実・上限8個）",
+        "note": "2026年12月31日確認。スタミナ消費宝箱での発生、沃土「因子の果樹」、小屋実行手順と上限8個入替仕様を参照。"
+      },
+      "en": {
+        "title": "Game8: Factor Mutation guide (因子の実 & 8-slot limit)",
+        "note": "Source checked December 31, 2026. Covers stamina-chest mutations, リリカ shop seeds planted in 沃土 for 因子の実, cabin execution, and the 8-factor replacement cap.",
+        "publisher": "Game8"
+      }
+    }
+  },
+  {
+    "id": "jp-game8-shiny-kibo-2026-12-31",
+    "title": "Game8：异色/星彩奇波（色違い）与「輝くキボ」战力差异说明",
+    "url": "https://game8.jp/azurpromilia/847890",
+    "kind": "community",
+    "publisher": "Game8",
+    "publishedAt": "2026-11-29",
+    "checkedAt": "2026-12-31",
+    "gameVersion": "公测后 / 2026-12-31核对",
+    "gameRegion": "日本版（第三方攻略）",
+    "status": "verified",
+    "excerpt": "色違い(星彩)キボの捕まえ方と違い（最終更新2026.11.29）：フィールド上にランダム出現し、近くにいると通知とマークが表示される。星彩（体の一部が光る）・異彩（体全体の色が違う）は見た目以外は通常キボと同じで性能差はない。これとは別に体が金色に輝く「輝くキボ」（輝く星彩・輝く異彩も存在）がおり、強力な「輝く因子」（例：迅速果断＝スキルCT効率+10%、エネルギー回復効率+11%※キボファイト外）を所持。",
+    "note": "2026-12-31 核对 Game8 异色与闪光奇波页：明确区分纯外观的星彩/異彩与带强力因子的「輝くキボ」。",
+    "evidenceFile": "plans/CURRENT-STATUS.md",
+    "localized": {
+      "ja": {
+        "title": "Game8：色違い（星彩・異彩）と輝くキボの性能差",
+        "note": "2026年12月31日確認。近くの出現通知、星彩/異彩は見た目のみ、輝くキボは強力な「輝く因子」所持（迅速果断例）を参照。"
+      },
+      "en": {
+        "title": "Game8: Shiny Kibo guide (星彩/異彩 cosmetics vs 輝くキボ factors)",
+        "note": "Source checked December 31, 2026. Distinguishes cosmetic 星彩/異彩 variants from golden 輝くキボ carrying stronger 輝く因子 (e.g., 迅速果断) plus nearby spawn alerts.",
+        "publisher": "Game8"
+      }
+    }
+  },
+  {
+    "id": "jp-game8-farm-expand-2026-12-31",
+    "title": "Game8：农园扩建解锁条件（星識Lv.25/農園Lv.30）与許可购买流程",
+    "url": "https://game8.jp/azurpromilia/847846",
+    "kind": "community",
+    "publisher": "Game8",
+    "publishedAt": "2026-11-28",
+    "checkedAt": "2026-12-31",
+    "gameVersion": "公测后 / 2026-12-31核对",
+    "gameRegion": "日本版（第三方攻略）",
+    "status": "verified",
+    "excerpt": "農園拡張のやり方（最終更新2026.11.28）：必須条件は星識レベル25かつ農園レベル30。農園本部の「煌めく珍品」で10万輝くコインを使い「農園拡張許可」を購入。農園内のリリカに話しかけ「農園拡張」から納品すると敷地面積が広がり、農園本部が石造りの本館へ変化・石畳の道が追加される。",
+    "note": "2026-12-31 核对 Game8 农园扩建页：补齐 10 万輝くコイン与 NPC リリカ 交付步骤。",
+    "evidenceFile": "plans/CURRENT-STATUS.md",
+    "localized": {
+      "ja": {
+        "title": "Game8：農園拡張の解放条件と農園拡張許可の購入手順",
+        "note": "2026年12月31日確認。星識Lv.25・農園Lv.30、煌めく珍品で10万輝くコイン購入、リリカへ納品する手順を参照。"
+      },
+      "en": {
+        "title": "Game8: Farm Expansion unlock (Star-Sense Lv.25 / Farm Lv.30) & permit",
+        "note": "Source checked December 31, 2026. Lists the Lv.25/Lv.30 unlock requirement, 100,000 輝くコイン permit at 煌めく珍品, and turning it in to リリカ.",
+        "publisher": "Game8"
+      }
+    }
+  },
+  {
+    "id": "jp-official-dingxiang-x-2026-12-31",
+    "title": "アズールプロミリア公式 X：新角色「丁香（ちょうこう）」官方介绍（CV：湊みや）",
+    "url": "https://x.com/AzurPromilia_JP/status/2137066080736846090",
+    "kind": "official",
+    "publisher": "アズールプロミリア公式 (@AzurPromilia_JP)",
+    "publishedAt": "2026-12-27",
+    "checkedAt": "2026-12-31",
+    "gameVersion": "公测后 / 2026-12-31核对",
+    "gameRegion": "日本版（官方公告）",
+    "status": "verified",
+    "excerpt": "【キャラクター紹介】名前：丁香（ちょうこう） 種族：人間 CV：湊みや。吉逸楼にその人あり――といわれる看板給仕。お茶出しから注文取り、会計まで、なんでもそつなくこなす。",
+    "note": "2026-12-31 通过官方 X oEmbed 接口直接核对 HTTP 200 原帖文本；原帖未公布属性、星级、技能倍率与卡池日程。",
+    "evidenceFile": "plans/CURRENT-STATUS.md",
+    "localized": {
+      "ja": {
+        "title": "アズールプロミリア公式X：キャラクター紹介「丁香（ちょうこう）」",
+        "note": "2026年12月31日確認。人間族・CV湊みや・吉逸楼の看板給仕という公式紹介文を確認（性能・ガチャ日程は未記載）。"
+      },
+      "en": {
+        "title": "Azur Promilia Official JP X: Character introduction for Dingxiang (丁香)",
+        "note": "Official X post verified December 31, 2026 via oEmbed (published Dec 27). Confirms Human race, CV 湊みや, and signature waitress role at 吉逸楼; skills and banner dates are not listed.",
+        "publisher": "Azur Promilia Official JP"
+      }
+    }
   }
 ]

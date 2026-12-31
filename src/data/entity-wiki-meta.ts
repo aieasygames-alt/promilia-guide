@@ -957,4 +957,31 @@ export const entityWikiMeta: Record<string, WikiMeta> = {
       },
     ],
   },
+  dingxiang: {
+    rarity: 5,
+    elements: ['dark', 'ice'],
+    role: { 'zh-hans': '破坏（破韧预告）', ja: '破壊（Ver.1.1予想）', en: 'Breaker (Ver.1.1 preview)' },
+    pool: { 'zh-hans': 'Ver.1.1 预计 1/5 实装', ja: 'Ver.1.1 1/5実装予想', en: 'Ver.1.1 Preview (est. Jan 5)' },
+    quickCards: [
+      {
+        label: { 'zh-hans': '属性稀缺性', ja: 'ロール特徴', en: 'Role niche' },
+        value: { 'zh-hans': '首位冰破韧 · 第二位暗破韧（韩服图）', ja: '氷初の破壊・闇破壊2人目（韓国公式図）', en: 'First Ice & 2nd Dark Breaker (KR graphic)' },
+      },
+      {
+        label: { 'zh-hans': '预期配队', ja: '編成予想', en: 'Predicted team' },
+        value: { 'zh-hans': '源千代 ＋ 丁香 ＋ 兰香子（全暗联动）', ja: '源千代 ＋ 丁香 ＋ 蘭香子', en: 'Gen Chiyo + Dingxiang + Lanko' },
+        href: { 'zh-hans': '/zh-hans/characters/chiyo/', ja: '/ja/characters/chiyo/', en: '/en/characters/chiyo/' },
+      },
+      {
+        label: { 'zh-hans': '已公开情报', ja: '公開済み情報', en: 'Confirmed info' },
+        value: { 'zh-hans': 'CV 湊みや · 镜花洲吉逸楼看板招待', ja: 'CV 湊みや・鏡花州「吉逸楼」給仕', en: 'CV 湊みや · 吉逸楼 in 鏡花州' },
+        href: { 'zh-hans': '/zh-hans/characters/lanko/', ja: '/ja/characters/lanko/', en: '/en/characters/lanko/' },
+      },
+      {
+        label: { 'zh-hans': '档期与保底', ja: '実装予定・天井', en: 'Schedule & pity' },
+        value: { 'zh-hans': '预计 1/5 上线 · 90 抽同类继承', ja: '1/5予定・90回天井引き継ぎ', en: 'Est. Jan 5 · 90-pull carryover' },
+        href: { 'zh-hans': '/zh-hans/guides/banner-schedule/', ja: '/ja/guides/banner-schedule/', en: '/en/guides/banner-schedule/' },
+      },
+    ],
+  },
 };

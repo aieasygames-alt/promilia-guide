@@ -7,8 +7,8 @@ title: "蓝色星原最强角色与配队指南｜源千代 SS 入榜与主流�
 description: "按主轴输出、增幅、破刃与支援职责梳理蓝色星原节奏榜（12/19 源千代 SS 首位），整理源千代暗队、涂山小玉、露比娜、夏儿等六套主流配队及常驻自选衔接。"
 author: "Promilia Guide 编辑部"
 publishedAt: "2026-12-16"
-updatedAt: "2026-12-19"
-gameVersion: "公测正式版（2026-12-19）"
+updatedAt: "2026-12-31"
+gameVersion: "公测正式版（2026-12-31）"
 gameRegion: "日本第三方节奏与配队整理；国服仅并列官宣常驻名单"
 verification: "editorial"
 status: "published"
@@ -34,12 +34,14 @@ sourceRefs:
   - jp-appmedia-mukakyubi-2026-12-19
   - jp-appmedia-giganshaura-2026-12-19
   - cn-standard-character-pool-2026-12-06
+  - jp-game8-tier-list-2026-12-31
+  - jp-game8-dingxiang-2026-12-31
 claimRefs: []
 claimRevisions: {}
-sourceRevision: 5
+sourceRevision: 6
 translationStatus: "published"
 reviewer: "Codex（编辑与多语核对，无独立实机游玩验证）"
-reviewedAt: "2026-12-19"
+reviewedAt: "2026-12-31"
 aliases:
   - "蓝色星原节奏榜"
   - "蓝色星原最强角色"
@@ -56,6 +58,8 @@ related:
 order: 7
 minutes: 10
 revisions:
+  - date: "2026-12-31"
+    note: "新增 #dec17-skill-fixes：同步 Game8 12/31 节奏榜（12/17 修复后法兰塔 A→S 升阶及 5 名角色修复摘要），并补充 Ver.1.1 丁香暗·冰破韧位预告链接。"
   - date: "2026-12-19"
     note: "接通新增的ネビュリオン、狱鬼面、黑白无安、梦华九尾、ギガンシャウラ五只主力战斗奇波独立攻略内链。"
   - date: "2026-12-19"
@@ -68,6 +72,8 @@ revisions:
     note: "新增三语角色梯度评估与主流配队专题，整合并归纳职责分层、五套实战阵容与 12/17 源千代配队衔接。"
 checklist: []
 readerUpdates:
+  - date: "2026-12-31"
+    note: "补充 12/17 技能修复后的 Game8 评级变动（法兰塔 A→S 及小玉/阿比/夏儿/兰香子/露比娜调整）与 Ver.1.1 丁香事前链接。"
   - date: "2026-12-19"
     note: "新增ネビュリオン、狱鬼面、黑白无安、梦华九尾、ギガンシャウラ五只主力战斗奇波的直达攻略链接。"
   - date: "2026-12-19"
@@ -105,6 +111,15 @@ AppMedia 在评估时优先看**可独立建队的主轴输出**、**能兼容�
 | **C / Tier 4** | 西芙莉雅 シンフォーリア · 莉莉 · 邦邦 | 特定场景与收集过渡可选 | — |
 
 *注：日文原名、中文与英文对照可随时在[三语术语对照表](/zh-hans/glossary/)查证；四星或 B 级角色在缺对应位置时仍经常是最顺手的拼图。*
+
+<span id="dec17-skill-fixes"></span>
+## 12/17 技能修复后的评级变动（Game8 12/31 更新）与 Ver.1.1 动向
+
+除上方 AppMedia 12/19 基准外，[Game8 12 月 31 日节奏榜](https://game8.jp/azurpromilia/844719)已记录 12/17 技能修复带来的明显变化：
+
+- **[法兰塔（ファランタ）](/zh-hans/characters/falanta/)由 A 升至 S**：天赋「飛翔」（暴伤最高 **+48%**）切换角色后不再消失，结合「追い打ち」（破韧期间非 EX 伤害最高 **+60%**），大幅抬升[露比娜](/zh-hans/characters/rubina/)等普攻主C的爆发上限。
+- **其余角色修复摘要（0 凸评级维持）**：**涂山小玉**（星極施放即获縁結び，启动更快）、**阿比**（星極易伤命中即挂，不再绑定 EX 伤害）、**夏儿**（修复天赋 +20% 攻击漏触发并明示投枪 +300%）、**兰香子**（木棺满阶强化仍叠全队增伤）、**露比娜**（1 凸上调 / 4 凸下调）。
+- **Ver.1.1 前瞻关注**：预计 2027-01-05 随镜花州登场的 **[丁香](/zh-hans/characters/dingxiang/)**（暗·冰 · 破坏）将是首位冰破韧与第二位暗破韧，建议密切留意其对源千代＋兰香子暗队格局的影响。
 
 ## 六套主流与开荒实战配队（含替代与奇波）
 

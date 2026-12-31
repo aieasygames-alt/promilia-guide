@@ -1138,5 +1138,137 @@
       "ja": "星識Lv.20以上で解放される育成機能。同種で能力の高い個体を相手にして伸ばすため、整理・進化前の確認が重要。",
       "en": "Unlocked at Star-Sense Lv.20+; trains potential using higher-potential individuals of the same species."
     }
+  },
+  {
+    "id": "dingxiang",
+    "zh": "丁香",
+    "ja": "丁香",
+    "jaStatus": "verified",
+    "en": "Dingxiang (丁香)",
+    "nameStatus": "editorial",
+    "aliases": [
+      "丁香",
+      "ちょうこう",
+      "Dingxiang",
+      "吉逸楼"
+    ],
+    "sourceRefs": [
+      "jp-game8-dingxiang-2026-12-31"
+    ],
+    "note": {
+      "zh-hans": "Ver.1.1 预计登场的五星暗·冰「破坏」角色（CV：湊みや），镜花洲名店「吉逸楼」看板招待。",
+      "ja": "Ver.1.1（1/5予定）で登場予想の星5闇・氷「破壊」キャラ（CV：湊みや）。鏡花州「吉逸楼」の看板給仕。",
+      "en": "Expected Jan 5 Ver.1.1 5★ Dark/Ice Breaker (CV: 湊みや), working at 吉逸楼 in 鏡花州."
+    }
+  },
+  {
+    "id": "jinghuazhou",
+    "zh": "镜花洲（鏡花州）",
+    "ja": "鏡花州",
+    "jaStatus": "verified",
+    "en": "Jinghuazhou (鏡花州)",
+    "nameStatus": "editorial",
+    "aliases": [
+      "镜花洲",
+      "鏡花州",
+      "Jinghuazhou",
+      "壬陽関",
+      "松煙町"
+    ],
+    "sourceRefs": [
+      "jp-game8-v11-2026-12-31"
+    ],
+    "note": {
+      "zh-hans": "Ver.1.1（预计 1/5）开放的辰王朝水乡新区域，含鏡花州市街、壬陽関、松煙町、集雲堤、天青閣与吉逸楼。",
+      "ja": "Ver.1.1（1/5予定）で開放予定の辰王朝の水郷エリア。市街・壬陽関・松煙町・集雲堤・天青閣・吉逸楼を含む。",
+      "en": "Upcoming Ver.1.1 water-town region (est. Jan 5) spanning six landmarks including 壬陽関 and 吉逸楼."
+    }
+  },
+  {
+    "id": "shukoku-furui",
+    "zh": "终刻风垒（終刻の風塁）",
+    "ja": "終刻の風塁",
+    "jaStatus": "verified",
+    "en": "終刻の風塁 (Furis Wind Fortress)",
+    "nameStatus": "editorial",
+    "aliases": [
+      "终刻风垒",
+      "終刻の風塁",
+      "アイオリアン"
+    ],
+    "sourceRefs": [
+      "jp-game8-v11-2026-12-31"
+    ],
+    "note": {
+      "zh-hans": "官方同步预告的弗利斯城邦古战场区域（风之星脉守护者「アイオリアン」），具体开放日待公布。",
+      "ja": "都市国家フリスで予告されている嵐の古戦場（風の星脈守護者アイオリアン）。開放日は未発表。",
+      "en": "Previewed Furis storm-battlefield zone guarded by アイオリアン; exact opening date TBD."
+    }
+  },
+  {
+    "id": "kagayaku-kibo",
+    "zh": "闪光奇波（輝くキボ）",
+    "ja": "輝くキボ",
+    "jaStatus": "verified",
+    "en": "Golden Shiny Kibo (輝くキボ)",
+    "nameStatus": "editorial",
+    "aliases": [
+      "輝くキボ",
+      "輝く因子",
+      "星彩",
+      "異彩",
+      "迅速果断"
+    ],
+    "sourceRefs": [
+      "jp-game8-shiny-kibo-2026-12-31"
+    ],
+    "note": {
+      "zh-hans": "周身泛金光且自带强力「輝く因子」的稀有奇波（区别于纯外观的星彩/異彩，可叠加为輝く星彩/輝く異彩）。",
+      "ja": "体が金色に輝き強力な「輝く因子」を持つ個体。見た目のみの星彩・異彩とは別枠で、同時付与もある。",
+      "en": "Golden-shimmer Kibo carrying stronger 輝く因子, distinct from cosmetic-only 星彩/異彩 color variants."
+    }
+  },
+  {
+    "id": "inshi-heni",
+    "zh": "因子变异（因子変異）",
+    "ja": "因子変異",
+    "jaStatus": "verified",
+    "en": "Factor Mutation (因子変異)",
+    "nameStatus": "editorial",
+    "aliases": [
+      "因子変異",
+      "因子の実",
+      "因子の果樹"
+    ],
+    "sourceRefs": [
+      "jp-game8-factor-mutation-2026-12-31"
+    ],
+    "note": {
+      "zh-hans": "耗体开箱或沃土种「因子の果樹」产「因子の実」触发的奇波词条强化，最多 8 槽（第 8 个起替换既有词条）。",
+      "ja": "スタミナ消費宝箱や沃土「因子の果樹」の実で実行する因子付与機能。上限8個で以降は入替。",
+      "en": "Kibo trait-roll system triggered via stamina chests or 因子の実 grown in 沃土; 8-slot cap with replacement."
+    }
+  },
+  {
+    "id": "noen-kakucho-kyoka",
+    "zh": "农园扩建许可（農園拡張許可）",
+    "ja": "農園拡張許可",
+    "jaStatus": "verified",
+    "en": "Farm Expansion Permit (農園拡張許可)",
+    "nameStatus": "editorial",
+    "aliases": [
+      "農園拡張許可",
+      "农园扩建许可",
+      "輝くコイン",
+      "煌めく珍品"
+    ],
+    "sourceRefs": [
+      "jp-game8-farm-expand-2026-12-31"
+    ],
+    "note": {
+      "zh-hans": "在农园本部「煌めく珍品」耗 100,000 輝くコイン购入并交 NPC「リリカ」以扩大可建面积的许可道具。",
+      "ja": "農園本部「煌めく珍品」で10万輝くコイン購入し、リリカへ納品して農園敷地を広げる許可証。",
+      "en": "Permit bought for 100,000 輝くコイン at 煌めく珍品 and turned in to リリカ to expand farm land."
+    }
   }
 ]

@@ -5,13 +5,20 @@ for (const locale of ['zh-hans', 'ja', 'en']) {
     await page.setViewportSize({ width: 320, height: 850 });
     await page.goto(`/${locale}/characters/`);
     const index = page.locator('[data-character-practical-index]');
-    await expect(index.locator('[data-character-guide]')).toHaveCount(19);
-    for (const id of ['xiaoyu', 'maple', 'protagonist', 'charle', 'cathbelle', 'lanko', 'chiyo', 'terara', 'abby', 'luruka', 'rubina', 'moren', 'nono', 'peipei', 'falanta', 'mitty', 'katal']) {
+    await expect(index.locator('[data-character-guide]')).toHaveCount(20);
+    for (const id of ['xiaoyu', 'maple', 'protagonist', 'charle', 'cathbelle', 'lanko', 'chiyo', 'terara', 'abby', 'luruka', 'rubina', 'moren', 'nono', 'peipei', 'falanta', 'mitty', 'katal', 'dingxiang']) {
       const href = `/${locale}/characters/${id}/`;
       await index.locator(`[data-character-guide="${id}"] a[href="${href}"]`).click();
       if (locale === 'en') {
         await expect(page.locator('html')).toHaveAttribute('lang', 'en');
-        await expect(page.locator('#rotation')).toBeVisible();
+        if (id === 'dingxiang') {
+          await expect(page.locator('#kit-preview')).toBeVisible();
+          await expect(page.locator('#team-prep')).toBeVisible();
+          await expect(page.locator('#schedule')).toBeVisible();
+          await expect(page.locator('[data-entity-cv]')).toContainText('湊みや');
+        } else {
+          await expect(page.locator('#rotation')).toBeVisible();
+        }
         if (id === 'protagonist') await expect(page.locator('#equipment')).toBeVisible();
         if (id === 'charle') await expect(page.locator('#kibo-royle')).toBeVisible();
         if (id === 'cathbelle') await expect(page.locator('#equipment')).toBeVisible();
@@ -47,6 +54,7 @@ for (const locale of ['zh-hans', 'ja', 'en']) {
         if (id === 'falanta') { await expect(page.locator('#equipment')).toContainText('鋒砕き'); await expect(page.locator('[data-entity-cv]')).toContainText(/生天目仁美/); }
         if (id === 'mitty') { await expect(page.locator('#equipment')).toContainText('破陣の勇志'); await expect(page.locator('[data-entity-cv]')).toContainText(/日高里菜/); }
         if (id === 'katal') { await expect(page.locator('#equipment')).toContainText('旅路の錬磨'); await expect(page.locator('[data-entity-cv]')).toContainText(/[宫宮]下早[纪紀]/); }
+        if (id === 'dingxiang') { await expect(page.locator('#kit-preview')).toBeVisible(); await expect(page.locator('#team-prep')).toBeVisible(); await expect(page.locator('#schedule')).toBeVisible(); await expect(page.locator('[data-entity-cv]')).toContainText('湊みや'); }
         const img = page.locator('.entity-image');
         await expect.poll(() => img.evaluate((i: HTMLImageElement) => i.complete && i.naturalWidth > 0)).toBe(true);
         if (id === 'xiaoyu' || id === 'maple') {

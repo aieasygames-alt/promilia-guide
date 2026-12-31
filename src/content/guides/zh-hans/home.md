@@ -7,7 +7,7 @@ title: 蓝色星原家园进阶攻略：心得解锁、种田、订单加工与�
 description: 家园配方锁住、有种子却不种、订单材料不会做？按心得解锁、开地派遣、加工交单、行情和家园币购物梳理公测生产路线，附地区菜单对照。
 author: Promilia Guide 编辑部
 publishedAt: "2026-11-21"
-updatedAt: "2026-12-26"
+updatedAt: "2026-12-31"
 gameVersion: 公测正式版
 gameRegion: 中国大陆、日本；韩语／繁中社区记录分区说明
 verification: editorial
@@ -33,7 +33,9 @@ sourceRefs:
   - jp-appmedia-farm-level-2026-12-19
   - jp-appmedia-farm-soil-2026-12-19
   - jp-appmedia-maintenance-2026-12-18
-sourceRevision: 15
+  - jp-game8-farm-expand-2026-12-31
+  - jp-official-dev-letter-2026-12-31
+sourceRevision: 16
 translationStatus: published
 aliases:
   - 农园扩建
@@ -55,6 +57,8 @@ related:
 order: 12
 minutes: 17
 revisions:
+  - date: "2026-12-31"
+    note: "新增 #farm-expansion-steps：补充 Game8 农园扩建条件（星識Lv.25/農園Lv.30）、10万輝くコイン购买「農園拡張許可」交给リリカ及 Ver.1.1 好友农园/俯视建造/装饰区预告。"
   - date: "2026-12-26"
     note: "补充日服 12/17 维护家园调整：制粉所加工上限提升至单槽 500／合计 2,000 及「ポポクッキー（小）」饱食度回复调整。"
   - date: "2026-12-16"
@@ -96,8 +100,10 @@ claimRevisions:
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
 reviewer: "Codex (editorial and translation checks under standing authorization; no independent gameplay or human language review)"
-reviewedAt: "2026-12-26"
+reviewedAt: "2026-12-31"
 readerUpdates:
+  - date: "2026-12-31"
+    note: "补齐农园扩建许可（農園拡張許可）交付流程与 1/5 Ver.1.1 好友农园访问、俯视建造模式和自由装饰区预告。"
   - date: "2026-12-26"
     note: "在农园扩建与升级节补记日服 12/17 维护改动：制粉所上限提至单槽 500 / 合计 2,000 与ポポクッキー（小）饱食度调整。"
   - date: "2026-12-19"
@@ -342,6 +348,19 @@ TapTap玩家雅中林阁的[11月26日家园1–15级规划](https://www.taptap.
    - **若自动耕作停摆**：依次排查「精密派遣」专职岗位、畑小屋种子仓库库存，以及「キボの食堂」食材余量。升级农园可提高设施上限、派遣槽位、食堂料理格与可开发面积。
 3. **沃土（`沃土`）与果树种植**：**农园 Lv.18** 解锁「農園の沃土」（初始 **4 格**），之后**每升 4 级农园增加 4 格上限**（下一节点为 Lv.22）。无法种在普通田地里的 **1×1 果树**（如「星満の果樹」）必须种植在沃土上。
 4. **12/17 日服维护家园便利调整**：日服官方在 12 月 17 日维护后将 **制粉所（`製粉所`）加工上限** 提升至 **单槽 500 个、全槽合计 2,000 个**，并调整了各品质「ポポクッキー（小）」的奇波饱食度回复量；其他区服具体数值请以游戏内界面为准。
+
+<span id="farm-expansion-steps"></span>
+### 农园扩建许可购买清单与 Ver.1.1 农园新功能预告
+
+对照 [Game8 农园扩建页](https://game8.jp/azurpromilia/847846)（11/28 更新）与下方 AppMedia 记录，扩建前请逐项核对：
+
+| 步骤 | 操作位置与条件（日服第三方参考） | 效果与注意 |
+| --- | --- | --- |
+| 1. 等级前提 | **星識 Lv.25 ＋ 農園 Lv.30**（AppMedia 12/18 曾记为星辰 Lv.20，请以本服商店解锁提示为准） | 未达等级时无法购买许可 |
+| 2. 购买许可 | 农园本部「**煌めく珍品**」花费 **100,000 輝くコイン** 购入 **`農園拡張許可`** | 建议先靠订单板与料理出售攒币 |
+| 3. 交付扩建 | 找农园 NPC **リリカ** 对话选「**農園拡張**」提交许可 | 扩大可摆放面积，农园本部升级为石造本馆并新增石板路 |
+
+> **Ver.1.1（预计 2027-01-05）农园更新预告**：据[日本官方「開発チームからのお便り」](https://azurpromilia.jp/news/5306)，下个版本将新增 **好友农园访问**、**俯视建造模式**、**自由装饰区**（含新装饰家具发放），并将奇波小屋上限由 **20 → 80 间**。
 
 ## 农园采掘设施与矿石素材（黄玉等装备制作材料）
 

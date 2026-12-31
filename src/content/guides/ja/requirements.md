@@ -7,7 +7,7 @@ title: アズールプロミリアの容量・推奨スペック｜スマホ・P
 description: 日本公式FAQはスマホ55GB以上・PC120GB以上の空き容量を推奨。最低・推奨スペック、iPhone・iPadの確認点、ストアサイズと追加データの違いを解説。
 author: Promilia Guide 編集部
 publishedAt: "2026-11-14"
-updatedAt: "2026-12-26"
+updatedAt: "2026-12-31"
 gameVersion: 正式サービス版
 gameRegion: 中国本土・日本（地域別に記載）
 verification: official
@@ -39,7 +39,9 @@ sourceRefs:
   - kr-official-launch-2026-11-28
   - tc-official-launch-2026-11-28
   - jp-appmedia-v11-update-2026-12-18
-sourceRevision: 20
+  - jp-official-dev-letter-2026-12-31
+  - jp-game8-v11-2026-12-31
+sourceRevision: 21
 translationStatus: published
 aliases:
   - アズプロ 重い
@@ -61,6 +63,8 @@ related:
 order: 5
 minutes: 8
 revisions:
+  - date: "2026-12-31"
+    note: "Ver.1.1の動作軽量化・容量削減を2027年1月5日予定へ更新し、日本公式「開発チームからのお便り」（news/5306）へ直接リンク。"
   - date: "2026-12-05"
     note: "最新のお知らせ時期や日付情報、関連ガイド間の案内を整理し、現行バージョンに合わせて更新しました。"
   - date: "2026-12-01"
@@ -108,7 +112,7 @@ revisions:
     note: 地域・言語、公式ギフト、コード告知、DL最適化の該当箇所を更新。会話内の開発・公開承認に基づき、独立した言語校閲や実機検証は示しません。
   - date: "2026-11-28"
     note: 読者向け表現・地域別の順序を修正。既存の公開指示に基づく編集更新であり、独立言語校閲やゲーム実機検証の記録ではありません。
-translatedFromRevision: 20
+translatedFromRevision: 21
 claimRefs:
   - cn-opening-time
   - jp-opening-time
@@ -144,8 +148,10 @@ claimRevisions:
   cn-login-support-rules: 1
   cn-cloud-gaming-launch: 1
 reviewer: Codex（按既有开发发布授权进行内容复审）
-reviewedAt: "2026-12-19"
+reviewedAt: "2026-12-31"
 readerUpdates:
+  - date: "2026-12-31"
+    note: "Ver.1.1の動作軽量化・容量削減を2027年1月5日予定へ更新し、公式開発チームからのお便りへ直通リンクしました。"
   - date: "2026-12-19"
     note: "PC・スマホの重い／カクつき／起動不可の4症状チェック表と、Ver.1.1軽量化予定の追跡欄を追加しました。"
   - date: "2026-12-05"
@@ -300,4 +306,4 @@ iOSの機種名とメモリーは原文の別々の項目をそのまま記載�
 | スマホ発熱・強制終了 | バックグラウンドアプリ整理と55GB以上の空き容量確認（低容量環境はクラウド案も比較） | [クラウド版案内](/ja/guides/cloud-gaming/) |
 | 追加データを繰り返しDLする | 失敗段階・エラー全文・通信環境を記録し、アカウント削除は行わない | [問い合わせ準備](/ja/guides/support/) |
 
-[AppMedia 12月18日整理の「開発チームからのお便り」](https://appmedia.jp/azurpromilia/80645725)によれば、**探索や戦闘開始時の引っかかり軽減、連戦時のフレームレート低下改善、ダウンロード容量削減**が **Ver.1.1 改善予定**（配信日未発表）に含まれています。
+[日本公式「開発チームからのお便り」](https://azurpromilia.jp/news/5306)と[Game8 Ver.1.1まとめ](https://game8.jp/azurpromilia/855491)（**2027年1月5日実装予定**・メンテ時間未発表）では、**探索・戦闘開始時の引っかかり軽減、連戦時のフレームレート低下改善、低メモリ端末・モバイル描画の最適化、PC特定条件の起動時強制終了修正、ダウンロード容量削減**が予定されています。実際の容量と安定性は1/5更新後の実機確認が必要です。

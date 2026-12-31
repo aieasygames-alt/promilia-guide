@@ -8,7 +8,7 @@ description: Choose a China standard five-star around your existing team. Compar
   selector milestones, beginner tickets and account risks before rerolling.
 author: Promilia Guide
 publishedAt: "2026-11-28"
-updatedAt: "2026-12-19"
+updatedAt: "2026-12-31"
 gameVersion: Launch version
 gameRegion: Japan and mainland China, described separately
 verification: editorial
@@ -30,6 +30,8 @@ sourceRefs:
   - jp-appmedia-standard-selector-2026-12-09
   - jp-appmedia-standard-selector-2026-12-18
   - jp-appmedia-chiyo-2026-12-18
+  - jp-game8-dingxiang-2026-12-31
+  - jp-game8-tier-list-2026-12-31
 claimRefs:
   - cn-banner-rules-system
   - jp-banner-rules-system
@@ -48,11 +50,11 @@ claimRevisions:
   cn-test-recharge-return: 1
   cn-preregister-mail-benefits: 1
   jp-account-deletion-terms: 1
-sourceRevision: 12
-translatedFromRevision: 12
+sourceRevision: 13
+translatedFromRevision: 13
 translationStatus: published
 reviewer: "Codex (publication authorized December 9; no independent native-language review or gameplay test)"
-reviewedAt: "2026-12-19"
+reviewedAt: "2026-12-31"
 aliases:
   - Azur Promilia reroll
   - Azur Promilia selector
@@ -67,10 +69,14 @@ related:
 order: 3
 minutes: 6
 revisions:
+  - date: "2026-12-31"
+    note: "Added #ver11-selector-check covering Faridah's Dec 17 fix (Game8 S-tier) and Ver.1.1 Dingxiang Dark Breaker overlap before Jan 5."
   - date: "2026-11-28"
     note: Published a localized English guide under the project owner’s standing development and
       deployment authorization. No independent language review or gameplay test is claimed.
 readerUpdates:
+  - date: "2026-12-31"
+    note: "Added a pre-Jan 5 selector check factoring in Faridah's Dec 17 bug fix (Game8 S) and Ver.1.1 Dingxiang's predicted Dark Breaker role."
   - date: "2026-12-19"
     note: "Updated post-Chiyo standard 5★ selector priority: Lanko is #1 for Gen Chiyo owners; keep skipping free event Peipei."
   - date: "2026-12-09"
@@ -111,6 +117,14 @@ Start with the characters you already own, then ask which eligible choice comple
 | A 涂山小玉 account | Compare 米砂 against an available 星临者 with 莉莉 or 枫糖 | These are the author’s different investment ideas, not a mandatory companion rule |
 
 The official roster uses **夏儿**; the community article transcribes it as 夏尔. **佩佩 is in the official permanent five-star pool.** Per [AppMedia's December 18 standard selector guide](https://appmedia.jp/azurpromilia/80597518), continue avoiding **ペイペイ (佩佩)** because she and her anima **修行中** come free from **小さな侠客育成**; now that [源千代 (Gen Chiyo)](/en/characters/chiyo/) is live, **[蘭香子 / Lanko](/en/characters/lanko/)** is the #1 selector pick for Chiyo owners (compare [Luruka](/en/characters/luruka/) for 0-dupe CRIT needs). See the [banner schedule](/en/guides/banner-schedule/) for live Jan 5 dates.
+
+<span id="ver11-selector-check"></span>
+## Pre-Jan 5 Selector Check: Faridah Fix & Ver.1.1 Dingxiang
+
+Before spending a standard 5★ selector (including Japan's apology `旅仲間の誘い・星輝`) ahead of **January 5 maintenance**, weigh two late-December updates:
+
+- **Faridah (`ファランタ`) promoted after Dec 17 fix**: Per [Game8's Dec 31 tier list](https://game8.jp/azurpromilia/844719), her talent `飛翔` (+48% CRIT DMG) now persists after character switch, raising her value for normal-attack carries like [Rubina](/en/characters/rubina/).
+- **Ver.1.1 Dingxiang overlap check**: Expected Jan 5 debut [Dingxiang](/en/characters/dingxiang/) is a second Dark Breaker alongside [Cathbelle](/en/characters/cathbelle/). If you plan to pull Dingxiang, avoid double-booking the Breaker slot—[Lanko](/en/characters/lanko/) remains #1 for Gen Chiyo owners.
 
 ## Beginner guarantee: 24 tickets for 30 observations
 

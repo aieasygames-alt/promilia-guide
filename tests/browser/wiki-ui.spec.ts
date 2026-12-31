@@ -4,8 +4,8 @@ test('Phase 1 Wiki Infobox, Quick Build strip, and work-rating bars render clean
   await page.setViewportSize({ width: 320, height: 850 });
 
   for (const locale of ['zh-hans', 'ja', 'en']) {
-    // Characters: xiaoyu (no CV), charle (with CV), chiyo (Dec 17 preview)
-    for (const id of ['xiaoyu', 'charle', 'chiyo']) {
+    // Characters: xiaoyu (no CV), charle (with CV), chiyo (live), dingxiang (Ver.1.1 preview)
+    for (const id of ['xiaoyu', 'charle', 'chiyo', 'dingxiang']) {
       await page.goto(`/${locale}/characters/${id}/`);
       const infobox = page.locator('[data-wiki-infobox]');
       await expect(infobox).toBeVisible();
@@ -40,10 +40,10 @@ test('Phase 1 Wiki Infobox, Quick Build strip, and work-rating bars render clean
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
   }
 
-  // About page uses dynamic counts (20 guides, 19 characters, 15 Kibo) instead of stale 18 / 10 / 10
+  // About page uses dynamic counts (20 guides, 20 characters, 15 Kibo)
   await page.goto('/zh-hans/about/');
   await expect(page.locator('main')).toContainText('20');
-  await expect(page.locator('main')).toContainText('19 名角色与 15 种奇波');
+  await expect(page.locator('main')).toContainText('20 名角色与 15 种奇波');
 });
 
 test('Phase 1 Wiki Infobox and Quick Build strip render in SSR without JavaScript', async ({ browser }) => {
@@ -108,12 +108,13 @@ test('Phase 3 multi-dimensional catalog views, region focus bar, and starlight d
   await page.goto('/zh-hans/characters/');
   const charRoot = page.locator('[data-character-practical-index]');
   await charRoot.locator('[data-char-element-filter]').selectOption('dark');
-  await expect(charRoot.locator('[data-character-guide]:visible')).toHaveCount(3);
-  await expect(charRoot.locator('[data-char-filter-status]')).toContainText('3');
+  await expect(charRoot.locator('[data-character-guide]:visible')).toHaveCount(4);
+  await expect(charRoot.locator('[data-char-filter-status]')).toContainText('4');
   await charRoot.locator('[data-view-btn="table"]').click();
   await expect(charRoot.locator('[data-character-wiki-table]')).toBeVisible();
-  await expect(charRoot.locator('[data-char-row]:visible')).toHaveCount(3);
+  await expect(charRoot.locator('[data-char-row]:visible')).toHaveCount(4);
   await expect(charRoot.locator('[data-char-row="chiyo"]')).toBeVisible();
+  await expect(charRoot.locator('[data-char-row="dingxiang"]')).toBeVisible();
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
   await charRoot.locator('[data-view-btn="cards"]').click();
   await charRoot.locator('[data-char-element-filter]').selectOption('all');

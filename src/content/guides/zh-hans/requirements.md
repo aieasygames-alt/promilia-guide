@@ -7,7 +7,7 @@ title: 蓝色星原容量与配置要求：手机、iPad和PC确认表
 description: 11月24日两地官方FAQ：手机建议预留55GB以上、PC120GB以上。列日本与国服最低/推荐配置、鸿蒙差异，并区分商店包体、追加资源和实际安装占用。
 author: Promilia Guide 编辑部
 publishedAt: "2026-11-14"
-updatedAt: "2026-12-26"
+updatedAt: "2026-12-31"
 gameVersion: 公测正式版
 gameRegion: 中国大陆、日本（分地区说明）
 verification: official
@@ -39,7 +39,9 @@ sourceRefs:
   - kr-official-launch-2026-11-28
   - tc-official-launch-2026-11-28
   - jp-appmedia-v11-update-2026-12-18
-sourceRevision: 20
+  - jp-official-dev-letter-2026-12-31
+  - jp-game8-v11-2026-12-31
+sourceRevision: 21
 translationStatus: published
 aliases:
   - 蓝色星原优化
@@ -61,6 +63,8 @@ related:
 order: 5
 minutes: 8
 revisions:
+  - date: "2026-12-31"
+    note: "更新 Ver.1.1 性能优化与包体减负追踪为预计 2027-01-05 上线，并直接引用日本官方开发来信（azurpromilia.jp/news/5306）。"
   - date: "2026-12-26"
     note: "补充空间不足时前往国服官方云游戏（免120GB/Mac浏览器网页版）的直达提示。"
   - date: "2026-12-05"
@@ -142,8 +146,10 @@ claimRevisions:
   cn-login-support-rules: 1
   cn-cloud-gaming-launch: 1
 reviewer: Codex（按既有开发发布授权进行内容复审）
-reviewedAt: "2026-12-19"
+reviewedAt: "2026-12-31"
 readerUpdates:
+  - date: "2026-12-31"
+    note: "更新 Ver.1.1 性能优化与包体减负追踪为预计 2027-01-05 上线，并直连日本官方开发来信。"
   - date: "2026-12-19"
     note: "补充 PC/手机掉帧、启动器黑屏与低内存 4 类排查表，以及 Ver.1.1 加载与容量减负预告追踪。"
   - date: "2026-12-05"
@@ -300,4 +306,4 @@ iOS机型与内存是公告分别列出的字段，本页按原文并列保留�
 | 手机发热 / 内存吃紧闪退 | 清理后台、关闭高负载特效并留足 55GB 以上剩余空间；空间不足可先看云游戏 | [云游戏与 Mac](/zh-hans/guides/cloud-gaming/) |
 | 反复重下追加资源 | 记录失败阶段、错误提示与网络环境，切勿直接删号重置 | [官方客服入口](/zh-hans/guides/support/) |
 
-据[AppMedia 12月18日整理的项目组来信](https://appmedia.jp/azurpromilia/80645725)，官方已将**大世界探索/切战斗加载卡顿、连续战斗掉帧与安装包容量减负**列入 **Ver.1.1 优化计划**（上线时间尚未官宣，当前不标为已全面修复）。
+据[日本官方「開発チームからのお便り」](https://azurpromilia.jp/news/5306)与 [Game8 Ver.1.1 汇总](https://game8.jp/azurpromilia/855491)（预计 **2027 年 1 月 5 日上线**，精确维护小时待公告），官方已将以下改进列入 **Ver.1.1 优化计划**：**大世界探索与战斗加载卡顿缓解、连续战斗掉帧改善、低内存设备与移动端绘制优化、PC 特定条件下启动闪退修复以及下载安装包数据精简**。实际安装后体积与帧率改善仍待 1/5 新客户端实测核对。

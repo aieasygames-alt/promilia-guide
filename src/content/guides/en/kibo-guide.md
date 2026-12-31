@@ -7,7 +7,7 @@ title: "Azur Promilia Kibo Guide: Butterfly Capture, Saddle & Training"
 description: "Follow an attributed China launch route to capture 森彩灵蝶, craft its saddle and equip it for riding. Also covers capture-card spending, potential training and regional rewards."
 author: Promilia Guide
 publishedAt: "2026-11-28"
-updatedAt: "2026-12-26"
+updatedAt: "2026-12-31"
 gameVersion: Launch version
 gameRegion: China capture and riding route; China/Japan rewards; Korean and Traditional Chinese reports attributed separately
 verification: editorial
@@ -60,6 +60,9 @@ sourceRefs:
   - jp-appmedia-mukakyubi-2026-12-19
   - jp-appmedia-giganshaura-2026-12-19
   - jp-appmedia-starlight-shop-2026-12-26
+  - jp-game8-factor-mutation-2026-12-31
+  - jp-game8-shiny-kibo-2026-12-31
+  - jp-official-dev-letter-2026-12-31
 claimRefs:
   - cn-rewards-conditions
   - jp-kibo-web-rewards
@@ -74,11 +77,11 @@ claimRevisions:
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
   jp-preregister-benefits: 1
-sourceRevision: 26
-translatedFromRevision: 26
+sourceRevision: 27
+translatedFromRevision: 27
 translationStatus: published
 reviewer: "Codex (December 9 content update; publication authorized in conversation; editorial and translation checks; no independent gameplay or human language review)"
-reviewedAt: "2026-12-26"
+reviewedAt: "2026-12-31"
 aliases:
   - Kibo tier list
   - Kibo evolution
@@ -149,6 +152,8 @@ revisions:
   - date: "2026-11-28"
     note: Added attributed launch material, exchange and teleport routes from Traditional Chinese posts and screenshots, with regional limits. Published under standing development and deployment authorization; no independent gameplay or language review claimed.
 readerUpdates:
+  - date: "2026-12-31"
+    note: "Added cosmetic 星彩/異彩 vs golden 輝くキボ factor differences, 8-slot factor mutation / 因子の実 steps, and Ver.1.1 cabin expansion (20→80) & 3s capture protection."
   - date: "2026-12-26"
     note: "Added Potential Training & Factor Retention notes covering Star-Sense Lv.20+, checking duplicates before evolving, preserving 閃光因子, and 源金の実."
   - date: "2026-12-19"
@@ -486,6 +491,19 @@ Based on Japan’s December 18 [AppMedia Kibo training guide](https://appmedia.j
 - **Focus on stats your Kibo actually uses**: Potential berries and supplies are scarce—prioritize stats tied to each Kibo’s combat, mount, or farm role instead of chasing maximum rolls on every line early on.
 - **Innate vs acquired factors (`閃光因子` protection)**: Stamina runs can trigger factor mutations. When factor slots are full, choose **Keep original factor** if a rare trait like **`閃光因子`** is targeted for replacement. Use factor fruits such as **`源金の実`** (`星灯り交換所`, 1,000 `流光の欠片`, cap 1) when targeting a specific gold factor.
 - **Source Vein Echoes (`回響`)**: Earned from same-species captures (star-links) and catalog research rewards—keep catching duplicates of your main combat Kibo while exploring.
+
+<span id="kibo-factors-shiny-rules"></span>
+### Shiny Variants (`星彩`/`異彩`) vs `輝くキボ`, 8-Slot Factor Mutation & Ver.1.1 QoL
+
+Based on [Game8's shiny Kibo guide](https://game8.jp/azurpromilia/847890), [factor mutation guide](https://game8.jp/azurpromilia/847910), and the [Japan official Dev Letter](https://azurpromilia.jp/news/5306):
+
+| Type | Appearance & Alert | Combat / System Difference |
+| --- | --- | --- |
+| **`星彩` / `異彩` (color variants)** | Partial glow or full recolor; nearby spawns trigger an on-screen alert and marker | **Cosmetic only**—same base stats and skills as standard Kibo |
+| **`輝くキボ` (golden sheen)** | Golden shimmer (can stack as `輝く星彩` / `輝く異彩`) | Carries stronger **`輝く因子`** (e.g. `迅速果断`: +10% skill CT efficiency, +11% energy regen outside Kibo Fight) |
+| **Factor Mutation (8-slot cap)** | Stamina quest chests grant mutation chances; grow `因子の果樹` (seeds from `リリカ`) in **`沃土`** for **`因子の実`** | Run from the bottom-right button in the Kibo Cabin; **8 slots max (8th+ replaces an existing factor)** |
+
+- **Ver.1.1 Kibo QoL (est. Jan 5, 2027)**: Official Dev Letter confirms **Kibo cabin expansion from 20 to 80** (with overview, role/deploy filters, and tag-based auto-storage) plus **3-second low-HP capture protection** for special Kibo (reset when attempting a star-link).
 
 ## What can Kibo do after you obtain them?
 

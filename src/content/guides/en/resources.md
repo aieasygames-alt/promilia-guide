@@ -37,6 +37,8 @@ sourceRefs:
   - jp-appmedia-hanai-event-2026-12-26
   - jp-appmedia-starlight-shop-2026-12-26
   - jp-appmedia-shuryo-event-2026-12-26
+  - jp-official-dev-letter-2026-12-31
+  - jp-game8-v11-2026-12-31
 order: 5
 aliases:
   - Azur Promilia rewards
@@ -51,7 +53,7 @@ related:
   - banner-rules
 author: Promilia Guide
 publishedAt: "2026-11-26"
-updatedAt: "2026-12-26"
+updatedAt: "2026-12-31"
 gameVersion: Launch version
 gameRegion: Japan, mainland China and Traditional Chinese editions, described separately
 verification: editorial
@@ -61,13 +63,15 @@ claimRevisions:
   jp-kibo-web-rewards: 1
   cn-kibo-web-rewards: 1
   cn-preregister-mail-benefits: 1
-sourceRevision: 25
-translatedFromRevision: 25
+sourceRevision: 26
+translatedFromRevision: 26
 translationStatus: published
 reviewer: "Codex (publication authorized December 9; no independent native-language review or gameplay test)"
-reviewedAt: "2026-12-26"
+reviewedAt: "2026-12-31"
 minutes: 12
 revisions:
+  - date: "2026-12-31"
+    note: "Marked Dec 31 Nest & web event ended, updated Ver.1.1 to Jan 5, 2027 target with JP official Dev Letter, 鏡花州 sub-areas, 終刻の風塁, and Dingxiang/Kuimo story previews."
   - date: "2026-12-26"
     note: "Added Dec 31 Nest & キボキャンプ大作戦 cutoff, JP selector 旅仲間の誘い・星輝, 花逢ひ 5-ending thresholds (S=800), 星灯り交換所 priority table, and 刃鳴散る！狩猟の祭典 tips."
   - date: "2026-12-06"
@@ -103,6 +107,8 @@ revisions:
       authorized by the project owner’s current request and standing deployment
       instruction. No independent language review or gameplay test claimed.
 readerUpdates:
+  - date: "2026-12-31"
+    note: "Marked Dec 31 Nest/web event ended and updated Ver.1.1 to the Jan 5, 2027 target with 鏡花州, 終刻の風塁, and official Dev Letter QoL items."
   - date: "2026-12-26"
     note: "Added Dec 31 Nest & web event cutoff, 花逢ひ 5-ending (S=800) table, 星灯り交換所 priorities, and 刃鳴散る！狩猟の祭典 summary; updated Ver.1.1 status to Dec 26."
   - date: "2026-12-19"
@@ -139,7 +145,7 @@ readerUpdates:
 
 | Regional activity | Announced end / status | Check before the deadline |
 | --- | --- | --- |
-| China & Japan: Nest Exploration & `キボキャンプ大作戦` | December 31, 2026 (Nest 12:00 UTC+8 / 13:00 JST) | Claim earned exploration items (bound to first character) and the web-event Cabbird outfit |
+| China & Japan: Nest Exploration & `キボキャンプ大作戦` | December 31, 2026 (**Ended**) | Both cutoffs have passed; verify expiry on already-claimed mail rewards |
 | Japan: Dec 14 `朝露の贈りもの` login gift | Active from Dec 14 (check in-game end) | Claim `シンフォーリア・幽庭の浮き舟`, weapon skin `星降りの剣`, and headwear `星輝の環` (AppMedia Dec 18 summary) |
 | Japan: Dec 11 apology 5★ selector `旅仲間の誘い・星輝` | Before Jan 5, 2027 maintenance | Pull on active banners first; pick [Lanko](/en/characters/lanko/) and skip free Peipei |
 | Active: Gen Chiyo / `妖影斬り` limited banners | January 5, 2027, 04:59 JST / 03:59 UTC+8 | Boosted 4★ Nono & Katal; 90/80 carryover; see [Gen Chiyo guide](/en/characters/chiyo/) |
@@ -147,7 +153,9 @@ readerUpdates:
 | China: 普罗米利亚游记 travel pass | January 5, 2027, 03:59 UTC+8 | Weekly points, pass level and unlocked rewards |
 | China & Japan: Launch Xiaoyu banners & Kibo Scout | December 17, 2026 (Ended) | Non-5★ limited pity carried forward automatically |
 
-Per [AppMedia's December 18 summary of the dev letter](https://appmedia.jp/azurpromilia/80645725), **Ver.1.1 (date unannounced)** plans to expand **Kibo cabins from 20 to 80**, add **3-second low-HP protection for special Kibo**, launch **friend farm visits & top-down building mode**, add **multiplayer quick match**, and trim loading/storage footprint. Current-patch QoL updates include batch story skipping and full-HP stage starts. **As of December 26, 2026, no Ver.1.1 release date, livestream schedule, or new official codes have been announced**; review every expiring reward in the [Dec 31 / Jan 5 Checklist](/en/guides/banner-schedule/#jan5-checklist) and [redeem codes tracker](/en/guides/redeem-codes/).
+Per the [Japan official Dev Letter](https://azurpromilia.jp/news/5306) and [Game8's Ver.1.1 summary](https://game8.jp/azurpromilia/855491) (updated Dec 28), **Ver.1.1 is expected on January 5, 2027** (maintenance hours and new redeem codes remain TBD):
+- **New areas & story**: Unlocks **`鏡花州`** (鏡花州市街, 壬陽関, 松煙町, 集雲堤, 天青閣, 吉逸楼) and two main story arcs featuring [Dingxiang](/en/characters/dingxiang/) and `魁墨`; also previews Furis **`終刻の風塁`** (guardian `アイオリアン`, date TBD).
+- **Planned QoL updates**: **Kibo cabins 20→80 (overview/filters/tag auto-storage), 3s low-HP capture protection for special Kibo, friend farm visits with top-down building & free decoration area, co-op quick match with lower enemy HP, lowered main-story unlock levels, loading/low-RAM fixes, and smaller download size**. Track remaining deadlines in the [Jan 5 Checklist](/en/guides/banner-schedule/#jan5-checklist) and [redeem codes tracker](/en/guides/redeem-codes/).
 
 <span id="hanai-endings"></span>
 ### 花逢ひの縁契りて 5 Endings, 星灯り交換所 & 刃鳴散る！狩猟の祭典

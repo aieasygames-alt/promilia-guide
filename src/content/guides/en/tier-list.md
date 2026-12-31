@@ -7,8 +7,8 @@ title: "Azur Promilia Tier List & Teams: Live Gen Chiyo (SS)"
 description: "Dec 19 role tiers (SS–C) with Gen Chiyo entering at SS #1, six proven teams including 0-dupe Luruka vs 1-dupe Lanko Chiyo comps, and standard 5★ selector notes."
 author: "Promilia Guide"
 publishedAt: "2026-12-16"
-updatedAt: "2026-12-19"
-gameVersion: "Launch version (Dec 19, 2026)"
+updatedAt: "2026-12-31"
+gameVersion: "Launch version (Dec 31, 2026)"
 gameRegion: "Japan third-party tier & team guides; China standard-pool disclosure listed separately"
 verification: "editorial"
 status: "published"
@@ -34,13 +34,15 @@ sourceRefs:
   - jp-appmedia-mukakyubi-2026-12-19
   - jp-appmedia-giganshaura-2026-12-19
   - cn-standard-character-pool-2026-12-06
+  - jp-game8-tier-list-2026-12-31
+  - jp-game8-dingxiang-2026-12-31
 claimRefs: []
 claimRevisions: {}
-sourceRevision: 5
+sourceRevision: 6
 translationStatus: "published"
-translatedFromRevision: 5
-reviewer: "Codex (publication authorized December 19; editorial and translation checks, no independent gameplay or human language review)"
-reviewedAt: "2026-12-19"
+translatedFromRevision: 6
+reviewer: "Codex (publication authorized December 31; editorial and translation checks, no independent gameplay or human language review)"
+reviewedAt: "2026-12-31"
 aliases:
   - "Azur Promilia tier list"
   - "Azur Promilia best teams"
@@ -56,6 +58,8 @@ related:
 order: 7
 minutes: 10
 revisions:
+  - date: "2026-12-31"
+    note: "Added #dec17-skill-fixes summarizing Game8's Dec 31 update (Falanta A→S after 飛翔 bug fix plus 5 character adjustments) and Ver.1.1 Dingxiang watch link."
   - date: "2026-12-19"
     note: "Added links to five new core combat Kibo guides: Nebulion, Gokukimen, Kokuhaku Muan, Muka Kyubi, and Giganshaura."
   - date: "2026-12-19"
@@ -68,6 +72,8 @@ revisions:
     note: "Published three-language role tiers, five attributed team templates, and Dec 17 Gen Chiyo selector planning."
 checklist: []
 readerUpdates:
+  - date: "2026-12-31"
+    note: "Added Dec 17 skill-fix tier impact (Game8 promotes Faridah A→S plus Xiaoyu/Abby/Charle/Lanko/Rubina notes) and a Ver.1.1 Dingxiang watch link."
   - date: "2026-12-19"
     note: "Linked dedicated Kibo guides for Nebulion, Gokukimen, Kokuhaku Muan, Muka Kyubi, and Giganshaura."
   - date: "2026-12-19"
@@ -105,6 +111,15 @@ AppMedia weighs three priorities: **team-defining main attackers**, **versatile 
 | **C / Tier 4** | Symphoria · Lily · Ponpon | Niche or collection options while building out core squads | — |
 
 *Tip: Use the [Three-Language Glossary](/en/glossary/) to match Japanese, Chinese, and English character labels while checking regional banners.*
+
+<span id="dec17-skill-fixes"></span>
+## Dec 17 Skill-Fix Tier Changes (Game8, Dec 31) & Ver.1.1 Watch
+
+Alongside AppMedia's December 19 baseline above, [Game8's December 31 tier list](https://game8.jp/azurpromilia/844719) highlights notable shifts from the December 17 skill fixes:
+
+- **[Faridah (`ファランタ`)](/en/characters/falanta/) promoted A → S**: Talent `飛翔` (up to **+48% CRIT DMG**) now persists after switching characters, stacking with `追い打ち` (up to **+60% non-EX Break damage**) for normal-attack carries like [Rubina](/en/characters/rubina/).
+- **Other Dec 17 fixes (base ranks unchanged)**: **Xiaoyu** (gains `縁結び` immediately on Star Polar for faster ramp), **Abby** (Star Polar vulnerability reliably applies on hit without EX hits), **Charle** (talent +20% ATK no longer drops), **Lanko** (maxed coffin upgrades still stack team DMG buffs), and **Rubina** (dupe 1 buffed / dupe 4 nerfed).
+- **Ver.1.1 watch**: Expected Jan 5 debut **[Dingxiang (`丁香`)](/en/characters/dingxiang/)** (Dark/Ice Breaker) is the first Ice Breaker and second Dark Breaker—watch how she fits alongside Gen Chiyo and Lanko.
 
 ## Six Proven Team Compositions & Substitutes
 

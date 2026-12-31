@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-31",
+    "title": {
+      "zh-hans": "v1.7.0：Ver.1.1 镜花州与丁香预告、12/31 归档、闪光奇波/因子与农园扩建",
+      "ja": "v1.7.0：Ver.1.1鏡花州・丁香事前ガイド、12/31整理、輝くキボ/因子変異・農園拡張",
+      "en": "v1.7.0: Ver.1.1 鏡花州 & Dingxiang preview, Dec 31 archive, shiny Kibo/factors & farm permit"
+    },
+    "note": {
+      "zh-hans": "新增 8 条 12/31 核验来源（含日本官方开发来信 azurpromilia.jp/news/5306 与官方 X 丁香介绍原帖）；上线 Ver.1.1「丁香」（5★ 暗·冰 破坏，CV：湊みや）三语事前准备页（角色攻略 19→20，全语种实用详情 34→35）；卡池日历与首页看板移除已结束的 12/31 巢穴倒计时并新增 1/5 Ver.1.1 预告栏；刷新 8 组三语核心指南（24 篇），补齐法兰塔 12/17 修复升 S（Game8）、源千代 vs 丁香留票决策、星彩/異彩与輝くキボ战力差异、因子变异 8 槽/因子の実、农园扩建许可（リリカ）流程及 Ver.1.1 性能包体优化；三语 FAQ 扩至 45/45/52、术语表扩至 58 项。",
+      "ja": "日本公式「開発チームからのお便り」・公式X丁香紹介ポスト含む出典8件を追加し、Ver.1.1予想キャラ「丁香」（星5・闇/氷・破壊、CV：湊みや）の3言語事前ガイドを新設（全20キャラ・実用詳細35件）。カレンダーとホームから終了済みの12/31巣穴表示を外して1/5 Ver.1.1予告へ切替。主要8ガイド（24本）を更新し、ファランタ12/17修正S昇格（Game8）、源千代 vs 丁香温存判断、星彩/異彩と輝くキボの差、因子変異8枠、農園拡張許可・リリカ納品手順、Ver.1.1軽量化予定を追記。FAQ（45/45/52件）・用語集（58項目）も拡充しました。",
+      "en": "Added 8 verified sources (including JP official Dev Letter news/5306 and official @AzurPromilia_JP Dingxiang intro post) and launched a trilingual pre-release guide for Ver.1.1 Dingxiang (5★ Dark/Ice Breaker, CV 湊みや; 20 characters / 35 practical entity guides). Retired expired Dec 31 Nest timers in favor of the Jan 5 Ver.1.1 preview strip. Refreshed 8 trilingual guides (24 files) with Game8's Dec 17 Faridah A→S fix, Chiyo vs Dingxiang pull planning, cosmetic 星彩/異彩 vs golden 輝くキボ factors, 8-slot factor mutation, Farm Expansion permit steps, and Ver.1.1 performance roadmap; expanded FAQs (45/45/52) and glossary (58 terms)."
+    },
+    "topics": ["banner-schedule", "resources", "redeem-codes", "tier-list", "reroll", "kibo-guide", "home", "requirements"]
+  },
+  {
     "date": "2026-12-26",
     "title": {
       "zh-hans": "v1.6.0：装备六大套装速查、卡池/兑换码最新汇总、珍种奇波与PC/手机卸载指南",

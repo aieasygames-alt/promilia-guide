@@ -8,7 +8,7 @@ description: "Plan a useful home production chain: recipe unlocks, farmland, see
   orders, market previews and currency priorities, with regional menu references."
 author: Promilia Guide
 publishedAt: "2026-11-28"
-updatedAt: "2026-12-26"
+updatedAt: "2026-12-31"
 gameVersion: Launch version
 gameRegion: China and Japan official information; Traditional Chinese, China and Korean community reports attributed separately
 verification: editorial
@@ -33,6 +33,8 @@ sourceRefs:
   - jp-appmedia-farm-level-2026-12-19
   - jp-appmedia-farm-soil-2026-12-19
   - jp-appmedia-maintenance-2026-12-18
+  - jp-game8-farm-expand-2026-12-31
+  - jp-official-dev-letter-2026-12-31
 claimRefs:
   - cn-rewards-conditions
   - cn-store-home-kibo-overview
@@ -41,11 +43,11 @@ claimRevisions:
   cn-rewards-conditions: 1
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
-sourceRevision: 15
-translatedFromRevision: 15
+sourceRevision: 16
+translatedFromRevision: 16
 translationStatus: published
 reviewer: "Codex (publication authorized December 9; editorial and translation checks, no independent gameplay or human language review)"
-reviewedAt: "2026-12-26"
+reviewedAt: "2026-12-31"
 aliases:
   - Azur Promilia farm expansion
   - Fertile Soil
@@ -67,6 +69,8 @@ related:
 order: 12
 minutes: 17
 revisions:
+  - date: "2026-12-31"
+    note: "Added #farm-expansion-steps with Game8's Star-Sense Lv.25 / Farm Lv.30 permit checklist, リリカ turn-in, and Ver.1.1 friend visits & top-down build mode."
   - date: "2026-12-26"
     note: "Added Dec 17 Japan maintenance QoL updates: Mill (製粉所) cap raised to 500 per slot / 2,000 total and ポポクッキー（小） satiety tuning."
   - date: "2026-12-16"
@@ -90,6 +94,8 @@ revisions:
     note: Expanded with an attributed launch-day Traditional Chinese community route. Published under
       standing authorization; no independent language review or gameplay test claimed.
 readerUpdates:
+  - date: "2026-12-31"
+    note: "Added the Farm Expansion permit checklist (Lv.25/Lv.30, 100k coins, リリカ) plus Ver.1.1 friend farm visits, top-down building, and decoration zone preview."
   - date: "2026-12-26"
     note: "Noted the Dec 17 Japan maintenance farm QoL updates: Mill queue cap 500/slot (2,000 total) and ポポクッキー（小） satiety recovery changes."
   - date: "2026-12-19"
@@ -336,6 +342,19 @@ Based on Japan’s December 18 AppMedia guides for [farm expansion](https://appm
    - If work stops, check **dedicated assignment (`精密派遣`)**, seed storage inside `畑小屋`, and food stock in the Kibo canteen. Leveling up expands facility caps, Kibo slots, canteen dishes, and buildable area.
 3. **Fertile Soil (`沃土`)**: Unlocks at **Farm Lv.18 (4 plots)**, adding **+4 plots every 4 Farm Levels** (next at Lv.22). Required for planting 1×1 fruit trees such as `星満の果樹`.
 4. **Dec 17 Japan maintenance QoL**: The official Japan update raised the **Mill (`製粉所`) processing cap to 500 per slot / 2,000 total** and adjusted satiety recovery for all qualities of **`ポポクッキー（小）`**—confirm exact values in other regional clients.
+
+<span id="farm-expansion-steps"></span>
+### Farm Expansion Permit Checklist & Ver.1.1 Preview
+
+Cross-checking [Game8's farm expansion guide](https://game8.jp/azurpromilia/847846) (Nov 28) with AppMedia above:
+
+| Step | Location & Requirement (JP ref.) | Result / Note |
+| --- | --- | --- |
+| 1. Unlock levels | **Star-Sense Lv.25 + Farm Lv.30** (AppMedia Dec 18 lists Lv.20—verify shop prompt in-game) | Permit stays locked until requirements are met |
+| 2. Buy permit | Farm HQ **`煌めく珍品`** → **`農園拡張許可`** for **100,000 `輝くコイン`** | Fund via order-board deliveries & dish sales |
+| 3. Turn in | Talk to **`リリカ`** inside your farm → **`農園拡張`** | Expands buildable ground, upgrades HQ to stone, and adds paved paths |
+
+> **Ver.1.1 Farm Preview (est. Jan 5, 2027)**: Per the [Japan official Dev Letter](https://azurpromilia.jp/news/5306), Ver.1.1 adds **friend farm visits**, **top-down build mode**, a **free decoration zone** (with distributed decor), and expands **Kibo cabins from 20 to 80**.
 
 ## Farm Mining Facilities & Crafting Ores (黄玉)
 

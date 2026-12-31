@@ -7,7 +7,7 @@ title: "蓝色星原兑换码最新汇总：日服AZPR1126、国际服/国服现
 description: "汇总蓝色星原：旅谣最新兑换码动态：日服官方已公布AZPR1126（设置→账号→兑换码，期限2027年11月26日23:59），并说明国服、繁中、韩服及SEA国际服代码现状、感谢礼区别与未到账排查。"
 author: "Promilia Guide 编辑部"
 publishedAt: "2026-11-15"
-updatedAt: "2026-12-26"
+updatedAt: "2026-12-31"
 gameVersion: "公测正式版"
 gameRegion: "中国大陆、日本（分地区说明）"
 verification: "editorial"
@@ -19,9 +19,10 @@ sourceRefs:
     "jp-contact-instructions-2026-11-21",
     jp-redeem-azpr1126-2026-11-26,
     jp-thanks-mail-2026-11-27,
-    jp-appmedia-codes-2026-12-19
+    jp-appmedia-codes-2026-12-19,
+    jp-game8-v11-2026-12-31
   ]
-sourceRevision: 10
+sourceRevision: 11
 translationStatus: "published"
 aliases:
   [
@@ -37,6 +38,8 @@ related: [ "requirements", "reroll", "getting-started" ]
 order: 2
 minutes: 6
 revisions:
+  - date: "2026-12-31"
+    note: 核对时间刷新至 2026年12月31日，新增 #ver11-code-watch（Ver.1.1 预计 1/5 上线前的新兑换码核验提醒）。
   - date: "2026-12-26"
     note: 补充各区服（日服、国服、繁中、韩服与国际服/SEA）兑换码最新现状速查表，优化标题与摘要以覆盖跨区代码检索。
   - date: "2026-12-19"
@@ -64,8 +67,10 @@ revisions:
 claimRefs: [ "cn-kibo-web-rewards", "jp-kibo-web-rewards" ]
 claimRevisions: { "cn-kibo-web-rewards": 1, "jp-kibo-web-rewards": 1 }
 reviewer: "项目负责人（会话发布确认）"
-reviewedAt: "2026-12-26"
+reviewedAt: "2026-12-31"
 readerUpdates:
+  - date: "2026-12-31"
+    note: 复核日期更新至 12/31（日服已核官方码仍仅 AZPR1126），并补充 1/5 Ver.1.1 兑换码核验提醒。
   - date: "2026-12-26"
     note: 顶部新增日服、国服、繁中/韩服及国际服（SEA/英语版）兑换码现状对照表。
   - date: "2026-12-19"
@@ -74,7 +79,7 @@ readerUpdates:
     note: 日服官方码、输入位置和期限集中展示，区分代码与邮件福利。
 ---
 
-## 各区服兑换码最新现状（2026年12月确认）
+## 各区服兑换码最新现状（2026年12月31日确认）
 
 | 区服 | 已确认官方兑换码 | 说明与输入提示 |
 | --- | --- | --- |
@@ -82,6 +87,9 @@ readerUpdates:
 | **国服（CN）** | 暂未核实通用新码 | 不默认适用日服码；请优先核对游戏内邮件与[国服福利页](/zh-hans/guides/resources/) |
 | **繁中 / 韩服** | 暂未核实通用新码 | 各区公告独立发布，切勿轻信未标注官方原帖的“通用礼包码” |
 | **国际服（SEA / 英语版）** | 尚未开服／无兑换码 | 英语版目标 2027 年夏，SEA 为独立预约，参见[区服与国际服时间](/zh-hans/guides/global-release/) |
+
+<span id="ver11-code-watch"></span>
+> **Ver.1.1（预计 2027-01-05）新码追踪**：截至 2026 年 12 月 31 日，日服与国服均尚未在本站核实新的 Ver.1.1 官方通用兑换码。版本上线前后请只对照官方公告或原帖输入的字符，避免轻信未标注官方来源与时效的“大全／通用码”汇总。
 
 ## 日服AZPR1126在哪里输入？
 

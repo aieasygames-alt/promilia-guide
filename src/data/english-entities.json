@@ -2177,5 +2177,64 @@
       "jp-appmedia-giganshaura-2026-12-19": "2026-12-19",
       "jp-appmedia-peipei-2026-12-19": "2026-12-19"
     }
+  },
+  {
+    "id": "dingxiang",
+    "name": "Dingxiang (丁香)",
+    "title": "Dingxiang (丁香) Preview: Ver.1.1 Role, Teams & Pull Prep",
+    "description": "Pre-release guide for Dingxiang (丁香 · CV 湊みや): expected Jan 5 Ver.1.1 5★ Dark/Ice Breaker, 鏡花州 吉逸楼 lore, predicted 源千代+丁香+蘭香子 team, and pull prep.",
+    "scope": "Based on Game8's Dec 28 pre-release page (citing Dec 27 JP official X intro and Korean official intro graphic). Skills, multipliers, dupes, Anima, and official banner name remain unannounced as of Dec 31, 2026.",
+    "intro": "Dingxiang (丁香 / ちょうこう) is a new character teased alongside the upcoming Ver.1.1 region 鏡花州 (JP official X intro Dec 27, 2026; CV: 湊みや). Per Game8's Dec 28 breakdown of Korean official intro artwork, she is a 5★ Dark / Ice Breaker. Until live stats and banner schedules are announced, this page tracks confirmed details and Jan 5 pull preparation.",
+    "imageAlt": "Azur Promilia official character ensemble visual (standalone official artwork for 丁香 is not archived here).",
+    "imageCaption": "Official character ensemble illustration; standalone official portrait for 丁香 is not archived here.",
+    "cv": "湊みや (JP voice, per Game8)",
+    "sections": [
+      {
+        "id": "overview",
+        "title": "Lore, element preview & JP voice (湊みや)",
+        "paragraphs": [
+          "Game8 (updated Dec 28, 2026) describes Dingxiang as a human waitress working at 吉逸楼 in 鏡花州, appearing as a chivalrous ally in the new Ver.1.1 main story arc「義を見て為さざるは勇なきなり」.",
+          "Japanese voice actor is 湊みや. Her 5★ rarity, Dark/Ice elements, and Breaker role come from the Korean official character graphic and may still change on release. Exact skills, dupes, and banner dates are not yet officially announced."
+        ]
+      },
+      {
+        "id": "kit-preview",
+        "title": "First Ice Breaker & unannounced details",
+        "paragraphs": [
+          "Compared with live Breakers—Faridah (Wind/Thunder), Abby (Water/Wood), Cathbelle (Thunder/Dark), and Nono (Earth)—Dingxiang is the first Ice Breaker and the second Dark Breaker after Cathbelle.",
+          "Once Ver.1.1 launches (est. Jan 5, 2027), this page will add exact multipliers, 追い打ち break-debuff values, signature Anima stats, recommended gear sets, dupe breakpoints, and ascension totals."
+        ]
+      },
+      {
+        "id": "team-prep",
+        "title": "Predicted team & Gen Chiyo vs Dingxiang pull prep",
+        "paragraphs": [
+          "Game8 predicts Gen Chiyo + Dingxiang + Lanko (蘭香子) as a natural fit: Dingxiang shares Ice/Dark with Lanko and gives the squad three Dark characters while competing with Cathbelle for the Breaker slot.",
+          "Before Gen Chiyo's banner closes on Jan 5, prioritize securing 0-dupe Gen Chiyo over chasing deep dupes so you can evaluate Dingxiang's live kit first. Note that Game8 promoted Faridah (ファランタ) from A to S after the Dec 17 bug fix, while Lanko remains #1 on the standard 5★ selector for Gen Chiyo owners."
+        ]
+      },
+      {
+        "id": "schedule",
+        "title": "Ver.1.1 Jan 5 estimate & 90-pull carryover",
+        "paragraphs": [
+          "Because 鏡花州 is slated for Ver.1.1 on Jan 5, 2027—the exact morning Gen Chiyo's banner ends (04:59 JST / 03:59 UTC+8)—Dingxiang is widely expected to headline the next limited rotation, though maintenance hours and official banner titles are still TBD.",
+          "Limited character pity (90 hard cap, 100% featured) carries over across rotations; check your remaining ticket gap with the Banner Schedule calculator and keep beginner/standard tickets separate."
+        ]
+      }
+    ],
+    "sourceLocale": "ja",
+    "status": "published",
+    "revision": 1,
+    "translatedFromRevision": 1,
+    "reviewer": "Codex: source-bounded English editorial and translation check; no independent native-language or gameplay review",
+    "reviewedAt": "2026-12-31",
+    "sourceChecks": {
+      "jp-official-dingxiang-x-2026-12-31": "2026-12-31",
+      "jp-game8-dingxiang-2026-12-31": "2026-12-31",
+      "jp-game8-v11-2026-12-31": "2026-12-31",
+      "jp-game8-tier-list-2026-12-31": "2026-12-31",
+      "jp-appmedia-banner-schedule-2026-12-18": "2026-12-19",
+      "jp-appmedia-standard-selector-2026-12-18": "2026-12-19"
+    }
   }
 ]

@@ -7,7 +7,7 @@ title: "アズプロのリセマラ判断｜初心者ガチャ・特典と中国
 description: "日本版の初心者30回保証、チケットの必要数、巣穴特典と削除時の注意点を案内。中国本土の恒常星5選択と編成案は地域を分けて紹介します。"
 author: Promilia Guide 編集部
 publishedAt: "2026-11-15"
-updatedAt: "2026-12-19"
+updatedAt: "2026-12-31"
 gameVersion: 正式サービス版
 gameRegion: 中国本土・日本（地域別に記載）
 verification: editorial
@@ -29,7 +29,9 @@ sourceRefs:
   - jp-appmedia-standard-selector-2026-12-09
   - jp-appmedia-standard-selector-2026-12-18
   - jp-appmedia-chiyo-2026-12-18
-sourceRevision: 12
+  - jp-game8-dingxiang-2026-12-31
+  - jp-game8-tier-list-2026-12-31
+sourceRevision: 13
 translationStatus: published
 aliases:
   - アズールプロミリア リセマラ
@@ -46,6 +48,8 @@ related:
 order: 3
 minutes: 10
 revisions:
+  - date: "2026-12-31"
+    note: "#ver11-selector-check を追加：12/17修正後のファランタS昇格とVer.1.1丁香（闇・氷破壊予想）を踏まえた1/5前の交換確認点を追記。"
   - date: "2026-11-28"
     note: "恒常選択・チケット計算・出典付き編成例を該当ガイドへ追加。既存の開発・公開指示に基づく更新で、独立言語校閲や実戦検証は主張しません。"
   - date: "2026-11-15"
@@ -72,7 +76,7 @@ revisions:
     note: 正式サービス開始告知と出典を更新。プレイヤー投稿は個別報告として明記。責任者の開発・公開指示に基づき公開し、独立言語校閲・実機検証を完了したとは記録しません。
   - date: "2026-11-28"
     note: 読者向け表現・地域別の順序を修正。既存の公開指示に基づく編集更新であり、独立言語校閲やゲーム実機検証の記録ではありません。
-translatedFromRevision: 12
+translatedFromRevision: 13
 claimRefs:
   - cn-banner-rules-system
   - jp-banner-rules-system
@@ -92,8 +96,10 @@ claimRevisions:
   cn-preregister-mail-benefits: 1
   jp-account-deletion-terms: 1
 reviewer: 项目负责人（会话发布确认）
-reviewedAt: "2026-12-19"
+reviewedAt: "2026-12-31"
 readerUpdates:
+  - date: "2026-12-31"
+    note: "1/5前の恒常星5交換に、ファランタS昇格（12/17修正）とVer.1.1丁香（闇・氷破壊予想）の確認項目を追加しました。"
   - date: "2026-12-19"
     note: "源千代実装後の恒常星5交換おすすめを更新しました（源千代所持時は蘭香子最優先・ペイペイ非推奨）。"
   - date: "2026-12-09"
@@ -115,6 +121,14 @@ readerUpdates:
 | 限定キャラ目的でやり直したい | 現在の進行度、限定用チケット、開催期限 |
 | 日本版のアカウントを削除したい | 誤って削除した場合も復元不可 |
 | 中国本土のテストで課金した | 返還は元のアカウントのみ。別アカウントへ移せません |
+
+<span id="ver11-selector-check"></span>
+## 1/5前に確認したい交換ポイント：ファランタ昇格と丁香予想
+
+**2027年1月5日メンテ前**に恒常星5交換（お詫び「旅仲間の誘い・星輝」含む）を使う場合は、次の2点を押さえてから確定するのが安全です。
+
+- **ファランタが12/17修正でS昇格**：[Game8 12月31日評価](https://game8.jp/azurpromilia/844719)では天賦「飛翔」（会心ダメ+48%）の交代後維持が修正され、[ルビーナ](/ja/characters/rubina/)など通常主軸の相棒として優先度が上昇しました。
+- **Ver.1.1丁香（闇・氷破壊予想）との役割重複**：[丁香](/ja/characters/dingxiang/)は[キャスベル](/ja/characters/cathbelle/)に続く2人目の闇破壊候補です。丁香を引く予定があるならブレイク枠の重複に注意し、源千代軸なら引き続き[蘭香子](/ja/characters/lanko/)が有力です。
 
 ## 初心者ガチャと限定ガチャの違い
 

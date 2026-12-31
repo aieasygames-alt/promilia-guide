@@ -7,7 +7,7 @@ title: "アズプロ キボ攻略｜珍種のキボ・モルフォーレ鞍・�
 description: "アズールプロミリアのキボ攻略。珍種のキボ（モフリーネ）の地図検索、セレーシャ／アマルテイアの週枠、モルフォーレ（森彩灵蝶）の捕獲・鞍製作、潜能訓練の交換先を地域別に案内。"
 author: Promilia Guide 編集部
 publishedAt: "2026-11-21"
-updatedAt: "2026-12-26"
+updatedAt: "2026-12-31"
 gameVersion: 正式サービス版
 gameRegion: 日本・中国本土、韓国・繁体字版の投稿は別記
 verification: editorial
@@ -61,7 +61,10 @@ sourceRefs:
   - jp-appmedia-mukakyubi-2026-12-19
   - jp-appmedia-giganshaura-2026-12-19
   - jp-appmedia-starlight-shop-2026-12-26
-sourceRevision: 26
+  - jp-game8-factor-mutation-2026-12-31
+  - jp-game8-shiny-kibo-2026-12-31
+  - jp-official-dev-letter-2026-12-31
+sourceRevision: 27
 translationStatus: published
 aliases:
   - キボ厳選
@@ -94,6 +97,8 @@ related:
 order: 13
 minutes: 15
 revisions:
+  - date: "2026-12-31"
+    note: "#kibo-factors-shiny-rules を追加：星彩／異彩と輝くキボの性能差、因子変異8枠と因子の実手順、Ver.1.1キボ小屋80軒・3秒保護を整理。"
   - date: "2026-12-26"
     note: "珍種のキボの出現場所・曜日・選択タマゴ早見表を新設し、ネビュリオンとモフリーネへの導線を整理しました。"
   - date: "2026-12-26"
@@ -172,10 +177,12 @@ claimRevisions:
   cn-store-home-kibo-overview: 1
   jp-store-home-kibo-overview: 1
   jp-preregister-benefits: 1
-translatedFromRevision: 26
+translatedFromRevision: 27
 reviewer: "Codex (December 8 content update; editorial and translation checks; no independent gameplay or human language review)"
-reviewedAt: "2026-12-26"
+reviewedAt: "2026-12-31"
 readerUpdates:
+  - date: "2026-12-31"
+    note: "色違い（星彩／異彩）と輝くキボの性能差、因子変異8枠・因子の実手順、Ver.1.1キボ小屋80軒・3秒保護を追記しました。"
   - date: "2026-12-26"
     note: "「潜在能力訓練・因子入れ替え注意点」節を追加（星識Lv.20条件、進化前の能力比較、閃光因子の維持、源金の実の活用）。"
   - date: "2026-12-19"
@@ -515,6 +522,19 @@ readerUpdates:
 - **よく使う能力から優先投資**：訓練用の実は限りがあるため、役割で参照するステータスから優先し、全項目の最大値狙いを序盤から無理に行う必要はありません。
 - **先天因子・後天因子と「閃光因子」の維持**：スタミナ消費コンテンツでの因子変異で枠が埋まった場合、**「閃光因子」など残したい効果が入れ替え対象になったら必ず「元の因子を維持」**を選びます。狙った金因子を付けたいときは `星灯り交換所` の **`源金の実`**（1,000個・上限1）など因子の実を活用しましょう。
 - **源脈突破の回響集め**：同種キボのスターリンク成功時や図鑑の調査報酬から集まるため、主力と同種の個体を見かけたら捕獲しておくと効率的です。
+
+<span id="kibo-factors-shiny-rules"></span>
+### 色違い（星彩・異彩）と輝くキボの違い、因子変異8枠と Ver.1.1 改修
+
+[Game8 色違い解説](https://game8.jp/azurpromilia/847890)・[因子変異ガイド](https://game8.jp/azurpromilia/847910)・[日本公式「開発チームからのお便り」](https://azurpromilia.jp/news/5306)の要点をまとめました。
+
+| 区分 | 見た目・通知 | 性能・仕組み |
+| --- | --- | --- |
+| **星彩 / 異彩（色違い）** | 星彩は一部発光、異彩は全身色違い。近くに出現すると通知とマークを表示 | **見た目以外は通常キボと同じ**（基本性能差なし） |
+| **輝くキボ** | 体が金色に輝く（輝く星彩・輝く異彩も存在） | **強力な「輝く因子」を所持**（例：迅速果断＝スキルCT効率+10%、エネルギー回復+11%※キボファイト外） |
+| **因子変異（上限8個）** | スタミナ消費の宝箱開封で機会発生。**沃土**に**リリカ購買店の「因子の果樹」**を植えて**`因子の実`**を入手 | キボ小屋右下から実行。**最大8個（8個目以降は既存因子と入替）** |
+
+- **Ver.1.1（2027年1月5日予定）の主なキボ改善**：**キボ小屋上限 20 → 80 軒**（一覧・職種/出陣絞り込み・目印自動収納）と、一部特殊キボへの **低HP時3秒捕獲保護**（スターリンク試行で時間リセット）が予告されています。
 
 ## どのキボを使う？目的から選ぶ
 

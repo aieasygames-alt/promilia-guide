@@ -7,7 +7,7 @@ title: "Azur Promilia Banner Schedule: Live Gen Chiyo & Pity"
 description: "Active banners 焔心を秘めし刀 (Gen Chiyo, 4★ Nono/Katal) & 孤剣は鞘へ (妖影斬り) run Dec 17–Jan 5. Check closed Xiaoyu dates, 90/80 carryover calculator, and selector picks."
 author: Promilia Guide
 publishedAt: "2026-12-09"
-updatedAt: "2026-12-26"
+updatedAt: "2026-12-31"
 gameVersion: Launch version
 gameRegion: Japan and mainland China, described separately
 verification: editorial
@@ -33,9 +33,12 @@ sourceRefs:
   - jp-game8-chiyo-2026-12-19
   - jp-appmedia-standard-selector-2026-12-18
   - jp-appmedia-hanai-event-2026-12-26
+  - jp-appmedia-starlight-shop-2026-12-26
   - jp-appmedia-shuryo-event-2026-12-26
-sourceRevision: 5
-translatedFromRevision: 5
+  - jp-game8-v11-2026-12-31
+  - jp-game8-dingxiang-2026-12-31
+sourceRevision: 6
+translatedFromRevision: 6
 translationStatus: published
 aliases:
   - Azur Promilia banner schedule
@@ -54,8 +57,10 @@ related:
 order: 10
 minutes: 8
 reviewer: "Codex (publication authorized December 10; no independent native-language review or gameplay test)"
-reviewedAt: "2026-12-26"
+reviewedAt: "2026-12-31"
 revisions:
+  - date: "2026-12-31"
+    note: "Marked Dec 31 Nest & web event ended, added #ver11-dingxiang-prep covering Ver.1.1 鏡花州, Dingxiang preview, and Chiyo vs Dingxiang pull decision table."
   - date: "2026-12-26"
     note: "Refreshed checklist through Dec 26: added Dec 31 Nest/Web cutoff, named JP apology selector 旅仲間の誘い・星輝, and linked 花逢ひ 5-ending / 星灯り交換所 tables."
   - date: "2026-12-19"
@@ -69,6 +74,8 @@ revisions:
   - date: "2026-12-09"
     note: "Added evergreen banner calendar and pity carryover calculator covering the December 17 transition from Xiaoyu to Japan third-party schedule previews for Gen Chiyo."
 readerUpdates:
+  - date: "2026-12-31"
+    note: "Archived ended Dec 31 cutoffs and added Ver.1.1 (est. Jan 5) Dingxiang preview with a Gen Chiyo vs Dingxiang pull-planning table."
   - date: "2026-12-26"
     note: "Added Dec 31 Nest & キボキャンプ大作戦 cutoff, JP selector 旅仲間の誘い・星輝, and links to 花逢ひ 5-ending and 星灯り交換所 tables."
   - date: "2026-12-19"
@@ -124,14 +131,25 @@ Note that the exact 50 / 250 / 450 cumulative standard-selector thresholds come 
 
 The Dec 17 Kibo Scout events (`奇波侦查队` / `キボ偵察隊`) have now closed. Major items to finish before January 5 maintenance:
 
-| Item | Cutoff / Status (checked Dec 26, 2026) | Pre-maintenance check |
+| Item | Cutoff / Status (checked Dec 31, 2026) | Pre-maintenance check |
 | --- | --- | --- |
-| **Dec 31 Nest & `キボキャンプ大作戦`** | Dec 31, 2026 (Nest 13:00 JST / 12:00 UTC+8) | Claim earned exploration items & web event Cabbird outfit before year-end |
+| **Dec 31 Nest & `キボキャンプ大作戦`** | Dec 31, 2026 (Nest 13:00 JST / 12:00 UTC+8 · **Ended**) | Event closed; check expiry on already-claimed mail rewards |
 | **Gen Chiyo & `妖影斬り` banners** | Jan 5, 2027, 04:59 JST / 03:59 UTC+8 | Finalize pulls; non-5★ counts carry to next same-type limited banner |
 | **Standard 5★ selector (JP `旅仲間の誘い・星輝`)** | Before Jan 5 maintenance (check regional notice) | Pull on Chiyo first; prioritize [Lanko](/en/characters/lanko/) and skip free [Peipei](/en/characters/peipei/) |
 | **Dec 14 `朝露の贈りもの` outfits** | Active from Dec 14 (verify in-game timer) | Log in to claim character, weapon, and headwear cosmetics |
 | **`花逢ひ` 5 endings / `星灯り交換所` / `刃鳴狩猟` / CN Pass** | Jan 5, 2027, 04:59 JST / 03:59 UTC+8 / before maint. | Claim unlocked rewards & shops; see [5-ending & shop tables](/en/guides/resources/#hanai-endings) |
-| **Ver.1.1 preview stream & codes** | **Not yet announced** as of Dec 26, 2026 | Check [redeem codes](/en/guides/redeem-codes/) & [rewards](/en/guides/resources/)—skip fake rumor lists |
+| **Ver.1.1 `鏡花州` & next character preview** | **Est. Jan 5, 2027** (maintenance hours & official banner TBD) | See [Dingxiang preview](#ver11-dingxiang-prep), [redeem codes](/en/guides/redeem-codes/) & [rewards](/en/guides/resources/) |
+
+<span id="ver11-dingxiang-prep"></span>
+## Ver.1.1 Dingxiang Preview & Gen Chiyo vs Dingxiang Plan
+
+Per [Game8's Ver.1.1 summary](https://game8.jp/azurpromilia/855491) and [Dingxiang pre-release guide](https://game8.jp/azurpromilia/864718) (updated Dec 28), **Ver.1.1 is expected on January 5, 2027**, unlocking **鏡花州** (including 吉逸楼, 壬陽関, 松煙町) and two main story arcs featuring **Dingxiang (`丁香`)** and **Kuimo (`魁墨`)**. **Dingxiang** (5★ Dark/Ice Breaker, CV: 湊みや) is predicted as the next limited banner (official maintenance hours and banner titles remain TBD). See the full [Dingxiang preview guide](/en/characters/dingxiang/).
+
+| Your situation | Suggested action before Jan 5 | Reason |
+| --- | --- | --- |
+| No Gen Chiyo yet; need a main carry | **Prioritize 0-dupe Gen Chiyo** | SS #1 Dark DPS—complete and versatile at base copy |
+| Have 0-dupe Chiyo; ~1 pity saved | **Save for Ver.1.1 Dingxiang** | Dark/Ice Breaker candidate for Gen Chiyo + Lanko teams |
+| Extra savings; pushing Chiyo ceiling | Consider dupe 1 (with Lanko) or `妖影斬り` | Dupe 1 grants up to +30% CRIT Rate; keep a 90-pull buffer if possible |
 
 ## Three checks before pulling `妖影斬り` or dupes
 

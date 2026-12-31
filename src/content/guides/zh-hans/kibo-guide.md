@@ -7,7 +7,7 @@ title: "蓝色星原奇波攻略：森彩灵蝶捕获、鞍具与潜能培养"
 description: "森彩灵蝶在哪抓、抓到为什么不能飞？按公测作者原图整理雾叶密林捕获、珍贵的星结卡、工作台鞍具和轮盘装备步骤，附潜能补给与活动领取。"
 author: Promilia Guide 编辑部
 publishedAt: "2026-11-21"
-updatedAt: "2026-12-26"
+updatedAt: "2026-12-31"
 gameVersion: 公测正式版
 gameRegion: 中国大陆、日本；韩语／繁中社区记录分区说明
 verification: editorial
@@ -61,7 +61,10 @@ sourceRefs:
   - jp-appmedia-mukakyubi-2026-12-19
   - jp-appmedia-giganshaura-2026-12-19
   - jp-appmedia-starlight-shop-2026-12-26
-sourceRevision: 26
+  - jp-game8-factor-mutation-2026-12-31
+  - jp-game8-shiny-kibo-2026-12-31
+  - jp-official-dev-letter-2026-12-31
+sourceRevision: 27
 translationStatus: published
 aliases:
   - 奇波资质
@@ -93,6 +96,8 @@ related:
 order: 13
 minutes: 15
 revisions:
+  - date: "2026-12-31"
+    note: "新增 #kibo-factors-shiny-rules：详答星彩/異彩与輝くキボ战力差异、因子变异 8 槽/因子の実定向刷法及 Ver.1.1 小屋 20→80 与 3 秒低血量保护。"
   - date: "2026-12-26"
     note: "新增珍种奇波（ネビュリオン、绒心布里尼／モフリーネ）出现地点、星期与选蛋速查表。"
   - date: "2026-12-26"
@@ -166,8 +171,10 @@ claimRevisions:
   jp-store-home-kibo-overview: 1
   jp-preregister-benefits: 1
 reviewer: "Codex (December 9 content update; editorial and translation checks; no independent gameplay or human language review)"
-reviewedAt: "2026-12-26"
+reviewedAt: "2026-12-31"
 readerUpdates:
+  - date: "2026-12-31"
+    note: "新增异色（星彩/異彩）与「輝くキボ」战力差异、因子变异 8 槽/因子の実定向刷法及 Ver.1.1 小屋 20→80 与 3 秒低血量保护。"
   - date: "2026-12-26"
     note: "新增「奇波潜能陪练与因子保留避坑」节：标明星识 Lv.20 解锁门槛、避免过早进化、闪光因子保留及源金の実来源。"
   - date: "2026-12-19"
@@ -500,6 +507,19 @@ readerUpdates:
 - **只拉实战用到的核心属性**：潜能训练补给属于稀缺周限资源，优先点主力战斗奇波真正吃到的攻击／生命／防御／EX 词条，不必强行把每只奇波所有维度都拉满。
 - **先天因子 vs 后天因子与 `閃光因子` 保留**：携带待养奇波消耗体力出战有概率触发因子变异。**因子槽位已满时，若弹窗提示替换目标为 `閃光因子` 等稀缺词条，务必选择维持原因子**；需要定向补金色词条时，可使用活动商店（如 `星灯り交換所` 的 **`源金の実`**，1,000 `流光の欠片` ×1）等途径获取的因子果实。
 - **源脉突破回响**：主要通过捕获（星结）同种类奇波与领取图鉴调查奖励获取，建议平时路过常用主力同种时顺手捕获积累。
+
+<span id="kibo-factors-shiny-rules"></span>
+### 色違い（星彩・異彩）vs「輝くキボ」、因子变异 8 槽与 Ver.1.1 减负
+
+针对玩家高频查询的「异色/闪光有没有战力差」「因子怎么洗」「进化与小屋爆仓」，综合 [Game8 异色/闪光页](https://game8.jp/azurpromilia/847890)、[因子变异页](https://game8.jp/azurpromilia/847910)与[日本官方开发来信](https://azurpromilia.jp/news/5306)：
+
+| 分类 | 外观与触发提示 | 战力／实用机制 |
+| --- | --- | --- |
+| **星彩 / 異彩（色違い）** | 星彩为局部发光，異彩为全身异色；附近刷新时屏幕出现通知与标记 | **仅外观不同，无基础属性优势**，按普通奇波培养即可 |
+| **輝くキボ（金色光泽闪光）** | 周身泛金光，可与星彩/異彩叠加（「輝く星彩」「輝く異彩」） | **自带更强的「輝く因子」**（例：迅速果断＝技能冷却效率 +10%、充能 +11%，不含奇波对决） |
+| **因子变异（上限 8 槽）** | 耗体开副本宝箱概率获变异机会；农园 **沃土** 种植 **リリカ商店购入的「因子の果樹」** 产 **`因子の実`** 可定向赋予 | 在奇波小屋选个体点右下角执行；**最多 8 个因子，第 8 个起为替换**（切勿误删「閃光因子」） |
+
+- **Ver.1.1（预计 2027-01-05）奇波大改**：官方来信确认 **奇波小屋上限 20 → 80 间**（新增总览、职业/出战筛选与按标记自动入库），并为部分特殊奇波新增 **低血量 3 秒保护**（尝试星结时重置保护计时），减少误杀稀有/闪光奇波的痛点。
 
 ## 选哪只奇波：先看你需要的用途
 

@@ -31,11 +31,14 @@ test('evergreen banner schedule shows active Gen Chiyo banners, archives launch 
     await expect(board.locator('[data-banner-id="chiyo-char-1"]')).toContainText('源千代');
     await expect(board.locator('[data-banner-id="chiyo-char-1"]')).toContainText('焔心を秘めし刀');
     await expect(board.locator('[data-banner-id="chiyo-anima-1"]')).toContainText('妖影斬り');
+    await expect(board.locator('[data-banner-id="dingxiang-char-preview"]')).toContainText('丁香');
     await expect(board.locator('[data-deadline-strip] [data-deadline-id="chiyo-phase-end"]')).toBeVisible();
+    await expect(board.locator('[data-deadline-strip] [data-deadline-id="ver11-launch"]')).toBeVisible();
     await expect(board.locator('[data-banner-countdown]').first()).toBeVisible();
     await expect(board.locator('[data-banner-countdown]').first()).not.toBeEmpty();
     await expect(board.locator(`a[href="/${locale}/characters/xiaoyu/"]`)).toBeVisible();
     await expect(board.locator(`a[href="/${locale}/characters/chiyo/"]`)).toBeVisible();
+    await expect(board.locator(`a[href="/${locale}/characters/dingxiang/"]`)).toBeVisible();
 
     const calc = board.locator('[data-pity-calculator]');
     await calc.locator('select[name="poolKind"]').selectOption('character');

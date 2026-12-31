@@ -13,13 +13,15 @@ const copy = {
     title: '卡池日历与保底继承试算',
     intro: '当前限定池（源千代与伴生灵子「妖影斬り」）日程来自日本 AppMedia 与 Game8 12月18–19日核对；首期涂山小玉卡池已于 12月17日截档。同类限定保底自动跨期继承，但角色池、灵子池、新手池与常驻池彼此独立计算。',
     activeHeading: '当前限定池（源千代 · 妖影斬り · 至 1/5）',
+    upcomingPreviewHeading: 'Ver.1.1 下期预告（预计 1/5 · 丁香）',
     upcomingHeading: '上期已截档（12/17 涂山小玉）',
     officialBadge: '当期卡池（日服第三方已核）',
+    previewBadge: '下期预告 · 正式池名待公布',
     pendingBadge: '首期已结束 · 官方记录',
     pityPrefix: '保底上限：',
     countdownPrefix: '距截止 ',
     countdownExpired: '已达截止时刻（以实机为准）',
-    deadlinesHeading: '12/31 与 1/5 重点截止一览',
+    deadlinesHeading: '1/5 截止与 Ver.1.1 切换节点一览',
     charProfile: '查看角色攻略与配队',
     calcTitle: '跨期保底与票券试算',
     calcIntro: '输入当前同类限定池已垫抽数与手里存票，计算在当前源千代池或下期轮换中至多还需补足的抽数。',
@@ -44,13 +46,15 @@ const copy = {
     title: 'ガチャスケジュール・天井引き継ぎ計算',
     intro: '現在開催中の限定ガチャ（源千代・妖影斬り）の日程は日本の攻略メディア（12月18〜19日確認）に基づいています。第1弾の塗山小玉は12月17日に終了しました。同種限定ガチャの天井回数は次回へ引き継がれます。',
     activeHeading: '開催中の限定ガチャ（源千代・妖影斬り 〜1/5）',
+    upcomingPreviewHeading: 'Ver.1.1 次回予想（1/5予定・丁香）',
     upcomingHeading: '終了済み第1弾（12/17 塗山小玉）',
     officialBadge: '開催中（第三者確認）',
+    previewBadge: '次回予想・詳細未発表',
     pendingBadge: '終了済み・公式記録',
     pityPrefix: '天井上限：',
     countdownPrefix: '終了まで ',
     countdownExpired: '終了時刻到達（ゲーム内で確認）',
-    deadlinesHeading: '12/31・1/5までの主な期限',
+    deadlinesHeading: '1/5終了・Ver.1.1切替の主な期限',
     charProfile: 'キャラ編成・装備ガイドを見る',
     calcTitle: '天井引き継ぎ・残り必要数計算機',
     calcIntro: '現在の同種限定ガチャの経過回数と手持ち限定チケットを入力し、源千代ガチャや次回ガチャで天井まで最大あと何連必要か試算します。',
@@ -75,13 +79,15 @@ const copy = {
     title: 'Banner Schedule & Pity Carryover Calculator',
     intro: 'Active limited banners (Gen Chiyo & 妖影斬り) follow Dec 18–19 Japan schedule checks; launch banners for Xiaoyu closed on Dec 17. Limited character and anima counters carry over separately within their own category.',
     activeHeading: 'Active Limited Banners (Gen Chiyo & 妖影斬り · Ends Jan 5)',
+    upcomingPreviewHeading: 'Ver.1.1 Next Preview (Est. Jan 5 · Dingxiang)',
     upcomingHeading: 'Ended Launch Banners (Closed Dec 17)',
     officialBadge: 'Active · JP verified',
+    previewBadge: 'Preview · Official banner TBD',
     pendingBadge: 'Ended · Official record',
     pityPrefix: 'Hard pity: ',
     countdownPrefix: 'Ends in ',
     countdownExpired: 'Cutoff reached (verify in-game)',
-    deadlinesHeading: 'Key Deadlines: Dec 31 & Jan 5',
+    deadlinesHeading: 'Key Jan 5 Cutoffs & Ver.1.1 Switchover',
     charProfile: 'View build & team guide',
     calcTitle: 'Carryover & Ticket Shortfall Calculator',
     calcIntro: 'Enter your current pulls without a five-star in that same limited category and your saved limited tickets for the active or next rotation.',
@@ -104,8 +110,9 @@ const copy = {
 }[locale];
 
 const allBanners = [
-  { group: copy.activeHeading, items: scheduleData.active, isOfficial: true },
-  { group: copy.upcomingHeading, items: scheduleData.archived, isOfficial: false },
+  { group: copy.activeHeading, items: scheduleData.active, isOfficial: true, isPreview: false },
+  { group: copy.upcomingPreviewHeading, items: scheduleData.upcoming, isOfficial: false, isPreview: true },
+  { group: copy.upcomingHeading, items: scheduleData.archived, isOfficial: false, isPreview: false },
 ];
 ---
 <section class="banner-calendar" id="banner-schedule-board" data-banner-schedule aria-labelledby="banner-schedule-board-title">
@@ -113,7 +120,7 @@ const allBanners = [
   <h2 id="banner-schedule-board-title">{copy.title}</h2>
   <p class="calendar-intro">{copy.intro}</p>
 
-  {allBanners.map(section => (
+  {allBanners.filter(section => section.items.length > 0).map(section => (
     <div class="schedule-group">
       <h3>{section.group}</h3>
       <div class="schedule-grid">
@@ -121,7 +128,7 @@ const allBanners = [
           <article class={`schedule-card ${section.isOfficial ? 'is-official' : 'is-pending'}`} data-banner-id={item.id} data-verification={item.verification}>
             <div class="schedule-badges">
               <span class={`badge ${section.isOfficial ? 'badge-official' : 'badge-pending'}`}>
-                {section.isOfficial ? copy.officialBadge : copy.pendingBadge}
+                {section.isOfficial ? copy.officialBadge : section.isPreview ? copy.previewBadge : copy.pendingBadge}
               </span>
               <span class="badge badge-pity">{copy.pityPrefix}{item.pityCap}</span>
               {section.isOfficial && 'endIso' in item && item.endIso && (

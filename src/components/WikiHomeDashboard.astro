@@ -22,10 +22,10 @@ const copy = {
     hotLabel: '热搜词：',
     hotQueries: [
       { label: '源千代', q: '源千代' },
+      { label: '丁香', q: '丁香' },
       { label: '涂山小玉', q: '涂山小玉' },
       { label: '兰香子', q: '兰香子' },
       { label: '阿玛尔蒂亚', q: '阿玛尔蒂亚' },
-      { label: 'ポカポカポトフ', q: 'ポカポカポトフ' },
     ],
     tickerKicker: '版本与卡池速报',
     countdownPrefix: '剩 ',
@@ -42,11 +42,11 @@ const copy = {
       },
       {
         id: 'deadlines',
-        badge: '12/31 · 1/5',
+        badge: 'Ver.1.1 · 1/5',
         tone: 'info',
-        endIso: scheduleData.decemberDeadlines[0]?.endIso || '2026-12-31T12:00:00+08:00',
-        title: '12/31 巢穴/营地截止 · 1/5 花逢ひ 5结局与游记',
-        meta: '含星灯交换所优先级、刃鸣狩猎与 Ver.1.1 预告追踪',
+        endIso: scheduleData.decemberDeadlines[0]?.endIso || '2027-01-05T03:59:00+08:00',
+        title: '1/5 Ver.1.1（镜花州 · 丁香预告）与 1/5 活动截止',
+        meta: '奇波小屋 20→80 · 花逢ひ/星灯/游记清账（12/31 巢穴已结束）',
         href: '/zh-hans/guides/resources/',
       },
       {
@@ -70,10 +70,10 @@ const copy = {
     hotLabel: '注目ワード：',
     hotQueries: [
       { label: '源千代', q: '源千代' },
+      { label: '丁香', q: '丁香' },
       { label: '塗山小玉', q: '塗山小玉' },
       { label: '蘭香子', q: '蘭香子' },
       { label: 'アマルテイア', q: 'アマルテイア' },
-      { label: 'ポカポカポトフ', q: 'ポカポカポトフ' },
     ],
     tickerKicker: 'ガチャ・イベント期限',
     countdownPrefix: '残り ',
@@ -90,11 +90,11 @@ const copy = {
       },
       {
         id: 'deadlines',
-        badge: '12/31・1/5',
+        badge: 'Ver.1.1・1/5',
         tone: 'info',
-        endIso: scheduleData.decemberDeadlines[0]?.endIso || '2026-12-31T12:00:00+08:00',
-        title: '12/31 巣穴・キャンプ ／ 1/5 花逢ひ・星灯り',
-        meta: '5結末条件・交換優先度・刃鳴散る！狩猟の祭典まとめ',
+        endIso: scheduleData.decemberDeadlines[0]?.endIso || '2027-01-05T03:59:00+08:00',
+        title: '1/5 Ver.1.1（鏡花州・丁香予想）＆花逢ひ・星灯り期限',
+        meta: 'キボ小屋80軒・3秒保護・5結末条件まとめ（12/31巣穴終了済）',
         href: '/ja/guides/resources/',
       },
       {
@@ -118,9 +118,9 @@ const copy = {
     hotLabel: 'Quick lookups:',
     hotQueries: [
       { label: 'Gen Chiyo', q: 'Chiyo' },
+      { label: 'Dingxiang', q: 'Dingxiang' },
       { label: 'Xiaoyu', q: 'Xiaoyu' },
       { label: 'Lanko', q: 'Lanko' },
-      { label: 'Amalthea', q: 'Amalthea' },
       { label: 'AZPR1126', q: 'AZPR1126' },
     ],
     tickerKicker: 'Current Version & Banner Watch',
@@ -138,11 +138,11 @@ const copy = {
       },
       {
         id: 'deadlines',
-        badge: 'Dec 31 / Jan 5',
+        badge: 'Ver.1.1 · Jan 5',
         tone: 'info',
-        endIso: scheduleData.decemberDeadlines[0]?.endIso || '2026-12-31T12:00:00+08:00',
-        title: 'Dec 31 Nest & Web · Jan 5 花逢ひ / 星灯り',
-        meta: '5-ending thresholds, shop priority, 刃鳴散る & Ver.1.1 status',
+        endIso: scheduleData.decemberDeadlines[0]?.endIso || '2027-01-05T03:59:00+08:00',
+        title: 'Jan 5 Ver.1.1 (鏡花州 · Dingxiang) & Event Cutoffs',
+        meta: '80 Kibo cabins · 花逢ひ / 星灯り / CN pass (Dec 31 Nest ended)',
         href: '/en/guides/resources/',
       },
       {
@@ -161,7 +161,7 @@ const copy = {
   },
 }[locale];
 
-const featuredIds = ['xiaoyu', 'chiyo', 'charle', 'lanko', 'anais', 'royle', 'amalthea', 'flunefy'] as const;
+const featuredIds = ['xiaoyu', 'chiyo', 'dingxiang', 'charle', 'lanko', 'royle', 'amalthea', 'flunefy'] as const;
 
 const rosterCards = featuredIds.flatMap((id) => {
   const entity = entities.find((e) => e.id === id);

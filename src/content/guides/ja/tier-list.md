@@ -7,8 +7,8 @@ title: "アズプロ 最強キャラ・おすすめ編成｜源千代SS入り・
 description: "12/19更新の役割別最強キャラ評価（源千代SS筆頭入り・SS〜C）と、源千代闇編成・塗山小玉・ルビーナ・モーレン・シャル・テララ軸の6編成、恒常星5交換を整理。"
 author: "Promilia Guide 編集部"
 publishedAt: "2026-12-16"
-updatedAt: "2026-12-19"
-gameVersion: "正式サービス版（2026-12-19）"
+updatedAt: "2026-12-31"
+gameVersion: "正式サービス版（2026-12-31）"
 gameRegion: "日本版（AppMedia出典）；中国本土版の恒常一覧は別記"
 verification: "editorial"
 status: "published"
@@ -34,13 +34,15 @@ sourceRefs:
   - jp-appmedia-mukakyubi-2026-12-19
   - jp-appmedia-giganshaura-2026-12-19
   - cn-standard-character-pool-2026-12-06
+  - jp-game8-tier-list-2026-12-31
+  - jp-game8-dingxiang-2026-12-31
 claimRefs: []
 claimRevisions: {}
-sourceRevision: 5
+sourceRevision: 6
 translationStatus: "published"
-translatedFromRevision: 5
+translatedFromRevision: 6
 reviewer: "Codex（編集・多言語確認済み、独立した実機検証は含みません）"
-reviewedAt: "2026-12-19"
+reviewedAt: "2026-12-31"
 aliases:
   - "最強キャラ"
   - "最強キャラランキング"
@@ -57,6 +59,8 @@ related:
 order: 7
 minutes: 10
 revisions:
+  - date: "2026-12-31"
+    note: "#dec17-skill-fixes を追加：Game8 12/31版のファランタA→S昇格（飛翔バフ引き継ぎ修正）と5キャラの調整影響、Ver.1.1丁香事前リンクを反映。"
   - date: "2026-12-19"
     note: "新設のネビュリオン・獄鬼面・黒白無安・夢華の九尾・ギガンシャウラの個別攻略リンクを追加。"
   - date: "2026-12-19"
@@ -69,6 +73,8 @@ revisions:
     note: "役割別の最強キャラ評価・5大おすすめパーティ編成・12/17源千代実装への連携ガイドを新規公開。"
 checklist: []
 readerUpdates:
+  - date: "2026-12-31"
+    note: "12/17スキル修正後のGame8評価変更（ファランタA→S昇格ほか5キャラ）とVer.1.1丁香事前ガイドへの導線を追加しました。"
   - date: "2026-12-19"
     note: "主力戦闘キボ5体（ネビュリオン・獄鬼面・黒白無安・夢華の九尾・ギガンシャウラ）の個別攻略ページへのリンクを追加しました。"
   - date: "2026-12-19"
@@ -106,6 +112,15 @@ AppMediaの評価基準では、**パーティの軸となる主力アタッカ�
 | **C / Tier 4** | シンフォーリア・リリィ・ポンポン | 局所運用・育成の余裕がある場合向け | — |
 
 *注：中国語・英語表記との対応は[3言語用語確認表](/ja/glossary/)で確認できます。手持ちで足りない役割（刻印供給・回復・破壊）が埋まるなら低レアやBランク枠が最適解になる場面も少なくありません。*
+
+<span id="dec17-skill-fixes"></span>
+## 12/17 スキル修正による評価変動（Game8 12/31版）とVer.1.1注目点
+
+上記のAppMedia（12/19基準）に加え、[Game8 12月31日最強キャラランキング](https://game8.jp/azurpromilia/844719)では12/17スキル修正の影響が反映されています。
+
+- **[ファランタ](/ja/characters/falanta/)がA→Sランクへ昇格**：天賦「飛翔」（会心ダメ最大 **+48%**）がキャラ交代後も消えないよう修正され、「追い打ち」（ブレイク中・EX以外の被ダメ最大 **+60%**）と合わせて[ルビーナ](/ja/characters/rubina/)など通常主軸の火力が大きく伸びています。
+- **他キャラの主な修正影響（無凸ランク据え置き）**：**塗山小玉**（星極発動と同時に縁結び獲得で初動短縮）、**アビィ**（星極の被ダメ増が命中時に安定付与）、**シャル**（天賦の攻撃力+20%取りこぼし解消）、**蘭香子**（木棺最大段階後も強化ごとに全体バフ加算）、**ルビーナ**（1凸上方・4凸下方修正）。
+- **Ver.1.1 注目枠**：1月5日実装予想の **[丁香](/ja/characters/dingxiang/)**（闇・氷・破壊）は初の氷破壊・2人目の闇破壊となり、源千代＋蘭香子編成のブレイク枠として期待されています。
 
 ## 主力・序盤のおすすめ6大パーティ編成
 

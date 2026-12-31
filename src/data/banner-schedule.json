@@ -47,7 +47,31 @@
       "endIso": "2027-01-05T03:59:00+08:00"
     }
   ],
-  "upcoming": [],
+  "upcoming": [
+    {
+      "id": "dingxiang-char-preview",
+      "kind": "character",
+      "pityCap": 90,
+      "verification": "third-party",
+      "entityId": "dingxiang",
+      "bannerName": {
+        "zh-hans": "Ver.1.1 丁香限定观测预告（正式池名待官方公告）",
+        "ja": "Ver.1.1 丁香ピックアップ予想（正式ガチャ名未発表）",
+        "en": "Ver.1.1 Dingxiang Preview (JP/CN banner name unannounced)"
+      },
+      "featured": {
+        "zh-hans": "五星角色预告：丁香（暗·冰／破坏 · CV：湊みや）",
+        "ja": "星5キャラ予想：丁香（闇・氷／破壊 · CV：湊みや）",
+        "en": "5★ Preview: Dingxiang (丁香 · Dark/Ice Breaker · CV: 湊みや)"
+      },
+      "window": {
+        "zh-hans": "预计 2027-01-05 Ver.1.1 维护后实装（具体维护时分以公告为准）",
+        "ja": "2027年1月5日 Ver.1.1 実装予想（メンテ時間・日程は発表待ち）",
+        "en": "Expected Jan 5, 2027 after Ver.1.1 maintenance (times TBD)"
+      },
+      "endIso": "2027-01-05T03:59:00+08:00"
+    }
+  ],
   "archived": [
     {
       "id": "xiaoyu-char-1",
@@ -98,21 +122,6 @@
   ],
   "decemberDeadlines": [
     {
-      "id": "dec31-web-events",
-      "date": "2026-12-31",
-      "endIso": "2026-12-31T12:00:00+08:00",
-      "title": {
-        "zh-hans": "巢穴探索与日服「キボキャンプ大作戦」网页活动截止",
-        "ja": "巣穴探索＆Web企画「キボキャンプ大作戦」終了",
-        "en": "Nest Exploration & JP Web Event キボキャンプ大作戦 Cutoff"
-      },
-      "deadline": {
-        "zh-hans": "2026-12-31 12:00 (UTC+8) ／ 日服 13:00 (JST)（网页活动至 12/31）",
-        "ja": "2026年12月31日 13:00 (JST)（キボキャンプ大作戦も 12/31 終了）",
-        "en": "Dec 31, 2026 12:00 UTC+8 / 13:00 JST (web event ends Dec 31)"
-      }
-    },
-    {
       "id": "chiyo-phase-end",
       "date": "2027-01-05",
       "endIso": "2027-01-05T03:59:00+08:00",
@@ -140,6 +149,21 @@
         "zh-hans": "2027-01-05 03:59 (UTC+8) / 04:59 (JST) / 维护前",
         "ja": "2027年1月5日 04:59 (JST) ／ メンテナンス開始前",
         "en": "Jan 5, 2027 04:59 JST / 03:59 UTC+8 / before maintenance"
+      }
+    },
+    {
+      "id": "ver11-launch",
+      "date": "2027-01-05",
+      "endIso": "2027-01-05T03:59:00+08:00",
+      "title": {
+        "zh-hans": "Ver.1.1 预计上线：镜花州开放、奇波小屋 20→80 与丁香预告",
+        "ja": "Ver.1.1 実装予定：鏡花州開放・キボ小屋80軒・丁香予想",
+        "en": "Ver.1.1 Target: 鏡花州, 80 Kibo Cabins & Dingxiang Preview"
+      },
+      "deadline": {
+        "zh-hans": "预计 2027-01-05（维护精确小时与正式池名待官方公告）",
+        "ja": "2027年1月5日予定（メンテナンス時間・ガチャ詳細は発表待ち）",
+        "en": "Est. Jan 5, 2027 (maintenance hours & official banners TBD)"
       }
     }
   ]
